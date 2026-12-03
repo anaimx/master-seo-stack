@@ -1,0 +1,5 @@
+# Local runtime output is not package source.
+.omp/
+__pycache__/
+*.pyc
+.tmp/
