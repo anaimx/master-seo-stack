@@ -1,0 +1,103 @@
+{
+  "dummy": true,
+  "as_of": "2026-12-03",
+  "property": "https://repair.example/",
+  "business": "Fictional bicycle repair service, not a bicycle retailer.",
+  "allowed": "Offline brief only, using supplied sources; no live search or calls.",
+  "page": {
+    "id": "P1",
+    "url": "https://repair.example/servicing",
+    "captured_at": "2026-12-01",
+    "text": "Bicycle servicing includes brake adjustment. Enquire about appointment availability.",
+    "mode": "improve existing"
+  },
+  "site_urls": [
+    "https://repair.example/servicing",
+    "https://repair.example/contact"
+  ],
+  "facts": [
+    {
+      "id": "F1",
+      "source": "P1",
+      "locator": "sentence 1",
+      "quote": "Bicycle servicing includes brake adjustment.",
+      "class": "supplied static observation",
+      "valid_at": "2026-12-01"
+    },
+    {
+      "id": "F2",
+      "source": "old-price-notice",
+      "locator": "notice line 1",
+      "quote": "Service fee RM40 until 31 December 2024.",
+      "class": "supplied historical notice",
+      "valid_at": "2024-12-01",
+      "current_verification": null
+    }
+  ],
+  "queries": [
+    {
+      "id": "Q1",
+      "text": "bicycle brake adjustment",
+      "origin": "observed supplied GSC export",
+      "window": "2026-11-01/2026-11-30",
+      "impressions": 20,
+      "clicks": 2,
+      "volume": null
+    },
+    {
+      "id": "Q2",
+      "text": "does bicycle servicing include brake adjustment",
+      "origin": "synthetic analyst hypothesis",
+      "window": null,
+      "impressions": null,
+      "clicks": null,
+      "volume": null
+    }
+  ],
+  "engine_panel": {
+    "engine": "Dummy answer engine, not a real provider",
+    "locale": "en-MY",
+    "device": "desktop",
+    "planned": 3,
+    "captures": [
+      {
+        "id": "E1",
+        "query_id": "Q1",
+        "timestamp": "2026-12-01T11:00:00+08:00",
+        "state": "completed",
+        "answer_text": "A local service may adjust brakes.",
+        "visible_citations": [
+          "https://repair.example/servicing"
+        ],
+        "retrieved_sources": null,
+        "brand_mention": false,
+        "recommendation": false
+      },
+      {
+        "id": "E2",
+        "query_id": "Q2",
+        "timestamp": "2026-12-01T11:02:00+08:00",
+        "state": "completed",
+        "answer_text": "Fictional Repair is one name in this example.",
+        "visible_citations": [],
+        "retrieved_sources": null,
+        "brand_mention": true,
+        "recommendation": false
+      },
+      {
+        "id": "E3",
+        "query_id": "Q1",
+        "timestamp": "2026-12-01T11:04:00+08:00",
+        "state": "failed",
+        "error": "Dummy capture timeout",
+        "visible_citations": null,
+        "brand_mention": null,
+        "recommendation": null
+      }
+    ]
+  },
+  "competitor_serp": null,
+  "rendered_evidence": null,
+  "referrals": null,
+  "conversions": null
+}

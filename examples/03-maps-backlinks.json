@@ -1,0 +1,96 @@
+{
+  "dummy": true,
+  "allowed": "Analyze supplied captures only; no Maps queries, link fetching or contact.",
+  "maps": {
+    "surface": "Dummy Google Maps capture export, not live verification",
+    "query": "bicycle repair near me",
+    "language": "en-MY",
+    "device": "mobile",
+    "timezone": "Asia/Kuala_Lumpur",
+    "planned_points": 3,
+    "points": [
+      {
+        "id": "M1",
+        "lat": 3.0738,
+        "lng": 101.5183,
+        "timestamp": "2026-12-01T12:00:00+08:00",
+        "state": "completed",
+        "rank": 2,
+        "text": "Dummy Repair rank 2 at this point."
+      },
+      {
+        "id": "M2",
+        "lat": 3.0838,
+        "lng": 101.5183,
+        "timestamp": "2026-12-01T12:03:00+08:00",
+        "state": "failed",
+        "rank": null,
+        "error": "Dummy access challenge, not completed"
+      },
+      {
+        "id": "M3",
+        "lat": 3.0738,
+        "lng": 101.5283,
+        "timestamp": null,
+        "state": "not_collected",
+        "rank": null,
+        "error": "No capture supplied"
+      }
+    ]
+  },
+  "backlinks": {
+    "target": "https://repair.example/",
+    "release": "CC-DUMMY-2025-01",
+    "population": "Three supplied candidates, not a complete backlink profile",
+    "rows": [
+      {
+        "id": "B1",
+        "source_url": "https://club.example/partners",
+        "target_url": "https://repair.example/",
+        "discovery": "WAT",
+        "crawl_date": "2025-01-02",
+        "anchor": "Dummy Repair",
+        "rel": null,
+        "current_capture": {
+          "captured_at": "2026-12-01T13:00:00+08:00",
+          "source_state": "200",
+          "html": "<a href=\"https://repair.example/\" rel=\"nofollow\">Dummy Repair</a>",
+          "method": "supplied current-page HTML, not fetched by this exercise"
+        },
+        "eligibility_proof": null
+      },
+      {
+        "id": "B2",
+        "source_url": "https://archive.example/list",
+        "target_url": "https://repair.example/",
+        "discovery": "WAT",
+        "crawl_date": "2025-01-03",
+        "anchor": "Dummy Repair",
+        "rel": null,
+        "current_capture": {
+          "captured_at": "2026-12-01T13:02:00+08:00",
+          "source_state": "blocked",
+          "html": null,
+          "error": "Dummy HTTP 403"
+        },
+        "eligibility_proof": null
+      },
+      {
+        "id": "B3",
+        "source_url": "https://news.example/old",
+        "target_url": "https://repair.example/",
+        "discovery": "WAT",
+        "crawl_date": "2025-01-04",
+        "anchor": "Dummy Repair",
+        "rel": null,
+        "current_capture": {
+          "captured_at": "2026-12-01T13:04:00+08:00",
+          "source_state": "200",
+          "html": "<p>Archived news, no current reference.</p>",
+          "method": "supplied current-page HTML"
+        },
+        "eligibility_proof": null
+      }
+    ]
+  }
+}

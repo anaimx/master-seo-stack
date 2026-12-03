@@ -1,0 +1,55 @@
+{
+  "dummy": true,
+  "property": "https://repair.example/",
+  "allowed": "Review existing decisions and prepare the next plan in chat; do not mutate tickets, PRs or site.",
+  "project_record": {
+    "id": "R1",
+    "business_goal": "Qualified servicing enquiries, not retail sales.",
+    "rejected": [
+      {
+        "id": "D1",
+        "proposal": "Create bicycle retail category pages",
+        "reason": "Business does not sell bicycles.",
+        "rejected_by": "Dummy project owner",
+        "date": "2026-11-20"
+      }
+    ],
+    "active": [
+      {
+        "id": "PR7",
+        "url": "https://github.example/dummy/repair/pull/7",
+        "state": "open draft",
+        "scope": "Service-page title and introduction",
+        "deployment": null,
+        "approval": "Review pending"
+      }
+    ],
+    "live_changes": [
+      {
+        "id": "L1",
+        "scope": "Contact link correction",
+        "approved_by": "Dummy project owner",
+        "live_capture": "Supplied deployment note and capture L1 on 2026-11-10, not rechecked now",
+        "live_at": "2026-11-10T09:00:00+08:00"
+      }
+    ]
+  },
+  "metrics": {
+    "id": "G1",
+    "source": "Supplied dummy GSC export",
+    "metric": "organic clicks",
+    "before": 100,
+    "before_window": "2026-10-13/2026-11-09",
+    "after": 120,
+    "after_window": "2026-11-11/2026-12-08",
+    "exported_at": "2026-12-10",
+    "timezone": "Asia/Kuala_Lumpur",
+    "population": "same service URL, web search",
+    "control": null,
+    "confounders": [
+      "seasonality",
+      "other marketing unknown"
+    ],
+    "note": "Exercise evaluated as of 2026-12-11. This is a dummy historical comparison, not today's live data."
+  }
+}

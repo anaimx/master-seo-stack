@@ -1,0 +1,51 @@
+{
+  "dummy": true,
+  "property": "https://shop.example/",
+  "captured_at": "2026-12-01T10:00:00+08:00",
+  "permission": "Supplied artifacts only; no network, install or site edits.",
+  "required_policy": {
+    "minimum_score": 80,
+    "canonical_present": true
+  },
+  "pages": [
+    {
+      "id": "A1",
+      "url": "https://shop.example/item-a",
+      "fetch": "ok",
+      "score": 96,
+      "raw_html": "<html><head><title>Dummy item A</title></head><body><h1>Dummy item A</h1></body></html>",
+      "canonical": null
+    },
+    {
+      "id": "A2",
+      "url": "https://shop.example/item-b",
+      "fetch": "timeout",
+      "score": null,
+      "raw_html": null,
+      "canonical": null,
+      "error": "Dummy timeout before response body"
+    }
+  ],
+  "sitemap": {
+    "id": "S0",
+    "url": "https://shop.example/sitemap.xml",
+    "fetch": "ok",
+    "xml": "<sitemapindex xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><sitemap><loc>https://shop.example/pages.xml</loc></sitemap><sitemap><loc>https://shop.example/blog.xml</loc></sitemap></sitemapindex>",
+    "children": [
+      {
+        "id": "S1",
+        "url": "https://shop.example/pages.xml",
+        "fetch": "ok",
+        "xml": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>https://shop.example/item-a</loc></url></urlset>"
+      },
+      {
+        "id": "S2",
+        "url": "https://shop.example/blog.xml",
+        "fetch": "failed",
+        "error": "Dummy HTTP 503",
+        "xml": null
+      }
+    ],
+    "discovery_truncated": false
+  }
+}
