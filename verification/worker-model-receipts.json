@@ -135,6 +135,14 @@
       "requested": {"agent": "omp", "model": "9router/cx/gpt-6.1-sol", "effort": "high"},
       "launch_receipt": {"agent": "omp", "model": "9router/cx/gpt-6.1-sol", "effort": "high"},
       "limits": "Launch receipt only; no completion or acceptance implied."
+    },
+    {
+      "dispatch": "ctx_115a9a96757a",
+      "task": "task_2a91bb0b5589",
+      "role": "independent post-main checkout byte-domain verification",
+      "requested": {"agent": "omp", "model": "9router/cx/gpt-6.1-sol", "effort": "high"},
+      "launch_receipt": {"agent": "omp", "model": "9router/cx/gpt-6.1-sol", "effort": "high"},
+      "limits": "Launch receipt only; no completion or acceptance implied."
     }
   ]
 }

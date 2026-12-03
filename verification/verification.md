@@ -28,7 +28,7 @@ No live website crawl, SEO data purchase, account setup, URL submission, outreac
 
 `C:/Python314/python.exe scripts/check_library.py` checks frontmatter/folder identity, required contract markers, ordered procedures, portability/name exclusions, repository-local manual links and JSON fixture parsing. It is a structural check, not a semantic evaluator or full Markdown parser.
 
-`C:/Python314/python.exe verification/outputs/b-check-scoped.py` checks B review coverage, local evidence bindings, model/action audits and loader body correspondence. The B report records its observed PASS.
+`python verification/outputs/b-check-scoped.py` records the B review's exact original-checkout PASS. After main checkout, Windows Git converted LF to CRLF and its exact original package/fixture hashes correctly fail. Original evidence remains unchanged. Use `python verification/check_checkout.py` for delivered-checkout verification: it explicitly bridges reviewed, current-checkout and canonical-blob hashes, permitting only proven newline equivalence. See the [independent checkout review](checkout-review.md) and [integrity receipt](checkout-integrity.json).
 
 Hash receipts distinguish native Windows checkout bytes from canonical Git blobs. Final integration must verify the delivered checkout after the main transition, retain the original review bindings, and compare the local main commit with GitHub REST. Git history preserves the obsolete router and old evidence at [baseline fd49df7](https://github.com/anaimx/master-seo-stack/tree/fd49df7c7e0da3e08e3e234b07728d285b918869); old logs were not translated and presented as new runs.
 
