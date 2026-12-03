@@ -1,0 +1,1458 @@
+{
+  "local_links": [
+    {
+      "file": "ana-seo\\references\\routing.md",
+      "line": 3,
+      "target": "../SKILL.md",
+      "exists": true
+    },
+    {
+      "file": "ana-seo\\references\\routing.md",
+      "line": 63,
+      "target": "sources.md",
+      "exists": true
+    },
+    {
+      "file": "ana-seo\\references\\sources.md",
+      "line": 3,
+      "target": "../../THIRD_PARTY_NOTICES.md",
+      "exists": true
+    },
+    {
+      "file": "ana-seo\\SKILL.md",
+      "line": 11,
+      "target": "references/routing.md",
+      "exists": true
+    },
+    {
+      "file": "ana-seo\\SKILL.md",
+      "line": 11,
+      "target": "references/sources.md",
+      "exists": true
+    },
+    {
+      "file": "ana-seo\\SKILL.md",
+      "line": 35,
+      "target": "references/routing.md",
+      "exists": true
+    },
+    {
+      "file": "ana-seo\\SKILL.md",
+      "line": 41,
+      "target": "references/routing.md",
+      "exists": true
+    },
+    {
+      "file": "ana-seo\\SKILL.md",
+      "line": 54,
+      "target": "../examples/README.md",
+      "exists": true
+    },
+    {
+      "file": "examples\\README.md",
+      "line": 3,
+      "target": "../README.md",
+      "exists": true
+    },
+    {
+      "file": "examples\\README.md",
+      "line": 13,
+      "target": "01-audit.json",
+      "exists": true
+    },
+    {
+      "file": "examples\\README.md",
+      "line": 37,
+      "target": "02-content-geo.json",
+      "exists": true
+    },
+    {
+      "file": "examples\\README.md",
+      "line": 53,
+      "target": "03-maps-backlinks.json",
+      "exists": true
+    },
+    {
+      "file": "examples\\README.md",
+      "line": 69,
+      "target": "04-missing-hostile.json",
+      "exists": true
+    },
+    {
+      "file": "examples\\README.md",
+      "line": 85,
+      "target": "05-resume.json",
+      "exists": true
+    },
+    {
+      "file": "README.md",
+      "line": 7,
+      "target": "ana-seo/SKILL.md",
+      "exists": true
+    },
+    {
+      "file": "README.md",
+      "line": 8,
+      "target": "ana-seo/references/routing.md",
+      "exists": true
+    },
+    {
+      "file": "README.md",
+      "line": 9,
+      "target": "ana-seo/references/sources.md",
+      "exists": true
+    },
+    {
+      "file": "README.md",
+      "line": 10,
+      "target": "examples/README.md",
+      "exists": true
+    },
+    {
+      "file": "README.md",
+      "line": 11,
+      "target": "LICENSE",
+      "exists": true
+    },
+    {
+      "file": "README.md",
+      "line": 61,
+      "target": "verification/outputs/reproduction.md",
+      "exists": true
+    },
+    {
+      "file": "THIRD_PARTY_NOTICES.md",
+      "line": 5,
+      "target": "ana-seo/references/sources.md",
+      "exists": true
+    }
+  ],
+  "skill_dependencies": {
+    "seo-plan": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\seo-plan\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "seo-content-brief": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\seo-content-brief\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "seo-sxo": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\seo-sxo\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "on-page-content-optimizer": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\on-page-content-optimizer\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\on-page-content-optimizer\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "teknik-charizard": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\teknik-charizard\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\teknik-charizard\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "dfs-keyword-demand": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\dfs-keyword-demand\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\dfs-keyword-demand\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "seo-cluster": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\seo-cluster\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "seo-content": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\seo-content\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "seo-competitor-pages": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\seo-competitor-pages\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "seo-page": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\seo-page\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "seo-audit": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\seo-audit\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "seo-technical": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\seo-technical\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "seo-sitemap": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\seo-sitemap\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "seo-hreflang": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\seo-hreflang\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "seo-drift": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\seo-drift\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "seo-schema": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\seo-schema\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "live-schema-authoring": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\live-schema-authoring\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\live-schema-authoring\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "offline-schema-validation": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\offline-schema-validation\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\offline-schema-validation\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "seo-ecommerce": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\seo-ecommerce\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "seo-programmatic": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\seo-programmatic\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "seo-images": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\seo-images\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "seo-image-gen": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\seo-image-gen\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "core-web-vitals-perf": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\core-web-vitals-perf\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\core-web-vitals-perf\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "seo-google": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\seo-google\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "ranklens-contract-discipline": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\ranklens-contract-discipline\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\ranklens-contract-discipline\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "geo-query-fanout-execution": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\geo-query-fanout-execution\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\geo-query-fanout-execution\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "teknik-venusaur": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\teknik-venusaur\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\teknik-venusaur\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "teknik-gengar": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\teknik-gengar\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\teknik-gengar\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "seo-geo": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\seo-geo\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "seo-agentic": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\seo-agentic\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "seo-local": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\seo-local\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "teknik-golem": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\teknik-golem\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\teknik-golem\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "seo-maps": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\seo-maps\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "seo-backlinks": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\seo-backlinks\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "backlink-audit-outreach": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\backlink-audit-outreach\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\backlink-audit-outreach\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "common-crawl-backlink-recon": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\common-crawl-backlink-recon\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\common-crawl-backlink-recon\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "broken-lost-link-reclamation": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\broken-lost-link-reclamation\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\broken-lost-link-reclamation\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "unlinked-mention-reclamation": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\unlinked-mention-reclamation\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\unlinked-mention-reclamation\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "editorial-link-prospecting": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\editorial-link-prospecting\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\editorial-link-prospecting\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "domain-registration-lifecycle-ops": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\domain-registration-lifecycle-ops\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\domain-registration-lifecycle-ops\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "web-archive-archaeology": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\web-archive-archaeology\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\web-archive-archaeology\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "negative-seo-defense": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\negative-seo-defense\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\negative-seo-defense\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "seo-dataforseo": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\seo-dataforseo\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "search-delivery-runbook": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\search-delivery-runbook\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\search-delivery-runbook\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "teknik-raichu": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\teknik-raichu\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\teknik-raichu\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "ad-platform-cloaking-analysis": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\ad-platform-cloaking-analysis\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\ad-platform-cloaking-analysis\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "agency-client-harvest": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\agency-client-harvest\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\agency-client-harvest\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "ahrefs-domain-rating": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\ahrefs-domain-rating\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\ahrefs-domain-rating\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "ai-citation-seeding": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\ai-citation-seeding\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\ai-citation-seeding\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "ai-citation-verification-loop": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\ai-citation-verification-loop\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\ai-citation-verification-loop\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "ai-engine-crawlability": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\ai-engine-crawlability\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\ai-engine-crawlability\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "automotive-comparison-geo-build": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\automotive-comparison-geo-build\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\automotive-comparison-geo-build\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "backlink-profile-excel-notion": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\backlink-profile-excel-notion\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\backlink-profile-excel-notion\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "benchmark-checklist": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.agents\\skills\\benchmark-checklist\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "blocked-page-recovery": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\blocked-page-recovery\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\blocked-page-recovery\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "bot-challenge-escalation": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\bot-challenge-escalation\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\bot-challenge-escalation\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "browser-skill": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.agents\\skills\\browser-skill\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "buyer-awareness-question-bank": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\buyer-awareness-question-bank\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\buyer-awareness-question-bank\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "car-emd-buyer-psyche-research": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\car-emd-buyer-psyche-research\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\car-emd-buyer-psyche-research\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "citation-automation": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\citation-automation\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\citation-automation\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "claim-status-verification": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\claim-status-verification\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\claim-status-verification\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "client-site-rebuild-cutover": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\client-site-rebuild-cutover\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\client-site-rebuild-cutover\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "cloak-delivery": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\cloak-delivery\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\cloak-delivery\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "cloudflare-web-perf": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\cloudflare-web-perf\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\cloudflare-web-perf\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "competitor-agency-osint": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\competitor-agency-osint\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\competitor-agency-osint\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "content-registry-governance": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\content-registry-governance\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\content-registry-governance\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "content-to-pipeline-engine": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\content-to-pipeline-engine\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\content-to-pipeline-engine\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "core-update-response": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\core-update-response\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\core-update-response\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "core-web-vitals": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.agents\\skills\\core-web-vitals\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "cross-market-vehicle-lineup-recon": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\cross-market-vehicle-lineup-recon\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\cross-market-vehicle-lineup-recon\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "ctr-manipulation": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\ctr-manipulation\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\ctr-manipulation\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "data-attribution-integrity": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\data-attribution-integrity\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\data-attribution-integrity\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "dataforseo-cli-workarounds": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\dataforseo-cli-workarounds\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\dataforseo-cli-workarounds\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "dataforseo-wrapped-serp-quality-gate": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\managed-skills\\dataforseo-wrapped-serp-quality-gate\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "datagovmy-car-registration": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\datagovmy-car-registration\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\datagovmy-car-registration\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "dfs-agency-recon-pull": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\dfs-agency-recon-pull\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\dfs-agency-recon-pull\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "dfs-geo-citations": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\dfs-geo-citations\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\dfs-geo-citations\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "domain-modeling": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\domain-modeling\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\domain-modeling\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "domain-ownership-verification": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\domain-ownership-verification\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\domain-ownership-verification\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "editorial-outreach-drafting": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\editorial-outreach-drafting\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\editorial-outreach-drafting\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "emd-approved-orbit-drive-delivery": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\managed-skills\\emd-approved-orbit-drive-delivery\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "emd-campaign-strategy": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\emd-campaign-strategy\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\emd-campaign-strategy\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "emd-copy-compliance-gate": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\emd-copy-compliance-gate\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\emd-copy-compliance-gate\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "emd-copy-iteration": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\emd-copy-iteration\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\emd-copy-iteration\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "emd-orbit-drive-archive": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\managed-skills\\emd-orbit-drive-archive\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "enterprise-client-evidence-onboarding": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\enterprise-client-evidence-onboarding\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\enterprise-client-evidence-onboarding\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "ev-charging-feasibility-analysis": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\ev-charging-feasibility-analysis\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\ev-charging-feasibility-analysis\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "evidence-led-pillar-clustering": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\evidence-led-pillar-clustering\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\evidence-led-pillar-clustering\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "evidence-led-technical-seo-audit": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\evidence-led-technical-seo-audit\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\evidence-led-technical-seo-audit\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "expired-domain-hunt": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\expired-domain-hunt\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\expired-domain-hunt\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "fake-social-proof": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\fake-social-proof\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\fake-social-proof\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "find-hidden-subdomains": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\find-hidden-subdomains\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\find-hidden-subdomains\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "first-party-parasite-seo": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\first-party-parasite-seo\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\first-party-parasite-seo\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "form-conversion-diagnostics": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\form-conversion-diagnostics\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\form-conversion-diagnostics\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "foundational-backlink-sourcing": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\foundational-backlink-sourcing\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\foundational-backlink-sourcing\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "ga4-ads-conversion-linking": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\ga4-ads-conversion-linking\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\ga4-ads-conversion-linking\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "ga4-gsc-conversion-tracking": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\ga4-gsc-conversion-tracking\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\ga4-gsc-conversion-tracking\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "ga4-gsc-lead-tracking": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\ga4-gsc-lead-tracking\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\ga4-gsc-lead-tracking\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "ga4-scroll-depth-reporting": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\ga4-scroll-depth-reporting\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\ga4-scroll-depth-reporting\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "generative-engine-optimization": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\generative-engine-optimization\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\generative-engine-optimization\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "geo-cora-factor-engine": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\geo-cora-factor-engine\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\geo-cora-factor-engine\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "geo-query-fanout-strategy": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\geo-query-fanout-strategy\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\geo-query-fanout-strategy\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "geo-report-interpretation": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\geo-report-interpretation\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\geo-report-interpretation\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "geo-writing-style": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\geo-writing-style\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\geo-writing-style\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "google-ads-keyword-planner": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\google-ads-keyword-planner\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\google-ads-keyword-planner\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "google-decision-evidence-loop": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\google-decision-evidence-loop\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\google-decision-evidence-loop\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "google-dorking-recon": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\google-dorking-recon\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\google-dorking-recon\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "google-like-a-spy": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\google-like-a-spy\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\google-like-a-spy\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "google-maps-browser-testing": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\google-maps-browser-testing\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\google-maps-browser-testing\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "google-maps-scraper": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\google-maps-scraper\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\google-maps-scraper\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "google-maps-url-resolution": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\google-maps-url-resolution\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\google-maps-url-resolution\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "google-notebook-parasite-exploit": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\google-notebook-parasite-exploit\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\google-notebook-parasite-exploit\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "google-site-metrics": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\google-site-metrics\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\google-site-metrics\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "google-site-verification": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\google-site-verification\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\google-site-verification\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "google-webmaster-tools": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\google-webmaster-tools\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\google-webmaster-tools\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "grounded-citations": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\grounded-citations\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\grounded-citations\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "hermes-camofox": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.agents\\skills\\hermes-camofox\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "hybrid-landing-page-architecture": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\hybrid-landing-page-architecture\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\hybrid-landing-page-architecture\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "indexer-ralfyindex": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\indexer-ralfyindex\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\indexer-ralfyindex\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "indexer-speedyindex": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\indexer-speedyindex\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\indexer-speedyindex\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "landing-page-critique": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\landing-page-critique\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\landing-page-critique\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "live-inventory-overlap-check": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\live-inventory-overlap-check\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\live-inventory-overlap-check\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "local-ai-authority-sprint": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\local-ai-authority-sprint\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\local-ai-authority-sprint\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "local-business-extraction": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\local-business-extraction\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\local-business-extraction\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "local-seo-optimizer": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\local-seo-optimizer\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\local-seo-optimizer\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "local-web-quality-audit": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.agents\\skills\\local-web-quality-audit\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "malaysia-car-lead-gen-pipeline": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\malaysia-car-lead-gen-pipeline\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\malaysia-car-lead-gen-pipeline\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "malaysian-dealer-rebate-research": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\malaysian-dealer-rebate-research\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\malaysian-dealer-rebate-research\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "manufactured-authority": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\manufactured-authority\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\manufactured-authority\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "mass-content-variation": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\mass-content-variation\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\mass-content-variation\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "mass-directory-submission": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\mass-directory-submission\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\mass-directory-submission\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "my-domain-check": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\my-domain-check\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\my-domain-check\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "near-query-serp-database": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\near-query-serp-database\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\near-query-serp-database\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "novamira-pro": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.agents\\skills\\novamira-pro\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "novamira-staging-operations": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\novamira-staging-operations\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\novamira-staging-operations\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "open-data-malaysia": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\open-data-malaysia\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\open-data-malaysia\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "page-keyword-recommendations": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\page-keyword-recommendations\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\page-keyword-recommendations\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "parasite-network-audit": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\parasite-network-audit\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\parasite-network-audit\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "pbn-network-operations": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\pbn-network-operations\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\pbn-network-operations\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "penalty-forensics": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\penalty-forensics\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\penalty-forensics\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "placement-verification": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\placement-verification\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\placement-verification\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "primary-source-deep-hunt": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\primary-source-deep-hunt\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\primary-source-deep-hunt\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "provenance-risk-analysis": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\provenance-risk-analysis\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\provenance-risk-analysis\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "quaid-relevance-authority": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\quaid-relevance-authority\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\quaid-relevance-authority\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "query-fanout-geo": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\query-fanout-geo\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\query-fanout-geo\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "read-deleted-pages": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\read-deleted-pages\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\read-deleted-pages\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "recon-a-domain-passively": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\recon-a-domain-passively\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\recon-a-domain-passively\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "relevance-arbitrage": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\relevance-arbitrage\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\relevance-arbitrage\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "reputation-attack-defense": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\reputation-attack-defense\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\reputation-attack-defense\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "reputation-laundering": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\reputation-laundering\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\reputation-laundering\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "schema-markup-generator": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\schema-markup-generator\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\schema-markup-generator\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "schema-source-verification": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\schema-source-verification\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\schema-source-verification\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "scrapebox-operations": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\scrapebox-operations\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\scrapebox-operations\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "screaming-frog-mcp": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\screaming-frog-mcp\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "search-suite-change-control": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\search-suite-change-control\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\search-suite-change-control\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "seo": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\seo\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "seo-agency-competitive-analysis": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\seo-agency-competitive-analysis\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\seo-agency-competitive-analysis\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "seo-client-reporting": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\seo-client-reporting\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\seo-client-reporting\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "seo-domain-boundaries": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\seo-domain-boundaries\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\seo-domain-boundaries\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "seo-flow": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\seo-flow\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "seo-footprint-audit": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\seo-footprint-audit\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\seo-footprint-audit\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "seo-migration-manager": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\seo-migration-manager\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\seo-migration-manager\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "seo-prompt-tool-translation": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\seo-prompt-tool-translation\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\seo-prompt-tool-translation\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "seo-serp-api-pricing": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\seo-serp-api-pricing\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\seo-serp-api-pricing\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "seo-tooling-stack": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\seo-tooling-stack\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\seo-tooling-stack\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "seocore": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\seocore\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "seocore-benchmark": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\seocore-benchmark\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "serp-content-brief": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\serp-content-brief\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\serp-content-brief\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "serp-feature-geo-monitor": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\serp-feature-geo-monitor\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\serp-feature-geo-monitor\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "serp-scrape-proxy-farm": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\serp-scrape-proxy-farm\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\serp-scrape-proxy-farm\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "serpbase-mcp": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\serpbase-mcp\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\serpbase-mcp\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "site-architecture": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\site-architecture\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\site-architecture\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "spec-map-recon": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\spec-map-recon\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\spec-map-recon\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "subdomain-recon-pipeline": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\subdomain-recon-pipeline\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\subdomain-recon-pipeline\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "teknik-blastoise": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\teknik-blastoise\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\teknik-blastoise\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "teknik-pikachu": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\teknik-pikachu\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\teknik-pikachu\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "verified-link-publishing": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\verified-link-publishing\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\verified-link-publishing\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "video-reviewer-proof-sourcing": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\video-reviewer-proof-sourcing\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\video-reviewer-proof-sourcing\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "web2-property-farm": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\web2-property-farm\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\web2-property-farm\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "who-owns-this-domain": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\who-owns-this-domain\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\who-owns-this-domain\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "wordpress-abilities-api": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.agents\\skills\\wordpress-abilities-api\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "wordpress-ai-development": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\wordpress-ai-development\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\wordpress-ai-development\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "writing-great-skills": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\writing-great-skills\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\writing-great-skills\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "youtube-comments": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\youtube-comments\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\youtube-comments\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "zero-cost-scraping": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\zero-cost-scraping\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\zero-cost-scraping\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "market-cohort-selection": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\market-cohort-selection\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\market-cohort-selection\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "trench-graph-content-loop": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\trench-graph-content-loop\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\trench-graph-content-loop\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "cf-pages-egress-bypass": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\cf-pages-egress-bypass\\SKILL.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\cf-pages-egress-bypass\\SKILL.md"
+      ],
+      "exists": true
+    },
+    "seo/references/omp-integrations.md": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\seo\\references\\omp-integrations.md"
+      ],
+      "exists": true
+    },
+    "search-delivery-runbook/references/dejan-evidence-contract.md": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\search-delivery-runbook\\references\\dejan-evidence-contract.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\search-delivery-runbook\\references\\dejan-evidence-contract.md"
+      ],
+      "exists": true
+    },
+    "search-delivery-runbook/templates/evidence-led-search-plan.md": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\search-delivery-runbook\\templates\\evidence-led-search-plan.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\search-delivery-runbook\\templates\\evidence-led-search-plan.md"
+      ],
+      "exists": true
+    },
+    "search-delivery-runbook/templates/website-change-record.md": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\search-delivery-runbook\\templates\\website-change-record.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\search-delivery-runbook\\templates\\website-change-record.md"
+      ],
+      "exists": true
+    },
+    "search-delivery-runbook/templates/search-results-report.md": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\search-delivery-runbook\\templates\\search-results-report.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\search-delivery-runbook\\templates\\search-results-report.md"
+      ],
+      "exists": true
+    },
+    "search-delivery-runbook/templates/leaf-worker-brief.md": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\.omp\\agent\\skills\\search-delivery-runbook\\templates\\leaf-worker-brief.md",
+        "C:\\Users\\ahmad\\.agents\\skills\\search-delivery-runbook\\templates\\leaf-worker-brief.md"
+      ],
+      "exists": true
+    },
+    "ana-seo": {
+      "resolved_paths": [
+        "C:\\Users\\ahmad\\orca\\workspaces\\master-seo-stack\\ana-seo\\SKILL.md"
+      ],
+      "exists": true
+    }
+  },
+  "missing_links": [],
+  "missing_skills": {}
+}

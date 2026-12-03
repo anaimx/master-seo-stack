@@ -1,0 +1,95 @@
+{
+  "argv": [
+    "C:/Users/ahmad/AppData/Local/omp/omp.exe",
+    "--config",
+    "C:\\Users\\ahmad\\orca\\workspaces\\master-seo-stack\\.tmp\\verification\\overlay.yml",
+    "--cwd",
+    "C:\\Users\\ahmad\\orca\\workspaces\\master-seo-stack",
+    "--model",
+    "9router/cx/gpt-6.1-sol",
+    "--thinking",
+    "high",
+    "--no-prewalk",
+    "--no-session",
+    "--no-tools",
+    "--tools",
+    "read",
+    "--offline",
+    "--no-lsp",
+    "--no-extensions",
+    "--no-rules",
+    "--no-context-files",
+    "--no-title",
+    "--mode",
+    "json",
+    "--max-time",
+    "240",
+    "-p",
+    "/skill:ana-seo Read your relative routing reference and report exact skill routes and capability distinctions for single-page vs whole-site vs technical audit; strategy vs writer brief vs intent/persona diagnosis vs query-to-owned-URL assignment vs source-locked proposed edit; demand vs SERP-overlap clustering; observed-engine panel vs citation lineage vs agent readiness; local profile vs grid measurement; historical backlink vs reclamation vs editorial prospecting; existing image audit vs image generation plan. Read local shipped instructions and local external dependencies only if necessary. No network, URLs, credential reads, installs, writes, helpers or external provider calls. Do not read verification or examples/README. State the actual entrypoint path loaded; do not pretend file attachment equals native loader invocation."
+  ],
+  "exit_code": 0,
+  "seconds": 42.52,
+  "stderr": "",
+  "json_events": 26,
+  "stdout_non_json_lines": 0,
+  "observed_models": [
+    {
+      "provider": "9router",
+      "model": "cx/gpt-6.1-sol",
+      "api": "openai-completions",
+      "stopReason": "toolUse"
+    },
+    {
+      "provider": "9router",
+      "model": "cx/gpt-6.1-sol",
+      "api": "openai-completions",
+      "stopReason": "toolUse"
+    },
+    {
+      "provider": "9router",
+      "model": "cx/gpt-6.1-sol",
+      "api": "openai-completions",
+      "stopReason": "stop"
+    }
+  ],
+  "native_skill_loader": [
+    {
+      "role": "custom",
+      "customType": "skill-prompt",
+      "first_line": "[IMPORTANT: User invoked the \"ana-seo\" skill; follow its instructions. Full skill below.]",
+      "expanded_prompt_sha256": "68b8e81034e191c3bbb65cee76bac86ab845e99e77b9940031d94fa855971942",
+      "starts_with_shipped_body": true,
+      "expanded_bytes": 6189
+    }
+  ],
+  "actions": [
+    {
+      "tool": "read",
+      "arguments": {
+        "path": "C:/Users/ahmad/orca/workspaces/master-seo-stack/ana-seo/references/routing.md"
+      },
+      "toolCallId": "call_1a193fbba78c4fee824af900aea992f6",
+      "outcome": {
+        "toolCallId": "call_1a193fbba78c4fee824af900aea992f6",
+        "isError": false,
+        "result_sha256": "dcecc37f1bd28b361e81d534cd430e5ab824329fab74341059ee9af1d3139993",
+        "result_first_line": "# Routing dan cleanup overlap",
+        "result_bytes": 9799
+      }
+    },
+    {
+      "tool": "read",
+      "arguments": {
+        "path": "C:/Users/ahmad/orca/workspaces/master-seo-stack/ana-seo/SKILL.md"
+      },
+      "toolCallId": "call_b35708f23c304a5f8a99935787df0165",
+      "outcome": {
+        "toolCallId": "call_b35708f23c304a5f8a99935787df0165",
+        "isError": false,
+        "result_sha256": "3f6835fc727085a002c22b0978c223a5357a90979b8a4b4992048e24fe32361d",
+        "result_first_line": "---",
+        "result_bytes": 5132
+      }
+    }
+  ]
+}

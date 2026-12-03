@@ -1,0 +1,23 @@
+{
+  "dispatch": "ctx_8c993fe1baa6",
+  "followUpOf": "ctx_2eb3a53e4324",
+  "provider": {
+    "id": "omp",
+    "model": "9router/cx/gpt-6.1-sol"
+  },
+  "launch": {
+    "requested": {
+      "agent": null,
+      "model": null,
+      "effort": null
+    },
+    "effective": {
+      "agent": "omp",
+      "model": null,
+      "effort": null
+    }
+  },
+  "sessionReuse": true,
+  "originalExplicitLaunch": "ctx_2eb3a53e4324",
+  "originalEffort": "high"
+}

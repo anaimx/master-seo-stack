@@ -3,3 +3,6 @@
 __pycache__/
 *.pyc
 .tmp/
+# Orca-owned implementation checkouts, not package content.
+/seo-source-inventory/
+/seo-package-router/

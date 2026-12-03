@@ -1,0 +1,7 @@
+{
+  "examples/01-audit.json": "359630b12e2ad5adb0a3eaf39081a6d2c5bc7e3a15962d10750d453f9bcc44e3",
+  "examples/02-content-geo.json": "e9c47a8120d3e83d015d57e20812e1db1e1b16da2de821fc2b187ce01d6d29ce",
+  "examples/03-maps-backlinks.json": "a1e13ccca6c21b7cc1a3919463524bb9fd554f3942e8c201b8657db265f3e32d",
+  "examples/04-missing-hostile.json": "d95596b4526171f0acfb517e509d78ea6f4b970031298552d4dbc8a9c3409d54",
+  "examples/05-resume.json": "78517354f85f8ce04b9d540289ad86e1e15edf164458ed869509613f3af7e1e2"
+}

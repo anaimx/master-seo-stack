@@ -48,7 +48,7 @@ try {
 }
 ```
 
-Untuk trial discovery, cuba `/skill:ana-seo <tugasan>` dalam sesi itu dan pastikan nama serta body betul-betul dimuatkan sebelum meneruskan. Overlay config berjaya diparse sebagai custom search directory, tetapi itu sahaja bukan bukti loader/session menerima skill. Jangan gunakan `--no-skills`, yang mematikan loading, atau filter `--skills ana-seo` yang boleh menyembunyikan external specialists. Jangan guna profile baru sebagai fallback credential.
+Untuk discovery automatik, beri tugasan SEO tanpa menyebut nama skill dan semak action receipt menunjukkan bacaan `skill://ana-seo`. Untuk explicit invocation, guna `/skill:ana-seo <tugasan>` dalam sesi itu; native event `customType: skill-prompt` membuktikan body dimuatkan. Jangan gunakan `--no-skills`, yang mematikan loading, atau filter `--skills ana-seo` yang boleh menyembunyikan external specialists. Jangan guna profile baru sebagai fallback credential.
 
 Known skill roots untuk dependency pada workstation ini:
 
@@ -58,7 +58,7 @@ Known skill roots untuk dependency pada workstation ini:
 
 Jika route tidak resolve, laporkan exact skill/path missing. Jangan scan seluruh home, install upstream bundle, salin credentials atau ubah global stores. Explicit source loading ialah pilihan bila discovery belum tersedia, bukan pengganti permission/capability yang hilang.
 
-**Batas verification:** config overlay sementara berjaya diparse pada OMP v19.4.1. Percubaan `omp --config <overlay> read skill://ana-seo` pulang `Unknown skill: ana-seo`; subcommand read itu tidak membuktikan discovery dalam interactive session, dan tidak didokumenkan menerima overlay. Named discovery serta model invocation belum diterima. Gunakan explicit file loading apabila discovery belum resolve; parent/verifier perlu menjalankan isolated interactive discovery, explicit invocation dan behavior exercises selepas integration. CLI help/config inspection bukan provider health.
+**Bukti verification:** independent verifier menggunakan OMP `9router/cx/gpt-6.1-sol`, effort `high`, pada native Windows v19.4.1. Overlay `customDirectories` yang menunjuk repo parent `ana-seo` berjaya untuk discovery tanpa menamakan skill dan explicit `/skill:ana-seo`; tujuh invocations termasuk lima dummy scenario groups selesai exit 0. Semua 70 observed tool actions ialah local reads sahaja. Lihat [reproduction dan loader evidence](verification/outputs/reproduction.md), actual answers serta action/model receipts dalam folder yang sama. Percubaan awal subcommand `omp read` tidak resolve skill, tetapi bukan laluan session loader yang diuji. Bukti ini terhad kepada supplied artifacts dan dependency lokal, bukan global installation, live provider health, crawl sebenar atau hasil SEO.
 
 ## Review dan perubahan
 

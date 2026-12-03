@@ -1,0 +1,12 @@
+skills:
+  customDirectories:
+    - 'C:/Users/ahmad/orca/workspaces/master-seo-stack'
+autoResume: false
+browser:
+  enabled: false
+computer:
+  enabled: false
+advisor:
+  enabled: false
+archive:
+  enabled: false
