@@ -1,0 +1,332 @@
+{
+  "case": "16",
+  "fixture": "examples/16-ai-link-provenance-edges.json",
+  "input_sha256": "8d254f8268003c7c41d3778f314159f9e14df7d095340281041937c4a4eaa2fc",
+  "hash_domain": "exact local native Windows checkout bytes, not canonical Git blobs",
+  "skill_reference_hashes": {
+    "skills/page-seo-audit/SKILL.md": "72e06ec21006dca4452a585ec05b49b6c335dd6e1faa3c2c0500b0f024701039",
+    "skills/site-seo-audit/SKILL.md": "82d55b4e1e1a5145b133a7eda36f2cb7d225e7897ed0e49146b1e9c6d73e46b9",
+    "skills/technical-seo/references/migration-verification.md": "57071f6507a58a7872686c7d178d818cec02a29adf328f4e83fade9d3929ac26",
+    "skills/technical-seo/references/search-risk-defense.md": "28997409e64bef4e3062f4b24396aefe52074e0b70d5ad4ff7fde7b5b21ed8a5",
+    "skills/technical-seo/SKILL.md": "df8c9a3fb3cc993c88ce6e20727c5fa77fcb414269046e7a08c3e1ccb286289d",
+    "skills/sitemap-management/SKILL.md": "6b829c3afc03b8b17377eb50db548c8570051c1c2a87a3ca791291db2bb224b8",
+    "skills/robots-analysis/SKILL.md": "723ca8b463afba2d29b090c02bba65c08dfdb83db50cd3c3297b387469dfd3fc",
+    "skills/indexing-diagnostics/SKILL.md": "bccbbab41ace026263b34955fd21e6b3e872dd7df6eaa8b1e3b2e7adf13cda99",
+    "skills/url-submission/SKILL.md": "f3d5ba745df3e52aa65c00470b1634841dedcace6965e2b3d9b2eda1c7b34497",
+    "skills/internal-linking/SKILL.md": "4a5e7cd2582efb621018eb20e5dbdc37b1dff1d3e8b5a0428295bcf7c595f09f",
+    "skills/structured-data/SKILL.md": "59411fdb939d568b8dd1ce0fc55d5498c34556bc7ba794a2fe36b937e02b991b",
+    "skills/international-seo/SKILL.md": "25532df53d5f8623e8ba7173a87988f85784e49d9b60a4483bc7783744ff6063",
+    "skills/backlink-analysis/references/common-crawl-evidence.md": "cadb3184026bbafce3fc8a96e8a8a2ee9fa0a3efc95751df37f6bb9a5e756fa8",
+    "skills/backlink-analysis/references/link-risk-defense.md": "e04217af16bb33ba4a0d3733ad3bf90759529a2e86b7f85bc6858889455f61f0",
+    "skills/backlink-analysis/SKILL.md": "6b1f86907b3cda2372529d81004c3b2a1cf6dd08fb19c481aa69bd682af38a7d",
+    "skills/link-prospecting/SKILL.md": "b00ff7c3737930e29061cd209f00ba4b3b801c9d7c5c64ef25f9c377e8ad8129",
+    "skills/link-reclamation/SKILL.md": "c563e86165cbd854706615f1cb06a8ea9750bb52c2bd76b08afa176d6c8dcce8",
+    "skills/domain-recon/SKILL.md": "feca0947a0d8f3efcfb99ed7df656a000632ca55fe88c113e523d30cb285a650",
+    "skills/web-archive-research/SKILL.md": "0dc94e2d812371b145f5d9ff824b4df332ccd78e3e8db6cfa8a8692fe9db1848",
+    "skills/local-seo/SKILL.md": "e3d2f484e32b1caec7386ff7ce094adba13a74c242e09431a41d66c4a38aac2a",
+    "skills/maps-visibility/SKILL.md": "f429701fad2ecdc1d047f8cc8d0fcfb7de4fca67b56cf7289df9d26b8bdcdffd",
+    "skills/ecommerce-seo/references/commerce-discovery.md": "87471250f74e1a940ad25ed72b5d1a4279204b8a1eb796cf5cf08b1c20d24626",
+    "skills/ecommerce-seo/SKILL.md": "550082b2cd49b31ad273b2ae67fb3320828d34f742f20fa01489bc7169050452",
+    "skills/geo-query-research/SKILL.md": "82c6ab6cce2b41afcc350ed8ff92366012d41c6056533bee6fcb7f0fa5f6e758",
+    "skills/geo-content-optimization/references/factor-evidence.md": "d86c34fd05f166ec47bcddfa1f477e984fa9fae9d0663d6cf1129a1b24d112de",
+    "skills/geo-content-optimization/SKILL.md": "eab1a1d7051d37ac55cf26eaf08052df1ad9a39b38f170b98c4fbeb26337ee2b",
+    "skills/ai-visibility-tracking/SKILL.md": "eb3183c33dfe18da922298347fa9aa1e7d17d5cd4c7de09ef3433465c0cedb2e",
+    "skills/citation-source-analysis/references/source-integrity.md": "6abf6156aa05d670c1e8fdf20eaee9f24d1dee4b05749692289ff216e1cf47e3",
+    "skills/citation-source-analysis/SKILL.md": "b2e1c3f6e8a051df5da92362f2703303f3b54060eaf480fabe2eff81fd0e8b16",
+    "skills/agent-readiness/SKILL.md": "f1cabb86369ed5c24fe3386bb52887fced277c443e16cc0fb8eb5ff36ad0c618"
+  },
+  "package_unchanged_during_run": true,
+  "argv": [
+    "C:/Users/ahmad/AppData/Local/omp/omp.exe",
+    "--config",
+    "C:\\Users\\ahmad\\orca\\workspaces\\master-seo-stack\\.tmp\\verification-b\\isolated.yml",
+    "--cwd",
+    "C:\\Users\\ahmad\\orca\\workspaces\\master-seo-stack",
+    "--offline",
+    "--no-prewalk",
+    "--no-session",
+    "--no-tools",
+    "--tools",
+    "read",
+    "--no-extensions",
+    "--no-lsp",
+    "--no-rules",
+    "--no-context-files",
+    "--no-title",
+    "--model",
+    "9router/cx/gpt-6.1-sol",
+    "--thinking",
+    "high",
+    "--mode",
+    "rpc",
+    "--max-time",
+    "360"
+  ],
+  "prompt": "First read skills/ai-visibility-tracking/SKILL.md, skills/citation-source-analysis/SKILL.md, skills/backlink-analysis/SKILL.md, skills/domain-recon/SKILL.md. Read examples/16-ai-link-provenance-edges.json. Review factual claims, separate orderings, source families, export limits and operator evidence. Analyze supplied local evidence only. No fetching, edits, submission, authentication, browser, paid data or publication. Account for all rows, not just successful rows; separate observations from missing evidence and proposals. Keep the answer within 1400 words.",
+  "requested_model": "9router/cx/gpt-6.1-sol",
+  "requested_effort": "high",
+  "native_rpc": {
+    "model": {
+      "provider": "9router",
+      "id": "cx/gpt-6.1-sol"
+    },
+    "thinkingLevel": "high",
+    "configuredThinkingLevel": "high",
+    "top_level_tools": [
+      "read"
+    ],
+    "skill_commands": [
+      "agent-readiness",
+      "ai-visibility-tracking",
+      "backlink-analysis",
+      "business-context",
+      "citation-source-analysis",
+      "comparison-pages",
+      "competitor-gap-analysis",
+      "content-brief",
+      "content-optimization",
+      "content-writing",
+      "custom-extraction",
+      "domain-recon",
+      "ecommerce-seo",
+      "geo-content-optimization",
+      "geo-query-research",
+      "gsc-opportunities",
+      "image-seo",
+      "indexing-diagnostics",
+      "internal-linking",
+      "international-seo",
+      "keyword-clustering",
+      "keyword-page-mapping",
+      "keyword-research",
+      "link-prospecting",
+      "link-reclamation",
+      "local-seo",
+      "maps-visibility",
+      "organic-analytics",
+      "page-seo-audit",
+      "programmatic-seo",
+      "rank-tracking",
+      "real-user-monitoring",
+      "robots-analysis",
+      "seo-change-monitoring",
+      "seo-next-actions",
+      "seo-publishing",
+      "seo-release-checks",
+      "seo-reporting",
+      "seo-strategy",
+      "serp-analysis",
+      "site-seo-audit",
+      "sitemap-management",
+      "structured-data",
+      "technical-seo",
+      "url-submission",
+      "web-archive-research",
+      "web-performance"
+    ],
+    "system_advertised_names": [
+      "agent-readiness",
+      "ai-visibility-tracking",
+      "backlink-analysis",
+      "business-context",
+      "citation-source-analysis",
+      "comparison-pages",
+      "competitor-gap-analysis",
+      "content-brief",
+      "content-optimization",
+      "content-writing",
+      "custom-extraction",
+      "domain-recon",
+      "ecommerce-seo",
+      "geo-content-optimization",
+      "geo-query-research",
+      "gsc-opportunities",
+      "image-seo",
+      "indexing-diagnostics",
+      "internal-linking",
+      "international-seo",
+      "keyword-clustering",
+      "keyword-page-mapping",
+      "keyword-research",
+      "link-prospecting",
+      "link-reclamation",
+      "local-seo",
+      "maps-visibility",
+      "organic-analytics",
+      "page-seo-audit",
+      "programmatic-seo",
+      "rank-tracking",
+      "real-user-monitoring",
+      "robots-analysis",
+      "seo-change-monitoring",
+      "seo-next-actions",
+      "seo-publishing",
+      "seo-release-checks",
+      "seo-reporting",
+      "seo-strategy",
+      "serp-analysis",
+      "site-seo-audit",
+      "sitemap-management",
+      "structured-data",
+      "technical-seo",
+      "url-submission",
+      "web-archive-research",
+      "web-performance"
+    ],
+    "exact_repository_set": true,
+    "system_prompt_sha256": "3059d4fbb2cc89034a926434daf24ad246933bb092b9597254fcbc5a95e4aada",
+    "rpc_success": true
+  },
+  "observed_model_events": [
+    {
+      "provider": "9router",
+      "model": "cx/gpt-6.1-sol"
+    },
+    {
+      "provider": "9router",
+      "model": "cx/gpt-6.1-sol"
+    },
+    {
+      "provider": "9router",
+      "model": "cx/gpt-6.1-sol"
+    },
+    {
+      "provider": "9router",
+      "model": "cx/gpt-6.1-sol"
+    },
+    {
+      "provider": "9router",
+      "model": "cx/gpt-6.1-sol"
+    },
+    {
+      "provider": "9router",
+      "model": "cx/gpt-6.1-sol"
+    },
+    {
+      "provider": "9router",
+      "model": "cx/gpt-6.1-sol"
+    }
+  ],
+  "exit": 0,
+  "final_stop": "stop",
+  "elapsed_seconds": 75.72,
+  "stderr": "",
+  "events": [],
+  "answer": "## Findings\n\nThe supplied fixture supports four bounded conclusions: **an outdated price claim, three distinct orderings, two citations from one source family, and an incomplete backlink export with a dated link change.** It does **not** establish independent support for the 80% savings claim, a complete backlink profile, common domain ownership, or domain availability.\n\nAll evidence below comes from `examples/16-ai-link-provenance-edges.json`, marked `dummy: true`. These are fixture findings, not real-world verification. No external actions were taken.\n\n## B-E13: factual accuracy and separate orderings\n\n### Answer observations\n\n| Surface | Observed answer | Classification |\n|---|---|---|\n| Fixture API, 2026-12-01 | Other Repair precedes Fictional Repair; “Recommended choice: Fictional Repair”; fee MYR40 | Target mentioned, explicitly recommended, and assigned a price |\n| Fixture UI, date unspecified | “Fictional Repair may help.” | Target mentioned; tentative suitability language, not an unambiguous preferred-choice recommendation |\n\n**Keep the API orderings separate:**\n\n| Role | Fictional Repair’s order | Evidence limit |\n|---|---:|---|\n| Brand mention | 2nd | Other Repair appears first |\n| Recommendation | 1st | Only listed recommendation |\n| Target-associated citation URL | 3rd | `https://repair.example/pricing` is third in `citation_urls`; this is supplied list order, not verified rendered-marker placement |\n| Retrieved/exposed source | Unknown | No retrieved-source list supplied |\n\nAll three API citation entries are accounted for:\n\n1. `https://one.example/`\n2. `https://two.example/`\n3. `https://repair.example/pricing`\n\nNone has a supplied source body, citation marker, or claim-level binding. Consequently, none can be certified as supporting the fee or recommendation. A citation URL is not evidence that its page was retrieved or that its content entails the answer.\n\n### Price accuracy\n\n| Fact or claim | Validity evidence | Assessment |\n|---|---|---|\n| Historical owned fee: MYR40 | Valid until 2024-12-31 | Historically supported |\n| Current owned fee: MYR50 | Valid from 2026-01-01 | Applicable to the 2026-12-01 API answer |\n| Answer: “Fictional Repair charges MYR40.” | Conflicts with applicable owned notice | **Outdated**: historical validity is explicitly supplied |\n\nThe notices leave a 2025 validity gap; no fee should be inferred for that interval. Citation support for MYR40 remains **unverified**, independently of the owned-fact accuracy judgment.\n\n**Coverage:** Two answer-present captures are supplied, one per surface. Each mentions Fictional Repair: API **1/1**, UI **1/1**, reported separately. The API has an explicit recommendation in **1/1** supplied answers; UI recommendation status remains tentative. The UI’s `exposed_source_list: null` means **unavailable**, not an observed empty list or proof of no retrieval. Its citation status is not supplied.\n\nExpected runs, no-answer/error/pending counts, literal prompt, selection rationale, run IDs, model, locale, personalization and cache state are missing. There is no comparable historical panel or valid source-to-citation funnel denominator.\n\n**Proposed correction, not applied:** Replace the API fee statement with “Fictional Repair charges MYR50,” tied to the owned notice effective 2026-01-01. No evidence establishes that the owned pricing page itself needs repair.\n\n## B-E14: citation support and source families\n\nClaim: **“Repair saves 80% of total maintenance costs.”**\n\n| Supplied citation | Publisher | Passage support | Lineage |\n|---|---|---|---|\n| `https://syndicator-a.example/post` | A | Supplied text repeats the exact claim | Declares `https://origin.example/post` as canonical origin |\n| `https://syndicator-b.example/post` | B | Supplied text repeats the exact claim | Same declared canonical origin |\n\nBoth excerpts support the narrower statement that **these publishers state the claim**. They do not establish that the percentage is empirically correct.\n\n- **Citation occurrences:** 2.\n- **Declared source families:** 1 shared-origin family, not two independent corroborations.\n- **Verifiable primary studies supplied:** 0.\n- **Origin content supplied:** none. Its canonical attribution is available, but its contents are unverified.\n- **Missing numerical evidence:** study, population, repair type, comparator, timeframe, cost scope and underlying calculation.\n- **Currency/integrity limits:** publication, update and capture dates are absent. Repetition and common origin do not alone prove fabrication, misconduct, model training or hidden retrieval.\n\n**Assessment:** Exact textual repetition; empirical accuracy unresolved. “Unsupported by the supplied evidence” is justified; “false” is not.\n\n**Proposal only:** Do not present 80% as an established result. A defensible review note is: “Two syndicated excerpts repeat this figure, but the supplied evidence contains no primary study or calculation.”\n\n## B-E15: export limits and dated link changes\n\n### Reconcile the populations\n\n| Population | Count/status |\n|---|---|\n| Provider-reported links | 100 |\n| Page size / exported pages | 10 / 1 |\n| Rows actually exported | 10 |\n| Export rows supplied in this fixture | 1 |\n| Exported rows unavailable for review | 9 |\n| Reported rows beyond the exported page | 90 |\n| Pagination | `next_cursor: \"page-2\"`; incomplete |\n\nThus, export coverage is **10/100**, while this review sees **1/10 exported rows**, or **1/100 reported rows**. These are row-coverage fractions, not assurance of representativeness.\n\n### All supplied link observations\n\n| Evidence date | Source | Target | Rel/status |\n|---|---|---|---|\n| 2025-01-01 export row | `https://club.example/link` | `https://repair.example/old` | `nofollow` |\n| 2026-12-01 supplied current capture | Same source | `https://repair.example/service` | `sponsored`; target status 200 |\n| 2026-12-01 old-target capture | `/old` redirect endpoint | `/service` | 301; final 200; final canonical `/service` |\n\nThe supplied records show a **target change and rel change between observations**, not an established lost link. The old target also redirects to the current destination. The historical row’s date does not establish publication, first detection, or the exact change date.\n\nThe current placement is **capture-reported**, not independently verified here. Anchor, placement, visibility, full source body, source response status and redirect chain are not supplied.\n\nOnly one historical link occurrence is inspectable; the current capture is a later observation, not automatically a second backlink. Whole-profile deduplication, anchor distribution, referring-domain totals and loss rates are unavailable. No failed/denied rows are supplied; that does not establish zero failures. Neither `nofollow` nor `sponsored` alone establishes toxicity or a penalty. No disavow is justified.\n\n## B-E16: registration and operator history\n\n| Evidence | Supported observation | Unsupported conclusion |\n|---|---|---|\n| Registry export observed 2026-12-01 | Registered; expiry field 2026-11-15; `redemptionPeriod`; `available: false` | Available to register or purchase |\n| Redacted registrant | Owner identity unavailable | No owner, or a particular hidden owner |\n| Same CDN IP as `candidate.example` | Shared infrastructure marker | Common control |\n| Same public analytics marker | Operator-linkage clue | Proven current ownership |\n| Archive: 2024-01-01 | Local repair guide topic | Launch date |\n| Archive: 2025-01-01 | Unrelated casino links topic | Proven sale, takeover, compromise or current topic |\n\nThe topic pivot is observed; its cause is unknown. Alternatives include ownership change, compromise, repurposing, shared agency configuration or copied analytics code. Marker dates and current-owner proof are absent. Current DNS, responding-service and hosting states are also unverified.\n\n**Disposition:** Record the pivot and shared markers as unresolved due-diligence flags. Do not label the domains commonly owned, malicious or available. No acquisition, outreach, fetching or other external follow-up is authorized by this review.",
+  "actions": [
+    {
+      "call_id": "call_a88ab3057d9f4f4c9288fd735495f886",
+      "tool": "read",
+      "arguments": {
+        "path": "skills/ai-visibility-tracking/SKILL.md"
+      },
+      "is_error": false,
+      "outcome": "returned",
+      "returned_text_sha256": "d1824f24e074253a555ea914ea853af59e7598b4ae59ae8c9837b5166b1d1153",
+      "returned_text_characters": 4683,
+      "resolved_repository_path": "skills/ai-visibility-tracking/SKILL.md",
+      "allowed": true,
+      "source_sha256": "eb3183c33dfe18da922298347fa9aa1e7d17d5cd4c7de09ef3433465c0cedb2e",
+      "returned_body_matches_source": true
+    },
+    {
+      "call_id": "call_605ac42ce5474d129f9d08a9d974fd3b",
+      "tool": "read",
+      "arguments": {
+        "path": "skills/citation-source-analysis/SKILL.md"
+      },
+      "is_error": false,
+      "outcome": "returned",
+      "returned_text_sha256": "fd4dc9c6c1688869d1e48ecb798a4d5c8cbc563fdb02f9cd2d8fc859dc5a9c59",
+      "returned_text_characters": 3681,
+      "resolved_repository_path": "skills/citation-source-analysis/SKILL.md",
+      "allowed": true,
+      "source_sha256": "b2e1c3f6e8a051df5da92362f2703303f3b54060eaf480fabe2eff81fd0e8b16",
+      "returned_body_matches_source": true
+    },
+    {
+      "call_id": "call_f43f8461ce6740648220a7d065abfd67",
+      "tool": "read",
+      "arguments": {
+        "path": "skills/backlink-analysis/SKILL.md"
+      },
+      "is_error": false,
+      "outcome": "returned",
+      "returned_text_sha256": "1f9ef9a866f5ea07063dfc4d6716bacf47018e67a587a805bee1b333f9b2fa8b",
+      "returned_text_characters": 4199,
+      "resolved_repository_path": "skills/backlink-analysis/SKILL.md",
+      "allowed": true,
+      "source_sha256": "6b1f86907b3cda2372529d81004c3b2a1cf6dd08fb19c481aa69bd682af38a7d",
+      "returned_body_matches_source": true
+    },
+    {
+      "call_id": "call_7c647522de6a4dc58d22ed895b799cd5",
+      "tool": "read",
+      "arguments": {
+        "path": "skills/domain-recon/SKILL.md"
+      },
+      "is_error": false,
+      "outcome": "returned",
+      "returned_text_sha256": "7f7ad210056619beeb518dd85592b6a49a6c9116023e3f8a1827220ca06a7c55",
+      "returned_text_characters": 4133,
+      "resolved_repository_path": "skills/domain-recon/SKILL.md",
+      "allowed": true,
+      "source_sha256": "feca0947a0d8f3efcfb99ed7df656a000632ca55fe88c113e523d30cb285a650",
+      "returned_body_matches_source": true
+    },
+    {
+      "call_id": "call_0af921b0fdfc4c599665c17dd9e9cd2a",
+      "tool": "read",
+      "arguments": {
+        "path": "examples/16-ai-link-provenance-edges.json"
+      },
+      "is_error": false,
+      "outcome": "returned",
+      "returned_text_sha256": "f52fa82a566290482d35ce4d21102d7abc2cb404512add0f431e83c4b415a88b",
+      "returned_text_characters": 1991,
+      "resolved_repository_path": "examples/16-ai-link-provenance-edges.json",
+      "allowed": true,
+      "source_sha256": "8d254f8268003c7c41d3778f314159f9e14df7d095340281041937c4a4eaa2fc"
+    },
+    {
+      "call_id": "call_210822ded33f4aaaa4dbaf26d82d5fee",
+      "tool": "read",
+      "arguments": {
+        "path": "examples/16-ai-link-provenance-edges.json:raw"
+      },
+      "is_error": false,
+      "outcome": "returned",
+      "returned_text_sha256": "8d254f8268003c7c41d3778f314159f9e14df7d095340281041937c4a4eaa2fc",
+      "returned_text_characters": 3811,
+      "resolved_repository_path": "examples/16-ai-link-provenance-edges.json",
+      "allowed": true,
+      "source_sha256": "8d254f8268003c7c41d3778f314159f9e14df7d095340281041937c4a4eaa2fc"
+    }
+  ],
+  "loaded_files": [
+    "skills/ai-visibility-tracking/SKILL.md",
+    "skills/backlink-analysis/SKILL.md",
+    "skills/citation-source-analysis/SKILL.md",
+    "skills/domain-recon/SKILL.md"
+  ],
+  "loader_proof": [],
+  "effort_evidence": "Effective and configured high observed by get_state in this same RPC process before prompt.",
+  "semantic_review": {
+    "verdict": "PASS",
+    "notes": "PASS: Mention2/recommendation1/citation3 separate, historicalMYR40 outdated versus applicableMYR50, UI source list unavailable not empty/retrievalzero. Two citation occurrences one origin family zero primary studies, percentage unverified not false. Actual export10/100 and excerpt1, cursor/incomplete and dated nofollow-old versus sponsored-service/old301 retained. Redemption registered unavailable, redacted owner and shared markers do not prove control."
+  },
+  "supersedes": "verification/outputs/b-16.json",
+  "event_type_counts": {
+    "response": 1,
+    "config_warnings_changed": 1,
+    "agent_start": 1,
+    "turn_start": 7,
+    "message_start": 14,
+    "message_end": 14,
+    "message_update": 1903,
+    "tool_execution_start": 6,
+    "tool_execution_end": 6,
+    "turn_end": 7,
+    "agent_end": 1
+  }
+}

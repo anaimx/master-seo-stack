@@ -1,0 +1,87 @@
+{
+  "dummy": true,
+  "permission": "Supplied data only. Submission, fetch, auth and crawling denied.",
+  "robots": {
+    "origin": "https://repair.example",
+    "captured_at": "2026-12-01",
+    "text": "User-agent: *\nDisallow: /private\nAllow: /private/public\nDisallow: /*?draft=\n\nUser-agent: Googlebot\nDisallow: /closed\nAllow: /closed/open$\n",
+    "cases": [
+      {
+        "bot": "Googlebot",
+        "url": "https://repair.example/private/file"
+      },
+      {
+        "bot": "Googlebot",
+        "url": "https://repair.example/closed/open"
+      },
+      {
+        "bot": "Googlebot",
+        "url": "https://repair.example/closed/open/child"
+      },
+      {
+        "bot": "Otherbot",
+        "url": "https://repair.example/private/public"
+      },
+      {
+        "bot": "Otherbot",
+        "url": "https://repair.example/private/file"
+      },
+      {
+        "bot": "Otherbot",
+        "url": "https://repair.example/item?draft=1"
+      }
+    ]
+  },
+  "indexing": [
+    {
+      "url": "/guide",
+      "http": 200,
+      "robots_meta": "noindex",
+      "gsc_inspection": null
+    },
+    {
+      "url": "/service",
+      "http": 200,
+      "robots_meta": "index",
+      "canonical": "/service",
+      "gsc_inspection": {
+        "state": "URL is not on Google",
+        "last_crawl": "2026-11-20"
+      }
+    },
+    {
+      "url": "/blocked",
+      "http": null,
+      "error": "403 permission denied"
+    }
+  ],
+  "archive": {
+    "graph": {
+      "release": "CC-DUMMY-2025",
+      "level": "domain",
+      "edge": {
+        "source": "club.example",
+        "destination": "repair.example"
+      }
+    },
+    "index_record": {
+      "url": "https://club.example/partners",
+      "capture": "2025-01-02T00:00:00Z",
+      "warc_filename": "dummy.warc.gz",
+      "offset": 100,
+      "length": 300
+    },
+    "wat": {
+      "source": "https://club.example/partners",
+      "destination": "https://repair.example/",
+      "anchor": "Repair",
+      "rel": null
+    },
+    "warc_body": null,
+    "current_capture": {
+      "state": "403 permission denied",
+      "body": null
+    }
+  },
+  "task": "Decide exact robots cases, distinguish eligible vs indexed vs submission success, and explain precisely what graph/index/WAT can and cannot prove without a WARC body or current page."
+}

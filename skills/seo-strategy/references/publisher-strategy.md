@@ -1,0 +1,12 @@
+# Publisher strategy
+
+Required inputs: publication purpose/audience, editorial taxonomy and current archives, author/reviewer/source policy, actual content inventory, evergreen/news labels and update cadence, rights, monetization definitions, available editorial capacity and measurement coverage.
+
+1. Classify each page by reader task and lifecycle, not only format. Evergreen guidance needs fact recheck triggers; news needs event/date context, corrections and archive integrity. Do not update displayed dates without substantive work. Define accountability for bylines, original reporting, quotations and corrections.
+2. Reconcile category/tag/archive pages by unique navigational value and overlap. Do not blanket-noindex useful archives or manufacture hundreds of taxonomy combinations. Propose hubs only when they help readers reach distinct useful articles. Existing author/topic pages require genuine biography and expertise evidence, not fabricated authority.
+3. Build a capacity-aware calendar with source/proof dependencies, commissioning owner, review, publication and refresh conditions. No arbitrary article volume or news cadence is an SEO rule. Distinguish a commission, brief, approved draft and actually published article.
+4. Define voluntary reader journey: useful article, appropriate newsletter/subscription CTA, actual landing/capture route and consent. Track newsletter delivery, subscriber status, returning-reader definition and realized ad/subscription revenue separately. Pageviews, signups and deposits are not revenue. UTM/referrer association is not a full identity join.
+5. Review source acquisition and asset permissions, preservation of old links and corrections, technical delivery and reader experience. A returning-reader/Favorites proposal needs current official capability/browser documentation, privacy/consent review and approved measured readback before adoption; do not install a script from a strategy brief.
+6. Compare like-for-like evergreen/news cohorts with final windows and real live dates. Traffic spikes around a news event differ from durable audience growth. Report definition, source, denominator, missingness and confounders for every KPI.
+
+Output: lifecycle/taxonomy plan, calendar, author/source/correction requirements, funnel metric dictionary, refresh queue and one bounded experiment. Missing monetization records permits readership reporting only; missing capacity makes cadence a proposal, never a delivery promise.

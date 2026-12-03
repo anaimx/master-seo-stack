@@ -1,0 +1,27 @@
+---
+name: geo-query-research
+description: Build an evidence-labeled AI-search question universe and analyze only actually exposed query traces.
+---
+
+# GEO query research
+
+## Required inputs
+
+Require business/audience/offer facts, intent/entity/locale scope, existing URL/section inventory, supplied customer/search/SERP/AI evidence with dates, objective and allowed operations. Optional authorized model inference specifies model/product/surface, budget and prompt panel. Define observed versus synthetic source labels before expansion; model-generated queries are hypotheses, not actual engine fan-out.
+
+## Procedure
+
+1. **Collect genuine questions.** Extract literal customer questions, first-party query rows, supplied SERP questions/related searches and actual AI prompt evidence, preserving source/time and context. GSC query shape may look conversational but cannot establish AI origin or session/follow-up identity. Page/day co-occurrence is a pattern, not a session trace. Keep zero provider volume, no_data, quota failure and observed impressions distinct.
+2. **Preserve literal query evidence.** Record query text without substituting near variants, plus market/language/device/coordinates/time, engine/product, depth and result kinds. Distinguish organic position from absolute block position, paid modules and AI answer presence. An unresolved wrapped URL/truncated breadcrumb cannot establish canonical destination or absence. Preserve provider failed/partial/quota rows; no extra billable recovery without approval.
+3. **Expand synthetically only when permitted.** Generate candidate needs from entity attributes, comparison criteria, constraints, stage and genuine unanswered questions. Mark every generated query `synthetic` with prompt/model/run lineage, even if plausible. Do not ask a model to reveal hidden searches and treat its narrative as telemetry. No private provider/model dependency; without inference approval use supplied evidence and analyst-labeled proposals.
+4. **Read observed traces exactly.** If the surface exposes searches, retain exact prompt, answer/run ID, product/model/surface/time and raw trace strings, including source of exposure. A reported trace on one surface does not expose another engine's process. If searches are not exposed, record unavailable, not zero searches. Count recurrence across independent comparable runs, not repeated strings from one cached answer; state n and conditions.
+5. **Cluster by coherent need.** Group candidate questions using reviewed intent, entity, audience constraints and actual result/content overlap where available. Keep literal queries as child rows and preserve conflicting needs rather than assuming lexical variants are equivalent. Map to existing page/section ownership before proposing anything new. Do not create one page per synthetic query or merge a chain of overlapping questions without whole-cluster review.
+6. **Size the smallest intervention.** For each supported gap choose no change, clarification, evidence/table, section repair or truly distinct page with reader rationale. Before content work define panel, baseline, outcome fields, comparison conditions and stopping rule. House recurrence/priority thresholds are explicit proposals, not validated ranking rules. Complete with retained/rejected/needs-evidence candidates and exact action ownership.
+
+## Output
+
+`query_id, literal_query, provenance_class, source_artifact, observed_at, prompt_run, product_surface, market_device, demand_state, trace_state, recurrence_n, intent_entity_constraints, cluster, existing_owner, gap_evidence, smallest_action, decision_reason` plus panel proposal and unresolved destinations/providers.
+
+## Validation and missing data
+
+Every source row and synthetic candidate retains lineage. Distinguish observed queries, surface-reported traces and generated hypotheses in all summaries. Without exposed trace provide question research, not a fan-out reconstruction. Without content inventory propose mapping questions, not duplicate pages. No crawl, paid SERP request or publication follows automatically from research permission.

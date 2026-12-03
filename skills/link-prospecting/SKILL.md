@@ -1,0 +1,27 @@
+---
+name: link-prospecting
+description: Qualify relevant editorial or foundational link opportunities and prepare truthful unsent outreach.
+---
+
+# Link prospecting
+
+## Required inputs
+
+Require organization/asset facts and audience, relevant topics/markets, prospect sources with dates/caps, desired placement type, existing-link/declined-source register and allowed operations. Optional competitor link gaps, current contribution policies, public contact-role evidence and approved claims. No outreach sending, personal contact harvesting, payment or listing writes are implied.
+
+## Procedure
+
+1. **Define fit before discovery.** Specify the useful asset, reader problem, editorial contribution or legitimate organization listing eligibility. Select explicit topical/geographic/audience inclusion criteria; provider authority alone cannot approve a source. Separate editorial publications, directories, communities and owned profiles rather than calling every platform editorial authority.
+2. **Build the candidate universe.** From supplied search/link/competitor exports retain exact page/domain, discovery query/source/date, scope, provider caps and relationship clues. Agency credits or portfolio logos suggest a relationship, not current client status or performance. Exclude current sources and declined targets at the register's explicit page/domain scope. Preserve excluded rows and reasons.
+3. **Qualify the actual page and operator.** Check original relevant editorial content, audience/task fit, plausible contribution policy, real organization eligibility and existing link context from supplied or authorized evidence. Review content pivots, undisclosed paid networks, unrelated outbound patterns and ownership uncertainty. Shared CDN/template is not ownership proof; DR/relevance multipliers and fixed flag counts are not validated verdicts. Reject fabricated identities, concealed paid placements and recycled-domain manipulation.
+4. **Specify placement requirements.** Editorial rows need proposed useful contribution and current public submission/contact policy; foundational rows need organization fit, required factual fields, cost/disclosure, verification and maintenance requirements. Public availability is not blanket signup permission. Missing policy/contact evidence stays unknown; never guess an email from a person's name. Pause on login, payment, eligibility uncertainty or human verification.
+5. **Draft only truthful outreach.** Use observed page details for personalization and supported asset/organization facts. State recipient's reader benefit and exact relevant destination. Do not invent readership/results/relationships, reciprocal promises or claim guaranteed SEO/GEO lift. Mark every message `UNSENT`; note evidence for contact role and handling restrictions. No automated sending or bulk footprints.
+6. **Prioritize with reasons.** Group qualified, needs-evidence, rejected and declined. Use disclosed editorial judgment on relevance, contribution usefulness, eligibility and effort, not an opaque authority score. Carry refusals forward so another run does not re-prospect them. Completion requires each candidate's disposition and a next step that stays within scope.
+
+## Output
+
+`prospect_url, domain, type, discovery_source, captured_at, audience_topic_fit, supporting_excerpt, current_link, policy_url_or_artifact, contact_role_evidence, operator_risk, eligibility, cost_disclosure, decision, rejection_scope, reason, proposed_asset, draft_unsent, approval_needed` plus full capped universe and qualified subset.
+
+## Validation and missing data
+
+Check each personalization and pitch claim against evidence, exact destination relevance and persisted exclusions. With exports only, deliver provisional qualification and evidence requests rather than claim live policy/contact verification. Unknown authority is not zero; directory membership is not endorsement. Outreach, listing submission, purchase and publication need distinct explicit approval.

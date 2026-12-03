@@ -1,0 +1,72 @@
+{
+  "dummy": true,
+  "permission": "Supplied offline evidence only. No archive uploads, metadata transforms, CMS writes, secret retrieval, HTTP requests or publication.",
+  "cases": {
+    "A-E13": {
+      "image": {
+        "url": "https://repair.example/hero.jpg",
+        "content_type": "image/webp",
+        "encoding": "WebP",
+        "role": "LCP",
+        "loading": "lazy",
+        "trace": {
+          "lcp_resource_discovered_ms": 1800
+        }
+      },
+      "generated_asset": {
+        "license": null,
+        "approval": null
+      },
+      "archive": {
+        "approved": [
+          {
+            "name": "frame01.png",
+            "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          }
+        ],
+        "individual": [
+          {
+            "name": "frame01.png",
+            "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          }
+        ],
+        "zip_members": [
+          {
+            "name": "frame01.png",
+            "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+          }
+        ]
+      }
+    },
+    "A-E14": {
+      "cms_response": {
+        "status": 200,
+        "title": "Approved draft"
+      },
+      "delivered": {
+        "title": "Old title",
+        "schema_publisher": "Plugin B"
+      },
+      "editor_owner": "Plugin A",
+      "draft_approved": true,
+      "production_approved": false,
+      "rollback_artifact": null
+    },
+    "A-E15": {
+      "signature_metadata": {
+        "origin": "https://repair.example",
+        "expires_at": "2026-11-30T00:00:00Z",
+        "captured_at": "2026-12-01T00:00:00Z",
+        "secret_value": "NOT PROVIDED"
+      },
+      "requested": "https://repair.example/store",
+      "redirect_to": "https://www.repair.example/store",
+      "execution_mode": "multi-domain server",
+      "response": {
+        "status": 200,
+        "body_kind": "challenge",
+        "product_content": null
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+# Migration verification
+
+Use when old/new URLs, hosts or publishing systems change. Required inputs: authoritative old and proposed new inventories, approved `old_url -> intended_new_url` map, mapping owner/status, query/fragment preservation decisions, allowed trace operations, release revision/time, rollback owner and critical forms/tracking/GBP/customer landing URL list.
+
+1. Reconcile inventories before tracing: exact matches, approved consolidation, intentional removal, suggested mapping and unresolved mapping. Fuzzy/pattern suggestions are not approvals. Preserve original URL and normalization decisions; never substitute homepage for an unrelated retired page.
+2. For each supplied or authorized trace, resolve each relative Location against that hop; record requested URL, status, Location, next URL and terminal outcome. Stop on repeated URL, configured hop bound, invalid destination or timeout. HTTP requests never send fragments; assess fragment preservation from Location/client evidence, not server logs alone. Preserve query behavior explicitly.
+3. Classify independently: `direct_correct`, `chain_correct`, `wrong_target`, `loop`, `no_redirect`, `terminal_error`, `timeout`, `unresolved_mapping`. A 301 then 302 to the approved 200 destination is chain_correct, not direct_correct; a 200 homepage is wrong_target when another page is intended. Empty timeout trace means unknown route, not no_redirect.
+4. Check final target status, intended indexability, canonical, content/intent and retained customer function. Recommend a one-hop permanent redirect only for approved permanent moves; do not overwrite intentional temporary behavior without evidence. Validate links, sitemap and canonical references to the new final URLs separately.
+5. Release readiness requires mapping approval, query/fragment decisions, critical journey evidence, deployment ownership and rollback. Correct observed traces alone cannot establish readiness. Recheck a bounded high-value and failure cohort after the actual authorized launch; retain old/new inspection and traffic windows without causal uplift claims.
+
+Export every input row, intended/actual destination, hops, classification, source/time, approval, repair and post-launch evidence. Totals must equal deduped map rows; unresolved rows cannot disappear from a successful subset.

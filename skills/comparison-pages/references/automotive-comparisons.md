@@ -1,0 +1,12 @@
+# Automotive comparison identity
+
+Required inputs: exact comparison market/date, buyer job, models/model-years/variants/powertrains, current official regional model index and model/spec/price captures, source rights, demand evidence and actual tested/reviewer claims if used.
+
+1. Discover candidates from official regional listings, then verify each model's current page and exact variant. Separate announced, currently sold, discontinued/archive, export and privately imported availability. A global brand site cannot establish a regional lineup.
+2. Preserve badge and powertrain identity: normalize spelling through a reviewed alias ledger, not fuzzy name matching. Same model name across markets/years can differ in equipment, battery, engine and price. Ambiguous combined registration rows stay combined; do not allocate counts to a variant.
+3. Build comparable columns with units, trim, market/date, source and status. Price must state currency, tax/fees/region and offer validity where supplied. Official spec, measured test result, reviewer ergonomic opinion and current dealer claim remain separate evidence classes. Unsupported feature is unknown, not absent.
+4. Compare the buyer's actual job: available space/configuration, charging conditions, actual operating assumptions and other evidenced constraints. Any finance/charging estimate needs the explicit unit/formula/assumption method in [automotive calculations](../../content-brief/references/automotive-calculations.md). No unsupported safety, reliability, resale or financial superiority.
+5. Give conditional best-for choices and tradeoffs, not a universal winner. Retain real limiting evidence and contradictory market variants. Query demand establishes measured search interest only within its provider/window, not which car is objectively better.
+6. Before an authorized implementation verify factual copy, image rights/variant identity, responsive output and bounded delivery/crawl/index checks separately. A published comparison is not proven indexed; a source image being publicly accessible does not grant reuse or recolor rights. Media generation and automatic submission remain separate tasks.
+
+Output: identity/availability ledger, source-bound price/spec matrix, attributed test/opinion table, conditional decisions and unknowns. Missing current regional evidence blocks current-availability claims but allows a clearly dated historical comparison when requested.

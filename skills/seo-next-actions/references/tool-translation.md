@@ -1,0 +1,12 @@
+# Capability and export translation
+
+Use when a request names a tool that is unavailable, or when selecting an evidence route. Required inputs: analytical question, required source fields/grain, exact target/context, available supplied artifacts, allowed operations/cost and requested output.
+
+1. Translate the request into an operation: one-page retrieval, URL enumeration, bounded crawl, same-record extraction, keyword demand, point-in-time SERP, historical ranking, first-party performance, lab trace or outcome reporting. Tool brand is not the analytical method.
+2. State the minimum evidence contract before choosing a substitute. For a SERP: literal query, engine, market/location method, language/device/time, ordered results, separate organic/absolute rank, raw destinations, features, coverage/status and provenance. For PAA answers add exact expanded answer and cited source. For first-party performance add property/window/timezone/dimensions/filters/finality and metrics.
+3. Reuse an eligible supplied/raw cached capture first. Verify exact parameters and freshness; similar queries are not interchangeable. An unexecuted helper, installed CLI or tools/list result does not prove connectivity, schema or permission.
+4. If collection is separately approved, read current official operation documentation and verify invocation/schema, feature eligibility, unit costs, pagination, status and limits. Compare eligible free/permitted routes before paid ones, without assuming free service availability or silently spending on fallback. No installation, new account, credential access, profile switch or proxy bypass follows from tool substitution.
+5. Produce a parity table: required field, supplied/substitute field, semantics, transformation, unavailable part and effect on decision. Label full analytical parity only if all material fields and coverage match; otherwise call it a partial substitute. Flattened Markdown cannot recreate typed raw JSON evidence.
+6. On error preserve response/task state. Fix documented schema/location/filter problems only within authorization; never blind-retry unknown or billable operations. Give the owner a precise export request or useful partial offline result.
+
+Output: chosen route and reason, parity/limit table, exact export fields, allowed next operation and stop condition. Missing a provider does not erase the task; missing material evidence limits the conclusion, not permission.

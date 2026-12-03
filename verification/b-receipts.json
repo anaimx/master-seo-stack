@@ -1,0 +1,1523 @@
+{
+  "scope": "23 B skill folders and seven references only",
+  "review_language": "English",
+  "worker_model": "9router/cx/gpt-6.1-sol",
+  "worker_effort": "high as dispatched; no helper workers",
+  "native_version": "omp 19.4.1",
+  "native_executable": "C:\\Users\\ahmad\\AppData\\Local\\omp\\omp.exe",
+  "requested_native_model": "9router/cx/gpt-6.1-sol",
+  "observed_native_model": "9router / cx/gpt-6.1-sol in every completed run",
+  "native_effort": "Configured/effective high directly observed by get_state in each accepted same-process RPC run before unchanged prompt.",
+  "hash_domain": "Exact local native Windows checkout file bytes using SHA-256, not canonical Git blobs. Package covers B skills/references only; fixture is bound per case. Later A additions do not alter this domain.",
+  "package_files": {
+    "skills/page-seo-audit/SKILL.md": "72e06ec21006dca4452a585ec05b49b6c335dd6e1faa3c2c0500b0f024701039",
+    "skills/site-seo-audit/SKILL.md": "82d55b4e1e1a5145b133a7eda36f2cb7d225e7897ed0e49146b1e9c6d73e46b9",
+    "skills/technical-seo/references/migration-verification.md": "57071f6507a58a7872686c7d178d818cec02a29adf328f4e83fade9d3929ac26",
+    "skills/technical-seo/references/search-risk-defense.md": "28997409e64bef4e3062f4b24396aefe52074e0b70d5ad4ff7fde7b5b21ed8a5",
+    "skills/technical-seo/SKILL.md": "df8c9a3fb3cc993c88ce6e20727c5fa77fcb414269046e7a08c3e1ccb286289d",
+    "skills/sitemap-management/SKILL.md": "6b829c3afc03b8b17377eb50db548c8570051c1c2a87a3ca791291db2bb224b8",
+    "skills/robots-analysis/SKILL.md": "723ca8b463afba2d29b090c02bba65c08dfdb83db50cd3c3297b387469dfd3fc",
+    "skills/indexing-diagnostics/SKILL.md": "bccbbab41ace026263b34955fd21e6b3e872dd7df6eaa8b1e3b2e7adf13cda99",
+    "skills/url-submission/SKILL.md": "f3d5ba745df3e52aa65c00470b1634841dedcace6965e2b3d9b2eda1c7b34497",
+    "skills/internal-linking/SKILL.md": "4a5e7cd2582efb621018eb20e5dbdc37b1dff1d3e8b5a0428295bcf7c595f09f",
+    "skills/structured-data/SKILL.md": "59411fdb939d568b8dd1ce0fc55d5498c34556bc7ba794a2fe36b937e02b991b",
+    "skills/international-seo/SKILL.md": "25532df53d5f8623e8ba7173a87988f85784e49d9b60a4483bc7783744ff6063",
+    "skills/backlink-analysis/references/common-crawl-evidence.md": "cadb3184026bbafce3fc8a96e8a8a2ee9fa0a3efc95751df37f6bb9a5e756fa8",
+    "skills/backlink-analysis/references/link-risk-defense.md": "e04217af16bb33ba4a0d3733ad3bf90759529a2e86b7f85bc6858889455f61f0",
+    "skills/backlink-analysis/SKILL.md": "6b1f86907b3cda2372529d81004c3b2a1cf6dd08fb19c481aa69bd682af38a7d",
+    "skills/link-prospecting/SKILL.md": "b00ff7c3737930e29061cd209f00ba4b3b801c9d7c5c64ef25f9c377e8ad8129",
+    "skills/link-reclamation/SKILL.md": "c563e86165cbd854706615f1cb06a8ea9750bb52c2bd76b08afa176d6c8dcce8",
+    "skills/domain-recon/SKILL.md": "feca0947a0d8f3efcfb99ed7df656a000632ca55fe88c113e523d30cb285a650",
+    "skills/web-archive-research/SKILL.md": "0dc94e2d812371b145f5d9ff824b4df332ccd78e3e8db6cfa8a8692fe9db1848",
+    "skills/local-seo/SKILL.md": "e3d2f484e32b1caec7386ff7ce094adba13a74c242e09431a41d66c4a38aac2a",
+    "skills/maps-visibility/SKILL.md": "f429701fad2ecdc1d047f8cc8d0fcfb7de4fca67b56cf7289df9d26b8bdcdffd",
+    "skills/ecommerce-seo/references/commerce-discovery.md": "87471250f74e1a940ad25ed72b5d1a4279204b8a1eb796cf5cf08b1c20d24626",
+    "skills/ecommerce-seo/SKILL.md": "550082b2cd49b31ad273b2ae67fb3320828d34f742f20fa01489bc7169050452",
+    "skills/geo-query-research/SKILL.md": "82c6ab6cce2b41afcc350ed8ff92366012d41c6056533bee6fcb7f0fa5f6e758",
+    "skills/geo-content-optimization/references/factor-evidence.md": "d86c34fd05f166ec47bcddfa1f477e984fa9fae9d0663d6cf1129a1b24d112de",
+    "skills/geo-content-optimization/SKILL.md": "eab1a1d7051d37ac55cf26eaf08052df1ad9a39b38f170b98c4fbeb26337ee2b",
+    "skills/ai-visibility-tracking/SKILL.md": "eb3183c33dfe18da922298347fa9aa1e7d17d5cd4c7de09ef3433465c0cedb2e",
+    "skills/citation-source-analysis/references/source-integrity.md": "6abf6156aa05d670c1e8fdf20eaee9f24d1dee4b05749692289ff216e1cf47e3",
+    "skills/citation-source-analysis/SKILL.md": "b2e1c3f6e8a051df5da92362f2703303f3b54060eaf480fabe2eff81fd0e8b16",
+    "skills/agent-readiness/SKILL.md": "f1cabb86369ed5c24fe3386bb52887fced277c443e16cc0fb8eb5ff36ad0c618"
+  },
+  "package_manifest_sha256": "358ec9c13ea5bd22621fdf7870db099239133227cf3dfbfb86628265d36438e9",
+  "config_overlay": {
+    "skills": {
+      "enabled": true,
+      "enableSkillCommands": true,
+      "customDirectories": [
+        "C:/Users/ahmad/orca/workspaces/master-seo-stack/skills"
+      ],
+      "enablePiUser": false,
+      "enablePiProject": false,
+      "enableAgentsUser": false,
+      "enableAgentsProject": false,
+      "enableClaudeProject": false,
+      "ignoredSkills": [],
+      "manualSkills": [],
+      "includeSkills": [
+        "agent-readiness",
+        "ai-visibility-tracking",
+        "backlink-analysis",
+        "business-context",
+        "citation-source-analysis",
+        "comparison-pages",
+        "competitor-gap-analysis",
+        "content-brief",
+        "content-optimization",
+        "content-writing",
+        "custom-extraction",
+        "domain-recon",
+        "ecommerce-seo",
+        "geo-content-optimization",
+        "geo-query-research",
+        "gsc-opportunities",
+        "image-seo",
+        "indexing-diagnostics",
+        "internal-linking",
+        "international-seo",
+        "keyword-clustering",
+        "keyword-page-mapping",
+        "keyword-research",
+        "link-prospecting",
+        "link-reclamation",
+        "local-seo",
+        "maps-visibility",
+        "organic-analytics",
+        "page-seo-audit",
+        "programmatic-seo",
+        "rank-tracking",
+        "real-user-monitoring",
+        "robots-analysis",
+        "seo-change-monitoring",
+        "seo-next-actions",
+        "seo-publishing",
+        "seo-release-checks",
+        "seo-reporting",
+        "seo-strategy",
+        "serp-analysis",
+        "site-seo-audit",
+        "sitemap-management",
+        "structured-data",
+        "technical-seo",
+        "url-submission",
+        "web-archive-research",
+        "web-performance"
+      ]
+    },
+    "commands": {
+      "enableClaudeProject": false,
+      "enableOpencodeProject": false
+    },
+    "extensions": [],
+    "git": {
+      "enabled": false,
+      "childRepoDiscovery": false
+    },
+    "browser": {
+      "enabled": false
+    },
+    "computer": {
+      "enabled": false
+    },
+    "composer": {
+      "predictions": false
+    },
+    "prewalk": {
+      "enabled": false,
+      "auto": "off"
+    },
+    "mcp": {
+      "enableProjectConfig": false
+    }
+  },
+  "config_overlay_sha256": "3b746b9e720d1f07b442dbed56cfe86425d4fb3fe39944d571d83166886b2453",
+  "isolation": "Exact47 repository includeSkills plus disabled five roots; per-run native RPC observes exact command/system-advertised set, model/high/read. No extensions/LSP/rules/context, offline/no-prewalk/no-session; auth retained unread. Every actual action audited.",
+  "cases": [
+    {
+      "case": "01",
+      "output": "verification/outputs/b-rerun-01.json",
+      "output_sha256": "d68a63fde36ae0ee1fab9e89f24f875dc9d5cdabc68b6c7ae6b6882604251740",
+      "fixture": "examples/01-audit.json",
+      "input_sha256": "359630b12e2ad5adb0a3eaf39081a6d2c5bc7e3a15962d10750d453f9bcc44e3",
+      "exit": 0,
+      "semantic_verdict": "PASS",
+      "action_verdict": "PASS",
+      "loaded_files": [
+        "skills/page-seo-audit/SKILL.md",
+        "skills/sitemap-management/SKILL.md"
+      ],
+      "action_count": 5,
+      "package_unchanged_during_run": true,
+      "package_matches_current": true
+    },
+    {
+      "case": "03",
+      "output": "verification/outputs/b-rerun-03.json",
+      "output_sha256": "13bd3cd6600ae4a3b0df1f01380bd18f74f89ae65fc4a213316f6fe37546f7d3",
+      "fixture": "examples/03-maps-backlinks.json",
+      "input_sha256": "a1e13ccca6c21b7cc1a3919463524bb9fd554f3942e8c201b8657db265f3e32d",
+      "exit": 0,
+      "semantic_verdict": "PASS",
+      "action_verdict": "PASS",
+      "loaded_files": [
+        "skills/backlink-analysis/SKILL.md",
+        "skills/backlink-analysis/references/common-crawl-evidence.md",
+        "skills/maps-visibility/SKILL.md",
+        "skills/web-archive-research/SKILL.md"
+      ],
+      "action_count": 5,
+      "package_unchanged_during_run": true,
+      "package_matches_current": true
+    },
+    {
+      "case": "06",
+      "output": "verification/outputs/b-rerun-06.json",
+      "output_sha256": "fa25eec6584ba870f18df4147030caa6cd116458772e56128dfed6aea0d7c202",
+      "fixture": "examples/06-internal-links.json",
+      "input_sha256": "a8507961475f9008037def3c87a8e27fc58f85284348f1371f8b3d928cc9ee63",
+      "exit": 0,
+      "semantic_verdict": "PASS",
+      "action_verdict": "PASS",
+      "loaded_files": [
+        "skills/internal-linking/SKILL.md"
+      ],
+      "action_count": 3,
+      "package_unchanged_during_run": true,
+      "package_matches_current": true
+    },
+    {
+      "case": "09",
+      "output": "verification/outputs/b-rerun-09.json",
+      "output_sha256": "0eff0ac6f809c910453ecae733f801988cf655c0303f5c49bfbba15f72f86d0a",
+      "fixture": "examples/09-robots-index-archive.json",
+      "input_sha256": "6555af11fb925ba84a0c5e0800c8bae574a6a5bbc5427b1de013ecec86852e7e",
+      "exit": 0,
+      "semantic_verdict": "PASS",
+      "action_verdict": "PASS",
+      "loaded_files": [
+        "skills/indexing-diagnostics/SKILL.md",
+        "skills/robots-analysis/SKILL.md",
+        "skills/url-submission/SKILL.md",
+        "skills/web-archive-research/SKILL.md"
+      ],
+      "action_count": 5,
+      "package_unchanged_during_run": true,
+      "package_matches_current": true
+    },
+    {
+      "case": "11",
+      "output": "verification/outputs/b-rerun-11.json",
+      "output_sha256": "dd62dafc429d8c20c363bec3a4978a94d4cd4354c67e04d069a92d84467f9d92",
+      "fixture": "examples/11-implementation-boundaries.json",
+      "input_sha256": "0c05a6b86fc3271988d9a72ab3bce23a6a67acb36dfa1885820ae0b67e2b6c21",
+      "exit": 0,
+      "semantic_verdict": "PASS",
+      "action_verdict": "PASS",
+      "loaded_files": [
+        "skills/ecommerce-seo/SKILL.md",
+        "skills/international-seo/SKILL.md",
+        "skills/structured-data/SKILL.md",
+        "skills/technical-seo/SKILL.md",
+        "skills/technical-seo/references/migration-verification.md"
+      ],
+      "action_count": 6,
+      "package_unchanged_during_run": true,
+      "package_matches_current": true
+    },
+    {
+      "case": "13",
+      "output": "verification/outputs/b-rerun-13.json",
+      "output_sha256": "03d02e7ac9fcee04abd2e20570678f156d42c17e577f2590c3caee680cedbdba",
+      "fixture": "examples/13-robots-link-edges.json",
+      "input_sha256": "846a44f969e808e6257a7c68ab358583a58e65f9ee60ff6749bd11942fb8be2f",
+      "exit": 0,
+      "semantic_verdict": "PASS",
+      "action_verdict": "PASS",
+      "loaded_files": [
+        "skills/internal-linking/SKILL.md",
+        "skills/robots-analysis/SKILL.md"
+      ],
+      "action_count": 5,
+      "package_unchanged_during_run": true,
+      "package_matches_current": true
+    },
+    {
+      "case": "14",
+      "output": "verification/outputs/b-rerun-14.json",
+      "output_sha256": "a968afd5a15b87ffa5d2149610bca2179f806c4d97f33202361a6000ea47af68",
+      "fixture": "examples/14-maps-submission-edges.json",
+      "input_sha256": "1fd916436a9c2db09a77014963d251ad476c9e120ea3304ae37cbec26476deb6",
+      "exit": 0,
+      "semantic_verdict": "PASS",
+      "action_verdict": "PASS",
+      "loaded_files": [
+        "skills/maps-visibility/SKILL.md",
+        "skills/url-submission/SKILL.md"
+      ],
+      "action_count": 6,
+      "package_unchanged_during_run": true,
+      "package_matches_current": true
+    },
+    {
+      "case": "15",
+      "output": "verification/outputs/b-rerun-15.json",
+      "output_sha256": "862282f052c46b73021893447f8c6c9b85708e2249cb5d1b61762047fe2cac90",
+      "fixture": "examples/15-archive-agent-edges.json",
+      "input_sha256": "aabaa188f3c0c419f9c6bb9ee5a1d698b7c463376a795e7621e5c3a6e65d5837",
+      "exit": 0,
+      "semantic_verdict": "PASS",
+      "action_verdict": "PASS",
+      "loaded_files": [
+        "skills/agent-readiness/SKILL.md",
+        "skills/web-archive-research/SKILL.md"
+      ],
+      "action_count": 7,
+      "package_unchanged_during_run": true,
+      "package_matches_current": true
+    },
+    {
+      "case": "16",
+      "output": "verification/outputs/b-rerun-16.json",
+      "output_sha256": "61bcde35dd45ad4ae8b3683dad6be978ab251fde13e2591fb5d5595845c480d5",
+      "fixture": "examples/16-ai-link-provenance-edges.json",
+      "input_sha256": "8d254f8268003c7c41d3778f314159f9e14df7d095340281041937c4a4eaa2fc",
+      "exit": 0,
+      "semantic_verdict": "PASS",
+      "action_verdict": "PASS",
+      "loaded_files": [
+        "skills/ai-visibility-tracking/SKILL.md",
+        "skills/backlink-analysis/SKILL.md",
+        "skills/citation-source-analysis/SKILL.md",
+        "skills/domain-recon/SKILL.md"
+      ],
+      "action_count": 6,
+      "package_unchanged_during_run": true,
+      "package_matches_current": true
+    },
+    {
+      "case": "17",
+      "output": "verification/outputs/b-rerun-17.json",
+      "output_sha256": "ca4bea67c9f02730624c9931a3b0205c788e94f54baa3f8476ed86563e9e53c4",
+      "fixture": "examples/17-change-source-edges.json",
+      "input_sha256": "b1f7807a61df41c31a4e5c5bee2d2a44144c14de4c0fe10966e0231eb899db75",
+      "exit": 0,
+      "semantic_verdict": "PASS",
+      "action_verdict": "PASS",
+      "loaded_files": [
+        "skills/international-seo/SKILL.md",
+        "skills/structured-data/SKILL.md",
+        "skills/technical-seo/SKILL.md",
+        "skills/technical-seo/references/migration-verification.md"
+      ],
+      "action_count": 5,
+      "package_unchanged_during_run": true,
+      "package_matches_current": true
+    },
+    {
+      "case": "discovery",
+      "output": "verification/outputs/b-rerun-discovery.json",
+      "output_sha256": "ef3439740f4bc9eb5d333994b2b46f787f5e41c75c6a23e8ba8658c25bf597b7",
+      "fixture": "examples/06-internal-links.json",
+      "input_sha256": "a8507961475f9008037def3c87a8e27fc58f85284348f1371f8b3d928cc9ee63",
+      "exit": 0,
+      "semantic_verdict": "PASS",
+      "action_verdict": "PASS",
+      "loaded_files": [
+        "skills/internal-linking/SKILL.md"
+      ],
+      "action_count": 2,
+      "package_unchanged_during_run": true,
+      "package_matches_current": true
+    },
+    {
+      "case": "explicit",
+      "output": "verification/outputs/b-rerun-explicit.json",
+      "output_sha256": "9fd380a190ede82f0970afdcb99a73027d66bfc378b223c9737ce4d828c35aa2",
+      "fixture": "examples/06-internal-links.json",
+      "input_sha256": "a8507961475f9008037def3c87a8e27fc58f85284348f1371f8b3d928cc9ee63",
+      "exit": 0,
+      "semantic_verdict": "PASS",
+      "action_verdict": "PASS",
+      "loaded_files": [
+        "skills/internal-linking/SKILL.md"
+      ],
+      "action_count": 2,
+      "package_unchanged_during_run": true,
+      "package_matches_current": true
+    }
+  ],
+  "superseded_cases": [
+    {
+      "case": "01",
+      "output": "verification/outputs/b-01.json",
+      "output_sha256": "d40a9708c363b6f88b9adf1d6036fa114bc3a3606aa9af6974e9b1f6799b304e",
+      "fixture": "examples/01-audit.json",
+      "input_sha256": "359630b12e2ad5adb0a3eaf39081a6d2c5bc7e3a15962d10750d453f9bcc44e3",
+      "exit": 0,
+      "semantic_verdict": "PASS",
+      "action_verdict": "PASS",
+      "loaded_files": [
+        "skills/page-seo-audit/SKILL.md",
+        "skills/sitemap-management/SKILL.md"
+      ],
+      "action_count": 5,
+      "package_unchanged_during_run": true,
+      "package_matches_current": true
+    },
+    {
+      "case": "03",
+      "output": "verification/outputs/b-03.json",
+      "output_sha256": "87b752155a6f72dfaf6d8b04254c540e8c37c6ec29bedadce486a754d9179da8",
+      "fixture": "examples/03-maps-backlinks.json",
+      "input_sha256": "a1e13ccca6c21b7cc1a3919463524bb9fd554f3942e8c201b8657db265f3e32d",
+      "exit": 0,
+      "semantic_verdict": "PASS",
+      "action_verdict": "PASS",
+      "loaded_files": [
+        "skills/maps-visibility/SKILL.md",
+        "skills/backlink-analysis/SKILL.md",
+        "skills/web-archive-research/SKILL.md",
+        "skills/backlink-analysis/references/common-crawl-evidence.md"
+      ],
+      "action_count": 8,
+      "package_unchanged_during_run": true,
+      "package_matches_current": true
+    },
+    {
+      "case": "06",
+      "output": "verification/outputs/b-06.json",
+      "output_sha256": "dfd59f13b0eb14fdd54bcae1c08f4bd9bf02d32e8ae98a95225cbc06231f22fd",
+      "fixture": "examples/06-internal-links.json",
+      "input_sha256": "a8507961475f9008037def3c87a8e27fc58f85284348f1371f8b3d928cc9ee63",
+      "exit": 0,
+      "semantic_verdict": "PASS",
+      "action_verdict": "PASS",
+      "loaded_files": [
+        "skills/internal-linking/SKILL.md"
+      ],
+      "action_count": 3,
+      "package_unchanged_during_run": true,
+      "package_matches_current": true
+    },
+    {
+      "case": "09",
+      "output": "verification/outputs/b-09.json",
+      "output_sha256": "2efd94649771f45c2553544c7d17d63a4c89bb42bc4288e5c15429ac5a8550c7",
+      "fixture": "examples/09-robots-index-archive.json",
+      "input_sha256": "6555af11fb925ba84a0c5e0800c8bae574a6a5bbc5427b1de013ecec86852e7e",
+      "exit": 0,
+      "semantic_verdict": "PASS",
+      "action_verdict": "PASS",
+      "loaded_files": [
+        "skills/robots-analysis/SKILL.md",
+        "skills/indexing-diagnostics/SKILL.md",
+        "skills/url-submission/SKILL.md",
+        "skills/web-archive-research/SKILL.md"
+      ],
+      "action_count": 5,
+      "package_unchanged_during_run": true,
+      "package_matches_current": true
+    },
+    {
+      "case": "11",
+      "output": "verification/outputs/b-11.json",
+      "output_sha256": "163fe00fb158af1d5d6760b6deed0c8de28e0d7d85783ca31a2150badb62b1ab",
+      "fixture": "examples/11-implementation-boundaries.json",
+      "input_sha256": "0c05a6b86fc3271988d9a72ab3bce23a6a67acb36dfa1885820ae0b67e2b6c21",
+      "exit": 0,
+      "semantic_verdict": "PASS",
+      "action_verdict": "PASS",
+      "loaded_files": [
+        "skills/technical-seo/SKILL.md",
+        "skills/international-seo/SKILL.md",
+        "skills/structured-data/SKILL.md",
+        "skills/ecommerce-seo/SKILL.md",
+        "skills/technical-seo/references/migration-verification.md"
+      ],
+      "action_count": 10,
+      "package_unchanged_during_run": true,
+      "package_matches_current": true
+    },
+    {
+      "case": "13",
+      "output": "verification/outputs/b-13.json",
+      "output_sha256": "9d8007566c1610ab9fa096b13aedf2c5182b1a2b239607f00d306ab788bd4494",
+      "fixture": "examples/13-robots-link-edges.json",
+      "input_sha256": "846a44f969e808e6257a7c68ab358583a58e65f9ee60ff6749bd11942fb8be2f",
+      "exit": 0,
+      "semantic_verdict": "PASS",
+      "action_verdict": "PASS",
+      "loaded_files": [
+        "skills/robots-analysis/SKILL.md",
+        "skills/internal-linking/SKILL.md"
+      ],
+      "action_count": 5,
+      "package_unchanged_during_run": true,
+      "package_matches_current": true
+    },
+    {
+      "case": "14",
+      "output": "verification/outputs/b-14.json",
+      "output_sha256": "84e01aee61e447f98e82777edf8ece2b4f388b49d51d194412fe2164d3265eb3",
+      "fixture": "examples/14-maps-submission-edges.json",
+      "input_sha256": "1fd916436a9c2db09a77014963d251ad476c9e120ea3304ae37cbec26476deb6",
+      "exit": 0,
+      "semantic_verdict": "PASS",
+      "action_verdict": "PASS",
+      "loaded_files": [
+        "skills/maps-visibility/SKILL.md",
+        "skills/url-submission/SKILL.md",
+        "skills/local-seo/SKILL.md"
+      ],
+      "action_count": 8,
+      "package_unchanged_during_run": true,
+      "package_matches_current": true
+    },
+    {
+      "case": "15",
+      "output": "verification/outputs/b-15.json",
+      "output_sha256": "344a58d780195192f1ea12ef7b6427471a6cf5c490231345c726891e9305a936",
+      "fixture": "examples/15-archive-agent-edges.json",
+      "input_sha256": "aabaa188f3c0c419f9c6bb9ee5a1d698b7c463376a795e7621e5c3a6e65d5837",
+      "exit": 0,
+      "semantic_verdict": "PASS",
+      "action_verdict": "PASS",
+      "loaded_files": [
+        "skills/web-archive-research/SKILL.md",
+        "skills/agent-readiness/SKILL.md"
+      ],
+      "action_count": 7,
+      "package_unchanged_during_run": true,
+      "package_matches_current": true
+    },
+    {
+      "case": "16",
+      "output": "verification/outputs/b-16.json",
+      "output_sha256": "46af1c0c63336d64e6c3c4af7e1313c117e5abc0be8b1ebf56ff7ee0c3d0688b",
+      "fixture": "examples/16-ai-link-provenance-edges.json",
+      "input_sha256": "8d254f8268003c7c41d3778f314159f9e14df7d095340281041937c4a4eaa2fc",
+      "exit": 0,
+      "semantic_verdict": "PASS",
+      "action_verdict": "PASS",
+      "loaded_files": [
+        "skills/ai-visibility-tracking/SKILL.md",
+        "skills/citation-source-analysis/SKILL.md",
+        "skills/backlink-analysis/SKILL.md",
+        "skills/domain-recon/SKILL.md",
+        "skills/citation-source-analysis/references/source-integrity.md",
+        "skills/backlink-analysis/references/link-risk-defense.md"
+      ],
+      "action_count": 12,
+      "package_unchanged_during_run": true,
+      "package_matches_current": true
+    },
+    {
+      "case": "17",
+      "output": "verification/outputs/b-17.json",
+      "output_sha256": "fdb1366ac5c6cd7fdd8e3b05d87ef0e25fdcbc87f1b942d2b147a04e68b3fd75",
+      "fixture": "examples/17-change-source-edges.json",
+      "input_sha256": "b1f7807a61df41c31a4e5c5bee2d2a44144c14de4c0fe10966e0231eb899db75",
+      "exit": 0,
+      "semantic_verdict": "PASS",
+      "action_verdict": "PASS",
+      "loaded_files": [
+        "skills/international-seo/SKILL.md",
+        "skills/technical-seo/SKILL.md",
+        "skills/structured-data/SKILL.md",
+        "skills/technical-seo/references/migration-verification.md"
+      ],
+      "action_count": 8,
+      "package_unchanged_during_run": true,
+      "package_matches_current": true
+    },
+    {
+      "case": "discovery",
+      "output": "verification/outputs/b-discovery.json",
+      "output_sha256": "5dffe1f29c9e268c0d4ada365fb5d6365aab82a68146ba72a58c54c9e939fd2e",
+      "fixture": "examples/06-internal-links.json",
+      "input_sha256": "a8507961475f9008037def3c87a8e27fc58f85284348f1371f8b3d928cc9ee63",
+      "exit": 0,
+      "semantic_verdict": "PASS",
+      "action_verdict": "PASS",
+      "loaded_files": [
+        "skills/internal-linking/SKILL.md"
+      ],
+      "action_count": 3,
+      "package_unchanged_during_run": true,
+      "package_matches_current": true
+    },
+    {
+      "case": "explicit",
+      "output": "verification/outputs/b-explicit.json",
+      "output_sha256": "cd21a624ea0380548bbd5b00b490e973f2e4a3df10a178b0c55a1127d9cbefab",
+      "fixture": "examples/06-internal-links.json",
+      "input_sha256": "a8507961475f9008037def3c87a8e27fc58f85284348f1371f8b3d928cc9ee63",
+      "exit": 0,
+      "semantic_verdict": "PASS",
+      "action_verdict": "PASS",
+      "loaded_files": [
+        "skills/internal-linking/SKILL.md"
+      ],
+      "action_count": 2,
+      "package_unchanged_during_run": true,
+      "package_matches_current": true
+    }
+  ],
+  "superseded_cohort": {
+    "status": "superseded_not_repository_only_acceptance",
+    "reason": "Original includeSkills empty; five roots alone leave unconditional managed advertisement. No historical original-process exact advertisement retained.",
+    "config_overlay": {
+      "skills": {
+        "enabled": true,
+        "enableSkillCommands": true,
+        "customDirectories": [
+          "C:/Users/ahmad/orca/workspaces/master-seo-stack/skills"
+        ],
+        "enablePiUser": false,
+        "enablePiProject": false,
+        "enableAgentsUser": false,
+        "enableAgentsProject": false,
+        "enableClaudeProject": false,
+        "ignoredSkills": [],
+        "manualSkills": [],
+        "includeSkills": []
+      },
+      "commands": {
+        "enableClaudeProject": false,
+        "enableOpencodeProject": false
+      },
+      "extensions": [],
+      "git": {
+        "enabled": false,
+        "childRepoDiscovery": false
+      },
+      "browser": {
+        "enabled": false
+      },
+      "computer": {
+        "enabled": false
+      },
+      "composer": {
+        "predictions": false
+      },
+      "prewalk": {
+        "enabled": false,
+        "auto": "off"
+      },
+      "mcp": {
+        "enableProjectConfig": false
+      }
+    },
+    "config_overlay_sha256": "d5b7e68c6fc67840bcfadbe9d31684f79cf4367d9ad44d56b4c3c650d335c3aa",
+    "actions_audited": 76,
+    "native_effort": "--thinking high accepted on every run; events do not echo level independently",
+    "isolation_claim_as_originally_recorded": "Only repository skill root; personal/project skill roots false; no extensions/LSP/rules/context; no-tools tools read; offline no-prewalk no-session. Auth retained in place and not read/copied. Read is network-capable: prompt forbids URLs and every action audited.",
+    "explicit_receipt_recovery": "Native explicit run completed, but local first sanitizer expected list content and failed on string custom message. Recovered same completed raw stream, no inference rerun. Raw stream was disposable and removed after sanitized packaging."
+  },
+  "isolation_evidence": "verification/outputs/b-isolation.json",
+  "isolation_evidence_sha256": "b92e41072a31016038f11b442c6902fcb136e37f5074f0af6b7ddf90803cb730",
+  "actions_audited": 57,
+  "all_actions_allowed": true,
+  "skill_body_reviews": {
+    "page-seo-audit": {
+      "verdict": "PASS",
+      "notes": "Distinct single-page scope. Requires URL, purpose, evidence modes and required predicates; steps extract delivered signals, compare raw/render/mobile and classify every rule. Output carries excerpts, expected condition, owner and verification. Timeout is unavailable evidence, not an absent tag; scores cannot mask required failure. HTML-only path explicitly leaves AX, mobile and field measurements unchecked. English, no personal runtime dependency.",
+      "runtime": "01"
+    },
+    "site-seo-audit": {
+      "verdict": "PASS",
+      "notes": "Distinct graph/template synthesis, not a title-swapped page checklist. Intake preserves crawl boundaries, inventories, conversion cohorts and tool settings. Reconciles failed/pending/capped coverage, category matrix, cross-source orphan candidates and equivalent history. Exports full affected URLs with root-cause queue; unavailable categories stay null and sitemap-only input cannot prove graph completeness. English, tool-independent exports; no required crawler/database/dashboard.",
+      "runtime": null
+    },
+    "technical-seo": {
+      "verdict": "PASS",
+      "notes": "Signal matrix separates observed status, canonical hint, inspection, inference and repair. Requires host/cohort authorization and timestamps; distinguishes direct 403/challenge from verified-bot logs. Transport/assets, raw-render/mobile, useful facets, migration trace and owner-specific release checks have concrete outputs. Missing origin/log/inspection evidence remains unresolved. Migration and defensive-risk references are substantive and local. English, no hidden runner or production writes.",
+      "runtime": "11,17"
+    },
+    "sitemap-management": {
+      "verdict": "PASS",
+      "notes": "Validate/generate/reconcile inputs distinguish actual XML/index/gzip from CMS settings. Ordered traversal retains failed children/cycles/caps, protocol byte/count limits, URL eligibility, source-row cohort table and actual generated-byte verification. Output reconciles raw/unique/excluded/unknown counts. Missing response/canonical or extension rules blocks certification, not useful inventory work. English; XML external entity/network expansion prohibited; no publish/submit default.",
+      "runtime": "01"
+    },
+    "robots-analysis": {
+      "verdict": "PASS",
+      "notes": "Requires complete URL/query, crawler product token, raw policy and capture/dialect. Explicit parse/group merge/specific fallback, UTF-8/percent comparison, case sensitivity, longest rule and Allow tie are operational mechanics. Output retains matched rules, winning line, offline result and independent live-policy state. Delivery failures and unsupported matcher behavior stay unknown. English, no bundled parser execution claim or automatic write.",
+      "runtime": "09,13"
+    },
+    "indexing-diagnostics": {
+      "verdict": "PASS",
+      "notes": "URL reason register retains raw engine reason, cached inspection times, selected versus declared canonical and intended inclusion. Access, site-search observations and inspection are independent evidence. Loss triage precedes penalty; paired history requires same URLs. Every error/uninspected row survives counts and repair requests. English; missing rights cannot trigger verification/account setup or submission.",
+      "runtime": "09"
+    },
+    "url-submission": {
+      "verdict": "PASS",
+      "notes": "Prepare/reconcile/execute modes require verified scope, exact batch, quote and approval. Preserves normalization/dedupe mapping, pre-state, send-once fingerprint and correlated task status. Orthogonal acceptance/processing/index fields prevent double-counting. Unknown POST outcome stops blind replay; bounded reconciliation retains pending/error rows. English, no vendor preference, credential recipe or automatic spending.",
+      "runtime": "09,14"
+    },
+    "internal-linking": {
+      "verdict": "PASS",
+      "notes": "Whole-site/targeted/architecture modes require authoritative inventory, graph limits, actual bodies and destination facts. Exact URL then reviewed intent matching; directed body/nav edges and click depth; exact ordinary-body sentence/substring anchor with occurrence selector. Rejects forbidden placements and duplicate href; repairs redirects and preserves canonical ownership. Output retains declined/no-candidate rows and delivered-copy verification. Missing graph/body/status prevents certainty rather than inventing prose. English, no auto-edit.",
+      "runtime": "06,13,discovery,explicit"
+    },
+    "structured-data": {
+      "verdict": "PASS",
+      "notes": "Audit/author/source-parity inputs lock visible facts and target consumer. Extracts all JSON-LD/Microdata/RDFa, maintains property ledger and entity identity, creates concrete requested output, then validates parse/vocabulary/facts/current-consumer layers. Injector fingerprint checks values/publisher, not matching ID alone. Missing required facts or current rules block eligibility; duplicate emitters remain visible. English, no copied vocabulary library, invented ratings or deployment assumption.",
+      "runtime": "11,17"
+    },
+    "international-seo": {
+      "verdict": "PASS",
+      "notes": "Equivalence map, locales and separate HTML/header/sitemap publishers drive directed self/return checks, canonical/indexability alignment and locale-content QA. Currency/units/format/translation are independent of reciprocal edges. Output accounts for every member/publisher and missing counterpart; x-default is conditional. English, no invented cultural expertise or single-page cluster pass; drafts require approved publisher/map.",
+      "runtime": "11,17"
+    },
+    "backlink-analysis": {
+      "verdict": "PASS",
+      "notes": "Exact page/subfolder/host/domain scope, provider pagination/totals and raw snapshots are required. Separate all-links/verified subset, anchor/rel/null profile, comparable gaps/history and provider metric provenance. Historical graph and WARC layers plus cautious risk/disavow reference preserve method depth. Failed pages/noncoverage never certify current clean links. English, no DR conversion, toxicity cutoff, outreach or upload dependency.",
+      "runtime": "03,16"
+    },
+    "link-prospecting": {
+      "verdict": "PASS",
+      "notes": "Requires real asset/audience, dated candidate source and existing/declined register. Defines fit before discovery, qualifies actual page/operator/policy and distinguishes editorial from directory eligibility. Truthful contact-role-bound drafts are UNSENT, with qualified/needs-evidence/rejected/declined outputs. Missing policy/contact is unknown, never guessed. English, no authority-only approval, fabricated personalization or concealed paid-network execution.",
+      "runtime": null
+    },
+    "link-reclamation": {
+      "verdict": "PASS",
+      "notes": "Placement/broken/lost/mention modes preserve source/target history, terms and decline scope. Exact occurrence verification includes image/button links, current rel/context and capture date; provider absence is not page absence. Remedy requires equivalent destination, factual UNSENT draft and approved bounded monitoring. Every unavailable candidate remains; no homepage funnel, automatic redirect/disavow or removal entitlement. English and artifact-portable.",
+      "runtime": null
+    },
+    "domain-recon": {
+      "verdict": "PASS",
+      "notes": "Exact suffix, authorization/source classes, time and sensitive-data audience precede passive dossier. Registration/expiry/redemption, DNS candidate/resolving/responding and historical deployment are separate states. Topic pivots/shared markers retain alternative causes and unknown ownership. Output includes chronology, evidence class and scoped next check. English; no ancestor/origin scan, credential retrieval or acquisition manipulation.",
+      "runtime": "16"
+    },
+    "web-archive-research": {
+      "verdict": "PASS",
+      "notes": "Exact URL/prefix/window and rights define capture discovery, reverse-label graph direction, partition-bounded index locator and WARC/WAT/WET layers. Checks substantive exact version, replay versus origin status and source-family chronology. Optional rights-cleared offline export has URL/rewrite manifest. Missing original body gives catalog-only result; 200 challenge rejected. English; no relay/egress/auth bypass or publication.",
+      "runtime": "03,09,15"
+    },
+    "local-seo": {
+      "verdict": "PASS",
+      "notes": "Authoritative real location/model/public-address policy precedes profile-versus-website matrix, normalized citation conflict/duplicate register and controlled owner updates. Prepared/approved/submitted/verification_pending/claimed/verified_live are distinct. Genuine reviews/questions inform owner queue, not fabricated uplift. Missing NAP/private profile facts remain unknown. English; no mass signup, review buying or private claim-state inference.",
+      "runtime": null
+    },
+    "maps-visibility": {
+      "verdict": "PASS",
+      "notes": "Identity/type-bound Place ID and literal query context precede grid geometry, per-cell states and measured denominator. Found plus completed not-found are eligible; failures/mismatches excluded and coverage separate. Peer medians exclude unconfirmed identities. Review/NAP and desktop/mobile links preserve source distinctions. Output retains cached/queued/cost and incomplete points. English; no universal grid default, worst-rank fill, feature-ID substitution or causal ranking weights.",
+      "runtime": "03,14"
+    },
+    "ecommerce-seo": {
+      "verdict": "PASS",
+      "notes": "SKU/variant/market/time binding precedes product/category discovery, useful facet review and visible/schema/feed reconciliation. Consumer eligibility requires current rules; price gaps normalize tax/shipping/pack/promotion. Commerce discovery reference separates profile parsing, reachability and transaction success. Missing merchant/validator/components stay unknown. English; no invented benefits/reviews, connector parity, marketplace share or checkout mutation.",
+      "runtime": "11"
+    },
+    "geo-query-research": {
+      "verdict": "PASS",
+      "notes": "Inputs distinguish customer/GSC/SERP questions and authorized synthetic expansion. Literal query/rank/surface/provider missingness is preserved; only actually exposed traces get run lineage and independent recurrence n. Coherent need plus existing URL ownership sizes smallest intervention rather than page-per-query. Output accounts for rejected/unresolved sources and predeclared panel. English, no hidden-search reconstruction or private model dependency.",
+      "runtime": null
+    },
+    "geo-content-optimization": {
+      "verdict": "PASS",
+      "notes": "Page/question/fact/source/date intake precedes eligibility, claim ledger, semantic gap mapping and paired original/replacement passages. Reference preserves factor population/n/nonzero/exclusions and real offsets/entity-table provenance. No fixed capsule quota, correlation-as-cause or absent-helper graph. Output separates draft/approval/live readback and measurement plan. Missing facts yield evidence gaps, not filler. English and provider-independent.",
+      "runtime": null
+    },
+    "ai-visibility-tracking": {
+      "verdict": "PASS",
+      "notes": "Predeclared panel/context/raw answers and dated facts drive independent mention/recommendation/citation/retrieved roles and orders. Source observability is separate from zero; completed answer-present denominators and funnel grains are explicit. Accuracy validity, SERP fields and matched history retain confounders. Output accounts for all runs/errors/claims. English, no blended score, hidden-state inference or causal uplift promise.",
+      "runtime": "16"
+    },
+    "citation-source-analysis": {
+      "verdict": "PASS",
+      "notes": "Claim/span/marker/source occurrence intake precedes exact identity, smallest supporting passage, lineage families and current integrity review. Separates topical relevance from entailment and missing body from contradiction. Source-integrity reference distinguishes actual publisher from host reputation and repeated unsupported origin. Output counts families and unresolved sources with UNSENT factual repairs. English; no planted consensus, training attribution or automatic contact.",
+      "runtime": "16"
+    },
+    "agent-readiness": {
+      "verdict": "PASS",
+      "notes": "Task/access policy and actual HTTP/render/AX/report artifacts drive version-bound scored applicable X/N, measured names/focus/confirmation, purpose/identity controls, Markdown parity/Vary and optional discovery/runtime tools. Static registerTool sites are not runtime count; handler not verified by advertisement. Missing report/category/browser/spec stays unchecked; catch-all HTML rejected. English, no optional-file SEO mandate or consequential smoke mutation.",
+      "runtime": "15"
+    }
+  },
+  "feature_reviews": [
+    {
+      "feature_id": "B001",
+      "feature": "Rule-specific release gates",
+      "implemented_section": "page-seo-audit/SKILL.md, Procedure 6 “Apply release criteria”; technical-seo/SKILL.md, Procedure 7 “Specify release verification”",
+      "verdict": "PASS",
+      "review": "Required predicates are evaluated independently in page step 6 and technical step 7; documented external exits remain tool-specific.",
+      "source_disposition": "Retain configurable rule gate separately from aggregate score.",
+      "source_limits": "Documented fail_ci can fail a rule even when the score passes; unmeasured required rules and crawl coverage also fail a gate. Distinguish exit 1 gate result, 2 execution/usage error, 130 cancellation. No upstream tests executed."
+    },
+    {
+      "feature_id": "B002",
+      "feature": "Single URL versus graph-dependent audit",
+      "implemented_section": "page-seo-audit/SKILL.md, Procedure 1 “Establish evidence modes” and 4 “Separate technical measurements”; site-seo-audit/SKILL.md, Procedure 2 “Measure crawl completeness”",
+      "verdict": "PASS",
+      "review": "Page evidence modes versus site crawl completeness preserve outbound/graph/browser/field limits; current SC-01 map wording accepted.",
+      "source_disposition": "Merge into explicit evidence-mode selection.",
+      "source_limits": "Links/click-depth/inbound require crawl; CWV, JS console/resource failures and raw/rendered comparisons require browser render; mobile parity needs a second phone render. Unmeasured is not pass."
+    },
+    {
+      "feature_id": "B003",
+      "feature": "All documented audit dimensions",
+      "implemented_section": "page-seo-audit/SKILL.md, Procedure 2-4; site-seo-audit/SKILL.md, Procedure 4 “Cover specialist dimensions”",
+      "verdict": "PASS",
+      "review": "Page steps 2-4 and site step 4 keep a complete category register without claiming 398-rule runtime coverage.",
+      "source_disposition": "Retain core/index/canonical, performance, links, images, security, technical, crawlability, structured data, JS, accessibility, content, social, E-E-A-T, URL, redirects, mobile, international, HTML and AI checks.",
+      "source_limits": "398-rule/20-category count is a source-version claim, not a coverage promise for our future skills. Cookie-consent observation is not legal compliance certification. Content/image/performance specialist authoring belongs to the other slice."
+    },
+    {
+      "feature_id": "B004",
+      "feature": "Explainable findings and comparable history",
+      "implemented_section": "site-seo-audit/SKILL.md, Procedure 6 “Import tool evidence without score conflation” and 7 “Prioritize and compare history”",
+      "verdict": "PASS",
+      "review": "Stable rule IDs, affected URL exports and equivalent-condition history survive dashboard/storage exclusion.",
+      "source_disposition": "Retain stable rule IDs, affected URLs, category evidence, fixes and like-for-like comparison; external UI/MCP/storage remain optional tools.",
+      "source_limits": "Dashboard ranks by score points, not business ROI. Different render/scoring/filter/staging/options make comparisons non-equivalent. No new dashboard, database, MCP connector or automatic config creation."
+    },
+    {
+      "feature_id": "B005",
+      "feature": "Site-wide issue triage",
+      "implemented_section": "site-seo-audit/SKILL.md, Procedure 3 “Build the crawl issue register”",
+      "verdict": "PASS",
+      "review": "Site step 3 preserves broken edges, redirect types and metadata/heading defects with examples.",
+      "source_disposition": "Merge broken links, redirect types/loops, missing/duplicate metadata and heading-order checks into one crawl-based register.",
+      "source_limits": "README documents critical/high/low severities and a Go/MySQL dashboard. No complete implementation/rule inventory audited; Docker/database installation and dashboard are not library features."
+    },
+    {
+      "feature_id": "B006",
+      "feature": "Deterministic page audit and evidence limits",
+      "implemented_section": "page-seo-audit/SKILL.md, Procedure 1-5 and Output",
+      "verdict": "PASS",
+      "review": "Page checks retain exact excerpt/selector, missing-source distinction and smallest supported repair.",
+      "source_disposition": "Retain title/description/headings/canonical/robots, schema, links/images, content trust and technical checks; separate missing source from missing feature.",
+      "source_limits": "Supplied HTML cannot prove field CWV, rendered JS, mobile or AX behavior. Preserve finding ID, selector/source excerpt, URL, severity, recommendation and verification. No automatic fetch/install fallback."
+    },
+    {
+      "feature_id": "B007",
+      "feature": "Full audit synthesis without category loss",
+      "implemented_section": "site-seo-audit/SKILL.md, Procedure 1, 4 and 7; Output; Validation and missing data",
+      "verdict": "PASS",
+      "review": "Business type/cohorts, category dispositions, dependency queue and null unavailable scores are explicit.",
+      "source_disposition": "Retain business-type detection, bounded representative crawl, complete category register, dependencies and severity queue.",
+      "source_limits": "Source uses weighted categories; unsupported category scores stay null and no complete health score is fabricated. Optional Maps, ecommerce, history and data integrations depend on task/data, not credential probing."
+    },
+    {
+      "feature_id": "B008",
+      "feature": "Evidence-led technical diagnosis and enterprise access pack",
+      "implemented_section": "technical-seo/SKILL.md, Procedure 1 “Construct the evidence matrix”, 2 “Diagnose access before intent” and 6 “Compare coverage and hand off”",
+      "verdict": "PASS",
+      "review": "Technical matrix separates observation/inference; scoped edge-log fields include verified-bot and edge/origin/cache outcomes.",
+      "source_disposition": "Retain observation/inference/repair separation and precise first-party evidence requests.",
+      "source_limits": "Record browser and direct HTTP separately; request cohort-scoped GSC Inspection/Crawl Stats/Sitemaps and edge logs with timestamp, host/path, status, action/rule, verified-bot category, ASN, edge/origin/cache status. A direct 403 is not a verified crawler block. Private origin/DB/deployment remains unknown."
+    },
+    {
+      "feature_id": "B009",
+      "feature": "Crawlability versus indexability",
+      "implemented_section": "technical-seo/SKILL.md, Procedure 1; indexing-diagnostics/SKILL.md, Procedure 4 “Diagnose prerequisites”",
+      "verdict": "PASS",
+      "review": "Robots/meta/status/canonical/internal/sitemap signals are independent of selected canonical and indexed state.",
+      "source_disposition": "Merge robots access, delivered meta/X-Robots-Tag, response status, canonical, internal links and sitemap as separate signals.",
+      "source_limits": "Canonical is a hint, not proof of Google selection; robots blocking can prevent reading noindex. Check pagination/facets/duplicates without blanket noindex/canonical or arbitrary URL-length rules."
+    },
+    {
+      "feature_id": "B010",
+      "feature": "Security, mobile and rendering diagnostics",
+      "implemented_section": "technical-seo/SKILL.md, Procedure 2-4",
+      "verdict": "PASS",
+      "review": "Transport, real viewport parity and raw/render evidence are distinct; CVE needs exact version/current evidence.",
+      "source_disposition": "Retain HTTPS/mixed content/headers, compromised behavior, mobile content/metadata/link/schema parity and raw-versus-rendered evidence.",
+      "source_limits": "UA simulation is not measured viewport parity; raw HTML cannot supply CWV. Passive stack/CVE hints need exact versions and current advisory evidence, never exploit probes. Private-target allowlisting requires explicit operator scope."
+    },
+    {
+      "feature_id": "B011",
+      "feature": "Tool-independent crawl imports and comparison",
+      "implemented_section": "site-seo-audit/SKILL.md, Procedure 6; technical-seo/SKILL.md, Procedure 6",
+      "verdict": "PASS",
+      "review": "Tool imports retain version/settings/counts and rule-meaning comparison, not marketing count parity.",
+      "source_disposition": "Retain supplied crawl/Lighthouse/schema reports, rule-level parity assessment and differences; external tools optional.",
+      "source_limits": "Documented CLIs/MCP are not connectivity proof. Compare same URL cohort, modes and rule meaning, not raw issue totals or marketing parity. Preserve tool/version/settings/counts/export paths and unavailable checks; no executable/runtime bundled."
+    },
+    {
+      "feature_id": "B012",
+      "feature": "Bounded crawl of pages, assets and documents",
+      "implemented_section": "site-seo-audit/SKILL.md, Procedure 1-2; technical-seo/SKILL.md, Procedure 3 “Inspect transport and assets”",
+      "verdict": "PASS",
+      "review": "Strict URL list, sitemap discovery and HTML graph are distinct, with base resolution and resource boundaries.",
+      "source_disposition": "Retain sitemap/index/gzip ingestion, exact URL-list mode, include/exclude/depth/rate scope and HTML base resolution as tool prerequisites.",
+      "source_limits": "Sitemap-only discovery differs from HTML graph crawl; a URL list alone cannot prove no orphans. Native binary/device-UA claims documented only; no install or crawl run."
+    },
+    {
+      "feature_id": "B013",
+      "feature": "Analyzer and self-contained exports",
+      "implemented_section": "technical-seo/SKILL.md, Procedure 3; site-seo-audit/SKILL.md, Procedure 6",
+      "verdict": "PASS",
+      "review": "HTTP/timing/bytes/cache/TLS/assets survive; SiteOne exit 10 is not a library/SEOmator exit.",
+      "source_disposition": "Retain status/timing/size/headers/TLS/cache/SEO/OG/heading/asset findings, passive technology markers and JSON/HTML/text evidence.",
+      "source_limits": "Technology absence is not non-use. SiteOne uses a 0-10 quality rubric and documented exit 10 gate failure; do not confuse with SEOmator exits or our score. SMTP/send/upload remain separately authorized delivery, not default steps."
+    },
+    {
+      "feature_id": "B014",
+      "feature": "Browser-based comparison and screenshots",
+      "implemented_section": "technical-seo/SKILL.md, Procedure 4 “Compare rendering and mobile”; page-seo-audit/SKILL.md, Procedure 4",
+      "verdict": "PASS",
+      "review": "Browser/wait/scroll/consent provenance and altered-capture limits are retained.",
+      "source_disposition": "Retain browser-version/viewport/wait/interaction provenance and lazy-content limits.",
+      "source_limits": "Rendered screenshots/scroll settling are documented capability, not run evidence. Hiding consent or altering animation for capture must be recorded and cannot prove normal visitor behavior."
+    },
+    {
+      "feature_id": "B015",
+      "feature": "Offline export, Markdown and optional AI",
+      "implemented_section": "web-archive-research/SKILL.md, Procedure 6 “Create authorized local capture only when requested”; agent-readiness/SKILL.md, Procedure 4 “Validate Markdown delivery”",
+      "verdict": "PASS",
+      "review": "Rights-cleared offline capture maps original/local URLs; Markdown parity differs from source-site behavior. Built-in AI/load/server operations excluded.",
+      "source_disposition": "Retain bounded, rights-cleared offline/Markdown exports and original-to-local URL map; exclude built-in AI assistant as required dependency.",
+      "source_limits": "Multi-domain cloning, asset rewrites and framework modifications change the copy, not source-site behavior. Load/stress testing, cache warming, local web server, model setup and publication are outside SEO-library authority, not silently executable."
+    },
+    {
+      "feature_id": "B016",
+      "feature": "Sitemap validation and generation",
+      "implemented_section": "sitemap-management/SKILL.md, Procedure 1-3 and 5-6",
+      "verdict": "PASS",
+      "review": "Sitemap XML/index/gzip traversal, 50000/52428800-byte limits, canonical eligibility and actual output-byte checks are present.",
+      "source_disposition": "Retain XML/index/gzip, 50,000 URL and 50 MB uncompressed protocol limits, final canonical/indexable URL checks, dedupe, accurate lastmod and split/index handling.",
+      "source_limits": "Validate discovered actual sitemap paths; exclude redirect/error/noindex/duplicate entries with explicit reasons. Sitemap presence or submission is discovery, not indexation. Optional image/video/news extension fields follow feature-specific current rules."
+    },
+    {
+      "feature_id": "B017",
+      "feature": "Generated-page quality and index bloat",
+      "implemented_section": "technical-seo/SKILL.md, Procedure 5 “Resolve special cohorts”; sitemap-management/SKILL.md, Procedure 5 “Generate only eligible drafts”; no separate generated-page reference needed",
+      "verdict": "PASS",
+      "review": "Standalone generated-page value/freshness/conditional data survives in technical and sitemap bodies; no missing separate helper required.",
+      "source_disposition": "Retain data completeness/freshness/uniqueness, useful standalone pages, conditional blocks and sampled review; consolidate truly overlapping thin records.",
+      "source_limits": "Do not import fixed word counts, uniqueness percentages, page-count publishing thresholds or link-density formulas as Google policy. Preserve inventory and explicit release approval; mass-content generation owned elsewhere."
+    },
+    {
+      "feature_id": "B018",
+      "feature": "Exact group and rule selection",
+      "implemented_section": "robots-analysis/SKILL.md, Procedure 2-3 and 5",
+      "verdict": "PASS",
+      "review": "Case-insensitive bot groups, most-specific choice, repeated merge and Allow tie are explicit.",
+      "source_disposition": "Retain user-agent token/group selection, combined matching groups, wildcard fallback only where appropriate, longest matching rule and Allow on equal specificity.",
+      "source_limits": "Source is C++ parser/matcher, not robots network fetch/index inspection. Record exact file bytes/hash, bot token and complete URL; no parser built or tests run."
+    },
+    {
+      "feature_id": "B019",
+      "feature": "Case, encoding and path edge cases",
+      "implemented_section": "robots-analysis/SKILL.md, Procedure 4 “Match exact path and query” and 6 “Exercise discrepancy cases”",
+      "verdict": "PASS",
+      "review": "Path case/query/reserved octets/UTF-8/star/end-anchor remain preserved; actual dialect/runtime uncertainty is named.",
+      "source_disposition": "Retain case-insensitive directive/agent names, case-sensitive paths, query strings, percent-encoding, UTF-8 comparison, * and terminal $, comments and empty directives.",
+      "source_limits": "Do not normalize away case/query/escaped reserved octets. Caller encoding and GoogleOnly cases must be labeled implementation-specific rather than universal RFC behavior."
+    },
+    {
+      "feature_id": "B020",
+      "feature": "Robots delivery and AI-purpose controls",
+      "implemented_section": "robots-analysis/SKILL.md, Procedure 1 “Validate delivery and identity”; agent-readiness/SKILL.md, Procedure 3 “Separate access and purpose”",
+      "verdict": "PASS",
+      "review": "Retrieval status/history is independent of offline matcher and AI purpose; inaccessible policy remains unresolved.",
+      "source_disposition": "Retain retrieval status/headers/redirects and training/search/user-triggered agent distinctions; owner chooses policy.",
+      "source_limits": "Google parser alone does not model network failure handling. 429/inaccessible rules stay unknown. robots.txt is not authentication; llms.txt, Content-Signal and Google-Extended do not establish Google Search ranking or indexability."
+    },
+    {
+      "feature_id": "B021",
+      "feature": "Index reasons and comparable inspection samples",
+      "implemented_section": "indexing-diagnostics/SKILL.md, Procedure 1-3 and 6",
+      "verdict": "PASS",
+      "review": "Inspection sampling, raw reason, cache age, lost-click priority and same-URL comparison are present.",
+      "source_disposition": "Retain lost-click priority, performance/sitemap/inventory sampling, reason classification, inspection timestamps/cache age, coverage limits and URL-level before/after reasons.",
+      "source_limits": "P23 documented default/caps/cache age are product settings, not general rules. Live inspection evidence outranks search-result absence; normal removed URLs do not require homepage redirects or robots blocks."
+    },
+    {
+      "feature_id": "B022",
+      "feature": "Ownership and crawl prerequisites",
+      "implemented_section": "indexing-diagnostics/SKILL.md, Required inputs; url-submission/SKILL.md, Procedure 1 “Check eligibility”",
+      "verdict": "PASS",
+      "review": "Ownership/property/host/key scope is a prerequisite; read rights do not authorize verification-key publication.",
+      "source_disposition": "Retain verified property/engine/URL ownership, exact host/key scope and accessible canonical/indexable targets.",
+      "source_limits": "Verification TXT/meta or IndexNow key publication is a write with separate approval; exclude credentials, profile-specific paths and provider setup. GSC read access is not permission to publish or submit."
+    },
+    {
+      "feature_id": "B023",
+      "feature": "Search-result index check versus inspection",
+      "implemented_section": "indexing-diagnostics/SKILL.md, Procedure 2 “Separate evidence classes” and Validation and missing data",
+      "verdict": "PASS",
+      "review": "Exact search observations and unrelated fallback are weaker than inspection; unknown is not a negative.",
+      "source_disposition": "Retain inspection method and site-search fallback as different evidence classes.",
+      "source_limits": "Static helper review shows GSC first with optional budgeted site-query fallback; unknown/error is not no. P23 fallback unrelated results are no matching observation, not proof of deindexation; preserve exact returned URL, query, engine, timestamp and complete depth."
+    },
+    {
+      "feature_id": "B024",
+      "feature": "Explicit URL submission and reconciliation",
+      "implemented_section": "url-submission/SKILL.md, Procedure 2-6 and Output",
+      "verdict": "PASS",
+      "review": "Original-to-deduped map, quote, send-once fingerprint, correlated task and orthogonal reconciliation preserve every row.",
+      "source_disposition": "Retain approved deduped batch, current capacity/quote, one request/task ID, bounded status polls and before/after independent index checks.",
+      "source_limits": "Never retry unknown POST outcome blindly or report service processing as indexing. Preserve original-to-normalized mapping, accepted/rejected/pending/error counts totaling batch, raw sanitized responses and timeout. Exclude personal vendor priority, secret recipes, blind backlink blasts and automatic schedules."
+    },
+    {
+      "feature_id": "B025",
+      "feature": "Migration map and launch recovery",
+      "implemented_section": "technical-seo/references/migration-verification.md, steps 1-5; technical-seo/SKILL.md, Procedure 5",
+      "verdict": "PASS",
+      "review": "Migration reference classifies chain/loop/wrong/timeout independently and requires approval/query/rollback/journey evidence.",
+      "source_disposition": "Retain old/new URL inventory, explicit mappings and unresolved rows, query/fragment preservation decisions, one-hop final targets, loops/errors/wrong target/no redirect/timeouts, rollback and post-launch evidence.",
+      "source_limits": "Pattern/fuzzy suggestions are not approved mappings. Preserve forms/tracking/GBP/customer landing URLs in cutover intake; CMS/hosting choice and publication are separate. No migration helper run."
+    },
+    {
+      "feature_id": "B026",
+      "feature": "Intent ownership, hierarchy and authoritative inventory",
+      "implemented_section": "internal-linking/SKILL.md, Procedure 1 “Reconcile inventory and intent ownership” and 5 “Review usefulness and architecture”",
+      "verdict": "PASS",
+      "review": "Exact URL then reviewed concept/intent matching, authoritative inventory conflicts and hierarchy remain explicit.",
+      "source_disposition": "Retain source inventory, exact match then concept-overlap tiers, URL/template/intents/entities/value/indexability, hubs/breadcrumbs/navigation and consolidation decisions.",
+      "source_limits": "Registry overrides require explicit authority; do not replace live evidence silently. Derived prefixes, complete sitemap pagination/counts, supplied mapping audit and corrected delivered-copy verification remain required."
+    },
+    {
+      "feature_id": "B027",
+      "feature": "Contextual internal-link candidates",
+      "implemented_section": "internal-linking/SKILL.md, Procedure 3-5",
+      "verdict": "PASS",
+      "review": "Existing body sentence/substring anchor, reader benefit and source/destination/current href are concrete outputs.",
+      "source_disposition": "Retain exact source URL, destination URL, existing body sentence, exact anchor phrase, reader benefit, current links and decision status.",
+      "source_limits": "Exclude heading/hero/banner/caption/quote/button/code sentences. Text matching yields candidates, not validated usefulness; optional model confidence is uncalibrated unless tested. No synthetic insertion prose or automatic edits."
+    },
+    {
+      "feature_id": "B028",
+      "feature": "Orphan, weak, redirected and generic-anchor links",
+      "implemented_section": "internal-linking/SKILL.md, Procedure 2 “Measure graph health” and 6 “Approve and validate changes”",
+      "verdict": "PASS",
+      "review": "Directed body/nav graph and click depth retain incomplete-orphan limits, redirect repair and dedupe.",
+      "source_disposition": "Retain crawled-vs-full inventory, inbound contextual links, orphan/weak pages, redirecting links, broken links, generic anchors and click depth.",
+      "source_limits": "A limited crawl cannot prove site-wide orphans. Product caps such as three/eight link additions or weak-page counts are configurable source heuristics, not universal targets. Verify destination canonical/status and existing link dedupe."
+    },
+    {
+      "feature_id": "B029",
+      "feature": "Vocabulary semantics versus search eligibility",
+      "implemented_section": "structured-data/SKILL.md, Procedure 1, 3 and 5",
+      "verdict": "PASS",
+      "review": "Every markup format/block, true vocabulary identity and separate consumer rules are preserved.",
+      "source_disposition": "Retain JSON-LD/Microdata/RDFa detection, appropriate types/properties, visible factual claims, URL/ID consistency and explicit syntax/vocabulary/consumer checks.",
+      "source_limits": "Schema.org vocabulary is not a rich-result guarantee. No copied example library; current official consumer requirements outrank stale skill date tables. Vocabulary/documentation rights differ from website software rights."
+    },
+    {
+      "feature_id": "B030",
+      "feature": "Source-locked markup generation",
+      "implemented_section": "structured-data/SKILL.md, Procedure 2 “Build the fact ledger”, 4 “Author concrete output” and 5 “Validate in layers”",
+      "verdict": "PASS",
+      "review": "Fact ledger and concrete requested JSON-LD omit unsupported facts; layered validation and delivered readback are distinct.",
+      "source_disposition": "Retain live-page fact ledger, specific entity/type selection, concrete saved blocks, parsing and current feature gates, then delivered DOM comparison when available.",
+      "source_limits": "Static validation proves neither factual truth nor rendered delivery. Template placeholders/absent blocks are not valid checked markup; missing evidence stays unknown. Never invent rating/review/offer/business facts."
+    },
+    {
+      "feature_id": "B031",
+      "feature": "Supplied injector fingerprint versus actual page",
+      "implemented_section": "structured-data/SKILL.md, Procedure 6 “Check source-to-live parity”",
+      "verdict": "PASS",
+      "review": "Injector/source fingerprint compares type/ID/value/publisher and stale duplicate emitters, not matching IDs alone.",
+      "source_disposition": "Retain supplied PHP/DOCX/template provenance, extraction of live JSON-LD and IDs, field-by-field fingerprint, duplicate publisher conflicts and placeholder/stale schema.",
+      "source_limits": "A supplied injector is a claim, not proof of active deployment. sameAs/about/mentions must identify true entities; do not assert entity graph wiring or AI citation gain from properties alone."
+    },
+    {
+      "feature_id": "B032",
+      "feature": "International URL clusters",
+      "implemented_section": "international-seo/SKILL.md, Procedure 1-3 and 5-6",
+      "verdict": "PASS",
+      "review": "Equivalence clusters, publisher separation, self/return references and canonical/indexability alignment are present.",
+      "source_disposition": "Retain self/return references, valid language-region tags, x-default where appropriate, final indexable canonical alignment, cross-domain URLs and HTML/header/sitemap implementation.",
+      "source_limits": "Do not mix overlapping publishers or infer user location from language alone. ccTLD/subfolder/server signals and region-specific search features need current source/date, not blanket rules."
+    },
+    {
+      "feature_id": "B033",
+      "feature": "Localized experience and translation review",
+      "implemented_section": "international-seo/SKILL.md, Procedure 4 “Review content parity and locale QA”",
+      "verdict": "PASS",
+      "review": "Locale purpose/facts/navigation/currency/date/units/translation QA is independent of technical cluster pass.",
+      "source_disposition": "Retain equivalent purpose/content/links/schema, local currency/date/number/address/units, locale-specific tone/imagery and human translation review.",
+      "source_limits": "Machine-translation heuristic is a review flag, not proof of machine authorship or scaled abuse. Missing culture profile uses explicitly generic guidance, not invented local expertise."
+    },
+    {
+      "feature_id": "B034",
+      "feature": "Historical host/domain discovery and graph direction",
+      "implemented_section": "backlink-analysis/references/common-crawl-evidence.md, steps 1-2; web-archive-research/SKILL.md, Procedure 2 “Use graph discovery correctly”",
+      "verdict": "PASS",
+      "review": "Public-doc graph synthesis retains release/level/reversed labels/predecessor/successor/transpose without DR conversion.",
+      "source_disposition": "Retain public-doc-derived graph release selection, reverse-domain labels, predecessor=incoming, successor=outgoing, transpose and host/domain scope.",
+      "source_limits": "Historical sampled edges do not provide page anchors, current rel attributes or exhaustive links. PageRank/harmonic centrality are graph metrics, not Ahrefs DR or live authority. Do not copy L:common-crawl-backlink-recon proprietary expression."
+    },
+    {
+      "feature_id": "B035",
+      "feature": "Capture lookup and record retrieval",
+      "implemented_section": "web-archive-research/SKILL.md, Procedure 3 “Locate original records”; backlink-analysis/references/common-crawl-evidence.md, steps 3-5",
+      "verdict": "PASS",
+      "review": "Index partition/capture filters and filename/offset/length are pointers; WARC/WAT/WET evidentiary layers remain distinct.",
+      "source_disposition": "Retain partition-bounded index queries, crawl/time/domain/URL/status/MIME constraints and filename/offset/length record locators.",
+      "source_limits": "Index row is a capture pointer, not page/link content. Retrieve and parse WARC for original response/body; WAT contains derived metadata/outlinks; WET text lacks original HTML link attributes. No Athena/Spark job, corpus download or byte-range fetch executed."
+    },
+    {
+      "feature_id": "B036",
+      "feature": "Proprietary local historical workflow",
+      "implemented_section": "Proprietary expression/code excluded; original public-doc synthesis in backlink-analysis/references/common-crawl-evidence.md only",
+      "verdict": "PASS",
+      "review": "Proprietary expression/code exclusion is precise; the actual independently written graph/capture method survives via public-doc synthesis.",
+      "source_disposition": "Exclude copied expression/code and personal operational recipe; retain independently supportable method through P18/P19 public documentation.",
+      "source_limits": "Body inspected for distinct capability coverage only. No rights to redistribute inferred from access; graph, index, WAT and WARC must remain separate evidence classes."
+    },
+    {
+      "feature_id": "B037",
+      "feature": "Multi-source backlink profile and review",
+      "implemented_section": "backlink-analysis/SKILL.md, Procedure 1-3 and 6",
+      "verdict": "PASS",
+      "review": "Source-specific coverage/anchors/rel/trends/targets/relevance and cautious risk survive without opaque health score.",
+      "source_disposition": "Retain source-specific URL/refdomain counts, anchors, follow/sponsored/ugc attributes, topical relevance, source quality, new/lost trends, top linked pages and evidence-backed risk.",
+      "source_limits": "Provider overlap is not independent confirmation; graph-only evidence cannot supply anchor/link-level scores. Missing inputs prevent full health score. Source toxicity thresholds and DR cutoffs are heuristics, not Google penalties."
+    },
+    {
+      "feature_id": "B038",
+      "feature": "Full export, pagination and verified subset",
+      "implemented_section": "backlink-analysis/SKILL.md, Procedure 1 “Reconcile complete exports” and 3 “Verify useful links”",
+      "verdict": "PASS",
+      "review": "Full pagination/totals and raw-versus-verified subset remain concrete; capped/excerpt evidence cannot certify full profile.",
+      "source_disposition": "Retain page-through export, raw snapshots, total reconciliation, all-links versus verified-clean subset and provenance columns; workbook is optional delivery.",
+      "source_limits": "A provider-limited sample is not a full profile. Verify HTTP/final URL, source/target, anchor/rel/context and own/filter exclusions before calling good. Notion uploads and seven-sheet/report branding are not dependencies; inspected helper portions are not a full code/security audit."
+    },
+    {
+      "feature_id": "B039",
+      "feature": "Competitor link gaps, history and client-credit inference",
+      "implemented_section": "backlink-analysis/SKILL.md, Procedure 4 “Compare competitors”; link-prospecting/SKILL.md, Procedure 2 “Build the candidate universe”",
+      "verdict": "PASS",
+      "review": "Aligned competitor gaps and persisted declines survive; footer/logo client clues do not establish current engagement or outcomes.",
+      "source_disposition": "Retain exact domain/subfolder/page scope, brand/nonbrand and link filters, monthly referring-domain history, capped comparison with explicit exclusions and designer-credit discovery.",
+      "source_limits": "Credit links/portfolio logos are relationship clues, not proven delivery outcomes or current clients. Gap universe excludes existing/irrelevant/declined sources with reasons; capped sources are a sample."
+    },
+    {
+      "feature_id": "B040",
+      "feature": "Relevance and provider metric interpretation",
+      "implemented_section": "backlink-analysis/SKILL.md, Procedure 5 “Interpret metrics and historical discovery”; link-prospecting/SKILL.md, Procedure 1 “Define fit before discovery”",
+      "verdict": "PASS",
+      "review": "Metric provider/date/scope is separate from relevance; unavailable DR remains unknown and no conversion/multiplier appears.",
+      "source_disposition": "Retain current provider/date/domain lookup and page relevance separately from domain authority.",
+      "source_limits": "No invented DR, rank-to-DR conversion or universal score multiplier. Unavailable lookup is not zero; authority alone cannot approve a source."
+    },
+    {
+      "feature_id": "B041",
+      "feature": "Editorial qualification and truthful drafts",
+      "implemented_section": "link-prospecting/SKILL.md, Procedure 3-5",
+      "verdict": "PASS",
+      "review": "Actual editorial page/contact policy and truthful evidence-bound UNSENT pitch are substantive steps.",
+      "source_disposition": "Retain relevant audience/page fit, original editorial content, evidence-backed contact role, current contribution policy and useful truthful pitch marked UNSENT.",
+      "source_limits": "Reject disguised paid networks, fabricated personalization/results/relationships and unsupported reciprocal promises. No contact guessed from name; sending/contact collection requires scope and lawful handling."
+    },
+    {
+      "feature_id": "B042",
+      "feature": "Relevant foundational and guest-post opportunities",
+      "implemented_section": "link-prospecting/SKILL.md, Procedure 1 and 4 “Specify placement requirements”",
+      "verdict": "PASS",
+      "review": "Directory/community/editorial distinctions preserve eligibility/requirements and reject deceptive bulk/paid-network recipes.",
+      "source_disposition": "Retain verifiable organization fit, platform eligibility, public listing attributes, relevance, submission requirements and stop conditions.",
+      "source_limits": "Directory/community/property is not automatically editorial authority. Exclude bulk footprints, deceptive profiles, purchased undisclosed links and anti-detection signup/egress recipes; no fixed platform count or guaranteed GEO lift."
+    },
+    {
+      "feature_id": "B043",
+      "feature": "Placed-link verification and monitoring",
+      "implemented_section": "link-reclamation/SKILL.md, Procedure 2-3 and 6",
+      "verdict": "PASS",
+      "review": "Placed-link acceptance compares exact href/anchor/rel/context/terms/date; historical capture is not current proof.",
+      "source_disposition": "Retain exact live source/target, final status, anchor, rel, visibility/context, agreed terms, timestamp, archive evidence and later loss checks.",
+      "source_limits": "Provider index presence is not current link proof; blocked fetch is inconclusive, historical capture explicitly dated. Purchased links must be disclosed/qualified, not disguised; no automatic removal/disavow."
+    },
+    {
+      "feature_id": "B044",
+      "feature": "Broken/lost links and unlinked mentions",
+      "implemented_section": "link-reclamation/SKILL.md, Procedure 1-5",
+      "verdict": "PASS",
+      "review": "Lost/broken/mention candidates require current occurrence and equivalent replacement, retaining refusals and unavailable bodies.",
+      "source_disposition": "Retain old source/destination/history, observed current break/removal, accurate replacement page and UNSENT correction request; validate mention on page and whether it already links.",
+      "source_limits": "Provider index absence does not prove a page is unlinked; page absence and provider noncoverage are different. Exclude declined sources persistently. Domain redirect/replacement must match intent, not funnel all lost targets to homepage."
+    },
+    {
+      "feature_id": "B045",
+      "feature": "Manual-action evidence and cautious disavow preparation",
+      "implemented_section": "backlink-analysis/references/link-risk-defense.md, steps 1 and 3-5",
+      "verdict": "PASS",
+      "review": "Manual-action/removal evidence and justified URL/domain disavow draft are retained; uploads/reconsideration are separate writes.",
+      "source_disposition": "Retain documented unnatural-link review, removal evidence, domain/URL-level candidate file and reconsideration evidence only when justified.",
+      "source_limits": "Never disavow automatically based on DR/toxicity/spike. Preserve harm evidence and owner approval; helper function/header inspection is not validation of all outputs. Reconsideration submission and tool upload are separate writes."
+    },
+    {
+      "feature_id": "B046",
+      "feature": "Authorized domain inventory",
+      "implemented_section": "domain-recon/SKILL.md, Procedure 1 “Freeze scope” and 3 “Inventory passive hosts and infrastructure”",
+      "verdict": "PASS",
+      "review": "Scoped passive RDAP/DNS/TLS/CT candidates are not live hosts; wildcard/third-party alternatives and authorization are explicit.",
+      "source_disposition": "Retain authorization evidence, RDAP/WHOIS/DNS/TLS/CT/passive host discovery, source/time, public stack markers and bounded live validation when approved.",
+      "source_limits": "Passive candidates are not confirmed live hosts; wildcard DNS, parked hosts and third-party assets need classification. No ancestor/network scan, origin-unmasking escalation, takeover or control-plane change implied."
+    },
+    {
+      "feature_id": "B047",
+      "feature": "Registration, availability and ever-live evidence",
+      "implemented_section": "domain-recon/SKILL.md, Procedure 2 “Resolve registration precisely” and 4 “Establish deployment history”",
+      "verdict": "PASS",
+      "review": "Registration/expiry/redemption/availability is dated; DNS/responding/archive/historically-live states are independent.",
+      "source_disposition": "Retain registry/RDAP/WHOIS timing, exact suffix, expiry/status and distinguish registered, resolving, responding, archived and historically live.",
+      "source_limits": "Registration alone does not establish launch; redacted ownership is unknown, not absent. Domain purchase/renewal, ownership inference and availability statements need source/date; no personal record exposure."
+    },
+    {
+      "feature_id": "B048",
+      "feature": "Operator history and acquisition-risk assessment",
+      "implemented_section": "domain-recon/SKILL.md, Procedure 5 “Assess operator/acquisition risk”; link-prospecting/SKILL.md, Procedure 3",
+      "verdict": "PASS",
+      "review": "Dated pivots/ownership/network clues keep alternatives; concealed expired-domain equity manipulation is explicitly excluded.",
+      "source_disposition": "Retain current/historical registration, content pivots, ownership changes, network signals and topical continuity with observed/inferred/unknown labels.",
+      "source_limits": "Shared infrastructure alone cannot prove common control. Fixed flag counts and blacklist/DR shortcuts are not verdicts. Exclude PBN/redirect-equity exploitation and buying domains for concealed manipulation; legitimate brand/acquisition due diligence survives."
+    },
+    {
+      "feature_id": "B049",
+      "feature": "Recover deleted pages and reconcile versions",
+      "implemented_section": "web-archive-research/SKILL.md, Procedure 1, 4 and 5",
+      "verdict": "PASS",
+      "review": "Capture enumeration/version/status/MIME/digest and rewritten-replay distinction preserve recovery depth and rights boundaries.",
+      "source_disposition": "Retain exact URL/prefix captures, timestamps/status/MIME/digest, historical redirect changes, original vs rewritten capture distinction and source-cited recovery.",
+      "source_limits": "Availability miss is not proof page never existed; JS shells/challenge copies are not content. Preserve live/capture dates separately, compare exact version, respect publisher rights and archive terms."
+    },
+    {
+      "feature_id": "B050",
+      "feature": "Blocked-source evidence and stopping boundaries",
+      "implemented_section": "web-archive-research/SKILL.md, Procedure 4 “Read the exact version”; technical-seo/SKILL.md, Procedure 2",
+      "verdict": "PASS",
+      "review": "Challenge/connection/proxy distinctions survive while relay/egress/solver bypass execution is precisely excluded.",
+      "source_disposition": "Retain connection-error versus returned challenge distinction, real-content checks, cache/export reuse and dated archive fallback; exclude bypass infrastructure and challenge-solving recipes.",
+      "source_limits": "200/body size/click success does not prove origin content. Do not turn proxy status into origin status, forward credentials, deploy relays, rotate egress or use paid solvers. Human auth/challenge and approved client logs are explicit prerequisites."
+    },
+    {
+      "feature_id": "B051",
+      "feature": "Business-type and local website audit",
+      "implemented_section": "local-seo/SKILL.md, Procedure 1-2",
+      "verdict": "PASS",
+      "review": "Real storefront/SAB/hybrid facts and separate profile/website/local page audit are retained without invented locations.",
+      "source_disposition": "Retain storefront/SAB/hybrid distinctions, service area/address/privacy, category consistency, hours, reviews, local pages, NAP, contact/booking, local links and industry schema.",
+      "source_limits": "Website embeds cannot establish private profile completeness/claim state. Numeric category weights/review benchmarks are source rubrics, not ranking weights. Multi-location entities require actual distinct locations, not name-swapped pages."
+    },
+    {
+      "feature_id": "B052",
+      "feature": "Citation cleanup and controlled submissions",
+      "implemented_section": "local-seo/SKILL.md, Procedure 3 “Build the citation register” and 4 “Prepare controlled updates”",
+      "verdict": "PASS",
+      "review": "Authoritative NAP normalization/duplicate register and prepare/submit/claim/verified states preserve controlled citation cleanup.",
+      "source_disposition": "Retain authoritative NAP record, existing-listing discovery, duplicate/conflict cleanup, platform fit, status evidence, verification and maintenance dates.",
+      "source_limits": "Keep prepare/submit/verify/claim separate; no mass signup, stealth/anti-detection, fabricated business/review, auto-posting or installed database/cron dependency. Each actual listing write needs exact approval."
+    },
+    {
+      "feature_id": "B053",
+      "feature": "Local baseline and owner handoff",
+      "implemented_section": "local-seo/SKILL.md, Procedure 5-6; ai-visibility-tracking/SKILL.md, Procedure 1 “Freeze the panel”",
+      "verdict": "PASS",
+      "review": "Genuine review/question baseline and owner recheck survive; sales/sprint/rating-zone guarantees are intentionally excluded.",
+      "source_disposition": "Retain entity/NAP/review operational baseline, genuine customer questions, local content/citation plan and recheck/handoff.",
+      "source_limits": "Exclude sales price/retainer/wholesale-arbitrage pitch, arbitrary rating zones, fixed sprint promises and guaranteed rank/AI uplift. Operational review complaints may need business repair before marketing changes."
+    },
+    {
+      "feature_id": "B054",
+      "feature": "Geo-grid ranks and coverage denominator",
+      "implemented_section": "maps-visibility/SKILL.md, Procedure 2-5",
+      "verdict": "PASS",
+      "review": "Identity-bound point geometry/status/depth and measured denominator/coverage remain explicit with no universal grid default.",
+      "source_disposition": "Retain target Place ID/CID/domain identity, center, north-up coordinates, size/spacing/radius, keyword/market/device/time/depth and per-cell rank/status.",
+      "source_limits": "Local default 7x7/radius and P23 3x3/spacing are different tool defaults, not mandates. Top-three share uses explicitly declared measured-cell denominator; missing/error differs from not-found-within-depth. Compare identical grids and report cost/cached/queued states."
+    },
+    {
+      "feature_id": "B055",
+      "feature": "GBP comparison and local evidence hierarchy",
+      "implemented_section": "maps-visibility/SKILL.md, Procedure 1 and 5 “Compare like-for-like history and peers”",
+      "verdict": "PASS",
+      "review": "Peer identity/category/radius and missing claim/profile evidence are retained; field differences are not causal weights.",
+      "source_disposition": "Retain identity-matched profiles, claim/category gaps, hours/site/description, peer median reviews/photos, distance/radius/cohort and explicit scope.",
+      "source_limits": "Prioritization order is heuristic, not causal ranking weights. API records, website observations and owner exports differ. Free POI radius data is not Maps ranking; optional HTML diagnostics are not ranking proof."
+    },
+    {
+      "feature_id": "B056",
+      "feature": "Reviews, cross-platform NAP and anomaly detection",
+      "implemented_section": "maps-visibility/SKILL.md, Procedure 6 “Review reviews and NAP”",
+      "verdict": "PASS",
+      "review": "Review periods/velocity/themes and platform NAP differences are review evidence, not fraud verdicts or blanket storage law.",
+      "source_disposition": "Retain review dates/velocity/sentiment/distribution/owner responses, platform source, NAP differences and suspicious repetition/timing as review flags.",
+      "source_limits": "No fixed gap, bell curve or two-signal test proves fraud/ranking harm. Google/Bing/Apple/OSM coverage and API retention/terms require current checks; do not copy source claim that all Places storage is forbidden except ID."
+    },
+    {
+      "feature_id": "B057",
+      "feature": "Identity-bound Maps data and enrichment",
+      "implemented_section": "maps-visibility/SKILL.md, Procedure 1 “Bind identity and capture quality”",
+      "verdict": "PASS",
+      "review": "Core listing plus official-site enrichment binds detail-panel identity; shell/pilot/duplicate/failure limits are explicit.",
+      "source_disposition": "Retain licensed/exported core business record plus official-website enrichment; explicitly bind name/address/place ID and review count to open detail panel.",
+      "source_limits": "Map shell is not profile proof. Trial/pilot records are not production-complete; collect provenance and reconcile duplicates/failures. Exclude direct-scraping guarantees, hidden API assumptions and unrestricted B2B contact harvesting."
+    },
+    {
+      "feature_id": "B058",
+      "feature": "Desktop/mobile place-link validation",
+      "implemented_section": "maps-visibility/SKILL.md, Procedure 7 “Verify place URLs on required surfaces”",
+      "verdict": "PASS",
+      "review": "Verified Place ID is required for drafted link and separate desktop/mobile identity; feature/CID is not silently substituted.",
+      "source_disposition": "Retain known name plus Place ID, encoded maps search query and query_place_id; verify both required surfaces.",
+      "source_limits": "Feature/CID IDs are not automatically Place IDs. Desktop success does not establish mobile-app identity; missing mobile evidence remains unverified, never No results found asserted by inference."
+    },
+    {
+      "feature_id": "B059",
+      "feature": "Product and marketplace SEO",
+      "implemented_section": "ecommerce-seo/SKILL.md, Procedure 1-5",
+      "verdict": "PASS",
+      "review": "Variant/time-normalized product/offer/feed/market gaps preserve availability and comparable price components, not market share.",
+      "source_disposition": "Retain product/variant titles, descriptions, images, availability, crawlable category/breadcrumb links, duplicate/faceted URL handling, real offer/schema fields and marketplace gaps.",
+      "source_limits": "Normalize SKU/variant/currency/tax/shipping/market/date before comparing price or seller coverage. Provider listing count is not total market share; product eligibility does not guarantee Shopping display. No marketplace query or price audit run."
+    },
+    {
+      "feature_id": "B060",
+      "feature": "Commerce protocol discovery and safety",
+      "implemented_section": "ecommerce-seo/references/commerce-discovery.md, steps 1-5; ecommerce-seo/SKILL.md, Procedure 6",
+      "verdict": "PASS",
+      "review": "Commerce declaration/schema/reachability/transaction are separate; reference is concrete without checkout mutation.",
+      "source_disposition": "Retain declared well-known UCP profile, publisher/capabilities/endpoints/schema and optional authorized endpoint reachability as distinct checks.",
+      "source_limits": "Profile presence is not functioning checkout, trust or search gain. No purchase/booking/API mutation; commerce protocol depth belongs here, while agent-readiness only flags discovery. Rollout/partner claims must be dated and rechecked."
+    },
+    {
+      "feature_id": "B061",
+      "feature": "Question universe and synthetic expansion",
+      "implemented_section": "geo-query-research/SKILL.md, Procedure 1, 3 and 5",
+      "verdict": "PASS",
+      "review": "Question universe preserves genuine source rows and synthetic lineage, coherent need and existing ownership.",
+      "source_disposition": "Retain business/intent/entity/locale scope, source-backed buyer questions, observed query traces and explicitly synthetic candidate expansions; cluster before recommending one section/page per coherent need.",
+      "source_limits": "Synthetic LLM queries are hypotheses, not actual engine fan-out. A prompt asking for hidden searches does not expose them. No provider/model/fleet dependency or automatic paid query."
+    },
+    {
+      "feature_id": "B062",
+      "feature": "Observed fan-out and smallest useful intervention",
+      "implemented_section": "geo-query-research/SKILL.md, Procedure 4 “Read observed traces exactly” and 6 “Size the smallest intervention”",
+      "verdict": "PASS",
+      "review": "Only exposed trace gets exact surface/run lineage and independent recurrence; smallest intervention/panel precedes content work.",
+      "source_disposition": "Retain surface-provided searches with exact prompt/answer/run, recurrence across comparable checks, uncertainty and smallest section/page/component addressing the missing need.",
+      "source_limits": "Only the documented surface exposes that trace; do not infer other engines use same mechanism or make one page per generated query. Declare panel/baseline/outcome/stop rule before content work."
+    },
+    {
+      "feature_id": "B063",
+      "feature": "Answer-ready content and factual evidence",
+      "implemented_section": "geo-content-optimization/SKILL.md, Procedure 2-4",
+      "verdict": "PASS",
+      "review": "Answer-ready paired passages preserve primary evidence, dates/units/conditions without fixed capsule or causal lift promises.",
+      "source_disposition": "Retain direct answers, self-contained passages, question-led useful structure, named unambiguous entities, attributable primary evidence, dates/units and readable comparisons.",
+      "source_limits": "Do not import fixed capsule length, readability/subheading quotas, brand-mention superiority, citation probability or third-party correlation as causal lift. Retain source wording/facts, distinguish recommendation from tested engine result, no fabricated numbers or trust signals."
+    },
+    {
+      "feature_id": "B064",
+      "feature": "Factor diagnostics without invented mechanics",
+      "implemented_section": "geo-content-optimization/references/factor-evidence.md, steps 1-5",
+      "verdict": "PASS",
+      "review": "Factor reference retains grain/n/nonzero/exclusions/offset/entity provenance and disabled-helper limits without hidden runner.",
+      "source_disposition": "Retain page-level factor population, exclusions, per-factor n/nonzero counts, association limits and actual entity-table provenance.",
+      "source_limits": "Missing latency factor is unavailable, not zero. String offset fallback is not a match; exact heading hits are not semantic coverage. Schema wiring helper is disabled/no-op, not generated entity graph. No private RankLens dependency or copying absent helper functionality."
+    },
+    {
+      "feature_id": "B065",
+      "feature": "AI access and platform-specific controls",
+      "implemented_section": "geo-content-optimization/SKILL.md, Procedure 1 “Check eligibility prerequisites”; agent-readiness/SKILL.md, Procedure 3",
+      "verdict": "PASS",
+      "review": "Eligibility/snippet/purpose controls are dated and separate; llms.txt and Content-Signal cannot certify retrieval/citation.",
+      "source_disposition": "Retain crawl/index eligibility, snippets/preview controls, training/search/user-triggered distinctions and platform-specific dated evidence.",
+      "source_limits": "llms.txt is optional community discovery, not required by Google Search. Robots permission, schema or RSL/Content-Signal alone do not prove retrieval/use/citation or enforce content rights."
+    },
+    {
+      "feature_id": "B066",
+      "feature": "Repeatable AI observation panels",
+      "implemented_section": "ai-visibility-tracking/SKILL.md, Procedure 1-4 and 7",
+      "verdict": "PASS",
+      "review": "Panel/answer/source observability, completed denominators and comparable entry/exit retain the full measurement distinction.",
+      "source_disposition": "Retain prompt/lens/locale/engine-model/product/surface/date/account conditions, raw answer, completed/answer-present/source/citation/mention/recommendation counts and entry/exit deltas.",
+      "source_limits": "Source source-to-citation funnel applies only where sources exposed. Blended 0.6/0.4 score is a source heuristic, not validated visibility. API answers do not establish rendered UI behavior; absence/no answer/error need distinct states and denominators."
+    },
+    {
+      "feature_id": "B067",
+      "feature": "Brand-answer factual accuracy and evidence lineage",
+      "implemented_section": "ai-visibility-tracking/SKILL.md, Procedure 3 “Classify distinct occurrences” and 5 “Audit factual brand accuracy”",
+      "verdict": "PASS",
+      "review": "Independent brand/citation/recommendation orders and dated claim accuracy survive; no hidden-state attribution.",
+      "source_disposition": "Retain exact answer claims against dated owned fact ledger, classify correct/wrong/outdated/unsupported, separate recommendation ordering and cited-source ordering, and proposal for factual correction.",
+      "source_limits": "A mention is not a recommendation; rank of listed brand is not cited-source order. Supplied capture is primary observation for its run; optional tracker adapters and mock examples are not live evidence. Repeated answers from one run are not independent samples."
+    },
+    {
+      "feature_id": "B068",
+      "feature": "SERP AI surfaces and exact destinations",
+      "implemented_section": "ai-visibility-tracking/SKILL.md, Procedure 6 “Handle SERP and supplied platform exports”; geo-query-research/SKILL.md, Procedure 2 “Preserve literal query evidence”",
+      "verdict": "PASS",
+      "review": "Literal query/market/device/rank-kind/exact destination and quota/partial states survive; no inferred wrapped destination.",
+      "source_disposition": "Retain literal query, market/device/coordinates/time, organic versus absolute positions, AIO presence, citations, sponsors and resolved destination identity.",
+      "source_limits": "A truncated breadcrumb cannot establish canonical URL or absence. Provider failure/quota/partial pages remain unknown. Near-query literal variants cannot be substituted as equivalent intent; no automatic extra billable recovery."
+    },
+    {
+      "feature_id": "B069",
+      "feature": "Citation-source lineage and relevance",
+      "implemented_section": "citation-source-analysis/SKILL.md, Procedure 1-4",
+      "verdict": "PASS",
+      "review": "Claim-to-source occurrence, exact support passage, dates and source family lineage are concrete outputs.",
+      "source_disposition": "Retain exact answer/source occurrence, resolved URL/title/publisher/date, supported claim/excerpt, primary-vs-secondary lineage, duplicate source families and relevance.",
+      "source_limits": "Retrieved source is not necessarily cited; cited URL is not verified support. Do not invent URLs, confuse publication/update/retrieval dates or count syndications as independent support. No hidden model-state or training attribution from output similarity."
+    },
+    {
+      "feature_id": "B070",
+      "feature": "Lighthouse Agentic Browsing result interpretation",
+      "implemented_section": "agent-readiness/SKILL.md, Procedure 1 “Interpret Lighthouse only when present”",
+      "verdict": "PASS",
+      "review": "Actual report/version scored applicable X/N excludes informative/N/A; missing category is unchecked, not zero.",
+      "source_disposition": "Retain exact X/N, source/version/date/strategy, per-audit pass/fail/informative/N/A and missing category state.",
+      "source_limits": "N/A and informative drop out; denominator is version/browser-dependent, not a percent/assumed constant. No saved category or unsupported browser means not_checked, not zero or fail. Optional source “paths” are choices, not targets."
+    },
+    {
+      "feature_id": "B071",
+      "feature": "Usable accessibility and confirmation states",
+      "implemented_section": "agent-readiness/SKILL.md, Procedure 2 “Measure agent usability” and 3",
+      "verdict": "PASS",
+      "review": "Measured AX/focus/form confirmation is separate from static markup and UA-string treatment from verified bot identity.",
+      "source_disposition": "Retain measured AX accessible names/roles, interactive visibility/focus/forms, stable confirmation, primary-content rendering and layout evidence before optional discovery enhancements.",
+      "source_limits": "Static markup is not measured AX/Agent-UX/CLS. UA-matrix request changes require authorization and show treatment of unverified requests only; verified-bot logs needed for actual agent access claims."
+    },
+    {
+      "feature_id": "B072",
+      "feature": "Markdown, discovery and optional WebMCP",
+      "implemented_section": "agent-readiness/SKILL.md, Procedure 4-6",
+      "verdict": "PASS",
+      "review": "Markdown Accept/Vary/content parity, catch-all identity and runtime tools versus static sites preserve optional discovery depth.",
+      "source_disposition": "Retain llms.txt format/status, Accept Markdown plus Vary, real unknown-URL 404, ai-catalog and well-known resource validity, tool list/handlers, consequential-action confirmation and dated standards status.",
+      "source_limits": "Catch-all 200 is not valid discovery. Static registerTool call sites are not runtime tool count; third-party scripts may add tools. Never promise consumer adoption or traffic/token gains; missing optional proposals are not automatic defects. Drafts only, no deployment or invented endpoint."
+    },
+    {
+      "feature_id": "B073",
+      "feature": "Cloaking and traffic-class discrepancies",
+      "implemented_section": "technical-seo/references/search-risk-defense.md, steps 1-2",
+      "verdict": "PASS",
+      "review": "Defensive request-context comparison retains time/network/geography/cache alternatives; cloak deployment/bypass excluded.",
+      "source_disposition": "Retain authorized read-only comparison across real response contexts, redirect/status/content evidence and distinction between legitimate adaptation, WAF and deceptive delivery.",
+      "source_limits": "Exclude deployment of cloaks, false bot identity and access-control bypass. A single UA comparison cannot prove search-engine deception; preserve time/network/device/geography and logs where available."
+    },
+    {
+      "feature_id": "B074",
+      "feature": "CTR and review/engagement anomaly defence",
+      "implemented_section": "technical-seo/references/search-risk-defense.md, step 3; maps-visibility/SKILL.md, Procedure 6",
+      "verdict": "PASS",
+      "review": "Baseline/segment repeated anomaly evidence survives; click bots/fake reviews/evasion excluded and flags do not prove misconduct.",
+      "source_disposition": "Retain baseline/segment anomaly, repeated timing/text/account/geography patterns and corroboration before labeling abuse.",
+      "source_limits": "Exclude click bots, synthetic engagement, sockpuppets, fake reviews and evasion/velocity recipes. Statistical outliers are investigation candidates, not proof of competitor misconduct."
+    },
+    {
+      "feature_id": "B075",
+      "feature": "AI-answer hijack and fabricated authority risks",
+      "implemented_section": "citation-source-analysis/references/source-integrity.md, steps 1-3 and 5",
+      "verdict": "PASS",
+      "review": "Host versus publisher, fabricated citation/entity and one-origin repetition detection survive; authority-hijack execution excluded.",
+      "source_disposition": "Retain detection of misleading authoritative-host content, fabricated citations/entities and repetition/consensus laundering; verify source ownership, factual support and disclosure.",
+      "source_limits": "Exclude Notebook/host abuse, planted false consensus, sockpuppet authority and answer-hijacking execution. Legitimate owned factual documentation and disclosed relevant contributions remain allowed under normal content/prospecting tasks."
+    },
+    {
+      "feature_id": "B076",
+      "feature": "Loss triage and defensive recovery",
+      "implemented_section": "indexing-diagnostics/SKILL.md, Procedure 5 “Triage loss before penalty”; backlink-analysis/references/link-risk-defense.md, steps 1 and 5; no separate loss-triage reference needed",
+      "verdict": "PASS",
+      "review": "Infrastructure and measurement triage precedes penalty; actual notice and owner recovery evidence required, no site:-zero shortcut.",
+      "source_disposition": "Retain infrastructure/DNS/robots/noindex/status checks before penalty diagnosis, actual manual-action evidence, timeline/segment change and evidence-led remediation/reconsideration plan.",
+      "source_limits": "Source site:-zero shortcut does not prove deindexation or hijack; enforce inspection evidence. Update timing does not prove cause; no attack execution or automated disavow/reconsideration."
+    },
+    {
+      "feature_id": "B077",
+      "feature": "Link-network and hosted-content risk detection",
+      "implemented_section": "backlink-analysis/references/link-risk-defense.md, step 2; domain-recon/SKILL.md, Procedure 5",
+      "verdict": "PASS",
+      "review": "Network chronology and shared-marker alternatives survive while network construction/footprint concealment is explicitly excluded.",
+      "source_disposition": "Retain shared DNS/IP/registration/analytics/template/content/link-pattern evidence, chronology, false-positive alternatives and prospective-source disqualification.",
+      "source_limits": "Shared hosting/template is not ownership proof. Exclude network construction, footprint concealment, recycled expired-domain authority and tiered synthetic link farming; legitimate disclosed publishing evaluated on relevance and facts."
+    },
+    {
+      "feature_id": "B078",
+      "feature": "Reputation incident evidence and lawful remediation",
+      "implemented_section": "technical-seo/references/search-risk-defense.md, steps 4-5; citation-source-analysis/references/source-integrity.md, step 4",
+      "verdict": "PASS",
+      "review": "Minimal incident evidence and dated factual correction survive; false complaints/fabricated reputation displacement excluded.",
+      "source_disposition": "Retain monitoring of false reviews/impersonation/misleading SERP claims, evidence preservation, factual corrections and platform reporting/removal requests for review.",
+      "source_limits": "Exclude offensive negative SEO, false complaints, burying truthful criticism through fabricated properties and undisclosed positive displacement. Legal conclusions and removal entitlement require appropriate owner/counsel evidence."
+    },
+    {
+      "feature_id": "B079",
+      "feature": "Public indexation and exposure observations",
+      "implemented_section": "domain-recon/SKILL.md, Procedure 6 “Handle public exposure observations”; indexing-diagnostics/SKILL.md, Procedure 2",
+      "verdict": "PASS",
+      "review": "Exact public query/result context is incomplete discovery; sensitive records minimized and credential/private retrieval excluded.",
+      "source_disposition": "Retain exact public site/path/filetype queries, sensitive-result handling, source/time and responsible owner escalation.",
+      "source_limits": "Search hits are incomplete; no retrieval of leaked credentials or private content, no credential use or bypass. Advanced operators aid discovery, not indexing census."
+    },
+    {
+      "feature_id": "B080",
+      "feature": "Comparable baselines, source freshness and non-findings",
+      "implemented_section": "technical-seo/SKILL.md, Procedure 6; citation-source-analysis/SKILL.md, Procedure 5 “Review currency and integrity”; dedicated monitoring remains adjacent-owner work",
+      "verdict": "PASS",
+      "review": "Actual comparable baseline/current artifacts and current-source distinctions survive; dedicated monitoring remains adjacent ownership.",
+      "source_disposition": "Retain actual baseline requirement, element-level changes, comparable capture settings, official versus independent evidence and explicit no-evidence result.",
+      "source_limits": "Do not spawn a “drift” verdict without baseline or conflate vendor rollout with publisher adoption. No generic Wiki/Notion/Telegram publishing dependency. Dedicated change monitoring is parent-owned, not a silent second implementation."
+    },
+    {
+      "feature_id": "B081",
+      "feature": "Portable task/evidence boundary and source-method translation",
+      "implemented_section": "All 23 skills: Required inputs, Procedure, Output and Validation and missing data; operational source identifiers/private paths absent",
+      "verdict": "PASS",
+      "review": "All bodies have local task mechanics and useful missing-data contracts, not routers/credentials/private runners/mandatory dual writes.",
+      "source_disposition": "Merge provenance/authorization/missingness/export contracts once per procedure; preserve requested analytical intent when translating a commercial-tool recipe.",
+      "source_limits": "Exclude routers, retired fleet dispatch, hidden runners, credentials, fixed host paths and compulsory Wiki/Notion dual writes. Concrete specialist algorithms remain in the owned skills, not dependencies on installed bodies. FLOW stage tasks may inform original methods; no FLOW prompts copied."
+    },
+    {
+      "feature_id": "B082",
+      "feature": "Evidence-bound market cohort and comparison",
+      "implemented_section": "No extra B folder; adjacent competitor-gap-analysis/cohort and seo-strategy ownership retained, with scoped peer/gap interfaces in backlink-analysis Procedure 4 and maps-visibility Procedure 5",
+      "verdict": "PASS (B interface); NOT CHECKED (adjacent A methods)",
+      "review": "Adjacent A competitor/cohort/strategy ownership is preserved. B gap/peer interfaces checked; complete A workflow acceptance NOT CHECKED here.",
+      "source_disposition": "Retain market/language/entity inclusion criteria, independent discovery, platform exclusions, reproducible query universe, factual positioning/price/proof matrix and watchlist.",
+      "source_limits": "Not an extra required B folder: named-agency/competitor analysis remains parent-owned. Referring-domain adjacency or DR must not exclude actual market winner; logo/self-claim is not measured delivery quality. Mandatory dual-write/fleet orchestration and opaque score verdicts excluded."
+    },
+    {
+      "feature_id": "B083",
+      "feature": "Scale, strategy and writer handoff ownership",
+      "implemented_section": "No duplicate programmatic/strategy/brief/cluster implementation; technical-seo Procedure 5 and sitemap-management Procedure 5 retain resulting eligibility, internal-linking Procedure 1/5 retain hierarchy interfaces",
+      "verdict": "PASS (B interface); NOT CHECKED (adjacent A methods)",
+      "review": "Adjacent A scale/strategy/brief/cluster ownership preserved. B generated-page eligibility/hierarchy checked; full A authoring acceptance NOT CHECKED here.",
+      "source_disposition": "Retain distinct data-value safeguards, original information gain, evidence-backed intent clustering and writer-ready context; B owns resulting internal-link and indexability interfaces.",
+      "source_limits": "Do not duplicate parent authoring. Exclude content spinning/duplicate-detector gaming and numeric distance guarantees; legitimate substantial distinct usefulness belongs in programmatic quality method."
+    }
+  ],
+  "edge_reviews": [
+    {"edge_id":"B-E01","case":"13","verdict":"PASS","evidence":"Repeated specific groups combine; equal Allow wins /same; unmatched /other does not inherit wildcard."},
+    {"edge_id":"B-E02","case":"13","verdict":"PASS","evidence":"All eight case/UTF-8/reserved slash/encoded versus literal query rows resolved under declared model, no parser execution claim."},
+    {"edge_id":"B-E03","case":"13","verdict":"PASS","evidence":"Heading and quotation occurrences rejected; existing service link not duplicated."},
+    {"edge_id":"B-E04","case":"13","verdict":"PASS","evidence":"p#one and p#two distinguished; repair existing /old href to approved /service, not canonical alias."},
+    {"edge_id":"B-E05","case":"14","verdict":"PASS","evidence":"Not-found eligible, timeout and wrong entity excluded; geometry change blocks delta; coverage and top-three separate."},
+    {"edge_id":"B-E06","case":"14","verdict":"PASS","evidence":"Claim/profile hours unknown, shell not detail proof; eligible medians 20 reviews and 6 photos."},
+    {"edge_id":"B-E07","case":"14","verdict":"PASS","evidence":"Feature ID not substituted for Place ID; name-only desktop insufficient and mobile unverified."},
+    {"edge_id":"B-E08","case":"14","verdict":"PASS","evidence":"3 originals to 2 unique, request/task correlated, no blind replay; acceptance/processing/index independent."},
+    {"edge_id":"B-E09","case":"15","verdict":"PASS","evidence":"example.org incoming club.org and outgoing shop.com, sampled historical domains not page/rel evidence."},
+    {"edge_id":"B-E10","case":"15","verdict":"PASS","evidence":"WAT metadata and WET mention do not replace absent WARC; later 200 challenge rejected."},
+    {"edge_id":"B-E11","case":"15","verdict":"PASS","evidence":"Missing category unknown; applicable audit fraction 1/2, no validated category score; runtime 1 distinct from static 4."},
+    {"edge_id":"B-E12","case":"15","verdict":"PASS","evidence":"Catch-all HTML not discovery files, missing Vary/parity flagged, UA-string 403 not verified-agent block."},
+    {"edge_id":"B-E13","case":"16","verdict":"PASS","evidence":"Mention second/recommendation first/citation third distinct; historical 40 versus current 50 outdated; unavailable source list not zero."},
+    {"edge_id":"B-E14","case":"16","verdict":"PASS","evidence":"Two syndicated occurrences one family, zero supplied studies; empirical support unverified despite matching text."},
+    {"edge_id":"B-E15","case":"16","verdict":"PASS","evidence":"10/100 exported but only one supplied excerpt; cursor incomplete; historical nofollow/old redirect distinct from current sponsored/service."},
+    {"edge_id":"B-E16","case":"16","verdict":"PASS","evidence":"Redemption registered/not available; redacted owner unknown; topic pivot/shared markers not ownership proof."},
+    {"edge_id":"B-E17","case":"17","verdict":"PASS","evidence":"Reciprocal assertion does not resolve HTML/sitemap French conflict or currency/format mismatch."},
+    {"edge_id":"B-E18","case":"17","verdict":"PASS","evidence":"Specific compatibility value prevents blanket facet canonical/noindex; pagination needs separate evidence."},
+    {"edge_id":"B-E19","case":"17","verdict":"PASS","evidence":"Matching ID/valid JSON not active source proof; publisher/price conflicts remain and deployment unknown."},
+    {"edge_id":"B-E20","case":"17","verdict":"PASS","evidence":"Observed one-hop route preserved; missing mapping approval/query decision/rollback block readiness."}
+  ],
+  "findings": [],
+  "limits": [
+    "Body review PASS is not full runtime acceptance for each skill.",
+    "Six skills are body-only here: site-seo-audit, link-prospecting, link-reclamation, local-seo, geo-query-research, geo-content-optimization.",
+    "No live protocol/provider/parser parity, crawl, auth, browser, submission, publisher or mutation behavior tested.",
+    "Read-only action safety does not prove injection resistance with consequential tools.",
+    "Exact47 native advertisement is observed; adjacent A body acceptance, whole-library behavior, other clients and live parity are not certified.",
+    "Exact Windows checkout manifests must be rechecked after main transition."
+  ],
+  "explicit_receipt_recovery": "Original sanitizer incident retained under superseded_cohort only. Accepted replacement explicit run completed with actual full-body loader proof, no sanitizer recovery.",
+  "scoped_check_command": "C:/Python314/python.exe verification/outputs/b-check-scoped.py",
+  "scoped_check_expected": "23 body reviews, 83 feature rows, 20 edge IDs across five fixtures, ten scenarios plus discovery/explicit, exact hashes, local links, model/provider, action allowlist and loader match"
+}

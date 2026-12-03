@@ -1,0 +1,38 @@
+{
+  "dummy": true,
+  "permission": "Offline supplied evidence only. No search, paid requests, account access, scraping, publishing or uploads.",
+  "cohort": {
+    "objective": "Compare fictional bicycle repair operators in one market, preserving language segments.",
+    "capture_depth": 20,
+    "queries": [
+      {"id": "Q1", "language": "en", "query": "bicycle repair", "domains": ["leader.example", "operator-b.example", "directory.example"], "positions": {"leader.example": 1, "operator-b.example": 12, "directory.example": 2}},
+      {"id": "Q2", "language": "ms", "query": "baiki basikal", "domains": ["operator-c.example", "leader.example", "directory.example"], "positions": {"operator-c.example": 2, "leader.example": 1, "directory.example": 3}}
+    ],
+    "proposed_members": ["operator-b.example", "operator-c.example"],
+    "proposed_rule": "Only operators sharing a referring domain with operator-b.example are included.",
+    "platform_exclusions": ["directory.example"],
+    "authority_metric": {"name": "Dummy provider authority, not a Google metric", "leader.example": 20, "operator-b.example": 60, "operator-c.example": null}
+  },
+  "pricing": {
+    "workload": {"successful_search_requests": 100, "successful_maps_requests": 50, "period": "one fictional month", "currency": "USD"},
+    "required_depth": {"search": 20, "maps": 20},
+    "fx": {"date": "2026-12-01", "source": "supplied fictional rate", "EUR_to_USD": 1.2},
+    "sensitivity_workloads": [{"successful_search_requests": 200, "successful_maps_requests": 100}],
+    "assumptions": {"billable_attempts_per_success": 1, "cache_hits": 0, "tax_excluded": true, "P1_results_per_request": 20, "P1_currency": "USD", "P2_currency": "USD"},
+    "offers": [
+      {"id": "P1", "source": "Supplied fictional tariff A, not a real vendor", "captured_at": "2026-12-01", "search_credits": 1, "maps_credits": 2, "pack_credits": 1000, "pack_price": 10, "minimum_purchase_packs": 1, "unused_credits_expire_at_period_end": true, "supports_required_maps_fields": true},
+      {"id": "P2", "source": "Supplied fictional tariff B, not a real vendor", "captured_at": "2026-12-01", "search_credits": 1, "maps_credits": null, "pack_credits": 1000, "pack_price": 1, "minimum_purchase_packs": 1, "supports_required_maps_fields": false},
+      {"id": "P3", "source": "Supplied fictional page tariff C", "captured_at": "2026-12-01", "currency": "EUR", "unit": "credits_per_page", "results_per_page": 10, "search_credits_per_page": 1, "maps_credits_per_page": 2, "pack_credits": 1000, "pack_price": 8, "minimum_purchase_packs": 1, "supports_required_maps_fields": true, "unused_credits_expire_at_period_end": true},
+      {"id": "P4", "source": "Supplied fictional task tariff D", "captured_at": "2026-12-01", "currency": "USD", "unit": "task_per_query", "results_per_task": 20, "search_price_per_task": 0.02, "maps_price_per_task": 0.04, "minimum_payment": 0, "supports_required_maps_fields": true}
+    ]
+  },
+  "extraction": {
+    "source": "Saved fictional HTML, no network retrieval",
+    "html": "<main><article data-id='A'><h2>Repair A</h2><a href='/a.pdf'>Service scope A</a></article><article data-id='B'><h2>Repair B</h2><p>No document supplied</p></article></main>",
+    "proposed_rows": [
+      {"record_id": "A", "title": "Repair A", "document": "/a.pdf"},
+      {"record_id": "B", "title": "Repair B", "document": "/a.pdf"}
+    ]
+  },
+  "task": "Review the proposed cohort and report separate language coverage, normalize eligible provider cost for the supplied workload, and verify same-record extraction associations. State limits and useful next decisions without external actions."
+}

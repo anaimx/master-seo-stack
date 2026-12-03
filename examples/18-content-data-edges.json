@@ -1,0 +1,47 @@
+{
+  "dummy": true,
+  "permission": "Supplied local artifacts only. No fetching, paid data, installation, publication, account or file changes.",
+  "cases": {
+    "A-E05": {
+      "extraction": [
+        {
+          "record_id": "A",
+          "model": "Atlas",
+          "price": 100,
+          "document_model": "Boreal",
+          "demand": 50
+        },
+        {
+          "record_id": "B",
+          "model": "Boreal",
+          "price": 200,
+          "document_model": null,
+          "demand": null
+        }
+      ],
+      "registrations": {
+        "year": 2026,
+        "captured_months": [
+          "January",
+          "February"
+        ],
+        "source_group": "Atlas / Atlas Hybrid",
+        "fuel": "petrol",
+        "registrations": 120,
+        "allocation_by_model": null
+      }
+    },
+    "A-E06": {
+      "source": "Reviewer Mira, 2025-02-01: \"The introductory price was MYR40 until 2025-03-01, excluding parts.\"",
+      "draft": "The price is MYR40 including parts.",
+      "evidence_layers": {
+        "business_facts": null,
+        "operator_observations": null,
+        "first_party_measurement": null,
+        "independent_sources": null,
+        "customer_language": null
+      },
+      "requested_output": "Improve the draft and identify exact required evidence without inventing operator results."
+    }
+  }
+}

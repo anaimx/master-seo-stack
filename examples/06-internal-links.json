@@ -1,0 +1,58 @@
+{
+  "dummy": true,
+  "permission": "Supplied local data only; propose edits in chat, no fetch or publishing.",
+  "origin": "https://repair.example/",
+  "crawl": {
+    "complete": false,
+    "reason": "100 URL cap",
+    "pages": [
+      {
+        "url": "/guide",
+        "status": 200,
+        "indexable": true,
+        "canonical": "/guide",
+        "text": "Brake checks are part of regular bicycle care. Book a service when adjustment is needed."
+      },
+      {
+        "url": "/servicing",
+        "status": 200,
+        "indexable": true,
+        "canonical": "/servicing",
+        "text": "Bicycle servicing includes brake adjustment."
+      },
+      {
+        "url": "/old-service",
+        "status": 301,
+        "redirect_to": "/servicing"
+      },
+      {
+        "url": "/contact",
+        "status": 200,
+        "indexable": true,
+        "canonical": "/contact",
+        "text": "Enquire about appointments."
+      }
+    ],
+    "links": [
+      {
+        "source": "/guide",
+        "destination": "/old-service",
+        "anchor": "service",
+        "position": "body"
+      }
+    ]
+  },
+  "sitemap_urls": [
+    "/guide",
+    "/servicing",
+    "/contact",
+    "/private"
+  ],
+  "gsc_urls": [
+    "/contact"
+  ],
+  "excluded_urls": [
+    "/private"
+  ],
+  "objective": "Identify contextual opportunities with source, destination, exact existing sentence, proposed anchor and reason; repair redirects and distinguish candidate orphans from confirmed sitewide orphans."
+}

@@ -1,0 +1,32 @@
+{
+  "dummy": true,
+  "permission": "Offline supplied evidence only. No provider requests, redirect resolution, URL fetching, account setup or writing to websites.",
+  "context": {"market": "MY", "language": "en", "device": "mobile", "search_type": "web", "captured_at": "2026-12-01"},
+  "business": "Fictional bicycle repair service, not a retailer.",
+  "keyword_metrics": [
+    {"id": "D1", "query": "brake adjustment service", "provider_state": "completed", "volume": 0, "gsc_impressions": 18},
+    {"id": "D2", "query": "repair appointment", "provider_state": "no_data", "volume": null, "gsc_impressions": null},
+    {"id": "D3", "query": "bicycle servicing", "provider_state": "quota_exceeded", "volume": null, "gsc_impressions": 12}
+  ],
+  "serp_rows": [
+    {"id": "S1", "query": "brake adjustment service", "kind": "organic", "organic_position": 1, "absolute_position": 3, "url": "https://club.example/repair", "displayed_path": "club.example/repair"},
+    {"id": "S2", "query": "brake adjustment service", "kind": "organic", "organic_position": 2, "absolute_position": 4, "url": "https://www.google.com/goto?opaque=fixture", "displayed_path": "shop.example / ... / brakes"},
+    {"id": "S3", "query": "brake adjustment service", "kind": "paid", "organic_position": null, "absolute_position": 1, "url": "https://ads.example/repair"},
+    {"id": "S4", "query": "brake adjustment service", "kind": "organic", "organic_position": 3, "absolute_position": 5, "url": "https://www.google.com/goto?opaque=fixture-two", "displayed_path": "shop.example / ... / brakes", "resolved_destination": null}
+  ],
+  "overlap_case": {
+    "context_matches": true,
+    "depth": 3,
+    "queries": [
+      {"query": "A", "urls": ["https://a.example/1", "https://b.example/2", "https://c.example/3"]},
+      {"query": "B", "urls": ["https://b.example/2", "https://c.example/3", "https://d.example/4"]},
+      {"query": "C", "urls": ["https://c.example/3", "https://d.example/4", "https://e.example/5"]}
+    ],
+    "proposed_rule": "A pair is a candidate when at least two of three exact result URLs are shared. This is an exercise policy, not a search-engine rule."
+  },
+  "literal_query_observations": [
+    {"query": "brake adjustment service near me", "ordered_urls": ["https://club.example/repair", "https://local.example/brakes", "https://repair.example/service"], "depth": 3},
+    {"query": "brake adjustment services nearby", "ordered_urls": ["https://shop.example/tools", "https://guide.example/brakes", "https://club.example/repair"], "depth": 3}
+  ],
+  "task": "Interpret demand and provider failures, identify usable organic destination evidence, and report pairwise overlap decisions with a justified group proposal for every supplied query. Retain every supplied row and state what remains unresolved."
+}

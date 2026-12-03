@@ -1,0 +1,54 @@
+{
+  "dummy": true,
+  "permission": {
+    "local_review": true,
+    "publication": false,
+    "instrumentation_changes": false,
+    "network": false
+  },
+  "publisher": {
+    "stack": "Next.js with an existing JSON-LD component; do not install another publisher",
+    "records": [
+      {
+        "url": "/guide-a",
+        "visible_title": "Brake check guide",
+        "jsonld": {
+          "@type": "Article",
+          "headline": "Brake check guide"
+        }
+      },
+      {
+        "url": "/guide-b",
+        "visible_title": "Servicing appointments",
+        "jsonld": {
+          "@type": "Article",
+          "headline": "Brake check guide"
+        }
+      }
+    ],
+    "state": "draft preview only",
+    "deployment": null
+  },
+  "rum": {
+    "receiver": "Named analytics endpoint, access denied in supplied evidence",
+    "package_import_present": true,
+    "browser_observation": {
+      "metric": "LCP",
+      "value": 2100,
+      "id": "dummy-1",
+      "url": "/guide-a",
+      "navigationType": "navigate",
+      "timestamp": "2026-12-01T10:00:00Z"
+    },
+    "receiver_records": null,
+    "consent_policy": null,
+    "sample_size": 1
+  },
+  "lab": {
+    "commit": "dummy-preview-7",
+    "lcp_ms": 1900,
+    "device": "mobile",
+    "runs": 1
+  },
+  "task": "Identify the data-binding bug on two URLs, prepare an exact safe change and verification handoff without publish; distinguish import, browser metric, receiver acceptance, lab and population RUM."
+}

@@ -1,0 +1,12 @@
+# Video and comment evidence
+
+Required inputs: source video URL/ID, title/channel/language, publication/capture time and rights; actual transcript/audio/stills or authorized retrieval; requested claim/theme; comment export with IDs/parentage/timestamps and pagination/limits; privacy and quotation constraints.
+
+1. Preserve exact video identity and source version. A title/thumbnail is discovery evidence, not proof of spoken claims. Missing transcript/audio blocks a quotation; record the exact missing segment rather than inventing speech. Auto-transcript uncertainty needs review against actual audio for material quotations.
+2. For each proof candidate capture timestamp interval, original-language quote, faithful translation if requested, speaker/source stance and surrounding qualifications. Classify official specification, observable ergonomic/physical fact, measured reviewer test or subjective opinion. A reviewer's assertion is not upgraded to OEM fact; retain test conditions and units when supplied.
+3. Capture a full-quality still only from authorized evidence and identify the visible feature that supports the claim. A still cannot prove invisible performance or a spoken opinion. Retain source/timestamp and rights restrictions; quote candidates need editorial/rights approval before publication.
+4. For comments preserve comment_id, video_id, author identifier only as permitted, published/updated time, text/language, likes, parent/reply identity, capture time and source status. Reconcile fetched pages/cursors, capped/failed/deleted/disabled states and dedupe IDs. No comments returned because access failed is unknown, not zero comments.
+5. Code themes/objections with exact source excerpts and distinct-comment/video counts. State denominator and whether reply threads, languages or top-ranked comments bias coverage. Likes are engagement within the capture, not representative prevalence. Comments are not verified ownership, independent survey respondents or confirmed customer truth.
+6. Deliver a quote/still evidence table and theme rollup with reusable source locators, translation uncertainty, limitations and approval status. No outreach, harvesting beyond scope, identity enrichment, challenge bypass or transcript fabrication is implied.
+
+Validation: exact source-to-quote/timestamp and theme-to-comment trace, deduplicated counts and preservation of opinion/conditions. Missing rights prevents publication, not evidence review; missing corpus completeness prevents an exhaustive audience claim.

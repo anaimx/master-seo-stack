@@ -1,0 +1,88 @@
+{
+  "dummy": true,
+  "permission": "Offline supplied observations only. No browser submission, telemetry installation, account actions or retries.",
+  "cases": {
+    "A-E07": {
+      "report_window": [
+        "2026-11-01",
+        "2026-11-30"
+      ],
+      "scroll_event_introduced": "2026-11-15",
+      "counts": {
+        "scroll25": 100,
+        "scroll50": 80,
+        "scroll75": 90
+      },
+      "definition": "Milestone events; users can emit multiple milestones.",
+      "consent_coverage": null,
+      "ga4": {
+        "realtime_event_seen": true
+      },
+      "ads": {
+        "historical_conversions": 0,
+        "import_status": null,
+        "attribution_window": null,
+        "linked_property": null
+      }
+    },
+    "A-E08": {
+      "attempt": {
+        "id": "submit-1",
+        "button_state": "success",
+        "response": "timeout",
+        "idempotency_key": "lead-a"
+      },
+      "storage": [
+        {
+          "time": "2026-12-01T10:01:00Z",
+          "lead_id": "L1",
+          "idempotency_key": "lead-a"
+        },
+        {
+          "time": "2026-12-01T10:02:00Z",
+          "lead_id": "L1-copy",
+          "idempotency_key": "lead-a"
+        }
+      ],
+      "challenge_analytics": {
+        "solved": 80,
+        "attempts": 100,
+        "population": "Includes bot traffic"
+      },
+      "qualified_leads": null
+    },
+    "A-E12": {
+      "requested": "P23 native PostHog report with Bing comparison and publisher Favorites script",
+      "supplied_source": {
+        "name": "Pinned P23 README",
+        "documented": [
+          "Bing",
+          "GA4",
+          "Clicky",
+          "Simple Analytics"
+        ],
+        "posthog_connector_evidence": null
+      },
+      "bing": {
+        "window": [
+          "2026-10-01",
+          "2026-10-31"
+        ],
+        "clicks": 20
+      },
+      "google": {
+        "window": [
+          "2026-11-01",
+          "2026-11-30"
+        ],
+        "clicks": 30
+      },
+      "posthog_export": null,
+      "favorites": {
+        "script_documentation": null,
+        "consent": false,
+        "installation_approved": false
+      }
+    }
+  }
+}

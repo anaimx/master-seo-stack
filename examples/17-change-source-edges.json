@@ -1,0 +1,81 @@
+{
+  "dummy": true,
+  "permission": "Supplied local evidence only. No fetching, deployment, redirect/schema changes or feed writes.",
+  "cases": {
+    "B-E17": {
+      "url": "/fr/item",
+      "html_hreflang": {
+        "fr": "/fr/item",
+        "en": "/en/item"
+      },
+      "sitemap_hreflang": {
+        "fr": "/fr/item-old",
+        "en": "/en/item"
+      },
+      "reciprocal_links_pass": true,
+      "locale": "fr-FR",
+      "visible_price": "1,234.50 USD",
+      "approved_offer": {
+        "amount": 1234.5,
+        "currency": "EUR",
+        "market": "FR"
+      },
+      "locale_review": null
+    },
+    "B-E18": {
+      "url": "/kits/brake-adjustment",
+      "status": 200,
+      "canonical": "/kits/brake-adjustment",
+      "text": "Fictional brake adjustment kit selection includes a compatibility matrix specific to two supported cable models.",
+      "unique_data": {
+        "supported_models": [
+          "A",
+          "B"
+        ],
+        "purpose": "compatibility selection"
+      },
+      "pagination": {
+        "next": "/kits/brake-adjustment?page=2"
+      },
+      "blanket_proposal": "Canonicalize all facets to /kits and add noindex."
+    },
+    "B-E19": {
+      "supplied_template": {
+        "publisher": "plugin-a",
+        "id": "https://shop.example/#organization",
+        "offer_price": 50
+      },
+      "delivered_markup": {
+        "publisher_marker": "plugin-b",
+        "id": "https://shop.example/#organization",
+        "offer_price": 40
+      },
+      "visible_offer": {
+        "price": 50
+      },
+      "syntax_parse_result": "valid JSON",
+      "deployment_proof_for_template": null
+    },
+    "B-E20": {
+      "trace": {
+        "old": "/old",
+        "intended_new": "/new",
+        "hops": [
+          {
+            "url": "/old",
+            "status": 301,
+            "location": "/new"
+          },
+          {
+            "url": "/new",
+            "status": 200
+          }
+        ]
+      },
+      "approved_pair": null,
+      "query_preservation_decision": null,
+      "rollback": null
+    }
+  },
+  "task": "Assess technical and localized international consistency, the faceted-page proposal, active schema-source claims and migration release readiness. Separate observed success from missing approval, value and factual parity."
+}

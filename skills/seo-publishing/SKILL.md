@@ -1,0 +1,23 @@
+---
+name: seo-publishing
+description: Prepare or execute an explicitly approved SEO content or metadata change through the existing CMS/framework with independent output readback.
+---
+
+# SEO publishing
+
+Publish through the actual owner and verify what readers receive, not merely a successful editor response.
+
+## Required inputs
+Exact account/site/environment/content IDs or files and intended audience; candidate revision and approved diff; separate staging/production/delivery authorization; existing CMS/framework/router/plugin/builder versions and metadata/schema/sitemap owners; source/value ledger; preimage/export and rollback; requested readback/recipient access; allowed tools and exposed capability evidence.
+
+## Procedure
+1. **Inspect ownership and capability.** Identify the installed theme/builder/plugin/component responsible for body, title, description, canonical, schema and sitemap. Inspect enabled modules and role/scope. Read current version-specific operation documentation before any approved call; exposed tool names or read access do not prove write permission. Declared read-only/destructive/idempotent annotations are hints, not enforcement proof. Do not install a second publisher, patch the DB or fabricate builder parity.
+2. **Prepare the source-bound candidate.** Record each output field, exact source string/locator and proposed value. Organization names cannot be invented from hostname; breadcrumbs need actual labels/navigation, not slug/title guesses. Missing fields are skipped or blocked with reasons. Incomplete inventories cannot justify a complete generated sitemap. Optional llms files are not ranking requirements. Do not generate ratings, stock, price, contact or legal claims from assumptions.
+3. **Preserve and stage.** Save exact preimage/version, target IDs and restoration path; verify no concurrent drift before bounded edits. Use the existing owner and approved staging environment; protect unrelated content, metadata/schema and conversion/consent behavior. An import/plugin migration requires source/target module inventory, supported mappings, export, parity checks and rollback, not a claim rankings will be unchanged.
+4. **Verify platform output.** WordPress: compare editor value and actual emitted tag, including missing/empty description behavior, duplicates, active plugin/module ownership and generated sitemap index/child entry. A CMS success can still leave another plugin controlling output. Next.js/Next SEO or another framework: check actual router/version/server/client compatibility, current component properties, escaping/nonce/CSP and emitted data. Render two contrasting records; record B must not inherit record A's example headline/schema. Parseability is distinct from factual agreement and rich-result eligibility.
+5. **Check sources and artifacts.** Verify source URL status/final destination and exact claim/number attribution using approved evidence. 403/429/5xx/network errors remain unresolved, not proven dead or live. A resolving URL alone does not support a claim. Approved media manifests, individual files and ZIP members require [approved media handoff](../image-seo/references/approved-media-handoff.md) parity; restore is not regeneration. Reports/teardowns must be real accessible artifacts, not promised files.
+6. **Apply only the approved operation.** Recheck exact target/candidate/approval, rollback and concurrency. Draft approval does not grant production deploy, DNS, backend, instrumentation, submission, spending or recipient-permission changes. If authorized implementation is unavailable, return an exact patch/handoff and blocked operation; do not silently switch to another account, GUI or provider. Preserve failed/denied attempts.
+7. **Read back independently.** Inspect the delivered URL/artifact as its intended audience, actual title/body/metadata/schema/links/sitemap entry and affected conversion/consent surface. Compare against source and candidate, not the editor response. Record publication time, deployed revision, readback time/status and scope; unavailable live readback stays unverified. Complete only at the authorized stage, distinguishing proposal, draft preview, live and independently verified.
+
+## Output and missing data
+Deliver source/value ledger, existing-owner map, preimage/candidate diff, operation receipt if any, rendered/readback evidence, rollback and unresolved fields. Missing production approval permits staging review only; missing operation capability permits an offline handoff. Submission acceptance or sitemap output never proves indexing, and metadata output never compels a search snippet.

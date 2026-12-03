@@ -1,0 +1,23 @@
+---
+name: real-user-monitoring
+description: Specify or review browser web-vitals instrumentation, metric lifecycle, receiver ingestion or population p75 reporting.
+---
+
+# Real user monitoring
+
+Prove callback, delivery and population separately; one observed metric is not a field distribution.
+
+## Required inputs
+Exact site/build and existing instrumentation owner; current library/browser support documentation and version; intended LCP/INP/CLS metrics; page/visit identity and URL rules; consent/privacy policy; receiver schema and access; sampling/window/population/retention; authorized implementation and approved test fixture. Supplied callback/receiver records support offline review without instrumentation changes.
+
+## Procedure
+1. **Define the evidence stages.** Record package/import present, callback registration, browser emission, transport attempt, accepted receiver record, aggregated population and dashboard separately. A named endpoint or successful import proves none of the later stages. Receiver denial blocks ingestion proof, not analysis of a supplied browser callback. Declare which stage is the requested acceptance condition.
+2. **Register and capture lifecycle correctly.** Use current supported onLCP/onINP/onCLS APIs once per metric per page lifecycle, not repeated registrations on each SPA render. Retain metric name, id, value, delta, unit, rating if supplied, navigationType, event/observation time, build and visit-associated URL. Readiness/visibility affect emission; no-interaction INP or background-load missing metrics are unavailable, not zero. reportAllChanges emits metric changes, not every input.
+3. **Handle identity and repeated values.** Use visit identity plus metric name/id as the aggregation key and idempotent event identity for retries. Either replace the stored cumulative value for an ID with the latest valid emission or sum its deduplicated deltas, never sum cumulative emissions. Values 1,2,3 with deltas 1,1,1 yield final 3, not 6. Preserve ordering/revision where out-of-order delivery could overwrite newer state. A bfcache restore is a new visit/metric identity under the library lifecycle, not a continuation to collapse into the previous distribution sample.
+4. **Bind navigation and attribution.** Capture the URL associated with the measured visit, not whichever URL exists when delayed delivery occurs. Soft-navigation metrics require actual current library/browser support and documented opt-in semantics; arbitrary history events cannot establish support. Attribution build targets/phase details are diagnostics, not required tracking identifiers. Minimize selectors/URLs and strip sensitive query values/private text; never send form values or PII as diagnostic content.
+5. **Deliver with consent and prove ingestion.** Follow approved consent, sampling, retention and transport policy. For approved fixtures inspect browser callback and sanitized payload, then independently read the receiver's accepted record with matching ID/value/unit/build/URL. A beacon dispatch/transport success is not receiver acceptance or analytics processing. Treat timeout/unknown receipt idempotently; do not duplicate data blindly. GA4 defaults do not automatically provide metric distributions.
+6. **Aggregate eligible population.** Define URL versus origin, device/browser/support cohort, geography if permitted, sampling and window; dedupe final per-visit metric records. Compute p75 separately per metric/population; state percentile convention (for example nearest-rank sorted value at ceil(0.75×n)) and sample size. Do not pool incompatible units or treat missing metrics as zero. Field good boundaries: LCP ≤2500 ms, INP ≤200 ms, CLS ≤0.1. CrUX and first-party RUM differ in population/window; a lab value or single callback cannot substitute.
+7. **Validate and hand off.** Test supported lifecycle, repeated cumulative/delta emissions, duplicate delivery, hidden/no-interaction, bfcache and supported navigation cases using authorized isolated evidence. Report actually exercised cases and unavailable ones. Complete at the agreed stage, with ingestion/population unverified when inaccessible, rather than a blanket monitoring-live claim.
+
+## Output and missing data
+Instrumentation/receiver field contract, stage-by-stage evidence matrix, identity/aggregation policy, privacy decisions, fixture/readback records and population summary if supported. Missing consent blocks new collection; denied receiver blocks ingestion proof; one callback is browser evidence only. No receiver, dashboard or telemetry deployment is implicitly authorized by this skill.

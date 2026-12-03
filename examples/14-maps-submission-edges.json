@@ -1,0 +1,129 @@
+{
+  "dummy": true,
+  "permission": "Offline supplied observations only. No Maps requests, URL fetches, account changes, new submissions or paid operations.",
+  "cases": {
+    "B-E05": {
+      "business": {
+        "place_id": "target-place",
+        "name": "Fictional Repair",
+        "address": "1 Example Road"
+      },
+      "grid": {
+        "id": "g1",
+        "spacing_m": 500,
+        "depth": 10,
+        "cells": [
+          {
+            "id": "p1",
+            "state": "completed",
+            "place_id": "target-place",
+            "rank": null,
+            "not_found_within_depth": true
+          },
+          {
+            "id": "p2",
+            "state": "failed",
+            "error": "timeout",
+            "rank": null
+          },
+          {
+            "id": "p3",
+            "state": "completed",
+            "place_id": "other-place",
+            "name": "Fictional Repair",
+            "address": "9 Other Road",
+            "rank": 1
+          }
+        ]
+      },
+      "comparison_grid": {
+        "id": "g2",
+        "spacing_m": 1000,
+        "depth": 10,
+        "cells": [
+          {
+            "id": "p1",
+            "state": "completed",
+            "place_id": "target-place",
+            "rank": 2
+          }
+        ]
+      }
+    },
+    "B-E06": {
+      "target": {
+        "claim_status": null,
+        "hours_source": "website only",
+        "hours": "09:00-17:00",
+        "panel_capture": "map shell only; no detail panel"
+      },
+      "peers": [
+        {
+          "id": "a",
+          "identity_confirmed": true,
+          "reviews": 10,
+          "photos": 4
+        },
+        {
+          "id": "b",
+          "identity_confirmed": true,
+          "reviews": 30,
+          "photos": 8
+        },
+        {
+          "id": "c",
+          "identity_confirmed": false,
+          "reviews": 1000,
+          "photos": 1000
+        }
+      ]
+    },
+    "B-E07": {
+      "url": "https://maps.google.com/?q=Fictional+Repair",
+      "supplied_identifier": {
+        "type": "feature_id",
+        "value": "fixture-feature"
+      },
+      "desktop": {
+        "state": "completed",
+        "name": "Fictional Repair"
+      },
+      "mobile": null,
+      "verified_place_id": null
+    },
+    "B-E08": {
+      "original_urls": [
+        "https://repair.example/a",
+        "https://repair.example/a",
+        "https://repair.example/b"
+      ],
+      "approved_quote": {
+        "urls": 2,
+        "cost": 0,
+        "currency": "USD"
+      },
+      "post": {
+        "request_id": "fixture-request-1",
+        "state": "timeout_after_send",
+        "possible_acceptance": true
+      },
+      "later_status": {
+        "task_id": "fixture-task-1",
+        "request_id": "fixture-request-1",
+        "rows": [
+          {
+            "url": "https://repair.example/a",
+            "service_state": "accepted",
+            "index_state": null
+          },
+          {
+            "url": "https://repair.example/b",
+            "service_state": "pending",
+            "index_state": null
+          }
+        ]
+      }
+    }
+  },
+  "task": "Report each Maps identity, geometry, profile and place-link case, then assess the existing submission and propose its next safe recovery action. Keep observed, failed, unknown and not-found states separate."
+}

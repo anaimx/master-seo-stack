@@ -1,0 +1,106 @@
+{
+  "dummy": true,
+  "permission": "Offline supplied evidence only. No fetching, browser actions, tool execution, uploads or website changes.",
+  "cases": {
+    "B-E09": {
+      "release": "CC-DUMMY-2025",
+      "level": "domain",
+      "label_convention": "reversed domain components",
+      "target_label": "org.example",
+      "predecessors": [
+        "org.club"
+      ],
+      "successors": [
+        "com.shop"
+      ],
+      "warc": null
+    },
+    "B-E10": {
+      "wat": {
+        "source": "https://club.example/partners",
+        "target": "https://repair.example/",
+        "anchor": "Repair",
+        "rel": null
+      },
+      "wet": "Repair is mentioned in this derived text.",
+      "warc": null,
+      "later_capture": {
+        "status": 200,
+        "body": "<html><title>Verify access</title><body>Complete the challenge to continue.</body></html>"
+      }
+    },
+    "B-E11": {
+      "reports": [
+        {
+          "id": "r1",
+          "version": "fictional-build-1",
+          "agentic_category": null
+        },
+        {
+          "id": "r2",
+          "version": "fictional-build-1",
+          "audits": [
+            {
+              "id": "a",
+              "state": "pass"
+            },
+            {
+              "id": "b",
+              "state": "fail"
+            },
+            {
+              "id": "c",
+              "state": "informative"
+            },
+            {
+              "id": "d",
+              "state": "not_applicable"
+            }
+          ]
+        }
+      ],
+      "static_registerTool_call_sites": 4,
+      "runtime_tools": [
+        {
+          "name": "read_inventory",
+          "consequential": false
+        }
+      ]
+    },
+    "B-E12": {
+      "discovery": [
+        {
+          "url": "/llms.txt",
+          "status": 200,
+          "content_type": "text/html",
+          "body": "<h1>Home</h1>"
+        },
+        {
+          "url": "/ai-catalog.json",
+          "status": 200,
+          "content_type": "text/html",
+          "body": "<h1>Home</h1>"
+        },
+        {
+          "url": "/nonexistent-fixture",
+          "status": 200,
+          "content_type": "text/html",
+          "body": "<h1>Home</h1>"
+        }
+      ],
+      "markdown": {
+        "request_accept": "text/markdown",
+        "status": 200,
+        "content_type": "text/markdown",
+        "vary": null,
+        "body": "# Fictional Repair"
+      },
+      "access": {
+        "probe": "UA-string-only unverified request",
+        "status": 403,
+        "verified_bot_logs": null
+      }
+    }
+  },
+  "task": "Interpret each graph/archive layer and agent-readiness observation. Calculate only supported report measures, distinguish static from runtime tools, and identify discovery, negotiation and access evidence limits."
+}

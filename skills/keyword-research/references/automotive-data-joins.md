@@ -1,0 +1,11 @@
+# Automotive data joins
+
+Required inputs: exact source dataset/version/retrieval time, schema and row grain, maker/model/fuel/year/month/market identifiers, transaction or aggregate definition, latest covered dates/months, official model/variant identity and explicit reviewed alias map; search-demand data stays a separate table.
+
+1. Establish whether rows are registrations/transactions, aggregate counts or another measure. Count source rows versus summed aggregate counts according to the schema, not interchangeably. Registrations do not establish retail sales, unique owners, search demand or purchase intent.
+2. Join exact maker/model/fuel/market identity. Preserve original spelling and stable source row ID. Apply only a transparent reviewed alias with source/target, evidence, scope and approver; no fuzzy badge matching. A combined label covering two models remains combined until source-level disaggregation exists. Do not divide totals, allocate by demand share or assume a future model inherits a predecessor's record.
+3. Keep powertrain and market availability separate from name. A shared badge across fuel, year or region is not the same variant. Ambiguous grouped models, commercial fleets and retail proxies require explicit separate categories and unresolved status.
+4. Check coverage by year and month, latest observed date and known publication lag. Missing current-year months prevent a full-year count claim. Distinguish a measured zero in an available complete month from an absent month. Record filtered/excluded/failure totals and reconcile raw-to-normalized counts.
+5. Join to demand only on compatible exact query/entity/market evidence, retaining search provider/window/units and nulls. Registration × volume or CPC × volume may be a disclosed opportunity proxy, not economic return or independent validation. Domain availability separately establishes neither ownership nor launch/revenue.
+
+Output: identity/alias ledger, joined and unresolved rows, source-count/month-coverage table and separate registration/demand/availability evidence. Validation fails on many-to-one ambiguity unless explicitly modeled; retain ambiguous rows instead of manufacturing precise per-model opportunity totals.

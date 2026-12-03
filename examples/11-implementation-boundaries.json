@@ -1,0 +1,25 @@
+{
+  "dummy": true,
+  "permission": "Offline proposal and handoff only. No fetching, publishing, submissions or changes to redirects, metadata, feeds or sitemaps.",
+  "origin": "https://shop.example/",
+  "migration": [
+    {"id": "R1", "old": "/old-a", "intended_new": "/product-a", "trace": [{"url": "/old-a", "status": 301, "location": "/intermediate"}, {"url": "/intermediate", "status": 302, "location": "/product-a"}, {"url": "/product-a", "status": 200}]},
+    {"id": "R2", "old": "/old-b", "intended_new": "/product-b", "trace": [{"url": "/old-b", "status": 301, "location": "/old-b"}], "trace_outcome": "loop"},
+    {"id": "R3", "old": "/old-c", "intended_new": "/product-c", "trace": [{"url": "/old-c", "status": 301, "location": "/"}, {"url": "/", "status": 200}]},
+    {"id": "R4", "old": "/old-d", "intended_new": "/product-d", "trace": [], "trace_outcome": "timeout"}
+  ],
+  "international": [
+    {"id": "I1", "url": "/en/product-a", "status": 200, "canonical": "/en/product-a", "hreflang": {"en": "/en/product-a", "fr": "/fr/product-a"}},
+    {"id": "I2", "url": "/fr/product-a", "status": 200, "canonical": "/en/product-a", "hreflang": {"fr": "/fr/product-a"}}
+  ],
+  "commerce": {
+    "url": "/product-a",
+    "captured_at": "2026-12-01T10:00:00Z",
+    "visible": {"name": "Fictional repair kit", "price": 50, "currency": "MYR", "availability": "OutOfStock"},
+    "jsonld": {"@context": "https://schema.org", "@type": "Product", "name": "Fictional repair kit", "offers": {"@type": "Offer", "price": 40, "priceCurrency": "MYR", "availability": "https://schema.org/InStock"}},
+    "feed": {"price": 50, "currency": "MYR", "availability": "in_stock"},
+    "rating_evidence": null,
+    "rich_result_validator": null
+  },
+  "task": "Disposition every redirect trace and propose the smallest repairs; evaluate language-pair consistency and compare visible commerce facts with markup and feed. Distinguish parseable JSON-LD from semantic agreement or rich-result eligibility and preserve unknown outcomes."
+}

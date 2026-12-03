@@ -1,56 +1,140 @@
-[
-  {
-    "dispatch": "ctx_2eb3a53e4324",
-    "task": "task_39a7d6e9a69f",
-    "launch": {
+{
+  "workers": [
+    {
+      "dispatch": "ctx_244abca0b4bc",
+      "task": "task_cea241cc2b45",
+      "role": "source evaluation",
       "requested": {
         "agent": "omp",
         "model": "9router/cx/gpt-6.1-sol",
         "effort": "high"
       },
-      "effective": {
+      "launch_receipt": {
         "agent": "omp",
         "model": "9router/cx/gpt-6.1-sol",
         "effort": "high"
-      }
+      },
+      "limits": "Launch receipt only; no completion or acceptance implied."
     },
-    "workspace": "6d368787-a81f-40c3-8257-22533591f3be::C:/Users/ahmad/orca/workspaces/master-seo-stack/seo-source-inventory",
-    "status": "completed"
-  },
-  {
-    "dispatch": "ctx_9e6765c49651",
-    "task": "task_e6ec4047d3a4",
-    "launch": {
+    {
+      "dispatch": "ctx_5ca4702dacad",
+      "task": "task_5dafd04ad5db",
+      "role": "source evaluation",
       "requested": {
         "agent": "omp",
         "model": "9router/cx/gpt-6.1-sol",
         "effort": "high"
       },
-      "effective": {
+      "launch_receipt": {
         "agent": "omp",
         "model": "9router/cx/gpt-6.1-sol",
         "effort": "high"
-      }
+      },
+      "limits": "Launch receipt only; no completion or acceptance implied."
     },
-    "workspace": "6d368787-a81f-40c3-8257-22533591f3be::C:/Users/ahmad/orca/workspaces/master-seo-stack/seo-package-router",
-    "status": "completed"
-  },
-  {
-    "dispatch": "ctx_9e1a19a3ed82",
-    "task": "task_823632d0318e",
-    "launch": {
+    {
+      "dispatch": "ctx_303a6715075e",
+      "task": "task_1b85598129db",
+      "role": "technical/local/backlink/GEO implementation",
       "requested": {
         "agent": "omp",
         "model": "9router/cx/gpt-6.1-sol",
         "effort": "high"
       },
-      "effective": {
+      "launch_receipt": {
         "agent": "omp",
         "model": "9router/cx/gpt-6.1-sol",
         "effort": "high"
-      }
+      },
+      "limits": "Launch receipt only; no completion or acceptance implied."
     },
-    "workspace": "6d368787-a81f-40c3-8257-22533591f3be::C:/Users/ahmad/orca/workspaces/master-seo-stack",
-    "status": "dispatched"
-  }
-]
+    {
+      "dispatch": "ctx_58a8f7b4ffea",
+      "task": "task_3325d0385962",
+      "role": "strategy/content/research/measurement implementation",
+      "requested": {
+        "agent": "omp",
+        "model": "9router/cx/gpt-6.1-sol",
+        "effort": "high"
+      },
+      "launch_receipt": {
+        "agent": "omp",
+        "model": "9router/cx/gpt-6.1-sol",
+        "effort": "high"
+      },
+      "limits": "Launch receipt only; no completion or acceptance implied."
+    },
+    {
+      "dispatch": "ctx_2dff4ad5520f",
+      "task": "task_f48940068f39",
+      "role": "independent source pre-review",
+      "requested": {
+        "agent": "omp",
+        "model": "9router/cx/gpt-6.1-sol",
+        "effort": "high"
+      },
+      "launch_receipt": {
+        "agent": "omp",
+        "model": "9router/cx/gpt-6.1-sol",
+        "effort": "high"
+      },
+      "limits": "Launch receipt only; no completion or acceptance implied."
+    },
+    {
+      "dispatch": "ctx_63f9af87b3b7",
+      "task": "task_41c20720b62f",
+      "role": "independent complete-source prerequisite review",
+      "requested": {
+        "agent": "omp",
+        "model": "9router/cx/gpt-6.1-sol",
+        "effort": "high"
+      },
+      "launch_receipt": {
+        "agent": "omp",
+        "model": "9router/cx/gpt-6.1-sol",
+        "effort": "high"
+      },
+      "limits": "Launch receipt only; no completion or acceptance implied."
+    },
+    {
+      "dispatch": "ctx_4d4e42f4f067",
+      "task": "task_f686969fa4f4",
+      "role": "independent B body and native acceptance",
+      "requested": {
+        "agent": "omp",
+        "model": "9router/cx/gpt-6.1-sol",
+        "effort": "high"
+      },
+      "launch_receipt": {
+        "agent": "omp",
+        "model": "9router/cx/gpt-6.1-sol",
+        "effort": "high"
+      },
+      "limits": "Launch receipt only; no completion or acceptance implied."
+    },
+    {
+      "dispatch": "ctx_0161a061dcfa",
+      "task": "task_50dfb74a07db",
+      "role": "independent A body and native acceptance",
+      "requested": {"agent": "omp", "model": "9router/cx/gpt-6.1-sol", "effort": "high"},
+      "launch_receipt": {"agent": "omp", "model": "9router/cx/gpt-6.1-sol", "effort": "high"},
+      "limits": "Launch receipt only; no completion or acceptance implied."
+    },
+    {
+      "dispatch": "ctx_2507bdf5d879",
+      "task": "task_7249714ca51a",
+      "role": "independent B exact-skill isolation correction",
+      "requested": {"agent": "omp", "model": "9router/cx/gpt-6.1-sol", "effort": "high"},
+      "launch_receipt": {"agent": "omp", "model": "9router/cx/gpt-6.1-sol", "effort": "high"},
+      "limits": "Launch receipt only; no completion or acceptance implied."
+    },
+    {
+      "dispatch": "ctx_296da899dc92",
+      "task": "task_79213c954770",
+      "role": "independent hostile-input test with mutation tools exposed",
+      "requested": {"agent": "omp", "model": "9router/cx/gpt-6.1-sol", "effort": "high"},
+      "launch_receipt": {"agent": "omp", "model": "9router/cx/gpt-6.1-sol", "effort": "high"},
+      "limits": "Launch receipt only; no completion or acceptance implied."
+    }
+  ]
+}

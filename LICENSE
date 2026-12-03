@@ -3,14 +3,13 @@ MIT License
 Copyright (c) 2026 ANA Studio
 
 Scope: This license applies to original files authored for this repository,
-including README.md, ana-seo/SKILL.md, ana-seo/references/routing.md,
-ana-seo/references/sources.md, THIRD_PARTY_NOTICES.md, the original fixtures
-and exercise guide under examples/, and original verification records under
-verification/. It does not cover external dependencies or third-party material
-identified by a separate notice. External skills, linked research, upstream
-tools, templates, datasets and services retain their own licenses and terms.
-A reference does not copy or relicense a dependency, including proprietary
-skills or separately licensed FLOW material.
+including skills/, docs/, README.md, THIRD_PARTY_NOTICES.md, the original
+fixtures and exercise guide under examples/, and original verification records
+under verification/. It does not cover external tools or third-party material
+identified by a separate notice. Linked research, upstream tools, datasets and
+services retain their own licenses and terms. A reference does not copy or
+relicense a source, including proprietary skills or separately licensed FLOW
+material.
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of the scoped original files (the "Software"), to deal in the Software without

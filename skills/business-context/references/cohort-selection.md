@@ -1,0 +1,11 @@
+# Cohort selection
+
+Use when choosing operators to benchmark. Required inputs: objective, market/languages, literal broad nonbrand queries, capture depth/time/device/engine, ordered destination evidence, actor identity and platform exclusions.
+
+1. Write eligibility rules before inspecting favored companies: actual offer/service area, language and platform class. A directory can be excluded from an operator cohort but remains an observed competitor for visibility. Do not select only actors sharing backlinks with one company; this conditions the sample on the explanation being investigated.
+2. For each language, build a query-by-actor incidence table. Resolve domains only from actual destinations; unresolved wrappers stay unknown. Breadth is the number of eligible queries with at least one actor result within captured depth divided by comparable captured queries. Page-one hits count queries with an observed result in positions 1–10 and require sufficient position evidence. If depth is three, call it top-three coverage, not complete page-one coverage. Multiple URLs for one actor count once per query for breadth.
+3. Keep language-specific denominators. A combined breadth can be shown only with explicit query weights and no claim that disjoint-language queries measure the same population. Distinguish missing capture from no actor within complete captured depth.
+4. Review the strongest observed actor and rank/outlier disagreements. If an omitted actor repeatedly leads, add it or state a defensible business-scope exclusion and withdraw an unqualified market-leader claim. Provider authority is a separate modeled metric, not a basis for excluding observed winners or concluding purchased authority.
+5. Return original and corrected cohort, inclusion/exclusion reasons, per-language breadth, page-one/top-depth counts and unresolved identities. A fixed six-to-ten-query sample is not automatically representative. State capture limits and what broader evidence would change the cohort.
+
+Validation: recompute incidence from ordered rows, verify denominators and retain excluded platforms. Observational rank/link correlations cannot establish why an actor wins. A same-domain control may share site-wide changes and is not automatically independent.

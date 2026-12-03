@@ -6,3 +6,6 @@ __pycache__/
 # Orca-owned implementation checkouts, not package content.
 /seo-source-inventory/
 /seo-package-router/
+/library-content-research/
+/library-technical-geo/
+/library-independent-review/

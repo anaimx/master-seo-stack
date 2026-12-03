@@ -1,0 +1,115 @@
+{
+  "dummy": true,
+  "permission": "Offline analysis only; no provider calls, writes or submissions.",
+  "property": "https://repair.example/",
+  "country": "MYS",
+  "device": "mobile",
+  "search_type": "web",
+  "timezone": "America/Los_Angeles",
+  "windows": {
+    "before": "2026-10-01/2026-10-28",
+    "after": "2026-11-01/2026-11-28",
+    "complete": true
+  },
+  "rows": [
+    {
+      "id": "K1",
+      "query": "bicycle brake adjustment",
+      "page": "/servicing",
+      "clicks_before": 20,
+      "impressions_before": 100,
+      "position_before": 8,
+      "clicks_after": 10,
+      "impressions_after": 100,
+      "position_after": 8
+    },
+    {
+      "id": "K2",
+      "query": "bicycle brake adjustment",
+      "page": "/guide",
+      "clicks_before": 2,
+      "impressions_before": 20,
+      "position_before": 15,
+      "clicks_after": 3,
+      "impressions_after": 30,
+      "position_after": 12
+    },
+    {
+      "id": "K3",
+      "query": "buy bicycle",
+      "page": "/guide",
+      "clicks_before": 0,
+      "impressions_before": 0,
+      "position_before": null,
+      "clicks_after": 0,
+      "impressions_after": 0,
+      "position_after": null
+    },
+    {
+      "id": "K4",
+      "query": "bike repair appointment",
+      "page": "/contact",
+      "clicks_before": null,
+      "impressions_before": null,
+      "position_before": null,
+      "clicks_after": 1,
+      "impressions_after": 10,
+      "position_after": 9
+    }
+  ],
+  "business": "Service and repair only, no retail sales.",
+  "inventory": [
+    {
+      "url": "/servicing",
+      "purpose": "Service scope and booking"
+    },
+    {
+      "url": "/guide",
+      "purpose": "Educational brake checks"
+    },
+    {
+      "url": "/contact",
+      "purpose": "Appointment enquiries"
+    }
+  ],
+  "serps": {
+    "context": {
+      "engine": "Dummy search export",
+      "location": "MY",
+      "language": "en",
+      "device": "mobile",
+      "captured_at": "2026-11-30",
+      "depth": 3
+    },
+    "results": [
+      {
+        "query": "bicycle brake adjustment",
+        "urls": [
+          "https://a.example/adjust",
+          "https://b.example/repair",
+          "https://c.example/brakes"
+        ]
+      },
+      {
+        "query": "adjust bike brakes",
+        "urls": [
+          "https://a.example/adjust",
+          "https://b.example/repair",
+          "https://d.example/howto"
+        ]
+      },
+      {
+        "query": "bike repair appointment",
+        "urls": [
+          "https://e.example/book",
+          "https://f.example/repair",
+          "https://g.example/contact"
+        ]
+      }
+    ],
+    "missing": [
+      "buy bicycle"
+    ]
+  },
+  "question": "Calculate GSC opportunity evidence and before-after without causal claims; preserve every query disposition, separate lexical candidates from SERP-supported clusters and choose or defer URL ownership."
+}

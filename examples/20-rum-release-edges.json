@@ -1,0 +1,100 @@
+{
+  "dummy": true,
+  "permission": "Offline supplied metric and CI observations only. No instrumentation, builds, uploads or website changes.",
+  "cases": {
+    "A-E09": {
+      "metrics": [
+        {
+          "visit": "V1",
+          "id": "M1",
+          "name": "CLS",
+          "cumulative": 1,
+          "delta": 1
+        },
+        {
+          "visit": "V1",
+          "id": "M1",
+          "name": "CLS",
+          "cumulative": 2,
+          "delta": 1
+        },
+        {
+          "visit": "V1",
+          "id": "M1",
+          "name": "CLS",
+          "cumulative": 3,
+          "delta": 1
+        },
+        {
+          "visit": "V2",
+          "id": "M2",
+          "name": "CLS",
+          "cumulative": 0.1,
+          "delta": 0.1
+        }
+      ],
+      "navigation": {
+        "V2": "bfcache restore"
+      },
+      "hidden_page": {
+        "visit": "V3",
+        "interactions": 0,
+        "INP": null
+      },
+      "population_window": null
+    },
+    "A-E10": {
+      "policy": {
+        "aggregation": "median",
+        "severity": "error",
+        "lcp_limit_ms": 2500,
+        "required_audits": [
+          "largest-contentful-paint",
+          "canonical"
+        ]
+      },
+      "runs": [
+        {
+          "id": "r1",
+          "lcp_ms": 2200
+        },
+        {
+          "id": "r2",
+          "lcp_ms": 3000
+        },
+        {
+          "id": "r3",
+          "lcp_ms": 4000
+        }
+      ],
+      "tool_summary": {
+        "aggregation": "optimistic",
+        "severity": "warn",
+        "exit": 0
+      },
+      "canonical_measurement": null
+    },
+    "A-E11": {
+      "baseline": {
+        "viewport": "desktop",
+        "scope": "full crawl",
+        "title": "Original",
+        "canonical": "https://repair.example/a"
+      },
+      "candidate": {
+        "viewport": "mobile",
+        "scope": "single page",
+        "title": "Changed"
+      },
+      "missing_snapshot_url": "https://repair.example/b",
+      "owner_assertion": {
+        "status": "fixed",
+        "url": "https://repair.example/a"
+      },
+      "fresh_observation": {
+        "url": "https://repair.example/a",
+        "status": 503
+      }
+    }
+  }
+}

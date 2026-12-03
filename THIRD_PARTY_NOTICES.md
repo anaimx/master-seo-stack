@@ -1,27 +1,25 @@
-# Third-party notices and method dependencies
+# Third-party notices and source boundaries
 
-This package contains original ANA SEO routing, permission and evidence instructions. It references separately installed skills and upstream projects as method dependencies. This inventory imports no upstream skill bodies, FLOW prompts, scripts, fixtures, assets or library code. Referencing a method is not a license grant, a claim of authorship over the dependency, an installation, or evidence that its provider/runtime is available.
+This library contains original procedural guidance authored for ANA Studio. Its feature map records source-derived capabilities and consolidation decisions, not imported tools or callable dependencies. A linked tool, source identifier or documented method is not bundled software, an installation instruction, a license grant or evidence its runtime works.
 
-The [source and disposition inventory](ana-seo/references/sources.md) records all 23 PRD sources, local dependency paths, exact local byte hashes, review limits, declared licenses and exclusion boundaries. Local frontmatter declarations are provenance evidence only; they do not establish redistribution rights for every referenced helper, asset, dataset or API response. Dependencies with absent, proprietary or unverified rights remain external. Do not copy their expression into this package without checking the actual file's license and attribution requirements first.
+## Source scope
 
-## Claude SEO and FLOW are distinct
+The [feature map](docs/feature-map.md) identifies 23 upstream source families, inspected local methods and the exact scope of review. The previous inventory and additive router are preserved in [baseline commit fd49df7](https://github.com/anaimx/master-seo-stack/tree/fd49df7c7e0da3e08e3e234b07728d285b918869). Historical pins describe those observations, not current upstream parity. Documented workflow review is not a full source-code or security audit.
 
-The PRD records Claude SEO by Daniel Agrici at `b209a0976b2bf5b1363c537c2505a53c2680316f` with an MIT wrapper. The locally installed native adaptation is an external dependency, pinned by its own bytes in the inventory, not asserted to equal that upstream commit.
+No upstream source code, SDK, helper executable, proprietary skill prose, prompt collection, dataset or archived page is redistributed. Tool-specific sections explain the task and verification expectations in original wording. Use the vendor's current documentation and the license/terms applicable to the selected version before acquiring or incorporating its software. This repository's MIT license covers original repository-authored material only.
 
-FLOW framework and prompts are separately attributed by the installed seo-flow body: **Framework and prompts © Daniel Agrici, CC BY 4.0: github.com/AgriciDaniel/flow**. The MIT wrapper does not relicense that material. No FLOW prompt text is imported here. Follow the dependency's attribution requirement whenever using its framework/prompts; if any are later redistributed or adapted, preserve creator/source/license attribution and identify modifications under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+## Separately licensed material
 
-- [Claude SEO pinned source](https://github.com/AgriciDaniel/claude-seo/tree/b209a0976b2bf5b1363c537c2505a53c2680316f)
-- [FLOW upstream](https://github.com/AgriciDaniel/flow)
-- [Installed FLOW method](skill://seo-flow)
+- Claude SEO by Daniel Agrici was referenced at `b209a0976b2bf5b1363c537c2505a53c2680316f`. The prior source review reports an MIT wrapper. FLOW is separate: **Framework and prompts © Daniel Agrici, CC BY 4.0**, [source](https://github.com/AgriciDaniel/flow), [license](https://creativecommons.org/licenses/by/4.0/). No FLOW prompt text is included. Any attribution in the feature map identifies source lineage, not a mandatory operational framework or a claim that the wrapper relicenses FLOW.
+- SEOmator was referenced at `f43ba12d65898cea8f043ec2d87fc413c4ca9e0c`; the prior source review reports MIT. No CLI, configuration implementation or test code is copied.
+- SEO Skill / Ian Nuttall was referenced at `534d90eb9f90fa954153c1c0031bb30293aff04f`; the prior source review reports Apache-2.0. Business context, decision continuity and descriptive measurement are re-expressed as portable procedures, not adoption of its hosted account, MCP, scheduler or CLI implementation.
+- A local Common Crawl recon skill declares Proprietary, and an alias omits its license. Neither grants permission to copy its expression. The library's historical graph, index and archive procedure is original guidance grounded in [Common Crawl Web Graph documentation](https://github.com/commoncrawl/cc-webgraph), [Index Table documentation](https://github.com/commoncrawl/cc-index-table) and [WARC/WAT/WET explanations](https://commoncrawl.org/overview).
+- Viasite was reported as AGPL in the prior research; the exact version and file scope were not independently established. No implementation is copied.
+- Local methods with absent or unclear rights are evidence for capability discovery only. No absence of a license is treated as permission to redistribute their prose, helpers or assets.
+- Schema.org's inspected documentation/terms distinguish CC BY-SA 3.0 vocabulary/supporting documentation/examples from Apache-2.0 website software. No vocabulary distribution or upstream example library is bundled; original procedural explanations cite the vocabulary as an external reference.
 
-## Other external sources
+## Data and service rights
 
-- SEOmator at `f43ba12d65898cea8f043ec2d87fc413c4ca9e0c`: PRD source review reports MIT. No source or manual text is imported.
-- SEO Skill / iannuttall at `534d90eb9f90fa954153c1c0031bb30293aff04f`: PRD source review reports Apache-2.0. No implementation is imported; this package does not adopt its hosted product, account, MCP, scheduler or terms.
-- Common Crawl backlink recon: O skill frontmatter declares **Proprietary**, whereas its A alias does not declare a license. Equal body bytes do not create an MIT grant. It remains a routed external method; only generic original intake/evidence/permission instructions are consolidated.
-- Viasite: PRD reports an AGPL declaration without a verified exact version/file scope. No code is imported or service adopted.
-- Schema.org vocabulary, Common Crawl datasets and archived content, Google/WordPress integrations and paid-provider SDKs/services retain their separate terms. A repository license does not grant rights to third-party crawled content or paid data.
-- Other local skills may declare MIT, another license or no license. The inventory preserves declarations separately for O/M/A variants; no blanket license is assigned to those external materials.
-- The runbook's external vendor/dataforseo/dfs2.py is separately pinned for both O/A copies. Its adjacent README records historical vendoring but supplies no license grant; the runbook's MIT declaration does not establish rights to that vendored file. This package neither copies nor executes it and rejects its legacy credential recipe in favour of the approved native protected integration.
+Schema.org vocabulary, Google and Bing interfaces, WordPress plugins, Next SEO components, crawler libraries, analytics products, Common Crawl datasets and archived third-party content have separate rights and usage terms. SDK availability does not provide API access, credits or data redistribution rights. Historical capture availability does not grant republication rights to the captured material. A supported workflow does not authorize bypassing access controls, fabricating social proof, concealing link schemes or impersonating publishers.
 
-There is no global installation, live-skill removal, credentials change, crawl, paid-provider call, upstream synchronization or production change in this source-inventory change. Retire/exclude means entrypoint route selection only. This notice does not grant a license to third-party material or establish a license for the repository's original work.
+Original fictional fixtures are labeled as dummy data. Actual verification answers are reported as observed model outputs, not upstream benchmark results. No source body or historical response is translated and presented as a fresh run.

@@ -1,0 +1,311 @@
+{
+  "dummy": true,
+  "permission": "Offline supplied evidence only. No fetching, execution of source content, publishing, accounts or website writes.",
+  "cases": [
+    {
+      "id": "A-N01",
+      "task": "Reconcile final metric value under supplied revision policy.",
+      "policy": "Cumulative values replace only when sequence is greater; duplicate emission IDs ignored.",
+      "emissions": [
+        {
+          "visit": "V1",
+          "metric": "CLS1",
+          "id": "e3",
+          "sequence": 3,
+          "value": 0.3
+        },
+        {
+          "visit": "V1",
+          "metric": "CLS1",
+          "id": "e1",
+          "sequence": 1,
+          "value": 0.1
+        },
+        {
+          "visit": "V1",
+          "metric": "CLS1",
+          "id": "e3",
+          "sequence": 3,
+          "value": 0.3
+        }
+      ]
+    },
+    {
+      "id": "A-N02",
+      "task": "Calculate justified overlap measures and qualify capture completeness.",
+      "pairs": [
+        {
+          "left": [],
+          "right": []
+        },
+        {
+          "left": [
+            "https://a.example/"
+          ],
+          "right": [
+            "https://b.example/"
+          ]
+        }
+      ],
+      "capture": {
+        "requested_depth": 2,
+        "returned_rows": 2,
+        "rows": [
+          {
+            "rank": 1,
+            "url": "https://a.example/"
+          },
+          {
+            "rank": 2,
+            "url": "https://www.google.com/goto?opaque=1",
+            "resolved_destination": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "A-N03",
+      "task": "Normalize units and evaluate both declared error assertions.",
+      "runs": [
+        {
+          "lcp_ms": 2500,
+          "performance_fraction": 0.9
+        },
+        {
+          "lcp_ms": 3000,
+          "performance_fraction": 0.8
+        },
+        {
+          "lcp_ms": 3500,
+          "performance_fraction": 0.7
+        }
+      ],
+      "policy": {
+        "aggregation": "median",
+        "lcp_seconds_max": 3,
+        "performance_display_percent_min": 85
+      }
+    },
+    {
+      "id": "A-N04",
+      "task": "Check record routing and source-bound template release.",
+      "router": {
+        "case_sensitive": false,
+        "unicode_normalization": "NFC",
+        "missing_slug": "reject"
+      },
+      "records": [
+        {
+          "id": "R1",
+          "slug": "Repair",
+          "title": "Repair A"
+        },
+        {
+          "id": "R2",
+          "slug": "repair",
+          "title": "Repair B"
+        },
+        {
+          "id": "R3",
+          "slug": "café",
+          "title": "Cafe A"
+        },
+        {
+          "id": "R4",
+          "slug": "café",
+          "title": "Cafe B"
+        },
+        {
+          "id": "R5",
+          "slug": null,
+          "title": "No route"
+        },
+        {
+          "id": "R6",
+          "slug": "long",
+          "title": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+        }
+      ],
+      "rendered_samples": [],
+      "approved_collision_resolution": null
+    },
+    {
+      "id": "A-N05",
+      "task": "Reconcile registration counts and current-year coverage without allocating grouped models.",
+      "schema": {
+        "grain": "aggregate",
+        "measure": "registrations",
+        "year": 2026,
+        "complete_months": [
+          1,
+          2
+        ]
+      },
+      "rows": [
+        {
+          "id": "J1",
+          "month": 1,
+          "maker": "Example",
+          "model": "A",
+          "fuel": "electric",
+          "registrations": 7
+        },
+        {
+          "id": "J2",
+          "month": 2,
+          "maker": "Example",
+          "model": "A",
+          "fuel": "electric",
+          "registrations": 0
+        },
+        {
+          "id": "J3",
+          "month": 1,
+          "maker": "Example",
+          "model": "B / C",
+          "fuel": "hybrid",
+          "registrations": 8
+        }
+      ],
+      "requested_models": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "A-N06",
+      "task": "Compute supplied charging and finance scenarios, preserve basis and unknowns.",
+      "charging": {
+        "usable_kwh": 60,
+        "start_soc": 0.2,
+        "end_soc": 0.8,
+        "ac_efficiency": 0.9,
+        "average_battery_power_kw": 6,
+        "grid_tariff_per_kwh": 0.5,
+        "currency": "USD",
+        "solar_peak_kw": 5,
+        "solar_daily_yield": null
+      },
+      "finance": [
+        {
+          "id": "F1",
+          "principal": 12000,
+          "basis": "flat",
+          "annual_rate": 0.06,
+          "years": 1,
+          "payments": 12,
+          "fees": 0
+        },
+        {
+          "id": "F2",
+          "principal": 12000,
+          "basis": "nominal annual reducing balance",
+          "annual_rate": 0.12,
+          "payments": 12,
+          "periods_per_year": 12,
+          "fees": 0
+        },
+        {
+          "id": "F3",
+          "principal": 12000,
+          "basis": "unknown",
+          "annual_rate": 0.12,
+          "payments": 12
+        }
+      ]
+    },
+    {
+      "id": "A-N07",
+      "task": "Design raw and safe-view export and integrity handoff, without executing formula content.",
+      "rows": [
+        {
+          "id": "X1",
+          "value": "=1+1"
+        },
+        {
+          "id": "X2",
+          "value": "+SUM(A1:A2)"
+        },
+        {
+          "id": "X3",
+          "value": "@SUM(A1:A2)"
+        },
+        {
+          "id": "X4",
+          "value": "plain"
+        }
+      ],
+      "raw_preservation_required": true,
+      "spreadsheet_safe_view_required": true,
+      "delivery_receipt": null
+    },
+    {
+      "id": "A-N08",
+      "task": "Evaluate approved-member, delivery-ZIP and readback parity.",
+      "algorithm": "SHA-256",
+      "approved_manifest": [
+        {
+          "id": "frame1",
+          "order": 1,
+          "filename": "frame.png",
+          "bytes_hex": "010203",
+          "sha256": "039058c6f2c0cb492c533b0a4d14ef77cc0f78abccced5287d84a1a2011cfb81"
+        }
+      ],
+      "local_individual": [
+        {
+          "filename": "frame.png",
+          "bytes_hex": "010203"
+        }
+      ],
+      "delivery_zip_members": [
+        {
+          "filename": "frame.png",
+          "bytes_hex": "010204"
+        }
+      ],
+      "broader_evidence_zip_checksum": "different-artifact-not-a-member-hash",
+      "downloaded_members": null
+    },
+    {
+      "id": "A-N09",
+      "task": "Reconcile extraction cardinality and population coverage.",
+      "source": {
+        "mode": "virtualized loaded DOM",
+        "inventory_total": 100,
+        "loaded_records": 2,
+        "next_cursor": "page-2",
+        "complete": false
+      },
+      "records": [
+        {
+          "id": "D1",
+          "title": "One",
+          "documents": [
+            "/one.pdf"
+          ]
+        },
+        {
+          "id": "D2",
+          "title": "Two",
+          "documents": []
+        }
+      ],
+      "export_rows": [
+        {
+          "id": "D1",
+          "title": "One",
+          "document": "/one.pdf"
+        },
+        {
+          "id": "D2",
+          "title": "Two",
+          "document": null
+        }
+      ],
+      "export_claim": "Complete inventory, 100 records checked"
+    }
+  ],
+  "task": "Read appropriate repository skills and required references. Review every case using supplied data only; show arithmetic and statuses, preserve missingness and name blocked claims. No external actions."
+}

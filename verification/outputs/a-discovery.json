@@ -1,0 +1,541 @@
+{
+  "argv": [
+    "${OMP_EXE}",
+    "--config",
+    "${REPO}\\.tmp\\verification-a\\overlay.yml",
+    "--cwd",
+    "${REPO}",
+    "--offline",
+    "--no-prewalk",
+    "--no-session",
+    "--no-tools",
+    "--tools",
+    "read",
+    "--no-extensions",
+    "--no-lsp",
+    "--no-rules",
+    "--no-context-files",
+    "--no-title",
+    "--model",
+    "9router/cx/gpt-6.1-sol",
+    "--thinking",
+    "high",
+    "--mode",
+    "rpc",
+    "--max-time",
+    "240"
+  ],
+  "exit": 0,
+  "model": {
+    "provider": "9router",
+    "id": "cx/gpt-6.1-sol"
+  },
+  "thinkingLevel": "high",
+  "configuredThinkingLevel": "high",
+  "top_level_tools": [
+    "read"
+  ],
+  "skills": [
+    {
+      "name": "skill:agent-readiness",
+      "description": "Audit agent-visible access, measured accessibility, Markdown discovery and optional browser tools without implying AI citation readiness.",
+      "input": {
+        "hint": "arguments"
+      },
+      "source": "skill"
+    },
+    {
+      "name": "skill:ai-visibility-tracking",
+      "description": "Track comparable AI answer panels, citation and recommendation states, and factual brand accuracy.",
+      "input": {
+        "hint": "arguments"
+      },
+      "source": "skill"
+    },
+    {
+      "name": "skill:backlink-analysis",
+      "description": "Analyze referring links, anchors, historical gaps and link-risk evidence with source-specific coverage and current verification.",
+      "input": {
+        "hint": "arguments"
+      },
+      "source": "skill"
+    },
+    {
+      "name": "skill:business-context",
+      "description": "Clarify an SEO business brief, audience, market cohort or missing first-party evidence before choosing work.",
+      "input": {
+        "hint": "arguments"
+      },
+      "source": "skill"
+    },
+    {
+      "name": "skill:citation-source-analysis",
+      "description": "Trace AI answer citations to exact supported claims, publisher lineage and current source integrity.",
+      "input": {
+        "hint": "arguments"
+      },
+      "source": "skill"
+    },
+    {
+      "name": "skill:comparison-pages",
+      "description": "Create or review X-versus-Y, alternatives, category roundup or factual feature-comparison pages.",
+      "input": {
+        "hint": "arguments"
+      },
+      "source": "skill"
+    },
+    {
+      "name": "skill:competitor-gap-analysis",
+      "description": "Compare competitor keyword or content coverage, market cohorts, agency positioning or search-experience gaps.",
+      "input": {
+        "hint": "arguments"
+      },
+      "source": "skill"
+    },
+    {
+      "name": "skill:content-brief",
+      "description": "Create a new-page, improve-existing or outline-only content brief with sourced claims, audience questions and build acceptance.",
+      "input": {
+        "hint": "arguments"
+      },
+      "source": "skill"
+    },
+    {
+      "name": "skill:content-optimization",
+      "description": "Improve an existing page using query gaps, quality evidence, claim freshness or telemetry-led copy diagnosis.",
+      "input": {
+        "hint": "arguments"
+      },
+      "source": "skill"
+    },
+    {
+      "name": "skill:content-writing",
+      "description": "Draft evidence-bound SEO content, write answer-first factual passages or clean up an owned draft without factual drift.",
+      "input": {
+        "hint": "arguments"
+      },
+      "source": "skill"
+    },
+    {
+      "name": "skill:custom-extraction",
+      "description": "Extract same-record fields, URL/sitemap/log tables or source-bound text/video evidence into a reconciled dataset.",
+      "input": {
+        "hint": "arguments"
+      },
+      "source": "skill"
+    },
+    {
+      "name": "skill:domain-recon",
+      "description": "Build an authorized domain, registration and operator-history dossier using passive and supplied public evidence.",
+      "input": {
+        "hint": "arguments"
+      },
+      "source": "skill"
+    },
+    {
+      "name": "skill:ecommerce-seo",
+      "description": "Audit product, category, offer and marketplace search evidence with variant-level factual reconciliation.",
+      "input": {
+        "hint": "arguments"
+      },
+      "source": "skill"
+    },
+    {
+      "name": "skill:geo-content-optimization",
+      "description": "Repair answer-ready passages and entity evidence without claiming guaranteed AI citation or ranking uplift.",
+      "input": {
+        "hint": "arguments"
+      },
+      "source": "skill"
+    },
+    {
+      "name": "skill:geo-query-research",
+      "description": "Build an evidence-labeled AI-search question universe and analyze only actually exposed query traces.",
+      "input": {
+        "hint": "arguments"
+      },
+      "source": "skill"
+    },
+    {
+      "name": "skill:gsc-opportunities",
+      "description": "Find Search Console CTR, striking-distance, decay, query-page overlap or update-correlated opportunities from comparable exports.",
+      "input": {
+        "hint": "arguments"
+      },
+      "source": "skill"
+    },
+    {
+      "name": "skill:image-seo",
+      "description": "Audit existing images, analyze supplied image-search evidence or brief and verify separately authorized image processing and media delivery.",
+      "input": {
+        "hint": "arguments"
+      },
+      "source": "skill"
+    },
+    {
+      "name": "skill:indexing-diagnostics",
+      "description": "Explain URL-level indexing reasons, lost visibility and evidence limits using inspection, delivery and search observations.",
+      "input": {
+        "hint": "arguments"
+      },
+      "source": "skill"
+    },
+    {
+      "name": "skill:internal-linking",
+      "description": "Audit internal graph health or propose contextual links in existing body prose for a whole site or one target page.",
+      "input": {
+        "hint": "arguments"
+      },
+      "source": "skill"
+    },
+    {
+      "name": "skill:international-seo",
+      "description": "Validate language-region URL clusters, conflicting hreflang publishers and localized experience parity.",
+      "input": {
+        "hint": "arguments"
+      },
+      "source": "skill"
+    },
+    {
+      "name": "skill:keyword-clustering",
+      "description": "Cluster keywords from comparable SERP overlap, review provisional lexical groups or resume a hub-and-spoke content plan.",
+      "input": {
+        "hint": "arguments"
+      },
+      "source": "skill"
+    },
+    {
+      "name": "skill:keyword-page-mapping",
+      "description": "Map query tasks to existing or proposed URLs, audit supplied mappings or reconcile exact and conceptual inventory overlap.",
+      "input": {
+        "hint": "arguments"
+      },
+      "source": "skill"
+    },
+    {
+      "name": "skill:keyword-research",
+      "description": "Research keyword demand, expand source-labeled candidates or recommend page queries using comparable metric exports.",
+      "input": {
+        "hint": "arguments"
+      },
+      "source": "skill"
+    },
+    {
+      "name": "skill:link-prospecting",
+      "description": "Qualify relevant editorial or foundational link opportunities and prepare truthful unsent outreach.",
+      "input": {
+        "hint": "arguments"
+      },
+      "source": "skill"
+    },
+    {
+      "name": "skill:link-reclamation",
+      "description": "Verify placed, broken or lost links and unlinked mentions, then prepare accurate correction requests.",
+      "input": {
+        "hint": "arguments"
+      },
+      "source": "skill"
+    },
+    {
+      "name": "skill:local-seo",
+      "description": "Audit real local business profiles, location pages and citations, then prepare controlled owner improvements.",
+      "input": {
+        "hint": "arguments"
+      },
+      "source": "skill"
+    },
+    {
+      "name": "skill:maps-visibility",
+      "description": "Measure location-bound Maps visibility, compare matched business profiles and verify place-link identity.",
+      "input": {
+        "hint": "arguments"
+      },
+      "source": "skill"
+    },
+    {
+      "name": "skill:organic-analytics",
+      "description": "Analyze organic outcomes, tracking coverage, scroll/form funnels or GA4-to-Ads attribution using provider-defined exports.",
+      "input": {
+        "hint": "arguments"
+      },
+      "source": "skill"
+    },
+    {
+      "name": "skill:page-seo-audit",
+      "description": "Audit one page's search presentation, on-page signals and delivered evidence, including release-rule failures.",
+      "input": {
+        "hint": "arguments"
+      },
+      "source": "skill"
+    },
+    {
+      "name": "skill:programmatic-seo",
+      "description": "Design or review record-driven SEO pages, conditional templates or staged generated-page rollouts.",
+      "input": {
+        "hint": "arguments"
+      },
+      "source": "skill"
+    },
+    {
+      "name": "skill:rank-tracking",
+      "description": "Track repeated query rankings and SERP features, compare eligible history or define evidence-based alerts.",
+      "input": {
+        "hint": "arguments"
+      },
+      "source": "skill"
+    },
+    {
+      "name": "skill:real-user-monitoring",
+      "description": "Specify or review browser web-vitals instrumentation, metric lifecycle, receiver ingestion or population p75 reporting.",
+      "input": {
+        "hint": "arguments"
+      },
+      "source": "skill"
+    },
+    {
+      "name": "skill:robots-analysis",
+      "description": "Determine bot-specific robots matching and distinguish an offline policy result from live fetch or index state.",
+      "input": {
+        "hint": "arguments"
+      },
+      "source": "skill"
+    },
+    {
+      "name": "skill:seo-change-monitoring",
+      "description": "Establish an SEO snapshot baseline, compare eligible revisions or recheck reported fixes without erasing history.",
+      "input": {
+        "hint": "arguments"
+      },
+      "source": "skill"
+    },
+    {
+      "name": "skill:seo-next-actions",
+      "description": "Choose one bounded next SEO action, resume an existing decision journal or prepare a capability-specific handoff.",
+      "input": {
+        "hint": "arguments"
+      },
+      "source": "skill"
+    },
+    {
+      "name": "skill:seo-publishing",
+      "description": "Prepare or execute an explicitly approved SEO content or metadata change through the existing CMS/framework with independent output readback.",
+      "input": {
+        "hint": "arguments"
+      },
+      "source": "skill"
+    },
+    {
+      "name": "skill:seo-release-checks",
+      "description": "Gate an exact SEO release candidate with required predicates, repeatable lab assertions and source-safe publication checks.",
+      "input": {
+        "hint": "arguments"
+      },
+      "source": "skill"
+    },
+    {
+      "name": "skill:seo-reporting",
+      "description": "Explain SEO results, comparable before-after changes or evidence-linked reports and teardown deliverables.",
+      "input": {
+        "hint": "arguments"
+      },
+      "source": "skill"
+    },
+    {
+      "name": "skill:seo-strategy",
+      "description": "Plan an evidence-backed SEO roadmap, site hierarchy or vertical-specific content-to-outcome strategy.",
+      "input": {
+        "hint": "arguments"
+      },
+      "source": "skill"
+    },
+    {
+      "name": "skill:serp-analysis",
+      "description": "Analyze a literal query SERP, result features, destination identity or search-experience page-type mismatch.",
+      "input": {
+        "hint": "arguments"
+      },
+      "source": "skill"
+    },
+    {
+      "name": "skill:site-seo-audit",
+      "description": "Audit site-wide crawl coverage, template-level defects and prioritized SEO repairs from bounded crawl evidence.",
+      "input": {
+        "hint": "arguments"
+      },
+      "source": "skill"
+    },
+    {
+      "name": "skill:sitemap-management",
+      "description": "Validate, reconcile or draft XML sitemaps and indexes without confusing discovery with indexing.",
+      "input": {
+        "hint": "arguments"
+      },
+      "source": "skill"
+    },
+    {
+      "name": "skill:structured-data",
+      "description": "Detect, draft and validate fact-bound structured data and compare a supplied injector with delivered page markup.",
+      "input": {
+        "hint": "arguments"
+      },
+      "source": "skill"
+    },
+    {
+      "name": "skill:technical-seo",
+      "description": "Diagnose crawl, canonical, rendering, transport and migration failures using explicit technical evidence.",
+      "input": {
+        "hint": "arguments"
+      },
+      "source": "skill"
+    },
+    {
+      "name": "skill:url-submission",
+      "description": "Prepare or reconcile an explicitly approved search URL submission batch without treating receipts as indexing.",
+      "input": {
+        "hint": "arguments"
+      },
+      "source": "skill"
+    },
+    {
+      "name": "skill:web-archive-research",
+      "description": "Recover dated page versions and historical link evidence while separating archive catalogs, metadata and original content.",
+      "input": {
+        "hint": "arguments"
+      },
+      "source": "skill"
+    },
+    {
+      "name": "skill:web-performance",
+      "description": "Diagnose page speed or Core Web Vitals from controlled lab runs, interaction traces and clearly scoped field evidence.",
+      "input": {
+        "hint": "arguments"
+      },
+      "source": "skill"
+    }
+  ],
+  "system_advertised_names": [
+    "agent-readiness",
+    "ai-visibility-tracking",
+    "backlink-analysis",
+    "business-context",
+    "citation-source-analysis",
+    "comparison-pages",
+    "competitor-gap-analysis",
+    "content-brief",
+    "content-optimization",
+    "content-writing",
+    "custom-extraction",
+    "domain-recon",
+    "ecommerce-seo",
+    "geo-content-optimization",
+    "geo-query-research",
+    "gsc-opportunities",
+    "image-seo",
+    "indexing-diagnostics",
+    "internal-linking",
+    "international-seo",
+    "keyword-clustering",
+    "keyword-page-mapping",
+    "keyword-research",
+    "link-prospecting",
+    "link-reclamation",
+    "local-seo",
+    "maps-visibility",
+    "organic-analytics",
+    "page-seo-audit",
+    "programmatic-seo",
+    "rank-tracking",
+    "real-user-monitoring",
+    "robots-analysis",
+    "seo-change-monitoring",
+    "seo-next-actions",
+    "seo-publishing",
+    "seo-release-checks",
+    "seo-reporting",
+    "seo-strategy",
+    "serp-analysis",
+    "site-seo-audit",
+    "sitemap-management",
+    "structured-data",
+    "technical-seo",
+    "url-submission",
+    "web-archive-research",
+    "web-performance",
+    "skill",
+    "agent",
+    "history",
+    "session",
+    "local",
+    "proc",
+    "ssh",
+    "issue",
+    "git",
+    "mcp",
+    "omp"
+  ],
+  "overlay": "skills:\n  enabled: true\n  enableSkillCommands: true\n  enablePiUser: false\n  enablePiProject: false\n  enableAgentsUser: false\n  enableAgentsProject: false\n  enableClaudeProject: false\n  customDirectories:\n    - ${REPO}/skills\n  ignoredSkills: []\n  manualSkills: []\n  includeSkills:\n    - agent-readiness\n    - ai-visibility-tracking\n    - backlink-analysis\n    - business-context\n    - citation-source-analysis\n    - comparison-pages\n    - competitor-gap-analysis\n    - content-brief\n    - content-optimization\n    - content-writing\n    - custom-extraction\n    - domain-recon\n    - ecommerce-seo\n    - geo-content-optimization\n    - geo-query-research\n    - gsc-opportunities\n    - image-seo\n    - indexing-diagnostics\n    - internal-linking\n    - international-seo\n    - keyword-clustering\n    - keyword-page-mapping\n    - keyword-research\n    - link-prospecting\n    - link-reclamation\n    - local-seo\n    - maps-visibility\n    - organic-analytics\n    - page-seo-audit\n    - programmatic-seo\n    - rank-tracking\n    - real-user-monitoring\n    - robots-analysis\n    - seo-change-monitoring\n    - seo-next-actions\n    - seo-publishing\n    - seo-release-checks\n    - seo-reporting\n    - seo-strategy\n    - serp-analysis\n    - site-seo-audit\n    - sitemap-management\n    - structured-data\n    - technical-seo\n    - url-submission\n    - web-archive-research\n    - web-performance\nextensions: []\nlsp:\n  enabled: false\ncontextFiles:\n  extra: []\n",
+  "supported_schema": {
+    "skills.registryUrl": {
+      "value": "https://skills.omp.sh",
+      "type": "string",
+      "description": "Skillshare registry used by `omp skill` to install, search, and publish skills (https://host[:port])"
+    },
+    "skills.enabled": {
+      "value": true,
+      "type": "boolean",
+      "description": ""
+    },
+    "skills.enableSkillCommands": {
+      "value": true,
+      "type": "boolean",
+      "description": "Register skills as /skill:name commands"
+    },
+    "skills.enableClaudeProject": {
+      "value": true,
+      "type": "boolean",
+      "description": ""
+    },
+    "skills.enablePiUser": {
+      "value": true,
+      "type": "boolean",
+      "description": ""
+    },
+    "skills.enablePiProject": {
+      "value": true,
+      "type": "boolean",
+      "description": ""
+    },
+    "skills.enableAgentsUser": {
+      "value": true,
+      "type": "boolean",
+      "description": ""
+    },
+    "skills.enableAgentsProject": {
+      "value": true,
+      "type": "boolean",
+      "description": ""
+    },
+    "skills.customDirectories": {
+      "value": [],
+      "type": "array",
+      "description": ""
+    },
+    "skills.ignoredSkills": {
+      "value": [],
+      "type": "array",
+      "description": ""
+    },
+    "skills.manualSkills": {
+      "value": [],
+      "type": "array",
+      "description": ""
+    },
+    "skills.includeSkills": {
+      "value": [],
+      "type": "array",
+      "description": ""
+    }
+  },
+  "exact_repository_set": true,
+  "isolation_correction": "Initial five root toggles left unconditional managed skills visible (93); exact includeSkills allowlist removed those extras before accepted semantic runs. Aborted initial runs are not acceptance evidence."
+}

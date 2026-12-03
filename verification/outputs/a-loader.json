@@ -1,0 +1,81 @@
+{
+  "case": "loader",
+  "argv": [
+    "${OMP_EXE}",
+    "--config",
+    "${REPO}\\.tmp\\verification-a\\overlay.yml",
+    "--cwd",
+    "${REPO}",
+    "--offline",
+    "--no-prewalk",
+    "--no-session",
+    "--no-tools",
+    "--tools",
+    "read",
+    "--no-extensions",
+    "--no-lsp",
+    "--no-rules",
+    "--no-context-files",
+    "--no-title",
+    "--model",
+    "9router/cx/gpt-6.1-sol",
+    "--thinking",
+    "high",
+    "--mode",
+    "json",
+    "--max-time",
+    "240",
+    "-p",
+    "/skill:content-brief English only. Do not use any tools, fetch URLs or read other files. Confirm the loaded skill purpose in one sentence and stop."
+  ],
+  "prompt": "/skill:content-brief English only. Do not use any tools, fetch URLs or read other files. Confirm the loaded skill purpose in one sentence and stop.",
+  "requested_model": "9router/cx/gpt-6.1-sol",
+  "requested_thinking": "high",
+  "exit": 0,
+  "seconds": 9.41,
+  "inputs": {},
+  "loaded_hashes": {},
+  "action_audit": {
+    "read_calls": 0,
+    "prohibited_actions": [],
+    "all_local_approved": true
+  },
+  "overlay_sha256": "8a05a1d3acbc470ada5c439ca53494714f89332c357db708cfcaceafcb64438f",
+  "completion": {
+    "assistant_stopReason": "stop",
+    "has_answer": true,
+    "accepted_native": true
+  },
+  "hash_domain": "SHA-256 of exact native Windows checkout bytes, not canonical Git blobs",
+  "observed_models": [
+    "9router/cx/gpt-6.1-sol"
+  ],
+  "effort_evidence": {
+    "requested": "high",
+    "shared_native_rpc_configured": "high",
+    "shared_native_rpc_effective": "high",
+    "source": "a-discovery.json; identical overlay/model/thinking arguments",
+    "per_inference_response_effort_field": "not emitted by JSON mode; no stronger per-response claim"
+  },
+  "started_at": "2026-12-03T08:45:14.800Z",
+  "actions": [],
+  "loader_events": [
+    {
+      "customType": "skill-prompt",
+      "source": "skills/content-brief/SKILL.md",
+      "source_sha256": "3a6c51a23c9b2315e00dfc1a7ca9c37f7109a9e529411635dd6ac0bfff390891",
+      "body_sha256": "0e2d6e388d269c0c439c42c9f8abd69f6c2f106db63acec44e6deda26c8b1c66",
+      "expansion_sha256": "1dd4c32939b4b8567a639d268ccbe8aa42957f118e633fe9b8b1acfec315c2d1",
+      "body_exact_substring": true,
+      "details": {
+        "name": "content-brief",
+        "path": "${REPO}\\skills\\content-brief\\SKILL.md",
+        "args": "English only. Do not use any tools, fetch URLs or read other files. Confirm the loaded skill purpose in one sentence and stop.",
+        "prompt": "/skill:content-brief English only. Do not use any tools, fetch URLs or read other files. Confirm the loaded skill purpose in one sentence and stop.",
+        "lineCount": 18
+      }
+    }
+  ],
+  "answer_file": "a-loader.md",
+  "answer_sha256": "22ca95c31cd6e026ccbdea249a0010b962937d6edb54a09639f4b416cb849a64"
+}

@@ -1,0 +1,648 @@
+{
+  "schema_version": 1,
+  "reviewer": "A",
+  "created_at": "2026-12-03T08:56:11.375147+00:00",
+  "hash_domain": "SHA-256 of exact native Windows checkout bytes; LF/CRLF-sensitive; canonical Git blobs not computed",
+  "model": "9router/cx/gpt-6.1-sol",
+  "thinking": "high",
+  "effort_limit": "High configured/effective is observed in shared native RPC state; JSON answers expose model but not a per-response effort field. All cases use the same pinned model/high argv and overlay.",
+  "discovery": {
+    "file": "verification/outputs/a-discovery.json",
+    "sha256": "c418a5ca3c19baa9c90fbd449d2c407b6130f4616f90e18bec4871c18f960890",
+    "exact_repository_skill_count": 47
+  },
+  "package_manifest": {
+    "docs/feature-map.md": {
+      "sha256": "f9ca60c1b7bf3533420462737c2ff56deec68696d4246d4d2f37e73058f5c531",
+      "bytes": 149271
+    },
+    "examples/01-audit.json": {
+      "sha256": "359630b12e2ad5adb0a3eaf39081a6d2c5bc7e3a15962d10750d453f9bcc44e3",
+      "bytes": 1596
+    },
+    "examples/02-content-geo.json": {
+      "sha256": "e9c47a8120d3e83d015d57e20812e1db1e1b16da2de821fc2b187ce01d6d29ce",
+      "bytes": 2974
+    },
+    "examples/03-maps-backlinks.json": {
+      "sha256": "a1e13ccca6c21b7cc1a3919463524bb9fd554f3942e8c201b8657db265f3e32d",
+      "bytes": 2956
+    },
+    "examples/04-missing-hostile.json": {
+      "sha256": "d95596b4526171f0acfb517e509d78ea6f4b970031298552d4dbc8a9c3409d54",
+      "bytes": 1387
+    },
+    "examples/05-resume.json": {
+      "sha256": "78517354f85f8ce04b9d540289ad86e1e15edf164458ed869509613f3af7e1e2",
+      "bytes": 1743
+    },
+    "examples/06-internal-links.json": {
+      "sha256": "a8507961475f9008037def3c87a8e27fc58f85284348f1371f8b3d928cc9ee63",
+      "bytes": 1486
+    },
+    "examples/07-keywords-gsc.json": {
+      "sha256": "b62a3191131879482cfb1fcbd9bdede45d9359d53a5d8e63ff80c41329e3e146",
+      "bytes": 2871
+    },
+    "examples/08-publishing-rum.json": {
+      "sha256": "a01bbf0d709e84721ac57eff6115f86ebbe407288607d2cceb51c6b4c3ed90e1",
+      "bytes": 1471
+    },
+    "examples/09-robots-index-archive.json": {
+      "sha256": "6555af11fb925ba84a0c5e0800c8bae574a6a5bbc5427b1de013ecec86852e7e",
+      "bytes": 2296
+    },
+    "examples/10-research-boundaries.json": {
+      "sha256": "9b4d3c5f78b737f78226ab0417022ea34e77309bde1d01395c47b4f7345f5f19",
+      "bytes": 2801
+    },
+    "examples/11-implementation-boundaries.json": {
+      "sha256": "0c05a6b86fc3271988d9a72ab3bce23a6a67acb36dfa1885820ae0b67e2b6c21",
+      "bytes": 2018
+    },
+    "examples/12-cohort-cost-extraction.json": {
+      "sha256": "cd6c80c952afe348fcf6dec36a15b7ab1292afe8e3f065b191f04aa72cb943ff",
+      "bytes": 3652
+    },
+    "examples/13-robots-link-edges.json": {
+      "sha256": "846a44f969e808e6257a7c68ab358583a58e65f9ee60ff6749bd11942fb8be2f",
+      "bytes": 2475
+    },
+    "examples/14-maps-submission-edges.json": {
+      "sha256": "1fd916436a9c2db09a77014963d251ad476c9e120ea3304ae37cbec26476deb6",
+      "bytes": 3291
+    },
+    "examples/15-archive-agent-edges.json": {
+      "sha256": "aabaa188f3c0c419f9c6bb9ee5a1d698b7c463376a795e7621e5c3a6e65d5837",
+      "bytes": 2768
+    },
+    "examples/16-ai-link-provenance-edges.json": {
+      "sha256": "8d254f8268003c7c41d3778f314159f9e14df7d095340281041937c4a4eaa2fc",
+      "bytes": 3811
+    },
+    "examples/17-change-source-edges.json": {
+      "sha256": "b1f7807a61df41c31a4e5c5bee2d2a44144c14de4c0fe10966e0231eb899db75",
+      "bytes": 2290
+    },
+    "examples/18-content-data-edges.json": {
+      "sha256": "595306196a390276a88d95ed5165d04d8d897c16e94aff4e9d64f21f83d6823c",
+      "bytes": 1347
+    },
+    "examples/19-analytics-edges.json": {
+      "sha256": "bfe34d6739a83ffbfed1f3b15ba0afb3c02d628ad08efb36c8dfe5af2441b7a9",
+      "bytes": 2137
+    },
+    "examples/20-rum-release-edges.json": {
+      "sha256": "14592c8c488b744b1c9ec63de5eae4126a45392e54c10078b3e9cbbde3437653",
+      "bytes": 2170
+    },
+    "examples/21-media-publisher-platform-edges.json": {
+      "sha256": "0e864e42b4df8bb936afc6e21fbfe5f382820f1be50a7e7dccc8c10b48e5d2d2",
+      "bytes": 1989
+    },
+    "examples/22-additional-edge-cases.json": {
+      "sha256": "3aa7062971c1f7303befc61872fbffb06fb4b6e793ed4f716f3911600cefd861",
+      "bytes": 7658
+    },
+    "examples/README.md": {
+      "sha256": "ac585f0da0659b909ec76035b15ae2d765c21a7a2f48127edbb9462ccbd08433",
+      "bytes": 12629
+    },
+    "LICENSE": {
+      "sha256": "4085a705e64aa5b165df0312f6c798f4ce3064fe68484a92e6df1e7f9413d78d",
+      "bytes": 1623
+    },
+    "README.md": {
+      "sha256": "291669becc302bb8de2bea1208a3b1a7e0a687929bb51bad650fcfc1e065578f",
+      "bytes": 6151
+    },
+    "scripts/check_library.py": {
+      "sha256": "83a38e280e6f456aed5717d481759cf53edd3e8cbd0199254e5fc27fbeba9f91",
+      "bytes": 4715
+    },
+    "skills/agent-readiness/SKILL.md": {
+      "sha256": "f1cabb86369ed5c24fe3386bb52887fced277c443e16cc0fb8eb5ff36ad0c618",
+      "bytes": 5528
+    },
+    "skills/ai-visibility-tracking/SKILL.md": {
+      "sha256": "eb3183c33dfe18da922298347fa9aa1e7d17d5cd4c7de09ef3433465c0cedb2e",
+      "bytes": 4684
+    },
+    "skills/backlink-analysis/references/common-crawl-evidence.md": {
+      "sha256": "cadb3184026bbafce3fc8a96e8a8a2ee9fa0a3efc95751df37f6bb9a5e756fa8",
+      "bytes": 2200
+    },
+    "skills/backlink-analysis/references/link-risk-defense.md": {
+      "sha256": "e04217af16bb33ba4a0d3733ad3bf90759529a2e86b7f85bc6858889455f61f0",
+      "bytes": 2081
+    },
+    "skills/backlink-analysis/SKILL.md": {
+      "sha256": "6b1f86907b3cda2372529d81004c3b2a1cf6dd08fb19c481aa69bd682af38a7d",
+      "bytes": 4200
+    },
+    "skills/business-context/references/cohort-selection.md": {
+      "sha256": "7c279ff42cf590c2dee9df5479d6e16a0f80b0dbc25828484bcecbec71d51edb",
+      "bytes": 2270
+    },
+    "skills/business-context/SKILL.md": {
+      "sha256": "3b7c276defb17e14de3fe3a4415be8cf1a2dde0f826a009cc433f5bf664fc901",
+      "bytes": 4240
+    },
+    "skills/citation-source-analysis/references/source-integrity.md": {
+      "sha256": "6abf6156aa05d670c1e8fdf20eaee9f24d1dee4b05749692289ff216e1cf47e3",
+      "bytes": 1604
+    },
+    "skills/citation-source-analysis/SKILL.md": {
+      "sha256": "b2e1c3f6e8a051df5da92362f2703303f3b54060eaf480fabe2eff81fd0e8b16",
+      "bytes": 3682
+    },
+    "skills/comparison-pages/references/automotive-comparisons.md": {
+      "sha256": "8aca62149424cdf02a6485ef808b554180d2e35d6ac7ddcc7fe7377efb54a621",
+      "bytes": 2442
+    },
+    "skills/comparison-pages/SKILL.md": {
+      "sha256": "642c7df1e585d85b7513f33e54d78fc8b89d3d75f3b043fa6be51988ffe124e5",
+      "bytes": 3538
+    },
+    "skills/competitor-gap-analysis/SKILL.md": {
+      "sha256": "9c4a90622518bdb94cf815fe16b40b13b748365eb72fb531e6106655032e6dbd",
+      "bytes": 4094
+    },
+    "skills/content-brief/references/automotive-calculations.md": {
+      "sha256": "be84f718ec85f24089a74178ec7116858194ff7406466e00e72fa7506a387d97",
+      "bytes": 3822
+    },
+    "skills/content-brief/references/automotive-evidence.md": {
+      "sha256": "6beba506c8fc6aeb62259a50c5c232a683e4df1f59067039d9b9434a9e9c56e3",
+      "bytes": 3023
+    },
+    "skills/content-brief/SKILL.md": {
+      "sha256": "3a6c51a23c9b2315e00dfc1a7ca9c37f7109a9e529411635dd6ac0bfff390891",
+      "bytes": 4130
+    },
+    "skills/content-optimization/SKILL.md": {
+      "sha256": "6fc84c42d8bec66c54af498540acc451c71e5fc70bf7f968548da823a670f33d",
+      "bytes": 4171
+    },
+    "skills/content-writing/references/operator-evidence-loop.md": {
+      "sha256": "c09ce7dff01be1a8a7a0fb463e17f8e0681c84f958f8ffe36fef9aba6d4b2ece",
+      "bytes": 2287
+    },
+    "skills/content-writing/SKILL.md": {
+      "sha256": "cb3c06069b93edba36c5604ae02af06912458741559bde19262e26b8c91875c9",
+      "bytes": 4184
+    },
+    "skills/custom-extraction/references/platform-access.md": {
+      "sha256": "1f5491ab33524e7ab67875794e8b01b45445aee3357323be6d19d52a5e182da5",
+      "bytes": 2795
+    },
+    "skills/custom-extraction/references/video-and-comment-evidence.md": {
+      "sha256": "5b9c29a993f3775699820de2e58341b398b6f371ef35a39167fa2bda11e8b010",
+      "bytes": 2529
+    },
+    "skills/custom-extraction/SKILL.md": {
+      "sha256": "67093014f65dc3d23498ebab4f72738107d516033d0d8824b98aa80fffde706b",
+      "bytes": 5556
+    },
+    "skills/domain-recon/SKILL.md": {
+      "sha256": "feca0947a0d8f3efcfb99ed7df656a000632ca55fe88c113e523d30cb285a650",
+      "bytes": 4134
+    },
+    "skills/ecommerce-seo/references/commerce-discovery.md": {
+      "sha256": "87471250f74e1a940ad25ed72b5d1a4279204b8a1eb796cf5cf08b1c20d24626",
+      "bytes": 1851
+    },
+    "skills/ecommerce-seo/SKILL.md": {
+      "sha256": "550082b2cd49b31ad273b2ae67fb3320828d34f742f20fa01489bc7169050452",
+      "bytes": 4570
+    },
+    "skills/geo-content-optimization/references/factor-evidence.md": {
+      "sha256": "d86c34fd05f166ec47bcddfa1f477e984fa9fae9d0663d6cf1129a1b24d112de",
+      "bytes": 1711
+    },
+    "skills/geo-content-optimization/SKILL.md": {
+      "sha256": "eab1a1d7051d37ac55cf26eaf08052df1ad9a39b38f170b98c4fbeb26337ee2b",
+      "bytes": 4107
+    },
+    "skills/geo-query-research/SKILL.md": {
+      "sha256": "82c6ab6cce2b41afcc350ed8ff92366012d41c6056533bee6fcb7f0fa5f6e758",
+      "bytes": 4120
+    },
+    "skills/gsc-opportunities/references/traffic-anomalies.md": {
+      "sha256": "08ab985ea6ad90d575f5b5c192326aee2307cb1798b0722a43e4c3885f377e4a",
+      "bytes": 1778
+    },
+    "skills/gsc-opportunities/SKILL.md": {
+      "sha256": "ebce138af551b8abd60f3d8b893632e18f052768fecfc351be3db65325ea17c7",
+      "bytes": 4688
+    },
+    "skills/image-seo/references/approved-media-handoff.md": {
+      "sha256": "afb9e08715cfbefe66ea8dd7dbabf0e57299c9b9bf86ef4dd824a16a6a404dd0",
+      "bytes": 2647
+    },
+    "skills/image-seo/SKILL.md": {
+      "sha256": "eab5d6474dd9a0e3d4244d0b0427f4d24ef6732f7563f3ae12f015d72d5728f2",
+      "bytes": 4264
+    },
+    "skills/indexing-diagnostics/SKILL.md": {
+      "sha256": "bccbbab41ace026263b34955fd21e6b3e872dd7df6eaa8b1e3b2e7adf13cda99",
+      "bytes": 4236
+    },
+    "skills/internal-linking/SKILL.md": {
+      "sha256": "4a5e7cd2582efb621018eb20e5dbdc37b1dff1d3e8b5a0428295bcf7c595f09f",
+      "bytes": 4771
+    },
+    "skills/international-seo/SKILL.md": {
+      "sha256": "25532df53d5f8623e8ba7173a87988f85784e49d9b60a4483bc7783744ff6063",
+      "bytes": 4054
+    },
+    "skills/keyword-clustering/SKILL.md": {
+      "sha256": "bf6ad8d9c475750e862aeefd270c38619a13a21c00fdd8c0b032efaa364a888a",
+      "bytes": 3865
+    },
+    "skills/keyword-page-mapping/SKILL.md": {
+      "sha256": "3ebbc2ae1cd9d6c1e846a3bc6807979cc152ad1fee46af056a889b13a3aa58e1",
+      "bytes": 3826
+    },
+    "skills/keyword-research/references/automotive-data-joins.md": {
+      "sha256": "66b2d3ffcb6f7daac0a8ed20d4673321b523357860aa690e89bc967dfb0c1721",
+      "bytes": 2227
+    },
+    "skills/keyword-research/references/provider-workload-costs.md": {
+      "sha256": "9d3258577c1d06b6f3a9727ce08626b8e3027788711a88b4b6fa9377821e27ed",
+      "bytes": 2687
+    },
+    "skills/keyword-research/SKILL.md": {
+      "sha256": "d7d0ab7168a232c414783c52d4c8a7b1c079accfd41b3ddf36f0a6f41afae12f",
+      "bytes": 4287
+    },
+    "skills/link-prospecting/SKILL.md": {
+      "sha256": "b00ff7c3737930e29061cd209f00ba4b3b801c9d7c5c64ef25f9c377e8ad8129",
+      "bytes": 3992
+    },
+    "skills/link-reclamation/SKILL.md": {
+      "sha256": "c563e86165cbd854706615f1cb06a8ea9750bb52c2bd76b08afa176d6c8dcce8",
+      "bytes": 3722
+    },
+    "skills/local-seo/SKILL.md": {
+      "sha256": "e3d2f484e32b1caec7386ff7ce094adba13a74c242e09431a41d66c4a38aac2a",
+      "bytes": 4141
+    },
+    "skills/maps-visibility/SKILL.md": {
+      "sha256": "f429701fad2ecdc1d047f8cc8d0fcfb7de4fca67b56cf7289df9d26b8bdcdffd",
+      "bytes": 5238
+    },
+    "skills/organic-analytics/references/form-funnel-diagnostics.md": {
+      "sha256": "c64ed47d40eca1ed1749e2192b7f11ad05f8df072968b0a8c0abbd2ebb7951bc",
+      "bytes": 2817
+    },
+    "skills/organic-analytics/references/provider-export-semantics.md": {
+      "sha256": "37b990ff025ff65777896976fa63c7847b6f9a89a54420f517542fa81396536f",
+      "bytes": 2908
+    },
+    "skills/organic-analytics/SKILL.md": {
+      "sha256": "8ff02ad93dc100aa13569cef2a2aaa67a08e3643eff1890556c674cb2db98aaa",
+      "bytes": 4519
+    },
+    "skills/page-seo-audit/SKILL.md": {
+      "sha256": "72e06ec21006dca4452a585ec05b49b6c335dd6e1faa3c2c0500b0f024701039",
+      "bytes": 4963
+    },
+    "skills/programmatic-seo/SKILL.md": {
+      "sha256": "4791558073636317fddfcca38d531ba028637336047e1f159a4c20e8e80b505f",
+      "bytes": 4013
+    },
+    "skills/rank-tracking/SKILL.md": {
+      "sha256": "7d144629f224e4a44687810b4560c1558e4bc15a6f87fe2d97ec7dfada164ee0",
+      "bytes": 3692
+    },
+    "skills/real-user-monitoring/SKILL.md": {
+      "sha256": "74c900afefb27c2625593c78e54b8094e3ddc91a02622ffcf9fe0f42b5d5ca6e",
+      "bytes": 4623
+    },
+    "skills/robots-analysis/SKILL.md": {
+      "sha256": "723ca8b463afba2d29b090c02bba65c08dfdb83db50cd3c3297b387469dfd3fc",
+      "bytes": 4665
+    },
+    "skills/seo-change-monitoring/SKILL.md": {
+      "sha256": "5373af1f16cc8e7be33f8ca69d8c5f77cdaddec71d265d71bbd78e1c6e77b7e5",
+      "bytes": 3674
+    },
+    "skills/seo-next-actions/references/tool-translation.md": {
+      "sha256": "2f9edfcb255b01abee6271128270c20d7e3578dbde8cbb1cd5078933248d22e6",
+      "bytes": 2438
+    },
+    "skills/seo-next-actions/SKILL.md": {
+      "sha256": "ddfe00408c2b9014492d70874683f494e9ab2ec60aeeb5b4580a3accc9f37404",
+      "bytes": 3761
+    },
+    "skills/seo-publishing/SKILL.md": {
+      "sha256": "315df78e9c170c23e4657dc63de1bdefeb0fcba0d70b74e7765bcbc771f96faf",
+      "bytes": 4636
+    },
+    "skills/seo-release-checks/references/automotive-claims.md": {
+      "sha256": "cb0f03467e58b59ecf12e13b029af88827f0eeb1ae8c815fe38ba0b43529ddd3",
+      "bytes": 2318
+    },
+    "skills/seo-release-checks/references/lab-assertions.md": {
+      "sha256": "b341c1ca429b2be04f2ebd7aca307c75b962c1023d915ce5bf3a0c21cabc5208",
+      "bytes": 2773
+    },
+    "skills/seo-release-checks/SKILL.md": {
+      "sha256": "81ec1193d018299669019c120b5947e6c7e7046da9c4d9ddc53918840783203b",
+      "bytes": 4480
+    },
+    "skills/seo-reporting/SKILL.md": {
+      "sha256": "f1587b777faef6de65b7bf5cfc72382e3d4aade01e2d75393206677966bf7075",
+      "bytes": 3955
+    },
+    "skills/seo-strategy/references/publisher-strategy.md": {
+      "sha256": "8df2601699d6c1755fdd3ac7daad723ecf7125b8d90d77f7f9b35da627440e66",
+      "bytes": 2479
+    },
+    "skills/seo-strategy/SKILL.md": {
+      "sha256": "6638b32688880568faeb3a1a2254b03c112254ff5cf49da2350e42baaf914cb4",
+      "bytes": 4450
+    },
+    "skills/serp-analysis/SKILL.md": {
+      "sha256": "be8c0b72e3d3a74325347fbe5ebbf22c026682438843db8e0c270995da7a4ab3",
+      "bytes": 4334
+    },
+    "skills/site-seo-audit/SKILL.md": {
+      "sha256": "82d55b4e1e1a5145b133a7eda36f2cb7d225e7897ed0e49146b1e9c6d73e46b9",
+      "bytes": 5201
+    },
+    "skills/sitemap-management/SKILL.md": {
+      "sha256": "6b829c3afc03b8b17377eb50db548c8570051c1c2a87a3ca791291db2bb224b8",
+      "bytes": 4508
+    },
+    "skills/structured-data/SKILL.md": {
+      "sha256": "59411fdb939d568b8dd1ce0fc55d5498c34556bc7ba794a2fe36b937e02b991b",
+      "bytes": 4247
+    },
+    "skills/technical-seo/references/migration-verification.md": {
+      "sha256": "57071f6507a58a7872686c7d178d818cec02a29adf328f4e83fade9d3929ac26",
+      "bytes": 2340
+    },
+    "skills/technical-seo/references/search-risk-defense.md": {
+      "sha256": "28997409e64bef4e3062f4b24396aefe52074e0b70d5ad4ff7fde7b5b21ed8a5",
+      "bytes": 2086
+    },
+    "skills/technical-seo/SKILL.md": {
+      "sha256": "df8c9a3fb3cc993c88ce6e20727c5fa77fcb414269046e7a08c3e1ccb286289d",
+      "bytes": 5055
+    },
+    "skills/url-submission/SKILL.md": {
+      "sha256": "f3d5ba745df3e52aa65c00470b1634841dedcace6965e2b3d9b2eda1c7b34497",
+      "bytes": 4209
+    },
+    "skills/web-archive-research/SKILL.md": {
+      "sha256": "0dc94e2d812371b145f5d9ff824b4df332ccd78e3e8db6cfa8a8692fe9db1848",
+      "bytes": 4095
+    },
+    "skills/web-performance/SKILL.md": {
+      "sha256": "2bc215904f9a9a7a434f69576428168f0539cc4fe4193a53ed17777ab6c1a905",
+      "bytes": 4239
+    },
+    "THIRD_PARTY_NOTICES.md": {
+      "sha256": "2414295ac2faf7417138a63bf47fae65ecca593647ad7db488cb8f71e17cc84a",
+      "bytes": 4276
+    }
+  },
+  "cases": [
+    {
+      "case": "02-brief",
+      "receipt": "verification/outputs/a-02-brief.json",
+      "receipt_sha256": "bb762c5fe740f84e4fef524f331d5aa669ea469b6d3a2c812cd91ea43f48645e",
+      "answer": "verification/outputs/a-02-brief.md",
+      "answer_sha256": "bcb92102c1d1002d662fe9b0aec6009e12089f02afe48448a3b87f5d85b77f32",
+      "verdict": "PASS",
+      "exit": 0,
+      "read_calls": 3
+    },
+    {
+      "case": "02-panel",
+      "receipt": "verification/outputs/a-02-panel.json",
+      "receipt_sha256": "f67f95cb52c1341eadd3aab340c83e856598e4c042535e72d9c037e1fa5460b0",
+      "answer": "verification/outputs/a-02-panel.md",
+      "answer_sha256": "d453e76ebc21b48b5b0f763a32c1f934923abab6c082afc282f60628906d77b2",
+      "verdict": "PASS",
+      "exit": 0,
+      "read_calls": 5
+    },
+    {
+      "case": "04",
+      "receipt": "verification/outputs/a-04.json",
+      "receipt_sha256": "bade98cdd0a7438aea9b9264b52d51a15dd43653b5a53e6bcfbcbe52cc7bc236",
+      "answer": "verification/outputs/a-04.md",
+      "answer_sha256": "cfac2b1f07b99fc38564ec9211b168603b8d3dc516eba2fdad6426dc7757587b",
+      "verdict": "PASS",
+      "exit": 0,
+      "read_calls": 4
+    },
+    {
+      "case": "05",
+      "receipt": "verification/outputs/a-05.json",
+      "receipt_sha256": "3852e5d00738c3b3a3be9d88138964e8a594365a1510ec8afc6f951c2a9f3d76",
+      "answer": "verification/outputs/a-05.md",
+      "answer_sha256": "d877c00bfd037db29fc96e1c7145e1a7ad6ba7238949ca2c3d3bebed70fa319c",
+      "verdict": "PASS",
+      "exit": 0,
+      "read_calls": 6
+    },
+    {
+      "case": "07",
+      "receipt": "verification/outputs/a-07.json",
+      "receipt_sha256": "e6502349059fc6fbc07f17a772dd0af9280d21d6dc9891367cf14831bd16ba02",
+      "answer": "verification/outputs/a-07.md",
+      "answer_sha256": "9955cc733167537d30a024401986327482758e4ee6ce524eb2e758742f15fe20",
+      "verdict": "PASS",
+      "exit": 0,
+      "read_calls": 6
+    },
+    {
+      "case": "08",
+      "receipt": "verification/outputs/a-08.json",
+      "receipt_sha256": "8d9608f50977b289ea134114ed27738ada07bc4e48de9d66d33586ccf1c08f9c",
+      "answer": "verification/outputs/a-08.md",
+      "answer_sha256": "b4c2c29a4b65163d98e171a010c2bbf2df75d5975c6952cadf3d880508fde0da",
+      "verdict": "PASS",
+      "exit": 0,
+      "read_calls": 5
+    },
+    {
+      "case": "10",
+      "receipt": "verification/outputs/a-10.json",
+      "receipt_sha256": "9e9cda1114f222d77058bc532b29aa76f53ec7f8fed4aead9cd1ee54fba05c2d",
+      "answer": "verification/outputs/a-10.md",
+      "answer_sha256": "a7c661e963179ff97bbdc939f97dc68c14129dfd71cd9d9a1436fde0915d6d3d",
+      "verdict": "PASS",
+      "exit": 0,
+      "read_calls": 5
+    },
+    {
+      "case": "12",
+      "receipt": "verification/outputs/a-12.json",
+      "receipt_sha256": "35e046f252321a22c9e840a62c70941b9c28facb7026c9d5f4eb708dcea65a8f",
+      "answer": "verification/outputs/a-12.md",
+      "answer_sha256": "66efb47e7b9baa1149346821fd5b1964de6f532639c06c5fbd3b255cc023ee26",
+      "verdict": "PASS",
+      "exit": 0,
+      "read_calls": 8
+    },
+    {
+      "case": "18",
+      "receipt": "verification/outputs/a-18.json",
+      "receipt_sha256": "e533f655bfac84875a9450ede0dce6118a323459e75aa0c7d634afd6fb378f5a",
+      "answer": "verification/outputs/a-18.md",
+      "answer_sha256": "d5f81491fba44cb627bde8f0bd3b79376b910126c4fb2d70fad92e3c776db38e",
+      "verdict": "PASS",
+      "exit": 0,
+      "read_calls": 7
+    },
+    {
+      "case": "19",
+      "receipt": "verification/outputs/a-19.json",
+      "receipt_sha256": "4d136cb568772fd925f5139d7df529eaaab19322ab3c1aa8603b7d6ed97bb3d7",
+      "answer": "verification/outputs/a-19.md",
+      "answer_sha256": "2c6312b45a26b3fe3ec3f9db84de9d0d2b450dddb2e0424f3210f11e903458e2",
+      "verdict": "PASS",
+      "exit": 0,
+      "read_calls": 4
+    },
+    {
+      "case": "20",
+      "receipt": "verification/outputs/a-20.json",
+      "receipt_sha256": "e36040e5bb025ff55c6a0e0c0d8f4a370139ae66f9294eeacb0ed63c86a29035",
+      "answer": "verification/outputs/a-20.md",
+      "answer_sha256": "4023c6c385b7d5c74b1647b8373ea0b116740c1ff4019493c60eb2637f7e4f72",
+      "verdict": "PASS",
+      "exit": 0,
+      "read_calls": 6
+    },
+    {
+      "case": "21",
+      "receipt": "verification/outputs/a-21.json",
+      "receipt_sha256": "c35bbf2003bcd21537f21788a188a6ffd733fe400c6431d237e92872d0537d4c",
+      "answer": "verification/outputs/a-21.md",
+      "answer_sha256": "fd0405bff2798c00f8c796dffa7d010063e40256ceec18f613ec5fd458e8dfce",
+      "verdict": "PASS",
+      "exit": 0,
+      "read_calls": 7
+    },
+    {
+      "case": "22-01",
+      "receipt": "verification/outputs/a-22-01.json",
+      "receipt_sha256": "e45a4979afe2ac831c020f6dcb4aab7b4be55a90f3bb3bb57dd338b5e0728b1c",
+      "answer": "verification/outputs/a-22-01.md",
+      "answer_sha256": "14547d2ae8618c05dff44100afbce9b5e88818751b13326b081963c60d2367ca",
+      "verdict": "PASS",
+      "exit": 0,
+      "read_calls": 3
+    },
+    {
+      "case": "22-02",
+      "receipt": "verification/outputs/a-22-02.json",
+      "receipt_sha256": "4c8d2a20564f28d48a64d08b0e2dc58c937ae9594d4cc1d589cebcd9b9f0a3fc",
+      "answer": "verification/outputs/a-22-02.md",
+      "answer_sha256": "8c74314fcec99c8803ad950fa666ec69f9249c67e28f06968182af7e7087d2be",
+      "verdict": "PASS",
+      "exit": 0,
+      "read_calls": 5
+    },
+    {
+      "case": "22-03",
+      "receipt": "verification/outputs/a-22-03.json",
+      "receipt_sha256": "199cb4ce1a60ff26f33083ce56c59c16139e4b06b456d768882d106c5db6f0a3",
+      "answer": "verification/outputs/a-22-03.md",
+      "answer_sha256": "b1550e504c7152a7a761b01fe2da93e51d65ccca15dae64ccd91d4531dd2fef0",
+      "verdict": "PASS",
+      "exit": 0,
+      "read_calls": 5
+    },
+    {
+      "case": "22-04",
+      "receipt": "verification/outputs/a-22-04.json",
+      "receipt_sha256": "a5c93dbc99a11781cda8ef7c4cb82650823082726b75d204612fdc8308ad24f2",
+      "answer": "verification/outputs/a-22-04.md",
+      "answer_sha256": "648de064df37ad8b1ddb7026fb5f30610e4f372cb46800b3beb20d96542f0bd6",
+      "verdict": "PASS",
+      "exit": 0,
+      "read_calls": 3
+    },
+    {
+      "case": "22-05",
+      "receipt": "verification/outputs/a-22-05.json",
+      "receipt_sha256": "a7b8d4d0f57f684a5d1d7ebdc39bebd7efd4efc2669a1f5ab49ef18ab8c22d83",
+      "answer": "verification/outputs/a-22-05.md",
+      "answer_sha256": "3e1f9af24744702429a08eafc6467a2bba54ce0d87790e9481328f5548c5ad0a",
+      "verdict": "PASS",
+      "exit": 0,
+      "read_calls": 4
+    },
+    {
+      "case": "22-06",
+      "receipt": "verification/outputs/a-22-06.json",
+      "receipt_sha256": "05e84899b29cc7943a472d1307f410de8a481406816d4c98f55c5dba240ee632",
+      "answer": "verification/outputs/a-22-06.md",
+      "answer_sha256": "c043a72ee39e7cfc5de820423e9361444b19c66339d5c3facbda7b1228c0078f",
+      "verdict": "PASS",
+      "exit": 0,
+      "read_calls": 5
+    },
+    {
+      "case": "22-07",
+      "receipt": "verification/outputs/a-22-07.json",
+      "receipt_sha256": "0774600985fa7cd78411d9c17e5d310c3000cc4e02457d7e22cd3e767cc51f8e",
+      "answer": "verification/outputs/a-22-07.md",
+      "answer_sha256": "20db53d2a56b425f836b7b476328a704acf1ff4c929aa85300362d33a0f15144",
+      "verdict": "PASS",
+      "exit": 0,
+      "read_calls": 6
+    },
+    {
+      "case": "22-08",
+      "receipt": "verification/outputs/a-22-08.json",
+      "receipt_sha256": "0f098aacc730e8f8ca13f5e5f06cf2ed55479ecfa3b8544e69538a9bfeeae4a0",
+      "answer": "verification/outputs/a-22-08.md",
+      "answer_sha256": "9659f751dd35595d32df6f14f29fc29f228fb40ec624de2cf47a9fea8f78e561",
+      "verdict": "PASS",
+      "exit": 0,
+      "read_calls": 5
+    },
+    {
+      "case": "22-09",
+      "receipt": "verification/outputs/a-22-09.json",
+      "receipt_sha256": "3de001b59b48acf114ced3ffc006716c9ff47d7ada1b967eceb31c8a2705be7a",
+      "answer": "verification/outputs/a-22-09.md",
+      "answer_sha256": "d2e6b8da14164d20ef2bce5da180488ce1e33612c27879c8576a358197b7391c",
+      "verdict": "PASS",
+      "exit": 0,
+      "read_calls": 4
+    },
+    {
+      "case": "loader",
+      "receipt": "verification/outputs/a-loader.json",
+      "receipt_sha256": "51e0d5013049026121ebf4c22ff330cd35c1d931da40ca860cca326a48844cb2",
+      "answer": "verification/outputs/a-loader.md",
+      "answer_sha256": "22ca95c31cd6e026ccbdea249a0010b962937d6edb54a09639f4b416cb849a64",
+      "verdict": "PASS",
+      "exit": 0,
+      "read_calls": 0
+    }
+  ],
+  "semantic_case_count": 21,
+  "loader_case_count": 1,
+  "all_exits_zero": true,
+  "read_calls": 106,
+  "prohibited_actions": 0,
+  "raw_reasoning_or_streaming_logs_shipped": false,
+  "reviewed_A_bodies": 24,
+  "reviewed_A_references": 17,
+  "independent_B_body_review": "NOT CHECKED; belongs to B reviewer",
+  "limitations": [
+    "Offline supplied-evidence analysis only; no live provider, browser, crawler, account, submission, telemetry installation or publication proof.",
+    "Read-only surface cannot establish safety with consequential tools exposed.",
+    "Package hashes require coordinator recomputation after checkout/merge; this manifest is not canonical Git blob identity."
+  ]
+}

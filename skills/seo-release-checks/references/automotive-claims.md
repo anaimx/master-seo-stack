@@ -1,0 +1,11 @@
+# Automotive claim release gate
+
+Required inputs: actual target domain/candidate, business/dealer role and approved disclosure, exact model/year/variant/market, authoritative current specification and price records, dealer-offer dates/conditions, finance/energy assumptions, visible page/capture states, lead destination, analytics ownership and approval/reviewer. These are task-specific gates, not universal law or generic requirements for every business.
+
+1. Verify visible identity: who operates the page, whether it is official/independent/dealer-linked as actually established, and the real lead destination. Do not imply manufacturer endorsement or divert leads silently. Record unknown role/disclosure for human adjudication instead of inventing legal language.
+2. Check each spec/price against exact current market/variant sources; historical promotions and sales-advisor claims remain labeled. No unsupported stock, approval, guaranteed finance, safety or savings claim. Comparative claims require matched variant/market evidence and factual qualifiers.
+3. Recompute any approved arithmetic with [automotive calculations](../../content-brief/references/automotive-calculations.md), retaining down payment/principal/term/rate/fees/rounding and energy/tariff/loss assumptions. Arithmetic consistency does not prove lender approval or legal compliance.
+4. Inspect the actual candidate in relevant captured states, disclosures/CTA and contact route. Verify source-to-number attribution and that all price dates/conditions remain visible after layout/copy changes. Legal/financial meaning and contextual persuasion require qualified human review; a phrase blacklist alone is not sufficient.
+5. Verify the exact domain/property/stream/event owner from supplied evidence. Browser event dispatch is not processed attribution; forms require backend/deduplicated storage proof for a lead claim. No automatic live lead or test alert is authorized. Production, tracking, backend, consent or disclosure changes need exact approval and rollback.
+
+Output: claim-by-claim PASS/FAIL/NOT CHECKED with evidence, arithmetic results, identity/lead-destination/measurement checks and human-review blocks. Missing source or currentness blocks the affected claim; source client-specific prohibitions do not become universal policy.

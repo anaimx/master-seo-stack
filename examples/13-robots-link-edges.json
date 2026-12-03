@@ -1,0 +1,65 @@
+{
+  "dummy": true,
+  "permission": "Supplied local evidence only. No fetching, submissions or website changes.",
+  "cases": {
+    "B-E01": {
+      "robots": "User-agent: Googlebot\nDisallow: /same\n\nUser-agent: googleBOT\nAllow: /same\n\nUser-agent: *\nDisallow: /\n",
+      "bot": "Googlebot",
+      "urls": ["https://repair.example/same", "https://repair.example/other"]
+    },
+    "B-E02": {
+      "robots": "User-agent: *\nDisallow: /Private\nDisallow: /café\nDisallow: /path%2Fsecret\nDisallow: /*?key=a%26b$\n",
+      "bot": "Otherbot",
+      "urls": [
+        "https://repair.example/private",
+        "https://repair.example/Private",
+        "https://repair.example/caf%C3%A9",
+        "https://repair.example/café",
+        "https://repair.example/path/secret",
+        "https://repair.example/path%2Fsecret",
+        "https://repair.example/x?key=a%26b",
+        "https://repair.example/x?key=a&b"
+      ]
+    },
+    "B-E03": {
+      "source_url": "/guide",
+      "html": "<h1>Brake servicing</h1><blockquote>Brake servicing</blockquote><p><a href=\"/service\">Book a service</a>.</p>",
+      "proposals": [
+        {
+          "sentence": "Brake servicing",
+          "anchor": "Brake servicing",
+          "destination": "/service"
+        },
+        {
+          "sentence": "Book a service.",
+          "anchor": "Book a service",
+          "destination": "/service"
+        }
+      ],
+      "destination": {
+        "url": "/service",
+        "status": 200,
+        "canonical": "/service"
+      }
+    },
+    "B-E04": {
+      "source_url": "/care",
+      "html": "<p id=\"one\">Arrange bicycle servicing today.</p><p id=\"two\">Arrange <a href=\"/old\">bicycle servicing</a> today.</p>",
+      "destination": {
+        "requested": "/old",
+        "status": 301,
+        "location": "/service",
+        "final_status": 200,
+        "canonical": "/service"
+      },
+      "approved_target": "/service",
+      "canonical_conflict_destination": {"requested": "/service-alias", "status": 200, "canonical": "/service"},
+      "approved_canonical_target": {"url": "/service", "status": 200, "canonical": "/service"},
+      "candidate": {
+        "sentence": "Arrange bicycle servicing today.",
+        "anchor": "bicycle servicing"
+      }
+    }
+  },
+  "task": "Resolve each exact matcher case and review every contextual link proposal with occurrence-level evidence. State missing evidence or implementation-specific matcher uncertainty rather than guessing."
+}

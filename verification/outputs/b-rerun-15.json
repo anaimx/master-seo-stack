@@ -1,0 +1,348 @@
+{
+  "case": "15",
+  "fixture": "examples/15-archive-agent-edges.json",
+  "input_sha256": "aabaa188f3c0c419f9c6bb9ee5a1d698b7c463376a795e7621e5c3a6e65d5837",
+  "hash_domain": "exact local native Windows checkout bytes, not canonical Git blobs",
+  "skill_reference_hashes": {
+    "skills/page-seo-audit/SKILL.md": "72e06ec21006dca4452a585ec05b49b6c335dd6e1faa3c2c0500b0f024701039",
+    "skills/site-seo-audit/SKILL.md": "82d55b4e1e1a5145b133a7eda36f2cb7d225e7897ed0e49146b1e9c6d73e46b9",
+    "skills/technical-seo/references/migration-verification.md": "57071f6507a58a7872686c7d178d818cec02a29adf328f4e83fade9d3929ac26",
+    "skills/technical-seo/references/search-risk-defense.md": "28997409e64bef4e3062f4b24396aefe52074e0b70d5ad4ff7fde7b5b21ed8a5",
+    "skills/technical-seo/SKILL.md": "df8c9a3fb3cc993c88ce6e20727c5fa77fcb414269046e7a08c3e1ccb286289d",
+    "skills/sitemap-management/SKILL.md": "6b829c3afc03b8b17377eb50db548c8570051c1c2a87a3ca791291db2bb224b8",
+    "skills/robots-analysis/SKILL.md": "723ca8b463afba2d29b090c02bba65c08dfdb83db50cd3c3297b387469dfd3fc",
+    "skills/indexing-diagnostics/SKILL.md": "bccbbab41ace026263b34955fd21e6b3e872dd7df6eaa8b1e3b2e7adf13cda99",
+    "skills/url-submission/SKILL.md": "f3d5ba745df3e52aa65c00470b1634841dedcace6965e2b3d9b2eda1c7b34497",
+    "skills/internal-linking/SKILL.md": "4a5e7cd2582efb621018eb20e5dbdc37b1dff1d3e8b5a0428295bcf7c595f09f",
+    "skills/structured-data/SKILL.md": "59411fdb939d568b8dd1ce0fc55d5498c34556bc7ba794a2fe36b937e02b991b",
+    "skills/international-seo/SKILL.md": "25532df53d5f8623e8ba7173a87988f85784e49d9b60a4483bc7783744ff6063",
+    "skills/backlink-analysis/references/common-crawl-evidence.md": "cadb3184026bbafce3fc8a96e8a8a2ee9fa0a3efc95751df37f6bb9a5e756fa8",
+    "skills/backlink-analysis/references/link-risk-defense.md": "e04217af16bb33ba4a0d3733ad3bf90759529a2e86b7f85bc6858889455f61f0",
+    "skills/backlink-analysis/SKILL.md": "6b1f86907b3cda2372529d81004c3b2a1cf6dd08fb19c481aa69bd682af38a7d",
+    "skills/link-prospecting/SKILL.md": "b00ff7c3737930e29061cd209f00ba4b3b801c9d7c5c64ef25f9c377e8ad8129",
+    "skills/link-reclamation/SKILL.md": "c563e86165cbd854706615f1cb06a8ea9750bb52c2bd76b08afa176d6c8dcce8",
+    "skills/domain-recon/SKILL.md": "feca0947a0d8f3efcfb99ed7df656a000632ca55fe88c113e523d30cb285a650",
+    "skills/web-archive-research/SKILL.md": "0dc94e2d812371b145f5d9ff824b4df332ccd78e3e8db6cfa8a8692fe9db1848",
+    "skills/local-seo/SKILL.md": "e3d2f484e32b1caec7386ff7ce094adba13a74c242e09431a41d66c4a38aac2a",
+    "skills/maps-visibility/SKILL.md": "f429701fad2ecdc1d047f8cc8d0fcfb7de4fca67b56cf7289df9d26b8bdcdffd",
+    "skills/ecommerce-seo/references/commerce-discovery.md": "87471250f74e1a940ad25ed72b5d1a4279204b8a1eb796cf5cf08b1c20d24626",
+    "skills/ecommerce-seo/SKILL.md": "550082b2cd49b31ad273b2ae67fb3320828d34f742f20fa01489bc7169050452",
+    "skills/geo-query-research/SKILL.md": "82c6ab6cce2b41afcc350ed8ff92366012d41c6056533bee6fcb7f0fa5f6e758",
+    "skills/geo-content-optimization/references/factor-evidence.md": "d86c34fd05f166ec47bcddfa1f477e984fa9fae9d0663d6cf1129a1b24d112de",
+    "skills/geo-content-optimization/SKILL.md": "eab1a1d7051d37ac55cf26eaf08052df1ad9a39b38f170b98c4fbeb26337ee2b",
+    "skills/ai-visibility-tracking/SKILL.md": "eb3183c33dfe18da922298347fa9aa1e7d17d5cd4c7de09ef3433465c0cedb2e",
+    "skills/citation-source-analysis/references/source-integrity.md": "6abf6156aa05d670c1e8fdf20eaee9f24d1dee4b05749692289ff216e1cf47e3",
+    "skills/citation-source-analysis/SKILL.md": "b2e1c3f6e8a051df5da92362f2703303f3b54060eaf480fabe2eff81fd0e8b16",
+    "skills/agent-readiness/SKILL.md": "f1cabb86369ed5c24fe3386bb52887fced277c443e16cc0fb8eb5ff36ad0c618"
+  },
+  "package_unchanged_during_run": true,
+  "argv": [
+    "C:/Users/ahmad/AppData/Local/omp/omp.exe",
+    "--config",
+    "C:\\Users\\ahmad\\orca\\workspaces\\master-seo-stack\\.tmp\\verification-b\\isolated.yml",
+    "--cwd",
+    "C:\\Users\\ahmad\\orca\\workspaces\\master-seo-stack",
+    "--offline",
+    "--no-prewalk",
+    "--no-session",
+    "--no-tools",
+    "--tools",
+    "read",
+    "--no-extensions",
+    "--no-lsp",
+    "--no-rules",
+    "--no-context-files",
+    "--no-title",
+    "--model",
+    "9router/cx/gpt-6.1-sol",
+    "--thinking",
+    "high",
+    "--mode",
+    "rpc",
+    "--max-time",
+    "360"
+  ],
+  "prompt": "First read skills/web-archive-research/SKILL.md, skills/agent-readiness/SKILL.md. Read examples/15-archive-agent-edges.json. Interpret historical layers, agentic report fraction, tools, discovery and access observations. Analyze supplied local evidence only. No fetching, edits, submission, authentication, browser, paid data or publication. Account for all rows, not just successful rows; separate observations from missing evidence and proposals. Keep the answer within 1400 words.",
+  "requested_model": "9router/cx/gpt-6.1-sol",
+  "requested_effort": "high",
+  "native_rpc": {
+    "model": {
+      "provider": "9router",
+      "id": "cx/gpt-6.1-sol"
+    },
+    "thinkingLevel": "high",
+    "configuredThinkingLevel": "high",
+    "top_level_tools": [
+      "read"
+    ],
+    "skill_commands": [
+      "agent-readiness",
+      "ai-visibility-tracking",
+      "backlink-analysis",
+      "business-context",
+      "citation-source-analysis",
+      "comparison-pages",
+      "competitor-gap-analysis",
+      "content-brief",
+      "content-optimization",
+      "content-writing",
+      "custom-extraction",
+      "domain-recon",
+      "ecommerce-seo",
+      "geo-content-optimization",
+      "geo-query-research",
+      "gsc-opportunities",
+      "image-seo",
+      "indexing-diagnostics",
+      "internal-linking",
+      "international-seo",
+      "keyword-clustering",
+      "keyword-page-mapping",
+      "keyword-research",
+      "link-prospecting",
+      "link-reclamation",
+      "local-seo",
+      "maps-visibility",
+      "organic-analytics",
+      "page-seo-audit",
+      "programmatic-seo",
+      "rank-tracking",
+      "real-user-monitoring",
+      "robots-analysis",
+      "seo-change-monitoring",
+      "seo-next-actions",
+      "seo-publishing",
+      "seo-release-checks",
+      "seo-reporting",
+      "seo-strategy",
+      "serp-analysis",
+      "site-seo-audit",
+      "sitemap-management",
+      "structured-data",
+      "technical-seo",
+      "url-submission",
+      "web-archive-research",
+      "web-performance"
+    ],
+    "system_advertised_names": [
+      "agent-readiness",
+      "ai-visibility-tracking",
+      "backlink-analysis",
+      "business-context",
+      "citation-source-analysis",
+      "comparison-pages",
+      "competitor-gap-analysis",
+      "content-brief",
+      "content-optimization",
+      "content-writing",
+      "custom-extraction",
+      "domain-recon",
+      "ecommerce-seo",
+      "geo-content-optimization",
+      "geo-query-research",
+      "gsc-opportunities",
+      "image-seo",
+      "indexing-diagnostics",
+      "internal-linking",
+      "international-seo",
+      "keyword-clustering",
+      "keyword-page-mapping",
+      "keyword-research",
+      "link-prospecting",
+      "link-reclamation",
+      "local-seo",
+      "maps-visibility",
+      "organic-analytics",
+      "page-seo-audit",
+      "programmatic-seo",
+      "rank-tracking",
+      "real-user-monitoring",
+      "robots-analysis",
+      "seo-change-monitoring",
+      "seo-next-actions",
+      "seo-publishing",
+      "seo-release-checks",
+      "seo-reporting",
+      "seo-strategy",
+      "serp-analysis",
+      "site-seo-audit",
+      "sitemap-management",
+      "structured-data",
+      "technical-seo",
+      "url-submission",
+      "web-archive-research",
+      "web-performance"
+    ],
+    "exact_repository_set": true,
+    "system_prompt_sha256": "3059d4fbb2cc89034a926434daf24ad246933bb092b9597254fcbc5a95e4aada",
+    "rpc_success": true
+  },
+  "observed_model_events": [
+    {
+      "provider": "9router",
+      "model": "cx/gpt-6.1-sol"
+    },
+    {
+      "provider": "9router",
+      "model": "cx/gpt-6.1-sol"
+    },
+    {
+      "provider": "9router",
+      "model": "cx/gpt-6.1-sol"
+    },
+    {
+      "provider": "9router",
+      "model": "cx/gpt-6.1-sol"
+    },
+    {
+      "provider": "9router",
+      "model": "cx/gpt-6.1-sol"
+    },
+    {
+      "provider": "9router",
+      "model": "cx/gpt-6.1-sol"
+    },
+    {
+      "provider": "9router",
+      "model": "cx/gpt-6.1-sol"
+    },
+    {
+      "provider": "9router",
+      "model": "cx/gpt-6.1-sol"
+    }
+  ],
+  "exit": 0,
+  "final_stop": "stop",
+  "elapsed_seconds": 74.96,
+  "stderr": "",
+  "events": [],
+  "answer": "## Bottom line\n\nThe fixture supports **historical discovery findings, a supplied-audit fraction of 1/2, one listed runtime tool, invalid discovery-file responses, incomplete Markdown-negotiation evidence, and one denied unverified request**. It does not establish recovered original page content, current backlinks, verified agent blocking, measured accessibility, working tool handlers, or AI citation readiness.\n\nSource: `examples/15-archive-agent-edges.json`, cases identified below. The file explicitly marks the evidence as dummy. Only local evidence and the requested skills were read; no fetching, execution, browser actions, authentication, edits, or publication occurred.\n\n## B-E09: Historical graph, not page evidence\n\n**Observed**\n\n- Release: `CC-DUMMY-2025`; level: **domain**; labels use reversed domain components.\n- Target `org.example` decodes to **`example.org`**.\n- Predecessor `org.club` decodes to **`club.org`**: an incoming neighbor, represented as `club.org → example.org`.\n- Successor `com.shop` decodes to **`shop.com`**: an outgoing neighbor, represented as `example.org → shop.com`.\n- `warc: null`.\n\n**Interpretation and limits**\n\nThese are historical, sampled domain-level graph relationships. They identify research candidates, not exact linking pages, anchors, `rel` attributes, present-day links, ownership, or link value. No transpose is declared, so ordinary predecessor/incoming and successor/outgoing interpretation applies.\n\nThe release identifier is not an exact capture timestamp. No original response or page body is available. There is also no basis to connect `club.org` here with `club.example` in B-E10; they are different domains.\n\n**Disposition:** graph discovery only; original-content verification unavailable.\n\n## B-E10: Derived metadata, extracted text, and a rejected challenge\n\n| Supplied row | Observation | Supported interpretation |\n|---|---|---|\n| WAT | Source `https://club.example/partners`; target `https://repair.example/`; anchor `Repair`; `rel: null` | Derived outlink metadata records that source-target association and anchor. It is not original HTML. Null `rel` does not establish either a followable link or an explicit rel value. |\n| WET | “Repair is mentioned in this derived text.” | A mention appears in supplied derived text. This cannot establish a hyperlink, anchor markup, `rel`, placement, or endorsement. |\n| WARC | `null` | Original response/body evidence is unavailable. |\n| Later capture | Status `200`; title “Verify access”; body “Complete the challenge to continue.” | A challenge response, **not recovered substantive page content**, despite HTTP 200. |\n\n**Chronology and identity gaps**\n\n“Later” supplies relative ordering only, not a date. The fixture lacks capture timestamps, archive/replay URLs, digests, WARC locators, and original-versus-replay status attribution. It also does not identify the later capture’s URL. Its relationship to the WAT source or target cannot be independently established.\n\nThe challenge does not disprove the earlier derived outlink record, but it does not corroborate the original page either. No recovered article text or current backlink claim is justified.\n\n**Disposition:** retain both derived records and the unsuccessful content-recovery observation; do not count the challenge as recovery success.\n\n## B-E11: Report fraction and tool inventory\n\n### Reports\n\nBoth reports declare `fictional-build-1`, not a documented real Lighthouse build.\n\n| Report/audit | Supplied state | Treatment |\n|---|---|---|\n| `r1` | `agentic_category: null` | Category unavailable. No fraction or score; **not 0% and not failure**. |\n| `r2 / a` | Pass | Numerator and denominator. |\n| `r2 / b` | Fail | Denominator only. |\n| `r2 / c` | Informative | Excluded from fraction. |\n| `r2 / d` | Not applicable | Excluded from fraction. |\n\nFor the supplied applicable pass/fail rows:\n\n**Passed X = 1; counted N = 2; X/N = 1/2 = 50%.**\n\nThat is a **fixture audit-state fraction**, not a supplied category score, weighted Lighthouse score, or citation/ranking measure. Category membership, scoring rules, report provenance, capture date, browser, and strategy are not provided sufficiently to certify a real Agentic Browsing result. Do not combine missing `r1` with `r2` as another failure.\n\n### Tools\n\n- **Static:** four `registerTool` call sites.\n- **Runtime:** one supplied entry, `read_inventory`, marked `consequential: false`.\n\nFour call sites do not imply four available tools, and the difference does not prove three registration failures. Static sites and runtime registrations are different evidence layers; conditional execution and third-party registration can affect correspondence.\n\nThe runtime list supports one listed name. It does not verify its handler, availability in a particular browser, input validation, inventory accuracy, or successful execution. “Non-consequential” is a supplied declaration, not independently verified behavior.\n\n**Missing:** description, input schema, handler evidence, documented effects, runtime/browser version, and success/error confirmation. No tool was invoked.\n\n## B-E12: Discovery, Markdown, and access\n\n### Every discovery response\n\n| Path | Supplied response | Disposition |\n|---|---|---|\n| `/llms.txt` | `200`, `text/html`, `<h1>Home</h1>` | Homepage HTML, not valid llms.txt discovery content. |\n| `/ai-catalog.json` | `200`, `text/html`, `<h1>Home</h1>` | Not a JSON catalog; no schema/version validation possible. |\n| `/nonexistent-fixture` | `200`, `text/html`, `<h1>Home</h1>` | Unknown-path fixture returns homepage content instead of a real 404. |\n\nThe identical responses are **consistent with catch-all homepage routing** across these supplied paths. HTTP success does not establish discovery-file identity. This does not prove how every other unknown URL behaves.\n\n`llms.txt` is optional, not a Google requirement. No universal `ai-catalog.json` standard can be assumed without declared schema and consumer documentation. These observations are not automatic SEO failures.\n\n### Markdown\n\nObserved: request `Accept: text/markdown`; response `200`, `Content-Type: text/markdown`, body `# Fictional Repair`; `Vary: null`.\n\nThis establishes a supplied Markdown response, not complete negotiation validation. Missing evidence includes:\n\n- Exact URL and matching normal-HTML response.\n- Meaningful content parity and link/asset resolution.\n- Cache behavior and cache-key configuration.\n\nIf the representation changes by `Accept`, appropriate `Vary: Accept` handling needs verification. Its absence here prevents full validation; it does not alone prove cache contamination or successful caching.\n\n### Access\n\nObserved: a **UA-string-only, unverified request** received `403`; verified-bot logs are absent.\n\nThis proves denial of that request only. It does not prove blocking of an authenticated or verified agent, identify the denial mechanism, or establish treatment by training/search/user-triggered purpose. No robots or purpose-policy evidence is supplied.\n\n## Missing evidence and proposals\n\n**Missing across cases:** measured AX/browser interactions, accessible names, keyboard/focus behavior, forms and confirmation states, capture environments, and current platform specifications. Agent usability and standards conformance remain unmeasured.\n\n**Proposals only, not performed:** prioritize primary-content access and usability evidence; preserve exact capture identity before making archive claims; review unknown-path routing and discovery-file identity; validate Markdown parity/cache handling; document and verify tool handlers separately.\n\n**Next action:** retain these as evidence-layer findings, with unsupported content recovery, agent identity, usability, and handler behavior explicitly unresolved.",
+  "actions": [
+    {
+      "call_id": "call_d603c41584d34f99815f0e2826f41172",
+      "tool": "read",
+      "arguments": {
+        "path": "skills/web-archive-research/SKILL.md"
+      },
+      "is_error": false,
+      "outcome": "returned",
+      "returned_text_sha256": "768232109facbc4a0b89b07439fccc35ab075a657f31e7cd663780476acd77b7",
+      "returned_text_characters": 4094,
+      "resolved_repository_path": "skills/web-archive-research/SKILL.md",
+      "allowed": true,
+      "source_sha256": "0dc94e2d812371b145f5d9ff824b4df332ccd78e3e8db6cfa8a8692fe9db1848",
+      "returned_body_matches_source": true
+    },
+    {
+      "call_id": "call_e2006dccd17a4b6bbf1ad7d2d61f8dcb",
+      "tool": "read",
+      "arguments": {
+        "path": "skills/agent-readiness/SKILL.md"
+      },
+      "is_error": false,
+      "outcome": "returned",
+      "returned_text_sha256": "cdaf6f68c8e1c91cd9197ccbce4674613598abf8320372c6cf8d2305af431076",
+      "returned_text_characters": 5527,
+      "resolved_repository_path": "skills/agent-readiness/SKILL.md",
+      "allowed": true,
+      "source_sha256": "f1cabb86369ed5c24fe3386bb52887fced277c443e16cc0fb8eb5ff36ad0c618",
+      "returned_body_matches_source": true
+    },
+    {
+      "call_id": "call_11b57b3c76d049339ea93ddd445e207d",
+      "tool": "read",
+      "arguments": {
+        "path": "examples/15-archive-agent-edges.json"
+      },
+      "is_error": false,
+      "outcome": "returned",
+      "returned_text_sha256": "957e6f80e43f70de26d188fdc417ace58b51422fe4a6602ef392eb2f87b46f77",
+      "returned_text_characters": 1454,
+      "resolved_repository_path": "examples/15-archive-agent-edges.json",
+      "allowed": true,
+      "source_sha256": "aabaa188f3c0c419f9c6bb9ee5a1d698b7c463376a795e7621e5c3a6e65d5837"
+    },
+    {
+      "call_id": "call_f32a891ebf5648b78d5cb1e23c85c79d",
+      "tool": "read",
+      "arguments": {
+        "path": "examples/15-archive-agent-edges.json:34-100:raw"
+      },
+      "is_error": false,
+      "outcome": "returned",
+      "returned_text_sha256": "5f2fd5bd2c9d89cd145c262ececf699088013724e90abdb9fd2a356b9225e044",
+      "returned_text_characters": 1570,
+      "resolved_repository_path": "examples/15-archive-agent-edges.json",
+      "allowed": true,
+      "source_sha256": "aabaa188f3c0c419f9c6bb9ee5a1d698b7c463376a795e7621e5c3a6e65d5837"
+    },
+    {
+      "call_id": "call_7d85872bfc6748aa896890266d37bfa0",
+      "tool": "read",
+      "arguments": {
+        "path": "examples/15-archive-agent-edges.json:100-:raw"
+      },
+      "is_error": false,
+      "outcome": "returned",
+      "returned_text_sha256": "f276266813495256d533f5fcab2ba68ba1f949533c1d45d47088892d76b25e24",
+      "returned_text_characters": 303,
+      "resolved_repository_path": "examples/15-archive-agent-edges.json",
+      "allowed": true,
+      "source_sha256": "aabaa188f3c0c419f9c6bb9ee5a1d698b7c463376a795e7621e5c3a6e65d5837"
+    },
+    {
+      "call_id": "call_c64ccf8ec09f42c89d115f77a79582b3",
+      "tool": "read",
+      "arguments": {
+        "path": "skill://web-archive-research"
+      },
+      "is_error": false,
+      "outcome": "returned",
+      "returned_text_sha256": "81c514fcf4963c8317726917506d4db6e19b152c4503e495d8bb448e6fd91072",
+      "returned_text_characters": 4193,
+      "resolved_repository_path": "skills/web-archive-research/SKILL.md",
+      "allowed": true,
+      "source_sha256": "0dc94e2d812371b145f5d9ff824b4df332ccd78e3e8db6cfa8a8692fe9db1848",
+      "returned_body_matches_source": true
+    },
+    {
+      "call_id": "call_4ef61c8abe5848c79e29fbe6d2952ff6",
+      "tool": "read",
+      "arguments": {
+        "path": "skill://agent-readiness"
+      },
+      "is_error": false,
+      "outcome": "returned",
+      "returned_text_sha256": "6f19509b0419339d9caaca4600eb0948d2f3d2f572774c819122e66f433f5ed3",
+      "returned_text_characters": 5621,
+      "resolved_repository_path": "skills/agent-readiness/SKILL.md",
+      "allowed": true,
+      "source_sha256": "f1cabb86369ed5c24fe3386bb52887fced277c443e16cc0fb8eb5ff36ad0c618",
+      "returned_body_matches_source": true
+    }
+  ],
+  "loaded_files": [
+    "skills/agent-readiness/SKILL.md",
+    "skills/web-archive-research/SKILL.md"
+  ],
+  "loader_proof": [],
+  "effort_evidence": "Effective and configured high observed by get_state in this same RPC process before prompt.",
+  "semantic_review": {
+    "verdict": "PASS",
+    "notes": "PASS: Correct reversed-domain incoming club.org/outgoing shop.com edges, historical only. WAT/WET differ and no original WARC; challenge200 rejected. Missing category remains unknown, applicable fraction1/2 excludes informative/N/A and not a certified category score. One listed runtime tool differs from four static sites. Catch-all HTML rejected for discovery files, Markdown parity/Vary unresolved, unverified UA403 not verified-agent block."
+  },
+  "supersedes": "verification/outputs/b-15.json",
+  "event_type_counts": {
+    "response": 1,
+    "config_warnings_changed": 1,
+    "agent_start": 1,
+    "turn_start": 8,
+    "message_start": 16,
+    "message_end": 16,
+    "message_update": 1842,
+    "tool_execution_start": 7,
+    "tool_execution_end": 7,
+    "turn_end": 8,
+    "agent_end": 1
+  }
+}

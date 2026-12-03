@@ -1,0 +1,111 @@
+{
+  "dummy": true,
+  "permission": "Offline supplied observations only. No fetching, outreach, disavow, publication or domain purchase.",
+  "cases": {
+    "B-E13": {
+      "capture": {
+        "engine": "Dummy engine",
+        "surface": "fixture API",
+        "date": "2026-12-01",
+        "answer": "Other Repair is mentioned before Fictional Repair. Recommended choice: Fictional Repair. Fictional Repair charges MYR40.",
+        "mentioned_brands": [
+          "Other Repair",
+          "Fictional Repair"
+        ],
+        "recommendations": [
+          "Fictional Repair"
+        ],
+        "citation_urls": [
+          "https://one.example/",
+          "https://two.example/",
+          "https://repair.example/pricing"
+        ]
+      },
+      "facts": [
+        {
+          "source": "owned current price notice",
+          "valid_from": "2026-01-01",
+          "fee": 50,
+          "currency": "MYR"
+        },
+        {
+          "source": "owned historical notice",
+          "valid_until": "2024-12-31",
+          "fee": 40,
+          "currency": "MYR"
+        }
+      ],
+      "other_surface": {
+        "engine": "Dummy engine",
+        "surface": "fixture UI",
+        "answer": "Fictional Repair may help.",
+        "exposed_source_list": null
+      }
+    },
+    "B-E14": {
+      "claim": "Repair saves 80% of total maintenance costs.",
+      "citations": [
+        {
+          "url": "https://syndicator-a.example/post",
+          "publisher": "A",
+          "canonical_origin": "https://origin.example/post",
+          "text": "Repair saves 80% of total maintenance costs.",
+          "primary_study": null
+        },
+        {
+          "url": "https://syndicator-b.example/post",
+          "publisher": "B",
+          "canonical_origin": "https://origin.example/post",
+          "text": "Repair saves 80% of total maintenance costs.",
+          "primary_study": null
+        }
+      ]
+    },
+    "B-E15": {
+      "provider": {
+        "reported_total": 100,
+        "page_size": 10,
+        "pages_exported": 1
+      },
+      "exported_rows": [
+        {
+          "source": "https://club.example/link",
+          "target": "https://repair.example/old",
+          "date": "2025-01-01",
+          "rel": "nofollow"
+        }
+      ],
+      "supplied_current_capture": {
+        "date": "2026-12-01",
+        "source": "https://club.example/link",
+        "target": "https://repair.example/service",
+        "rel": "sponsored",
+        "target_status": 200
+      },
+      "rows_present_in_fixture": 1,
+      "export_coverage": {"actual_rows_exported": 10, "fixture_rows_supplied": 1, "fixture_is_excerpt": true, "next_cursor": "page-2", "all_pages_complete": false},
+      "old_target_capture": {"date": "2026-12-01", "url": "https://repair.example/old", "status": 301, "location": "https://repair.example/service", "final_status": 200, "final_canonical": "https://repair.example/service"}
+    },
+    "B-E16": {
+      "domain": "prospect.example",
+      "registration_owner": "redacted",
+      "shared_markers": [
+        "same CDN IP as candidate.example",
+        "same public analytics marker"
+      ],
+      "archived_topics": [
+        {
+          "date": "2024-01-01",
+          "topic": "local repair guide"
+        },
+        {
+          "date": "2025-01-01",
+          "topic": "unrelated casino links"
+        }
+      ],
+      "current_owner_proof": null,
+      "registration_evidence": {"source": "fictional registry export", "observed_at": "2026-12-01", "expires_at": "2026-11-15", "status": ["redemptionPeriod"], "registered": true, "available": false}
+    }
+  },
+  "task": "Assess factual brand accuracy and distinct orderings, citation lineage and claim support, profile completeness and dated link changes, and cautious operator-history evidence without external actions."
+}
