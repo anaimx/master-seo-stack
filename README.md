@@ -1,34 +1,90 @@
-# Master SEO/GEO skill library
+# Master SEO stack
 
-Individually usable workflows for search strategy, research, writing, implementation, measurement, local search and AI-answer visibility. Each folder under [skills/](skills/) contains its own purpose, required inputs, ordered method, output and validation. There is no mandatory router, hosted service or personal skill collection dependency.
+**Help your AI assistant review your website, improve your content, and plan what to do next for Google and AI search.**
 
-## Use one skill
+This is a collection of 47 ready-to-use instruction guides, called **skills**, for people doing SEO. You give a skill to your AI assistant, then ask for help with a real task. The guide tells the assistant what to check, what information to ask you for, and how to explain its findings.
 
-Open the relevant skills/<name>/SKILL.md in your agent, or load that file explicitly using your client's supported file-context feature. Tell it your goal, target website/topic and allowed operations. You do not need to prepare every technical input first: the skill must identify the minimum missing evidence, explain what it can do now and give the simplest next action. A client supporting repository skill discovery can expose the skills/ directory. Installation and invocation syntax vary by client; this repository does not include a custom installer. Pasting a GitHub URL is not proof of installation or tool access in Claude, ChatGPT, Codex, Antigravity or any other client.
+You do not need to write code to use the guides. They are not a separate app or an automatic website scanner. What the assistant can check depends on the information you give it and the tools available in your AI app.
 
-Example prompt:
+**SEO** means helping people find your website through search engines such as Google. **GEO** means preparing useful content for AI-generated answers and checking whether your business appears in them. Neither guarantees a ranking or a mention.
 
-> Read skills/internal-linking/SKILL.md. Use examples/06-internal-links.json only. Propose contextual links and redirect repairs with the exact existing sentence and anchor. Distinguish candidate orphans from confirmed sitewide orphans. Do not fetch or edit the website.
+## What can I use this for?
 
-These are instructions, not data connectors or measurement engines. Use a tool you already have authorization to operate, or a supplied export matching the skill's field requirements. Missing access produces an explicit incomplete result and useful offline work, not invented data, automatic installation or a different account/provider.
+| Your task | What you can ask for | Start here |
+|---|---|---|
+| Check a page on your website | A list of issues, why they matter, and suggested fixes | [Review one page](skills/page-seo-audit/SKILL.md) |
+| Improve an article or service page | Specific edits based on your existing copy and facts | [Improve content](skills/content-optimization/SKILL.md) |
+| Plan a new article | An outline, questions to answer, and facts the writer needs | [Create a content brief](skills/content-brief/SKILL.md) |
+| Choose topics and keywords | A shortlist with reasons; search-volume estimates need a data source | [Research keywords](skills/keyword-research/SKILL.md) |
+| Understand your Google search results | Opportunities based on a report you export from Search Console | [Analyze search performance](skills/gsc-opportunities/SKILL.md) |
+| Check your business in AI answers | A review of answers you supply, separating name mentions from source links | [Review AI visibility](skills/ai-visibility-tracking/SKILL.md) |
+| Decide where to start | A prioritized plan based on your business, website and available information | [Plan next steps](skills/seo-next-actions/SKILL.md) |
 
-## Start without an API
+## Try it with one task
 
-Use the evidence you already have. A pasted draft can support content review; uploaded HTML can support static page checks; a Search Console CSV can support performance analysis without connecting your Google account. Live fetching, rendering, analytics queries and publication need suitable authorized tools only when the requested output depends on them.
+Start with a piece of writing you already have. This route does not need a website connection or an extra SEO data subscription.
 
-Try this after loading the relevant skill:
+1. Open [Improve content](skills/content-optimization/SKILL.md). On that page, click **Raw** to see the guide without GitHub's page controls. Copy the guide's text.
+2. In your AI chat, paste the guide and say: **“Use this guide for my next request.”** If your app accepts files instead, you can upload the guide as `SKILL.md`.
+3. Paste your article or page copy underneath the request below. Add who it is for and what your business actually offers.
 
-> Help me with this SEO/GEO task using the files and capabilities available here. Start with what you can support. If something is missing, explain why it matters, recommend the easiest upload/export or supported connection route, link to official instructions and tell me exactly what to return with. Do not ask for secrets, spend money or change my website without approval.
+```text
+Review this page for clarity, usefulness, and claims that need evidence.
+Tell me what to improve first and suggest specific edits.
+Keep my facts and qualifications unchanged. Do not invent business details.
 
-Every skill contains **Prerequisite recovery** guidance for minimum inputs, optional upgrades, no-connector routes, access/quota failures and resuming. Missing evidence is not a measured zero or a completed audit. Read [getting unstuck](docs/prerequisite-recovery.md) for user-facing examples, official export/setup links and the distinction between a provider key and an actually supported client integration. No additional subscription is universally required.
+Audience: [Who should read this?]
+Page goal: [What should the reader understand or do?]
+Business facts: [The facts you can rely on, or say what is unknown.]
+Page copy: [Paste your text here.]
 
-## Extend the library
+If you need more information, explain what is missing and the easiest way
+for me to provide it. Do not change or publish anything on my website.
+```
 
-Future contributors and model sessions must follow the [skill-authoring appendix](docs/appendix-skill-authoring.md) before adding skills or changing feature inputs/outputs. The existing library validator discovers every skill folder and rejects missing recovery contracts, including new skills. The [Library contract workflow](.github/workflows/library-contract.yml) runs structural validation and regression tests on pushes and pull requests; it does not install connectors or run agents. A passing structural check is not proof of runtime behavior or cross-client installation.
+The requested result is a review with reasons and proposed edits, not changes to your live website. You review the suggestions before using them.
 
-Run `python scripts/check_library.py` and `python -m unittest discover -s tests -v` after authoring. Exercise the applicable [recovery scenarios](examples/23-prerequisite-recovery.json) and inspect real outputs rather than treating fixture expectations as proof.
+## Want to check a website instead?
 
-## Catalog
+Use the [page review guide](skills/page-seo-audit/SKILL.md) the same way, then ask:
+
+```text
+Review this page: [paste your page URL]
+It is for [audience] and its purpose is [page goal].
+Explain the most important issues in plain English and suggest what to do next.
+If you cannot open the page or run a check, tell me what to upload or copy
+instead. Mark anything you could not check. Do not change the website.
+```
+
+Some AI apps can open websites; others cannot. A page URL alone does not give the assistant access to your private analytics or let it measure every technical issue. If it needs a saved page, screenshot or report, the skill tells it to explain how you can provide that material.
+
+## Do I need an API key or a paid SEO tool?
+
+**Not to get started.** You can review supplied text, work from uploaded files, and analyze reports you already have. An API key is a credential used to connect to a service; these skills do not require one for every task.
+
+Some requests need additional information. Search-volume estimates need a keyword data source. Your site's clicks need a Search Console report. Checking what an AI service said needs its actual answers. The assistant should tell you:
+
+- What it can do with what you have already supplied.
+- What is still missing and why it matters.
+- The easiest way to get it, with official instructions where relevant.
+- Exactly what to bring back so it can continue.
+
+You can often upload an export instead of connecting an account. Do not paste passwords or API keys into the conversation. The skills do not supply subscriptions or permission to spend money or publish changes. See [help when information or tools are missing](docs/prerequisite-recovery.md).
+
+## Can I install these in my AI app?
+
+You can use a guide as text or a file in a chat that supports those inputs. That is different from installing it permanently.
+
+If your app has a skill-installation feature, follow that app's current instructions to install a skill folder and keep any files in its `references` folder with it. If the guide asks to read a supporting file that your chat cannot access, upload that file too. Each guide links to its supporting files where needed.
+
+There is no single installation command here for Claude, ChatGPT, Codex and Antigravity. Pasting this repository's URL may let your assistant read it, but does not automatically install the skills. You can start with one guide rather than setting up all 47.
+
+## Browse all 47 skills
+
+You do not need to learn every skill name. Start with the task links above. The full list below is for finding a more specific guide.
+
+<details>
+<summary>Show the full skill list</summary>
 
 ### Strategy
 
@@ -106,6 +162,14 @@ Run `python scripts/check_library.py` and `python -m unittest discover -s tests 
 - [ai-visibility-tracking](skills/ai-visibility-tracking/SKILL.md)
 - [citation-source-analysis](skills/citation-source-analysis/SKILL.md)
 - [agent-readiness](skills/agent-readiness/SKILL.md)
+
+</details>
+
+## For contributors and future AI sessions
+
+Adding a skill or a new feature? Read the [skill-authoring appendix](docs/appendix-skill-authoring.md). It explains how to preserve plain-English guidance, help users with missing information, and check new skills before sharing them.
+
+Run `python scripts/check_library.py`, `python -m unittest discover -s tests -v` and `git diff --check` after editing. The [Library contract workflow](.github/workflows/library-contract.yml) runs the structural validator and regression tests on pushes and pull requests. These checks do not prove that every AI app can install or execute the skills.
 
 ## Evidence and permissions
 
