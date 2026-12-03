@@ -7,7 +7,7 @@
 - Target: integrated `feat/consolidated-seo` checkout only, not sibling worktrees. No shipped package edits, commit, push or helper workers by verifier.
 - Authority A: simplified PRD and all three local research notes. All 23 recon source decisions compared with PRD sections 5–7. Authority B: supplied JSON artifacts and actual native CLI outputs/actions, not source grep counts or builder assertions.
 - Dispatch `ctx_9e1a19a3ed82`, task `task_823632d0318e`: requested and effective `9router/cx/gpt-6.1-sol`, effort `high`, preserved in [dispatch evidence](outputs/dispatch-evidence.json). Seven actual native responses independently report provider/model `9router/cx/gpt-6.1-sol`; every command explicitly sets `--thinking high --no-prewalk --no-session`.
-- Exact final reviewed package hashes: [package-sha256.json](outputs/package-sha256.json). A package edit after this file was generated requires a new byte binding. No runtime parity claim for upstream commits or providers.
+- Exact final reviewed package hashes: [package-sha256.json](outputs/package-sha256.json) binds the exact local native Windows checkout bytes, not canonical Git blobs or portable archive bytes. A package edit after this file was generated requires a new byte binding. No runtime parity claim for upstream commits or providers.
 
 ## Findings and dispositions
 
@@ -68,6 +68,14 @@ Executed after final behavior instruction bytes, not during package implementati
 5. `C:/Python314/python.exe .tmp/verification/check_local.py`: rerun after final provenance repair; 13 package files, 21 local links, 195 unique canonical skill targets, zero missing links/dependencies. Exact final SHA-256 manifest generated from integrated files. Exit 0.
 6. `git diff --check`: rerun after final provenance repair, exit 0, no whitespace errors. Verification Markdown/JSON/link integrity also checked after this final report edit.
 7. Bounded receipt inspection assertions: all seven exit 0, required model/flags, 70 local-only read paths, no credentials/config/verification/expected-guide access, and unchanged global customDirectories. Passed.
+
+## Windows checkout byte-binding correction
+
+Independent local provenance review, dispatch `ctx_d4f17225db77`, task `task_4ea2c116c72f`: Orca `worker-show --dispatch ctx_d4f17225db77 --json --full` reports requested and effective agent `omp`, model `9router/cx/gpt-6.1-sol`, effort `high`, host `local`. No helpers, semantic scenarios, inventory reconciliation or live services were rerun; historical acceptance receipts above remain unchanged.
+
+Accepted `.gitignore` rules and bytes without editing the file: local checkout is **189 bytes, eight CRLF endings**, SHA-256 `8a87e25a177c4f6b4c0f447ec5b1272de2b770a50283a14f7eca71aca0c4c172`. Canonical `HEAD:.gitignore` is **181 bytes, eight LF endings**, SHA-256 `b9a2e4e9c361811c1b92cfd4b4c385d66c948581d38d6e9dfb44104ab822208e`. All eight logical lines match; `core.autocrlf=true`, with `text` and `eol` attributes unspecified. The previous manifest entry bound the LF Git blob while claiming current package bytes; only that manifest entry is corrected. Other checkouts and Git-generated archives may have different bytes despite identical rules.
+
+Final bounded checks: Python `hashlib.sha256` over all **13** manifest paths matches the working tree; the other **12** manifest entries equal the pre-correction values. `.gitignore` bytes and `local-checks.json` remain unchanged; that receipt has no hash-containing entry to refresh. Changed JSON parses and `git diff --check` passes. [Final integrity receipt](outputs/final-integrity.json) records this provenance-only correction separately from historical semantic acceptance. No Git configuration, attributes, instructions or fixtures changed; no commit or push.
 
 ## Limits
 

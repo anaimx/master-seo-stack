@@ -5,5 +5,38 @@
   "reviewed_package_hash_mismatches": [],
   "inventory_pins_match": 646,
   "open_findings": 0,
-  "verdict": "PASS"
+  "verdict": "PASS",
+  "windows_checkout_byte_binding_correction": {
+    "scope": "Exact local native Windows checkout bytes, not canonical Git blob or portable archive byte identity",
+    "dispatch_id": "ctx_d4f17225db77",
+    "task_id": "task_4ea2c116c72f",
+    "dispatch_evidence": "Orca orchestration worker-show --dispatch ctx_d4f17225db77 --json --full: worker.startOptions.launch and dispatch.hostScope",
+    "requested": { "agent": "omp", "model": "9router/cx/gpt-6.1-sol", "effort": "high" },
+    "effective": { "agent": "omp", "model": "9router/cx/gpt-6.1-sol", "effort": "high" },
+    "host": "local",
+    "gitignore_checkout": {
+      "bytes": 189,
+      "line_endings": "8 CRLF",
+      "sha256": "8a87e25a177c4f6b4c0f447ec5b1272de2b770a50283a14f7eca71aca0c4c172"
+    },
+    "gitignore_canonical_head_blob": {
+      "bytes": 181,
+      "line_endings": "8 LF",
+      "sha256": "b9a2e4e9c361811c1b92cfd4b4c385d66c948581d38d6e9dfb44104ab822208e"
+    },
+    "same_logical_lines": 8,
+    "core_autocrlf": true,
+    "text_attribute": "unspecified",
+    "eol_attribute": "unspecified",
+    "working_tree_package_hashes_checked": 13,
+    "working_tree_package_hash_mismatches": [],
+    "other_manifest_entries_unchanged": 12,
+    "gitignore_bytes_unchanged": true,
+    "local_checks_hash_entries_to_refresh": 0,
+    "local_checks_receipt_unchanged_sha256": "7bc44937eeee728fcd3d90bf53250bb7ef8c83c2915bfff89e44988255db3c04",
+    "changed_json_parse": "PASS",
+    "git_diff_check": "PASS",
+    "historical_semantic_receipts": "Preserved unchanged; semantic scenarios, inventory and live services not rerun",
+    "verdict": "PASS"
+  }
 }
