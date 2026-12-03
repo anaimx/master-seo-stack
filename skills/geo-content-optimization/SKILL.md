@@ -9,6 +9,16 @@ description: Repair answer-ready passages and entity evidence without claiming g
 
 Require target page/body and capture mode/date, actual audience questions/intents with observed/synthetic labels, owned facts and attributable sources with validity dates, current URL ownership and allowed operations. Optional answer/citation panel, competitor passages and factor exports need source/version/coverage. Require requested deliverable: diagnostic, paired passage edits or implementation handoff. No publication is implicit.
 
+## Prerequisite recovery
+
+Check supplied evidence and the tools this client actually exposes first. Minimum input lets you start the limited deliverable named below. Other Required inputs still apply to conclusions or operations that depend on them. Do supported work within scope without waiting for unneeded upgrades or calling the broader request complete. Report the prerequisite state for the requested output: Ready, Partial, Missing input, Missing capability, Access denied, or Quota exhausted. These are not finding PASS/FAIL; missing measurements stay NOT CHECKED. For each gap, name what is missing, what it blocks and why, and the easiest next action. Give exact export or upload steps when known and exactly what to paste or upload to resume. When public setup or export instructions apply, include the relevant official link from this section or current official docs. For private facts, ask the owner for the specific shareable evidence instead. Never invent tools or data, request keys in chat, or default to buying API access. Use secure setup only if the client supports it; get approval before switching providers, spending, or retrying billable work.
+
+- **Minimum input:** A target passage and reader question for a gap review. A factual rewrite also needs evidence for its claims; otherwise identify the exact gap.
+- **Optional upgrades:** Delivery and inspection evidence support eligibility checks; a comparable answer panel supports a baseline or later measurement. Neither is required for a sourced passage edit.
+- **Without a connector:** Paste the passage and primary text or upload dated captures. If Google indexing context is needed, share an existing [URL Inspection report](https://support.google.com/webmasters/answer/9012289).
+- **Access or quota failure:** Ask the site or source owner for a shareable dated excerpt. Leave eligibility or answer behavior unmeasured if access or capacity is unavailable; do not commission inference as a fallback.
+- **Resume with:** Page URL, section, literal question and provenance, original wording and a dated source for each blocked fact. Add the inspection or raw answer only for that separate check.
+
 ## Procedure
 
 1. **Check eligibility prerequisites.** Record status, robots/noindex/canonical and snippet/preview controls from supplied evidence, separately from current indexed state. Training, search and user-triggered agents have different purposes and dated platform controls. llms.txt is optional community discovery, not required by Google Search. Robots permission/schema/Content-Signal alone do not prove retrieval/use/citation or enforce content rights.

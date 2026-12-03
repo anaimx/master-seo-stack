@@ -9,6 +9,16 @@ description: Audit internal graph health or propose contextual links in existing
 
 Require `mode` (whole-site/targeted/architecture), allowed hosts, authoritative inventory and authority basis, crawl graph with coverage/caps/date, actual page bodies and existing links, URL purpose/intent/entity/indexability, and allowed operations. Targeted mode needs exact target URL and desired reader journey. Optional CMS/sitemap/GSC/analytics inventories, approved consolidation map and business priorities. An authority registry overrides live evidence only when explicitly designated, with conflicts retained.
 
+## Prerequisite recovery
+
+Check supplied evidence and the tools this client actually exposes first. Minimum input lets you start the limited deliverable named below. Other Required inputs still apply to conclusions or operations that depend on them. Do supported work within scope without waiting for unneeded upgrades or calling the broader request complete. Report the prerequisite state for the requested output: Ready, Partial, Missing input, Missing capability, Access denied, or Quota exhausted. These are not finding PASS/FAIL; missing measurements stay NOT CHECKED. For each gap, name what is missing, what it blocks and why, and the easiest next action. Give exact export or upload steps when known and exactly what to paste or upload to resume. When public setup or export instructions apply, include the relevant official link from this section or current official docs. For private facts, ask the owner for the specific shareable evidence instead. Never invent tools or data, request keys in chat, or default to buying API access. Use secure setup only if the client supports it; get approval before switching providers, spending, or retrying billable work.
+
+- **Minimum input:** A URL list with page purposes for architecture hypotheses. For a contextual link, add the exact destination and eligible source prose with existing links.
+- **Optional upgrades:** A scoped crawl edge export supports depth and reachability. A dated destination response and canonical support target eligibility; without them, leave the destination unresolved.
+- **Without a connector:** Paste body HTML and a URL list or upload existing crawl rows. The [Search Console Links report](https://support.google.com/webmasters/answer/9049606) can supply an internal-link sample, not a complete graph or eligible anchor occurrence.
+- **Access or quota failure:** Ask for the owner-provided body or link-edge export. Keep excluded and capped pages visible; report weak observed discovery, not proven orphan status.
+- **Resume with:** Source URL and exact body excerpt including existing links and a locator, target URL and intended reader action; for graph analysis, add source-target edges, crawl seeds and coverage.
+
 ## Procedure
 
 1. **Reconcile inventory and intent ownership.** Preserve original URLs; resolve known aliases only through evidence. Match inventory by exact URL first, then reviewed concept/intent overlap, never derived path prefix alone. Keep template, parent/hub, purpose, entity, business value and canonical eligibility. Identify competing purpose, consolidation candidates and deliberate distinct pages before adding links. Account for all sitemap pages/pagination and supplied maps; a partial export is not the whole site.

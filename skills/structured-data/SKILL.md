@@ -9,6 +9,16 @@ description: Detect, draft and validate fact-bound structured data and compare a
 
 Require page URL/purpose, visible page evidence with capture date/mode, owned fact ledger with sources/validity dates, `mode` (audit/author/source-parity), target consumer/feature and allowed operations. Optional delivered HTML/DOM, JSON-LD files, Microdata/RDFa export, injector/template and validator report must retain version/provenance. Current official vocabulary and consumer feature requirements are prerequisites for an eligibility claim, not permission to fetch or publish.
 
+## Prerequisite recovery
+
+Check supplied evidence and the tools this client actually exposes first. Minimum input lets you start the limited deliverable named below. Other Required inputs still apply to conclusions or operations that depend on them. Do supported work within scope without waiting for unneeded upgrades or calling the broader request complete. Report the prerequisite state for the requested output: Ready, Partial, Missing input, Missing capability, Access denied, or Quota exhausted. These are not finding PASS/FAIL; missing measurements stay NOT CHECKED. For each gap, name what is missing, what it blocks and why, and the easiest next action. Give exact export or upload steps when known and exactly what to paste or upload to resume. When public setup or export instructions apply, include the relevant official link from this section or current official docs. For private facts, ask the owner for the specific shareable evidence instead. Never invent tools or data, request keys in chat, or default to buying API access. Use secure setup only if the client supports it; get approval before switching providers, spending, or retrying billable work.
+
+- **Minimum input:** One actual block for syntax review, or visible, sourced page facts for a draft. Identify the intended feature before evaluating its eligibility.
+- **Optional upgrades:** Delivered HTML and template source support publisher parity; current consumer rules and a dated validator report support feature checks.
+- **Without a connector:** Paste markup and the visible facts, or upload a saved report from [Google's Rich Results Test](https://search.google.com/test/rich-results) if available. Do not submit private URLs or content to a public validator without permission.
+- **Access or quota failure:** Ask for a dated block or report from the owner. Review the supplied syntax and facts, leaving delivered output or eligibility not checked rather than assuming a pass.
+- **Resume with:** Page URL or identity, mode, intended feature, affected block and property, and the missing source fact, delivered capture or validator report with its date.
+
 ## Procedure
 
 1. **Detect every block.** Extract JSON-LD script blocks with block ID/selector, plus Microdata/RDFa entities and parser provenance. Preserve all duplicate entities and publishers; do not keep only the first valid block. Parse JSON strictly, reporting syntax/type errors and empty/placeholder blocks. A supplied template is not delivered markup.

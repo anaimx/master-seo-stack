@@ -9,6 +9,16 @@ description: Qualify relevant editorial or foundational link opportunities and p
 
 Require organization/asset facts and audience, relevant topics/markets, prospect sources with dates/caps, desired placement type, existing-link/declined-source register and allowed operations. Optional competitor link gaps, current contribution policies, public contact-role evidence and approved claims. No outreach sending, personal contact harvesting, payment or listing writes are implied.
 
+## Prerequisite recovery
+
+Check supplied evidence and the tools this client actually exposes first. Minimum input lets you start the limited deliverable named below. Other Required inputs still apply to conclusions or operations that depend on them. Do supported work within scope without waiting for unneeded upgrades or calling the broader request complete. Report the prerequisite state for the requested output: Ready, Partial, Missing input, Missing capability, Access denied, or Quota exhausted. These are not finding PASS/FAIL; missing measurements stay NOT CHECKED. For each gap, name what is missing, what it blocks and why, and the easiest next action. Give exact export or upload steps when known and exactly what to paste or upload to resume. When public setup or export instructions apply, include the relevant official link from this section or current official docs. For private facts, ask the owner for the specific shareable evidence instead. Never invent tools or data, request keys in chat, or default to buying API access. Use secure setup only if the client supports it; get approval before switching providers, spending, or retrying billable work.
+
+- **Minimum input:** A real asset or organization, intended readers and placement type. Add a candidate URL or source excerpt for provisional qualification; without candidates, define the inclusion rules.
+- **Optional upgrades:** A current contribution or listing policy, existing-link and decline records, and a verified contact role let you narrow candidates and prepare accurate unsent drafts.
+- **Without a connector:** Paste candidate URLs and policy excerpts or upload saved records. Use the [Search Console Links report](https://support.google.com/webmasters/answer/9049606) if available for existing-source exclusions, without treating it as exhaustive.
+- **Access or quota failure:** Leave closed, capped or unverified prospects in needs evidence. Ask for a shareable policy capture; do not guess an email, pay for access or send outreach.
+- **Resume with:** Asset URL and reader benefit, exact prospect URL, dated policy or eligibility excerpt, and any known existing-link or decline state at the correct scope.
+
 ## Procedure
 
 1. **Define fit before discovery.** Specify the useful asset, reader problem, editorial contribution or legitimate organization listing eligibility. Select explicit topical/geographic/audience inclusion criteria; provider authority alone cannot approve a source. Separate editorial publications, directories, communities and owned profiles rather than calling every platform editorial authority.

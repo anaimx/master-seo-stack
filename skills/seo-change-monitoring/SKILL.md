@@ -10,6 +10,16 @@ Detect changes only where comparable old and new observations exist.
 ## Required inputs
 Exact URL cohort/property and baseline/candidate versions; source timestamps and capture mode; raw/DOM/render/device/tool/parser/configuration; URL inventory coverage; captured fields; approved intended changes; owner assertions/live dates and prior finding history; allowed collection/rebaseline actions.
 
+## Prerequisite recovery
+
+Check supplied evidence and the tools this client actually exposes first. Minimum input lets you start the limited deliverable named below. Other Required inputs still apply to conclusions or operations that depend on them. Do supported work within scope without waiting for unneeded upgrades or calling the broader request complete. Report the prerequisite state for the requested output: Ready, Partial, Missing input, Missing capability, Access denied, or Quota exhausted. These are not finding PASS/FAIL; missing measurements stay NOT CHECKED. For each gap, name what is missing, what it blocks and why, and the easiest next action. Give exact export or upload steps when known and exactly what to paste or upload to resume. When public setup or export instructions apply, include the relevant official link from this section or current official docs. For private facts, ask the owner for the specific shareable evidence instead. Never invent tools or data, request keys in chat, or default to buying API access. Use secure setup only if the client supports it; get approval before switching providers, spending, or retrying billable work.
+
+- **Minimum input:** A defined URL or cohort and one dated capture. Record a baseline if there is no comparable second capture; do not report no change.
+- **Optional upgrades:** Matched old/new captures support deltas; actual deployment time and a fresh independent readback support rechecking a reported fix.
+- **Without a connector:** Paste before/after values with source excerpts or upload saved exports. For network evidence, [Chrome DevTools Network](https://developer.chrome.com/docs/devtools/network/reference/) documents sanitized HAR export where available.
+- **Access or quota failure:** Preserve the old snapshot and mark the new observation not checked; an owner assertion is not readback. Ask for an authorized capture rather than overwriting history or paying for a replacement.
+- **Resume with:** URL/cohort, both snapshot IDs or dates, captured fields and matched settings, plus the independent readback time and actual deployment date when checking a fix.
+
 ## Procedure
 1. **Validate the baseline.** Retain immutable snapshot ID, time, source artifact/hash, URL cohort and settings. Without a baseline establish a current snapshot, not no changes. Missing URLs/fields stay unknown. A baseline full desktop crawl and candidate mobile single-page capture are not a site-wide comparable pair.
 2. **Capture a typed snapshot.** Store requested/final URL, status/redirect trace, title/description/headings, canonical, robots/header directives, schema blocks/IDs, links, content fingerprint and relevant image/performance evidence with units/settings. Keep actual source strings and raw artifacts alongside normalized comparison values. A hash change signals changed bytes, not automatically changed meaning.

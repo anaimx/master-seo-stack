@@ -9,6 +9,16 @@ description: Audit site-wide crawl coverage, template-level defects and prioriti
 
 Require `origin_and_allowed_hosts`, business/site type, important conversions and URL cohorts; `allowed_operations` with rate/depth/page/time and exclusion boundaries if crawling is authorized; supplied `inventories[]` and `crawl_exports[]` with tool/version/settings/start/end/state; requested audit categories and report format. Optional GSC, analytics, sitemap, browser, lab and prior-crawl exports must identify property, period and coverage. No account discovery or crawl starts merely because credentials/tools exist.
 
+## Prerequisite recovery
+
+Check supplied evidence and the tools this client actually exposes first. Minimum input lets you start the limited deliverable named below. Other Required inputs still apply to conclusions or operations that depend on them. Do supported work within scope without waiting for unneeded upgrades or calling the broader request complete. Report the prerequisite state for the requested output: Ready, Partial, Missing input, Missing capability, Access denied, or Quota exhausted. These are not finding PASS/FAIL; missing measurements stay NOT CHECKED. For each gap, name what is missing, what it blocks and why, and the easiest next action. Give exact export or upload steps when known and exactly what to paste or upload to resume. When public setup or export instructions apply, include the relevant official link from this section or current official docs. For private facts, ask the owner for the specific shareable evidence instead. Never invent tools or data, request keys in chat, or default to buying API access. Use secure setup only if the client supports it; get approval before switching providers, spending, or retrying billable work.
+
+- **Minimum input:** Origin, business-critical page types and one inventory or crawl artifact. A sitemap supports inventory and sampling, not a whole-site link graph or orphan verdict.
+- **Optional upgrades:** A scoped crawl with link edges supports reachability and template pattern checks; rendered and first-party exports support separate categories; matched baseline supports regression checks.
+- **Without a connector:** Paste sitemap entries or upload existing crawl CSVs, including errors. If you already use it, the [Screaming Frog SEO Spider user guide](https://www.screamingfrog.co.uk/seo-spider/user-guide/) describes its exports.
+- **Access or quota failure:** Ask for an owner-provided extract and retain blocked hosts, stopped queues and caps. Audit the observed cohorts without expanding scope, buying more crawl capacity or installing a crawler.
+- **Resume with:** Allowed hosts, requested cohort and audit category, tool/version and settings, capture dates, seen/failed/pending counts, and the exact missing URL, link or rendered export.
+
 ## Procedure
 
 1. **Freeze scope and inventories.** Identify ecommerce/local/publisher/service or mixed templates and representative high-value URLs. Keep sitemap discovery, strict URL-list testing, HTML-link discovery and rendered crawling as different modes. Preserve include/exclude patterns, hosts, query handling, HTML base resolution, robots policy, rate/depth/URL caps and asset/document filters. Finish with requested versus available cohorts and source-specific URL counts.

@@ -14,6 +14,16 @@ Use for a named URL, supplied HTML or a page-level audit export. This is not a s
 - `required_checks[]` and any supplied release predicates. If omitted, propose checks rather than invent an approved gate.
 - Optional target queries, owned fact ledger, mobile capture, field/lab performance reports and comparable prior capture.
 
+## Prerequisite recovery
+
+Check supplied evidence and the tools this client actually exposes first. Minimum input lets you start the limited deliverable named below. Other Required inputs still apply to conclusions or operations that depend on them. Do supported work within scope without waiting for unneeded upgrades or calling the broader request complete. Report the prerequisite state for the requested output: Ready, Partial, Missing input, Missing capability, Access denied, or Quota exhausted. These are not finding PASS/FAIL; missing measurements stay NOT CHECKED. For each gap, name what is missing, what it blocks and why, and the easiest next action. Give exact export or upload steps when known and exactly what to paste or upload to resume. When public setup or export instructions apply, include the relevant official link from this section or current official docs. For private facts, ask the owner for the specific shareable evidence instead. Never invent tools or data, request keys in chat, or default to buying API access. Use secure setup only if the client supports it; get approval before switching providers, spending, or retrying billable work.
+
+- **Minimum input:** One URL or page identifier, its purpose, and supplied HTML or a page capture. Inspect available elements; a failed response is not a missing title. Static findings do not complete requested mobile or field checks.
+- **Optional upgrades:** Headers and redirects support delivery checks. Actual browser captures support rendered and mobile checks at their recorded viewports; accessibility-tree and field reports support separate measurements.
+- **Without a connector:** Paste raw HTML or upload a saved capture. Use [Chrome DevTools Network](https://developer.chrome.com/docs/devtools/network/reference/) for status and headers. Share the field section of an existing [PageSpeed Insights report](https://pagespeed.web.dev/), or enter an approved public URL there and copy its field results if available. Do not submit private URLs.
+- **Access or quota failure:** Ask for an approved capture of the intended page. Keep unavailable checks `NOT CHECKED`, not passed or failed from a login screen, challenge or rate-limited request.
+- **Resume with:** Requested and final URL if known, capture time, missing evidence and exact required rule. For rendered or mobile checks, share actual DOM or visual captures for the relevant viewports with browser version and page state. For field checks, send the report URL or origin scope, device, window and metric values with units and p75 if shown.
+
 ## Procedure
 
 1. **Establish evidence modes.** Inventory raw HTML, response headers, rendered DOM, viewport/screenshots, accessibility-tree capture, performance and crawl evidence separately. A failed fetch is `NOT CHECKED`, not a missing title. A challenge page or login shell is not the intended article. Finish with one coverage row per evidence mode, including missing prerequisites.

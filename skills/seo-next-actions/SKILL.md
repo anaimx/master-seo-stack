@@ -10,6 +10,16 @@ Select work without forgetting rejected proposals, open changes or missing prere
 ## Required inputs
 Exact target and business goal; current evidence and timestamps; issue/decision journal; active drafts/PRs; actual live-change dates; available owners/capabilities; authorized operations and cost ceiling; desired review date. If no journal exists, create a proposed record in the response, not an unapproved ticket system.
 
+## Prerequisite recovery
+
+Check supplied evidence and the tools this client actually exposes first. Minimum input lets you start the limited deliverable named below. Other Required inputs still apply to conclusions or operations that depend on them. Do supported work within scope without waiting for unneeded upgrades or calling the broader request complete. Report the prerequisite state for the requested output: Ready, Partial, Missing input, Missing capability, Access denied, or Quota exhausted. These are not finding PASS/FAIL; missing measurements stay NOT CHECKED. For each gap, name what is missing, what it blocks and why, and the easiest next action. Give exact export or upload steps when known and exactly what to paste or upload to resume. When public setup or export instructions apply, include the relevant official link from this section or current official docs. For private facts, ask the owner for the specific shareable evidence instead. Never invent tools or data, request keys in chat, or default to buying API access. Use secure setup only if the client supports it; get approval before switching providers, spending, or retrying billable work.
+
+- **Minimum input:** Exact target, business goal and one current observation or known blocker. If the goal is missing, make clarification the next action rather than choosing a speculative fix.
+- **Optional upgrades:** Open issue IDs, prior declines, actual live dates and owner/capability information help avoid duplicates and make the handoff runnable.
+- **Without a connector:** Paste the current issue or upload a journal extract. For a traffic question, share matched rows from the [Search Console Performance report](https://support.google.com/webmasters/answer/7576553) if available.
+- **Access or quota failure:** Use prior evidence and assign the missing export to its owner. Do not reopen a declined change, substitute a provider or log a live verification from a missing capture.
+- **Resume with:** Target, goal, active issue or proposal ID and state, latest dated observation, missing evidence or operation, and the owner's allowed next action.
+
 ## Procedure
 1. **Resume before proposing.** Read current context, existing issues, rejection reasons and active changes. Keep IDs stable. Distinguish proposed, approved, started, draft, deployed and independently rechecked. A fixed mark is an owner assertion unless fresh evidence passes. Do not duplicate an open PR or reintroduce a dismissed idea without new evidence and an explicit reconsideration reason.
 2. **Build eligible candidates.** Review four lanes: unblock discoverability/delivery, improve suitable existing pages, find justified new pages, and earn relevant links. Include the evidence, business fit, affected URLs and prerequisites for each. Rotate attention so a productive lane is not permanently starved, but do not perform irrelevant work to satisfy a quota.

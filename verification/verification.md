@@ -4,6 +4,8 @@
 
 The standalone library contains 47 independently usable skill entrypoints. Verification covers documented source workflows, body quality, repository-local links, native loader behavior and bounded fictional-input scenarios. It does not certify every external tool, agent client, live provider, website or possible SEO feature.
 
+Revision boundary: the independent reviews, native receipts and checkout-integrity hashes below describe the library before the prerequisite-recovery amendment. They are retained as historical evidence, not certification of later skill bytes. Current recovery checks are `python scripts/check_library.py` and `python -m unittest discover -s tests -v`; their structural scope differs from the conversational [recovery exercises](../examples/prerequisite-recovery.md). Fixture expectations alone are not observed execution proof. Future additions must follow the [authoring appendix](../docs/appendix-skill-authoring.md).
+
 All 47 bodies and 24 necessary references passed independent scoped review. All assigned source edges, including nine additionally discovered conditions, passed native supplied-evidence cases. Corrected isolated acceptance comprises 21 A semantic cases, ten B fixture cases, two explicit loader runs, unnamed contextual discovery and one separate hostile-input run. Exact 47-skill native exposure is observed. Delivered-byte verification is performed after the main checkout transition.
 
 ## Independent evidence

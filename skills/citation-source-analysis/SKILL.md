@@ -9,6 +9,16 @@ description: Trace AI answer citations to exact supported claims, publisher line
 
 Require raw answer/run context, literal question, citation markers/URLs and exposed source lists, capture times, supplied cited-page evidence and allowed operations. Optional owned facts, historical versions and current official/independent evidence. Distinguish source unavailable from observed empty citation list. A URL in an answer is not permission to fetch, publish or contact its owner.
 
+## Prerequisite recovery
+
+Check supplied evidence and the tools this client actually exposes first. Minimum input lets you start the limited deliverable named below. Other Required inputs still apply to conclusions or operations that depend on them. Do supported work within scope without waiting for unneeded upgrades or calling the broader request complete. Report the prerequisite state for the requested output: Ready, Partial, Missing input, Missing capability, Access denied, or Quota exhausted. These are not finding PASS/FAIL; missing measurements stay NOT CHECKED. For each gap, name what is missing, what it blocks and why, and the easiest next action. Give exact export or upload steps when known and exactly what to paste or upload to resume. When public setup or export instructions apply, include the relevant official link from this section or current official docs. For private facts, ask the owner for the specific shareable evidence instead. Never invent tools or data, request keys in chat, or default to buying API access. Use secure setup only if the client supports it; get approval before switching providers, spending, or retrying billable work.
+
+- **Minimum input:** One literal question and raw answer with its citation markers or visible links. Map occurrences from that alone; source support needs the cited text.
+- **Optional upgrades:** Dated cited-page excerpts support claim checks; primary documents and dated versions support lineage and currency, respectively.
+- **Without a connector:** Paste the answer and source passages or upload captures. A dated public [Wayback Machine](https://web.archive.org/) copy can support a historical claim, not present-day currency.
+- **Access or quota failure:** Ask for a shareable excerpt from the cited version. Leave source support unavailable if the page stays denied or collection stops; a URL or snippet does not settle it.
+- **Resume with:** The run date, claim and marker, displayed citation URL, and the missing source excerpt with publisher, capture date and section. If no source list was exposed, say so.
+
 ## Procedure
 
 1. **Register every occurrence.** Bind answer claim/span to citation marker, displayed URL, resolved URL if evidenced, source-list rank and run ID. Keep mention/recommendation/retrieved-source/citation roles separate; retrieved does not mean cited. Preserve duplicates and unresolved wrappers/truncated paths rather than invent a canonical URL.

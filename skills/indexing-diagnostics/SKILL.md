@@ -9,6 +9,16 @@ description: Explain URL-level indexing reasons, lost visibility and evidence li
 
 Require `engine`, exact URLs/property/ownership evidence, intended inclusion or exclusion, symptom/time and `allowed_operations`. Supply available URL Inspection/coverage, sitemap, performance, crawl and response exports with source, capture time, last crawl time, cache age and completeness. Optional prior reasons and deployment timeline. Missing inspection rights do not authorize verification TXT/meta publication or account setup.
 
+## Prerequisite recovery
+
+Check supplied evidence and the tools this client actually exposes first. Minimum input lets you start the limited deliverable named below. Other Required inputs still apply to conclusions or operations that depend on them. Do supported work within scope without waiting for unneeded upgrades or calling the broader request complete. Report the prerequisite state for the requested output: Ready, Partial, Missing input, Missing capability, Access denied, or Quota exhausted. These are not finding PASS/FAIL; missing measurements stay NOT CHECKED. For each gap, name what is missing, what it blocks and why, and the easiest next action. Give exact export or upload steps when known and exactly what to paste or upload to resume. When public setup or export instructions apply, include the relevant official link from this section or current official docs. For private facts, ask the owner for the specific shareable evidence instead. Never invent tools or data, request keys in chat, or default to buying API access. Use secure setup only if the client supports it; get approval before switching providers, spending, or retrying billable work.
+
+- **Minimum input:** Exact URL, engine, intended inclusion and symptom, plus one response, crawl or inspection artifact. Response evidence alone supports access and canonical diagnosis, not an indexed verdict.
+- **Optional upgrades:** Dated inspection establishes the engine's recorded reason; prior reasons, logs and change dates help explain transitions.
+- **Without a connector:** Paste response headers and canonical or upload an existing [Google URL Inspection report](https://support.google.com/webmasters/answer/9012289) from the authorized property owner. Keep live tests and recorded index state separate.
+- **Access or quota failure:** Ask the owner for the scoped report; mark denied and uninspected URLs separately. Use secure setup only if the client supports it. Never ask for keys, change verification, buy a fallback or retry without approval.
+- **Resume with:** For delivery, send the exact URL, intended state, capture time, status or error, redirects, and available headers or declared canonical. For indexed state, send the engine, property and exact URL with the dated inspection result, raw reason, last-crawl time and engine-selected canonical when shown.
+
 ## Procedure
 
 1. **Build the URL reason register.** Reconcile CMS/sitemap/crawl/performance URL inventories without collapsing query variants silently. Prioritize lost-click pages and important intended landing pages, with a transparent sample spanning templates and reported reasons. Preserve quota/cap and uninspected URLs. Product sampling defaults are not engine-wide quotas.

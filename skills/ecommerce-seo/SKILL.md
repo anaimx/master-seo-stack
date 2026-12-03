@@ -9,6 +9,16 @@ description: Audit product, category, offer and marketplace search evidence with
 
 Require catalog/URL inventory, SKU/variant identifiers, markets/currencies, actual product/offer facts with validity times, supplied storefront/feed/schema evidence and allowed operations. Optional marketplace/Shopping exports need query/provider/date/depth/caps; platform admin exports need merchant authorization. Current official platform/consumer documentation is required for eligibility or platform-specific claims; a documented Shopify route is not proof of an installed connector.
 
+## Prerequisite recovery
+
+Check supplied evidence and the tools this client actually exposes first. Minimum input lets you start the limited deliverable named below. Other Required inputs still apply to conclusions or operations that depend on them. Do supported work within scope without waiting for unneeded upgrades or calling the broader request complete. Report the prerequisite state for the requested output: Ready, Partial, Missing input, Missing capability, Access denied, or Quota exhausted. These are not finding PASS/FAIL; missing measurements stay NOT CHECKED. For each gap, name what is missing, what it blocks and why, and the easiest next action. Give exact export or upload steps when known and exactly what to paste or upload to resume. When public setup or export instructions apply, include the relevant official link from this section or current official docs. For private facts, ask the owner for the specific shareable evidence instead. Never invent tools or data, request keys in chat, or default to buying API access. Use secure setup only if the client supports it; get approval before switching providers, spending, or retrying billable work.
+
+- **Minimum input:** One product or category URL, its market and a dated storefront capture. For offer review, identify the variant; with page evidence alone, audit only visible facts.
+- **Optional upgrades:** Variant-matched markup and a merchant feed enable parity checks; official validator output and comparable marketplace rows support separate checks.
+- **Without a connector:** Paste a product row and its page facts or upload a redacted catalog export. If you already use Shopify, follow its [product export guide](https://help.shopify.com/en/manual/products/import-export/export-products).
+- **Access or quota failure:** Ask the merchant for the relevant authorized export, not admin credentials. Use secure client setup only if supported; do not retry, spend, change feeds or test checkout without approval.
+- **Resume with:** URL, SKU or variant, market/currency and capture date, plus the missing page, markup or feed rows for that same offer. Keep unverified current stock and merchant eligibility separate.
+
 ## Procedure
 
 1. **Bind products and variants.** Map each page/feed/listing to the actual SKU/variant, seller, market and capture time. Separate product-family from variant URLs and clarify which owns search intent. Preserve unavailable/retired variants, aliases and mapping uncertainty. Do not compare different pack sizes/options as the same offer.

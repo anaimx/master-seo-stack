@@ -9,6 +9,16 @@ description: Determine bot-specific robots matching and distinguish an offline p
 
 Require `origin`, complete tested URL including query, crawler product token, raw robots bytes/artifact and capture time, `policy_mode` (supplied draft/live captured), and `allowed_operations`. Live interpretation also needs retrieval status, redirect trace and headers. Require the intended engine's current fetch/error documentation before classifying unavailable robots delivery. A matcher alone does not implement network policy.
 
+## Prerequisite recovery
+
+Check supplied evidence and the tools this client actually exposes first. Minimum input lets you start the limited deliverable named below. Other Required inputs still apply to conclusions or operations that depend on them. Do supported work within scope without waiting for unneeded upgrades or calling the broader request complete. Report the prerequisite state for the requested output: Ready, Partial, Missing input, Missing capability, Access denied, or Quota exhausted. These are not finding PASS/FAIL; missing measurements stay NOT CHECKED. For each gap, name what is missing, what it blocks and why, and the easiest next action. Give exact export or upload steps when known and exactly what to paste or upload to resume. When public setup or export instructions apply, include the relevant official link from this section or current official docs. For private facts, ask the owner for the specific shareable evidence instead. Never invent tools or data, request keys in chat, or default to buying API access. Use secure setup only if the client supports it; get approval before switching providers, spending, or retrying billable work.
+
+- **Minimum input:** The full supplied robots text, exact URL including query, and crawler product token. This permits an offline policy decision for a supported dialect.
+- **Optional upgrades:** Status, redirect trace, headers and timestamp support live delivery interpretation. A versioned parser result helps resolve uncertain encoding cases.
+- **Without a connector:** Paste the whole robots file or upload its original bytes; consult [Google's robots.txt documentation](https://developers.google.com/search/docs/crawling-indexing/robots/robots_txt) for Google behavior only.
+- **Access or quota failure:** Keep 403, 429 and other failed fetches as delivery evidence, not policy results. Ask for the last authorized capture and test it offline as historical, not current.
+- **Resume with:** Full rules, exact origin and tested URL, crawler token, capture date and draft/live label; for live interpretation, add the actual status, redirects and headers.
+
 ## Procedure
 
 1. **Validate delivery and identity.** Record exact robots URL, file hash/encoding, status, redirects, content type and body identity. A homepage/challenge returned as 200 is not a valid robots file. Keep absent file, inaccessible response, connection error and rate limit distinct. For 429/5xx/timeouts retain unknown effective live policy unless the engine-specific documented cache/failure behavior and relevant history are known. An offline supplied body can still be tested even when live delivery is unknown.

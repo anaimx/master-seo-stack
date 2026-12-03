@@ -9,6 +9,16 @@ description: Validate, reconcile or draft XML sitemaps and indexes without confu
 
 Require `mode` (validate/generate/reconcile), origin/allowed hosts, supplied sitemap bytes or explicitly authorized retrieval targets, URL inventory with source/date/completeness, intended canonical/indexability and `allowed_operations`. Generation additionally needs eligible URL facts and accurate modification evidence. Optional crawl/GSC/publisher exports identify their settings, time and caps. Do not assume a plugin setting proves delivered output.
 
+## Prerequisite recovery
+
+Check supplied evidence and the tools this client actually exposes first. Minimum input lets you start the limited deliverable named below. Other Required inputs still apply to conclusions or operations that depend on them. Do supported work within scope without waiting for unneeded upgrades or calling the broader request complete. Report the prerequisite state for the requested output: Ready, Partial, Missing input, Missing capability, Access denied, or Quota exhausted. These are not finding PASS/FAIL; missing measurements stay NOT CHECKED. For each gap, name what is missing, what it blocks and why, and the easiest next action. Give exact export or upload steps when known and exactly what to paste or upload to resume. When public setup or export instructions apply, include the relevant official link from this section or current official docs. For private facts, ask the owner for the specific shareable evidence instead. Never invent tools or data, request keys in chat, or default to buying API access. Use secure setup only if the client supports it; get approval before switching providers, spending, or retrying billable work.
+
+- **Minimum input:** Validate, generate or reconcile mode and the origin. XML alone supports syntax and listed-URL review; generation needs evidence of intended canonical, indexable URLs.
+- **Optional upgrades:** Child files establish inventory coverage, status/canonical exports support eligibility, and documented modification dates support `lastmod`.
+- **Without a connector:** Paste XML or upload an index and available child files. The [Google sitemap guide](https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap) explains formats and limits; a draft does not require submission.
+- **Access or quota failure:** Keep denied or capped child files in the coverage register and request their bytes. Do not infer zero entries or treat a partial inventory as publishable.
+- **Resume with:** Origin, requested mode, index URL and missing dated child XML, or the candidate URL rows with canonical/indexability and supported modification dates for generation.
+
 ## Procedure
 
 1. **Discover and inventory actual files.** Use supplied robots Sitemap declarations, known publisher index and inventory; preserve actual URLs, redirects, content type, gzip and retrieval failures. Parse XML with external entity/network expansion disabled. Distinguish urlset from sitemapindex using namespaces and root, not filename. Recursively enumerate child indexes with cycle detection and explicit depth/count limits; failed/denied children stay rows. Completion of a capped walk is partial.

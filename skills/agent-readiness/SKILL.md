@@ -9,6 +9,16 @@ description: Audit agent-visible access, measured accessibility, Markdown discov
 
 Require target URLs and primary user tasks, owner access/purpose policy, supplied HTTP/raw/rendered/AX evidence with time and browser/version/viewport, optional Lighthouse report and discovery/tool artifacts, and allowed operations. Before platform-specific claims obtain current documented agent token/purpose, standards status and report schema. Analysis is read-only unless separately scoped; no tool invocation may create a consequential state change merely to test discovery.
 
+## Prerequisite recovery
+
+Check supplied evidence and the tools this client actually exposes first. Minimum input lets you start the limited deliverable named below. Other Required inputs still apply to conclusions or operations that depend on them. Do supported work within scope without waiting for unneeded upgrades or calling the broader request complete. Report the prerequisite state for the requested output: Ready, Partial, Missing input, Missing capability, Access denied, or Quota exhausted. These are not finding PASS/FAIL; missing measurements stay NOT CHECKED. For each gap, name what is missing, what it blocks and why, and the easiest next action. Give exact export or upload steps when known and exactly what to paste or upload to resume. When public setup or export instructions apply, include the relevant official link from this section or current official docs. For private facts, ask the owner for the specific shareable evidence instead. Never invent tools or data, request keys in chat, or default to buying API access. Use secure setup only if the client supports it; get approval before switching providers, spending, or retrying billable work.
+
+- **Minimum input:** One target URL, a visitor task, and its HTML or a dated page capture. Review only what that artifact shows.
+- **Optional upgrades:** An accessibility-tree capture supports measured names and roles; HTTP headers, a Lighthouse report, and a runtime tool list support separate checks. None is required for static review.
+- **Without a connector:** Paste the HTML or upload a screenshot. For measured accessibility, share the relevant panel from [Chrome DevTools accessibility](https://developer.chrome.com/docs/devtools/accessibility/reference) if available.
+- **Access or quota failure:** Ask the owner for an approved capture instead of retrying or testing access with a real form submission. Mark unobserved surfaces not checked.
+- **Resume with:** The URL, task, missing capture, and its time, browser version and viewport where relevant. For an access claim, include the actual response and the bot identity evidence.
+
 ## Procedure
 
 1. **Interpret Lighthouse only when present.** Record report source/version/date/browser/strategy and actual Agentic Browsing category. Preserve per-audit pass/fail/informative/not-applicable status. Report the exact passed X over counted N using that version's scored applicable audits; exclude informative and N/A. Do not assume a constant denominator or turn missing category/unsupported browser into zero/fail. Keep a supplied category score separate from the X/N audit fraction; this is not a ranking or citation score.

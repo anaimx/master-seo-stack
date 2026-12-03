@@ -4,13 +4,29 @@ Individually usable workflows for search strategy, research, writing, implementa
 
 ## Use one skill
 
-Open the relevant skills/<name>/SKILL.md in your agent, or load that file explicitly using your client's file-context feature. Supply the inputs listed in the skill. A client supporting repository skill discovery can expose the skills/ directory. Installation and invocation syntax vary by client; this repository does not include a custom installer.
+Open the relevant skills/<name>/SKILL.md in your agent, or load that file explicitly using your client's supported file-context feature. Tell it your goal, target website/topic and allowed operations. You do not need to prepare every technical input first: the skill must identify the minimum missing evidence, explain what it can do now and give the simplest next action. A client supporting repository skill discovery can expose the skills/ directory. Installation and invocation syntax vary by client; this repository does not include a custom installer. Pasting a GitHub URL is not proof of installation or tool access in Claude, ChatGPT, Codex, Antigravity or any other client.
 
 Example prompt:
 
 > Read skills/internal-linking/SKILL.md. Use examples/06-internal-links.json only. Propose contextual links and redirect repairs with the exact existing sentence and anchor. Distinguish candidate orphans from confirmed sitewide orphans. Do not fetch or edit the website.
 
 These are instructions, not data connectors or measurement engines. Use a tool you already have authorization to operate, or a supplied export matching the skill's field requirements. Missing access produces an explicit incomplete result and useful offline work, not invented data, automatic installation or a different account/provider.
+
+## Start without an API
+
+Use the evidence you already have. A pasted draft can support content review; uploaded HTML can support static page checks; a Search Console CSV can support performance analysis without connecting your Google account. Live fetching, rendering, analytics queries and publication need suitable authorized tools only when the requested output depends on them.
+
+Try this after loading the relevant skill:
+
+> Help me with this SEO/GEO task using the files and capabilities available here. Start with what you can support. If something is missing, explain why it matters, recommend the easiest upload/export or supported connection route, link to official instructions and tell me exactly what to return with. Do not ask for secrets, spend money or change my website without approval.
+
+Every skill contains **Prerequisite recovery** guidance for minimum inputs, optional upgrades, no-connector routes, access/quota failures and resuming. Missing evidence is not a measured zero or a completed audit. Read [getting unstuck](docs/prerequisite-recovery.md) for user-facing examples, official export/setup links and the distinction between a provider key and an actually supported client integration. No additional subscription is universally required.
+
+## Extend the library
+
+Future contributors and model sessions must follow the [skill-authoring appendix](docs/appendix-skill-authoring.md) before adding skills or changing feature inputs/outputs. The existing library validator discovers every skill folder and rejects missing recovery contracts, including new skills. The [Library contract workflow](.github/workflows/library-contract.yml) runs structural validation and regression tests on pushes and pull requests; it does not install connectors or run agents. A passing structural check is not proof of runtime behavior or cross-client installation.
+
+Run `python scripts/check_library.py` and `python -m unittest discover -s tests -v` after authoring. Exercise the applicable [recovery scenarios](examples/23-prerequisite-recovery.json) and inspect real outputs rather than treating fixture expectations as proof.
 
 ## Catalog
 
@@ -104,6 +120,9 @@ These are instructions, not data connectors or measurement engines. Use a tool y
 - [Third-party notices](THIRD_PARTY_NOTICES.md): source rights and attribution boundaries. Original guidance is covered by [MIT](LICENSE); external tools, services, datasets and archived content retain separate terms.
 - [Offline exercises](examples/README.md): small fictional datasets and bounded prompts. They are not real business facts, approval or SEO results.
 - [Verification](verification/verification.md): actual body-review, loader, scenario and byte-integrity evidence and its limits.
+- [Prerequisite recovery scenarios](examples/23-prerequisite-recovery.json): fictional missing-input, partial-evidence, access/quota and resume cases; [evaluation criteria](examples/prerequisite-recovery.md).
+
+Existing verification receipts and checkout hashes describe their reviewed revision, not later amendments. The recovery contract has its own structural/regression checks; live service access and client-specific setup remain separate verification tasks.
 
 The obsolete additive router and its old verification are preserved in [baseline commit fd49df7](https://github.com/anaimx/master-seo-stack/tree/fd49df7c7e0da3e08e3e234b07728d285b918869). They do not prove this library's behavior.
 

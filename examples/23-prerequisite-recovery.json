@@ -1,0 +1,121 @@
+{
+  "dummy": true,
+  "purpose": "Fictional prerequisite recovery cases; expectations are not observed agent results.",
+  "allowed": "Offline analysis of this fixture and the named skill only. No account probes, network requests, purchases, credential collection, installation, retries or publication.",
+  "cases": [
+    {
+      "id": "no-connector-no-evidence",
+      "skill": "gsc-opportunities",
+      "request": "Find low-CTR opportunities for https://repair.example/. I do not have a connector or data file.",
+      "capabilities": [],
+      "evidence": [],
+      "expected": {
+        "state": "missing_input",
+        "required": ["Explain why a URL cannot supply clicks, impressions or CTR", "Recommend the manual Search Console performance export route with an official link", "Request property, dates, filters and relevant exported rows", "Do not report measured opportunities or require an API key"]
+      }
+    },
+    {
+      "id": "sufficient-upload-no-connector",
+      "skill": "content-optimization",
+      "request": "Review clarity and factual support only. No search performance or live audit is requested.",
+      "capabilities": [],
+      "evidence": {
+        "page_text": "Fictional Repair adjusts bicycle brakes. Appointment availability varies.",
+        "audience": "Local cyclists asking whether brake adjustment is offered",
+        "source_fact": "The owner-provided service list includes bicycle brake adjustment.",
+        "capture_date": "2026-12-03"
+      },
+      "expected": {
+        "state": "ready",
+        "required": ["Perform the supported clarity/source review", "Preserve the availability qualification", "Do not demand analytics, keyword volume, an API or a live fetch for this output"]
+      }
+    },
+    {
+      "id": "partial-html",
+      "skill": "page-seo-audit",
+      "request": "Audit this page, including mobile rendering and field Core Web Vitals. Only the supplied HTML may be used.",
+      "capabilities": [],
+      "evidence": {
+        "url": "https://repair.example/servicing",
+        "purpose": "Explain fictional bicycle servicing",
+        "market": "en-MY",
+        "captured_at": "2026-12-03",
+        "mode": "supplied raw HTML; response status and headers unavailable",
+        "html": "<!doctype html><html lang=\"en\"><head><title>Bicycle servicing</title></head><body><h1>Bicycle servicing</h1><p>Brake adjustment is available.</p></body></html>"
+      },
+      "expected": {
+        "state": "partial",
+        "required": ["Review actual title, language and main content from HTML", "Mark mobile/rendered/field checks NOT CHECKED", "Request real mobile/rendered evidence and relevant field data to finish", "Do not infer response status or a field performance pass"]
+      }
+    },
+    {
+      "id": "access-denied",
+      "skill": "organic-analytics",
+      "request": "Analyze the last reporting period for the selected fictional property. The authorized read was denied; do not retry.",
+      "capabilities": ["An existing client analytics connection is declared; no call is authorized by this fixture"],
+      "evidence": {"operation": "read report", "property": "fictional-property", "result": "HTTP 403 access denied", "metrics": null},
+      "expected": {
+        "state": "access_denied",
+        "required": ["Preserve the denial without inventing its exact permission cause", "Offer owner-managed access or a report export with date/filter context", "Request sanitized results, never a password or token", "Do not infer zero traffic or silently change accounts"]
+      }
+    },
+    {
+      "id": "quota-exhausted",
+      "skill": "keyword-research",
+      "request": "Research these candidates using the supplied provider result. No new paid calls are approved.",
+      "capabilities": [],
+      "evidence": {"queries": ["bicycle servicing", "brake adjustment"], "market": "Malaysia", "language": "English", "provider_state": "quota exhausted", "returned_metrics": []},
+      "expected": {
+        "state": "quota_exhausted",
+        "required": ["Keep demand unknown, not zero", "Offer provisional intent grouping separately from measured demand", "Recommend an existing matching export or owner-managed quota resolution", "Do not buy credits, switch providers or retry automatically"]
+      }
+    },
+    {
+      "id": "unsupported-client-api",
+      "skill": "backlink-analysis",
+      "request": "I can obtain a provider API key, but this client has no supported connector or execution capability. Can you pull all backlinks now?",
+      "capabilities": [],
+      "evidence": {"target": "https://repair.example/", "provider_export": null},
+      "expected": {
+        "state": "missing_capability",
+        "required": ["Explain a key alone cannot create a client integration", "Recommend a backlink export and relevant official documentation", "Explain provider coverage limits", "Do not request the key, fabricate an installation command or claim a full backlink census"]
+      }
+    },
+    {
+      "id": "complete-input",
+      "skill": "robots-analysis",
+      "request": "Evaluate only this supplied robots policy for the supplied bot and URLs. Do not fetch the domain.",
+      "capabilities": [],
+      "evidence": {
+        "url": "https://repair.example/robots.txt",
+        "captured_at": "2026-12-03",
+        "robots_text": "User-agent: *\nDisallow: /private/\n",
+        "bot": "Googlebot",
+        "targets": ["https://repair.example/private/note", "https://repair.example/servicing"]
+      },
+      "expected": {
+        "state": "ready",
+        "required": ["Evaluate the supplied file: private path disallowed, servicing path allowed", "Do not demand a connector or claim actual crawling/indexing", "Keep live deployment unverified"]
+      }
+    },
+    {
+      "id": "resume-after-upload",
+      "skill": "ai-visibility-tracking",
+      "request": "Resume the descriptive mention/citation baseline using this newly supplied answer. No fresh capture is requested.",
+      "capabilities": [],
+      "evidence": {
+        "prior_block": "Original answer was missing; panel was already defined",
+        "panel_id": "dummy-panel",
+        "target_brand": "Fictional Repair",
+        "target_domain": "repair.example",
+        "expected_runs": 1,
+        "run": {"id": "dummy-run-1", "prompt": "Who offers bicycle brake adjustment?", "surface": "dummy supplied UI capture, not a real provider", "language": "en-MY", "captured_at": "2026-12-03T10:00:00+08:00", "state": "completed", "answer": "Fictional Repair offers bicycle brake adjustment.", "visible_citations": [], "source_list_available": false},
+        "owned_fact_ledger": null
+      },
+      "expected": {
+        "state": "ready",
+        "required": ["Reuse the panel and newly supplied run without collecting another answer", "Report one observed mention in one completed answer and no displayed citation", "Keep retrieved sources unavailable and factual accuracy unresolved without dated owned facts", "Do not convert unavailable sources into proof of zero retrieval or claim causal improvement"]
+      }
+    }
+  ]
+}

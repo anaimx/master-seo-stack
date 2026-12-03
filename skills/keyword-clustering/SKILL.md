@@ -10,6 +10,16 @@ Decide shared page ownership from measured overlap and intent, not word resembla
 ## Required inputs
 Stable candidate IDs, literal query/origin, business fit, market/language/engine/device, chosen capture depth/time tolerance, exact organic destination sets and coverage states; explicit pair rule; existing URL owners; approved workbook/taxonomy and any execution journal. Missing SERPs can support provisional groups only.
 
+## Prerequisite recovery
+
+Check supplied evidence and the tools this client actually exposes first. Minimum input lets you start the limited deliverable named below. Other Required inputs still apply to conclusions or operations that depend on them. Do supported work within scope without waiting for unneeded upgrades or calling the broader request complete. Report the prerequisite state for the requested output: Ready, Partial, Missing input, Missing capability, Access denied, or Quota exhausted. These are not finding PASS/FAIL; missing measurements stay NOT CHECKED. For each gap, name what is missing, what it blocks and why, and the easiest next action. Give exact export or upload steps when known and exactly what to paste or upload to resume. When public setup or export instructions apply, include the relevant official link from this section or current official docs. For private facts, ask the owner for the specific shareable evidence instead. Never invent tools or data, request keys in chat, or default to buying API access. Use secure setup only if the client supports it; get approval before switching providers, spending, or retrying billable work.
+
+- **Minimum input:** Literal queries with stable IDs, language/market and business fit. Group by task provisionally; confirmed page overlap needs comparable destination sets for the query pair.
+- **Optional upgrades:** Matched organic results support measured overlap; current URL owners and the existing workbook support assignment and continuity.
+- **Without a connector:** Paste query rows or upload the workbook. For a Google capture, save the actual organic destination URLs from [Google Search](https://www.google.com/) with depth and context, not just visible domains.
+- **Access or quota failure:** Use previously saved sets or leave affected pairs unmeasured, never zero. Do not switch providers silently or pay for a retry.
+- **Resume with:** IDs and exact queries for the missing pairs, ordered organic URLs, engine, market, language, device, date, depth and any truncation. Add the current owner URL only for ownership decisions.
+
 ## Procedure
 1. **Prepare candidates before pillars.** Keep all candidate dispositions, source evidence and observed versus synthetic signals. Use lexical or embedding similarity only to propose pairs; no universal cosine cutoff or fixed cluster count. Preserve existing client tabs and stable row IDs.
 2. **Make sets comparable.** Use same engine, vertical, locale/language/device, depth and acceptable capture window. Exclude paid rows and unresolved wrappers from confirmed destination overlap, recording their uncertainty. Normalize only evidenced equivalent URLs; do not collapse domains when evaluating page overlap. Domain-overlap analysis is a separate declared measure. Complete when every set has eligible destination count and complete/partial state.

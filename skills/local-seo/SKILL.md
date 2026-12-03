@@ -9,6 +9,16 @@ description: Audit real local business profiles, location pages and citations, t
 
 Require authoritative business facts with source/date: legal/trading name, storefront/service-area/hybrid model, actual locations, public/private address policy, phone, website, hours, services, categories and conversion path. Require target market, supplied profile/listing/website evidence, objective and allowed operations. Optional owner profile export, reviews, peers and local question panel. Public website embeds cannot establish private profile claim/completeness state.
 
+## Prerequisite recovery
+
+Check supplied evidence and the tools this client actually exposes first. Minimum input lets you start the limited deliverable named below. Other Required inputs still apply to conclusions or operations that depend on them. Do supported work within scope without waiting for unneeded upgrades or calling the broader request complete. Report the prerequisite state for the requested output: Ready, Partial, Missing input, Missing capability, Access denied, or Quota exhausted. These are not finding PASS/FAIL; missing measurements stay NOT CHECKED. For each gap, name what is missing, what it blocks and why, and the easiest next action. Give exact export or upload steps when known and exactly what to paste or upload to resume. When public setup or export instructions apply, include the relevant official link from this section or current official docs. For private facts, ask the owner for the specific shareable evidence instead. Never invent tools or data, request keys in chat, or default to buying API access. Use secure setup only if the client supports it; get approval before switching providers, spending, or retrying billable work.
+
+- **Minimum input:** One actual business/location or service area, the objective, and a dated website or profile capture. Without owner-confirmed facts, flag discrepancies rather than declaring the correct value.
+- **Optional upgrades:** The owner's profile view supports claim or edit status; listing and review exports support coverage and theme analysis. Do not infer private settings from the website.
+- **Without a connector:** Paste approved business facts or upload a redacted capture from [Google Business Profile](https://www.google.com/business/) or the relevant listing. Respect private-address rules.
+- **Access or quota failure:** Ask the owner to share just the affected fields. Record private settings as not checked and quota-limited listing rows as partial; do not claim, edit or pay for another pull.
+- **Resume with:** Location or verified profile ID, disputed field, owner-confirmed value and dated observed value. Include authority and exact proposed change only if requesting an update.
+
 ## Procedure
 
 1. **Establish business and location truth.** Match each real location to its website and profile identity/Place ID when available. Separate service area from storefront address, preserve privacy rules, seasonal hours and genuine services. Do not invent locations, credentials, safety or industry-specific claims. Multi-location entities need actual distinct locations, not name-swapped doorway pages.

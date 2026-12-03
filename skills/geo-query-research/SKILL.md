@@ -9,6 +9,16 @@ description: Build an evidence-labeled AI-search question universe and analyze o
 
 Require business/audience/offer facts, intent/entity/locale scope, existing URL/section inventory, supplied customer/search/SERP/AI evidence with dates, objective and allowed operations. Optional authorized model inference specifies model/product/surface, budget and prompt panel. Define observed versus synthetic source labels before expansion; model-generated queries are hypotheses, not actual engine fan-out.
 
+## Prerequisite recovery
+
+Check supplied evidence and the tools this client actually exposes first. Minimum input lets you start the limited deliverable named below. Other Required inputs still apply to conclusions or operations that depend on them. Do supported work within scope without waiting for unneeded upgrades or calling the broader request complete. Report the prerequisite state for the requested output: Ready, Partial, Missing input, Missing capability, Access denied, or Quota exhausted. These are not finding PASS/FAIL; missing measurements stay NOT CHECKED. For each gap, name what is missing, what it blocks and why, and the easiest next action. Give exact export or upload steps when known and exactly what to paste or upload to resume. When public setup or export instructions apply, include the relevant official link from this section or current official docs. For private facts, ask the owner for the specific shareable evidence instead. Never invent tools or data, request keys in chat, or default to buying API access. Use secure setup only if the client supports it; get approval before switching providers, spending, or retrying billable work.
+
+- **Minimum input:** The audience, offer and market plus any literal customer or search question for observed-question research. With no observations, return labeled research ideas, not demand or fan-out.
+- **Optional upgrades:** URL and section inventory supports ownership mapping. Only an actually exposed trace, with run context, supports trace analysis.
+- **Without a connector:** Paste anonymized questions or upload dated rows from the [Search Console Performance report](https://support.google.com/webmasters/answer/7576553). Search Console queries do not reveal AI search traces.
+- **Access or quota failure:** Keep the unanswered provider rows and continue offline. Prefer saved exports; if direct access is needed, use only a supported secure connection, never keys in chat. No new inference, billable pull or retry without approval.
+- **Resume with:** Literal question or trace strings, source, market/language and date. For a trace, add the exact prompt, raw run ID and product/surface that exposed it; for owner mapping, add actual URLs.
+
 ## Procedure
 
 1. **Collect genuine questions.** Extract literal customer questions, first-party query rows, supplied SERP questions/related searches and actual AI prompt evidence, preserving source/time and context. GSC query shape may look conversational but cannot establish AI origin or session/follow-up identity. Page/day co-occurrence is a pattern, not a session trace. Keep zero provider volume, no_data, quota failure and observed impressions distinct.

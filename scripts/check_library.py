@@ -22,6 +22,7 @@ def check(root: Path) -> dict:
     files += sorted((root / "examples").rglob("*.md"))
     files += sorted((root / "verification").rglob("*.md"))
     files += sorted((root / "skills").rglob("*.md"))
+    files += [p for p in (root / "docs/prerequisite-recovery.md", root / "docs/appendix-skill-authoring.md") if p not in files]
     for path in skills:
         text = path.read_text(encoding="utf-8-sig")
         relative = path.relative_to(root).as_posix()
@@ -50,6 +51,18 @@ def check(root: Path) -> dict:
         ):
             if not re.search(pattern, body, re.I):
                 errors.append(f"{relative}: no {label} marker; inspect manually")
+        recovery = re.search(r"^## Prerequisite recovery\s*\n(.*?)(?=^## |\Z)", body, re.M | re.S)
+        if not recovery:
+            errors.append(f"{relative}: missing Prerequisite recovery section")
+        else:
+            first_step = re.search(r"^\s*\d+[.)]\s", body, re.M)
+            if first_step and recovery.end() > first_step.start():
+                errors.append(f"{relative}: the entire recovery section must appear before the ordered procedure")
+            for label in ("Minimum input", "Optional upgrades", "Without a connector", "Access or quota failure", "Resume with"):
+                if not re.search(r"^- \*\*" + re.escape(label) + r":\*\*[^\S\n]*\S[^\n]*", recovery[1], re.M):
+                    errors.append(f"{relative}: recovery needs nonempty {label}")
+            if not re.search(r"\[[^\]\n]+\]\(https://[^\s)]+\)", recovery[1]):
+                errors.append(f"{relative}: recovery needs an HTTPS guidance link; verify official provenance manually")
         if re.search(r"skill://|file:///|[A-Za-z]:[/\\]Users[/\\]|\.omp[/\\]agent[/\\]skills", text, re.I):
             errors.append(f"{relative}: nonportable operational dependency")
         if re.search(r"\b(?:raichu|charizard|pikachu|gengar|golem|venusaur|blastoise|pokemon)\b", text, re.I):
@@ -85,7 +98,7 @@ def check(root: Path) -> dict:
     return {
         "skills": len(skills), "names": sorted(names), "manual_files": len(files),
         "local_links": link_count, "errors": errors,
-        "limits": "Structure and link targets only; not semantic, English, source coverage, anchor, external URL or client-runtime acceptance.",
+        "limits": "Structure, recovery fields and link targets only; not semantic, English, official-link provenance, source coverage, anchor, external URL or client-runtime acceptance.",
     }
 
 

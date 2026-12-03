@@ -9,6 +9,16 @@ description: Validate language-region URL clusters, conflicting hreflang publish
 
 Require intended locales/audiences and page equivalents, URL inventory, supplied HTML/header/sitemap declarations with timestamps, response/canonical/indexability evidence, locale content samples and allowed operations. Generation needs an approved equivalence map and publisher choice. Optional translation reviewer and current engine language/region support documentation. Language is not a user's location; do not infer region targeting from language alone.
 
+## Prerequisite recovery
+
+Check supplied evidence and the tools this client actually exposes first. Minimum input lets you start the limited deliverable named below. Other Required inputs still apply to conclusions or operations that depend on them. Do supported work within scope without waiting for unneeded upgrades or calling the broader request complete. Report the prerequisite state for the requested output: Ready, Partial, Missing input, Missing capability, Access denied, or Quota exhausted. These are not finding PASS/FAIL; missing measurements stay NOT CHECKED. For each gap, name what is missing, what it blocks and why, and the easiest next action. Give exact export or upload steps when known and exactly what to paste or upload to resume. When public setup or export instructions apply, include the relevant official link from this section or current official docs. For private facts, ask the owner for the specific shareable evidence instead. Never invent tools or data, request keys in chat, or default to buying API access. Use secure setup only if the client supports it; get approval before switching providers, spending, or retrying billable work.
+
+- **Minimum input:** One URL, intended locale and its actual alternate declarations. Audit outgoing tags from that one page; a draft needs an approved equivalence map and publisher.
+- **Optional upgrades:** Counterparts' declarations and response/canonical evidence support reciprocal checks; localized bodies and reviewer evidence support content parity.
+- **Without a connector:** Paste HTML `hreflang` snippets, HTTP `Link` headers or sitemap entries with their source URLs. [Google's localized versions guide](https://developers.google.com/search/docs/specialty/international/localized-versions) shows the three declaration formats.
+- **Access or quota failure:** Ask the other locale owner for a dated counterpart capture. Keep blocked or uncollected members partial, not reciprocally valid, and do not change the publisher to work around access.
+- **Resume with:** Each affected locale, exact URL, intended equivalent, publisher and dated declarations; include final status and canonical for cluster-wide validation.
+
 ## Procedure
 
 1. **Build equivalence clusters.** Group URLs by equivalent purpose/product/article, not path resemblance alone. Keep real localized differences, unavailable variants and cross-domain ownership/publishing approval. Record intended language-region tag and fallback purpose. Validate supported language and optional region codes against current consumer documentation; a region alone is not a language tag. x-default is a fallback choice, not a mandatory default for every site.

@@ -9,6 +9,16 @@ description: Recover dated page versions and historical link evidence while sepa
 
 Require exact URL/domain/prefix, research question and time window, supplied capture/index/graph records or separately authorized bounded retrieval, content rights/retention limits and allowed operations. Optional live copy, prior citations and offline export. No archive or public record authorizes republishing third-party pages or bypassing authentication.
 
+## Prerequisite recovery
+
+Check supplied evidence and the tools this client actually exposes first. Minimum input lets you start the limited deliverable named below. Other Required inputs still apply to conclusions or operations that depend on them. Do supported work within scope without waiting for unneeded upgrades or calling the broader request complete. Report the prerequisite state for the requested output: Ready, Partial, Missing input, Missing capability, Access denied, or Quota exhausted. These are not finding PASS/FAIL; missing measurements stay NOT CHECKED. For each gap, name what is missing, what it blocks and why, and the easiest next action. Give exact export or upload steps when known and exactly what to paste or upload to resume. When public setup or export instructions apply, include the relevant official link from this section or current official docs. For private facts, ask the owner for the specific shareable evidence instead. Never invent tools or data, request keys in chat, or default to buying API access. Use secure setup only if the client supports it; get approval before switching providers, spending, or retrying billable work.
+
+- **Minimum input:** Exact URL or bounded prefix, question and time range, plus one dated catalog record or capture. Catalog evidence supports discovery, not recovered text.
+- **Optional upgrades:** Original response or a substantive replay supports historical claims; two dated versions support change, and current evidence is needed for a present-day claim.
+- **Without a connector:** Paste an existing [Wayback Machine](https://web.archive.org/) capture or upload an index export and relevant excerpt. Keep archive timestamp and publication date separate.
+- **Access or quota failure:** Preserve denied, capped or unavailable captures as gaps. Ask for a rights-cleared saved copy; do not bypass controls, spend on recovery or treat a miss as never published.
+- **Resume with:** Original URL, archive URL or record locator, capture time and the missing excerpt or original response. For a version comparison, include the second dated capture.
+
 ## Procedure
 
 1. **Discover captures.** Preserve exact URL variants and supplied availability/CDX/index results including timestamp, status, MIME, digest and archive URL. Enumerate prefix results with pagination/caps and distinguish no matching record from request failure. Availability miss is not proof the page never existed. Keep redirects and topic/version changes, not only successful HTML rows.

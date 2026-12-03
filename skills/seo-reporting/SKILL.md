@@ -10,6 +10,16 @@ Report what was measured, what changed and what remains uncertain without turnin
 ## Required inputs
 Audience and requested format; exact property/market/scope; business goals and metric definitions; source artifacts with provider/version, timestamps, timezone, dimensions, filters, caps and status; baseline/comparison windows; actual live-change ledger; known confounders and delivery authorization.
 
+## Prerequisite recovery
+
+Check supplied evidence and the tools this client actually exposes first. Minimum input lets you start the limited deliverable named below. Other Required inputs still apply to conclusions or operations that depend on them. Do supported work within scope without waiting for unneeded upgrades or calling the broader request complete. Report the prerequisite state for the requested output: Ready, Partial, Missing input, Missing capability, Access denied, or Quota exhausted. These are not finding PASS/FAIL; missing measurements stay NOT CHECKED. For each gap, name what is missing, what it blocks and why, and the easiest next action. Give exact export or upload steps when known and exactly what to paste or upload to resume. When public setup or export instructions apply, include the relevant official link from this section or current official docs. For private facts, ask the owner for the specific shareable evidence instead. Never invent tools or data, request keys in chat, or default to buying API access. Use secure setup only if the client supports it; get approval before switching providers, spending, or retrying billable work.
+
+- **Minimum input:** Report audience and scope plus one dated source with defined measures. Summarize that window and coverage without implying change.
+- **Optional upgrades:** Matched final windows and actual live dates support before/after reporting; verified costs and realized outcomes are necessary for ROI, not a search-only report.
+- **Without a connector:** Paste rows and filters or upload existing exports, for example the [Search Console Performance report](https://support.google.com/webmasters/answer/7576553). Return tables in the response if file delivery is unavailable.
+- **Access or quota failure:** Ask the owner for a redacted report slice and retain the last valid observation. Label capped or denied coverage; never turn a failed pull into zero or pay for another source by default.
+- **Resume with:** Scope, audience/format, provider and metric definitions, dates/timezone, filters, returned and omitted counts, and the missing window or outcome evidence for the specific claim.
+
 ## Procedure
 1. **Audit the evidence envelope.** Reconcile requested, returned, omitted, failed and excluded records. Preserve each provider separately and distinguish full exports from samples. Retain raw artifact locations and reproducible filter/sort/column definitions. A failed pull is not zero traffic or a complete dataset.
 2. **Make windows comparable.** Align equal-duration final-data windows to the actual live date, not PR or approval date; record excluded rollout/partial days and reporting lag. Match weekday/seasonality, URL population, country, device, engine and search surface. If not comparable, show descriptive values side by side and withhold the delta claim. Never sum Google/Bing or web/Discover/AI surfaces without compatible definitions and explicit rationale.

@@ -14,6 +14,16 @@ Turn business statements into an approved decision boundary, not a fictional cus
 - evidence: source IDs/locators, capture dates, approved project records, supplied demand/analytics/competitor exports and their coverage.
 - authority: allowed analysis, collection, storage and writes separately; budget/resources and approval owner.
 
+## Prerequisite recovery
+
+Check supplied evidence and the tools this client actually exposes first. Minimum input lets you start the limited deliverable named below. Other Required inputs still apply to conclusions or operations that depend on them. Do supported work within scope without waiting for unneeded upgrades or calling the broader request complete. Report the prerequisite state for the requested output: Ready, Partial, Missing input, Missing capability, Access denied, or Quota exhausted. These are not finding PASS/FAIL; missing measurements stay NOT CHECKED. For each gap, name what is missing, what it blocks and why, and the easiest next action. Give exact export or upload steps when known and exactly what to paste or upload to resume. When public setup or export instructions apply, include the relevant official link from this section or current official docs. For private facts, ask the owner for the specific shareable evidence instead. Never invent tools or data, request keys in chat, or default to buying API access. Use secure setup only if the client supports it; get approval before switching providers, spending, or retrying billable work.
+
+- **Minimum input:** The site or business, the decision at hand, and what it actually offers. Draft a context sheet from owner statements; mark unconfirmed facts and ask about the missing decision boundary.
+- **Optional upgrades:** Customer records inform audience claims, captured results inform cohort choice, and realized cost and outcome records inform ROI. None is required to document the offer and goal.
+- **Without a connector:** Paste the owner brief or upload redacted records. If search evidence matters, paste existing query rows from the [Search Console Performance report](https://support.google.com/webmasters/answer/7576553).
+- **Access or quota failure:** Ask the source owner for a redacted extract; keep private outcomes unknown and any cap-limited cohort provisional. Do not pay for a substitute.
+- **Resume with:** The site and decision, fulfillable offer and market, conversion definition, and the dated excerpt or rows that resolve the specific unknown.
+
 ## Procedure
 1. **Resolve vocabulary and authority.** Define offer, buyer, conversion, qualified lead, sale and revenue in the owner's terms. Record conflicts between the brief, live site and existing plan. A registry supersedes live evidence only when explicitly approved as the target plan. Complete when every conflict has an owner decision or unresolved status, not a silent overwrite.
 2. **Build the business fact sheet.** Separate observed facts, owner assertions, derived values and hypotheses. Record supply/capacity, geographic and language limits, actual proof and commercial constraints. Cost, margin, commission and lifetime value remain unknown without records. Demand cannot make an unfulfillable offer viable. Complete with a source and validity date for each material assertion.

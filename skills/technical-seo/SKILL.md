@@ -9,6 +9,16 @@ description: Diagnose crawl, canonical, rendering, transport and migration failu
 
 Require `target_hosts_and_url_cohorts`, intended discovery/indexability behavior, reported symptom/time, `allowed_operations`, and supplied response/crawl/render/log artifacts with timestamps and capture conditions. Optional: GSC Inspection/Crawl Stats/Sitemaps, edge logs, deployment/revision history, migration map and baseline. For private targets require exact operator-approved hosts; never infer network scope from a public domain.
 
+## Prerequisite recovery
+
+Check supplied evidence and the tools this client actually exposes first. Minimum input lets you start the limited deliverable named below. Other Required inputs still apply to conclusions or operations that depend on them. Do supported work within scope without waiting for unneeded upgrades or calling the broader request complete. Report the prerequisite state for the requested output: Ready, Partial, Missing input, Missing capability, Access denied, or Quota exhausted. These are not finding PASS/FAIL; missing measurements stay NOT CHECKED. For each gap, name what is missing, what it blocks and why, and the easiest next action. Give exact export or upload steps when known and exactly what to paste or upload to resume. When public setup or export instructions apply, include the relevant official link from this section or current official docs. For private facts, ask the owner for the specific shareable evidence instead. Never invent tools or data, request keys in chat, or default to buying API access. Use secure setup only if the client supports it; get approval before switching providers, spending, or retrying billable work.
+
+- **Minimum input:** An exact affected URL, symptom and intended behavior, plus a dated response, crawl row or page capture. Use that to diagnose the observed layer, not the whole stack.
+- **Optional upgrades:** Rendered DOM supports JS diagnosis; owner-provided logs identify verified bot or edge behavior; inspection and redirect mapping support indexing and migration checks separately.
+- **Without a connector:** Paste status, headers and redirect steps or upload an existing crawl row. [Chrome DevTools Network](https://developer.chrome.com/docs/devtools/network/reference/) documents how to capture request and response evidence when authorized.
+- **Access or quota failure:** Stop at denial, challenge or limit; ask the owner for scoped redacted logs or an approved capture. Do not infer private infrastructure, bypass controls or retry/spend without approval.
+- **Resume with:** Exact URL and intended outcome, symptom time, capture mode and response/error, plus the missing dated DOM, inspection, mapping or verified-bot record that tests the hypothesis.
+
 ## Procedure
 
 1. **Construct the evidence matrix.** For each URL record discovery source, status/redirect trace, robots access, delivered meta/X-Robots-Tag, declared canonical, engine-selected canonical if supplied, sitemap membership, internal links and inspection state. Keep observation, inference and proposed repair in separate columns. A canonical is a hint; indexability is not indexed state. Check pagination/facets/duplicates against actual purpose instead of blanket noindex or canonical-to-category rules.
