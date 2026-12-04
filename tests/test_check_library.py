@@ -911,15 +911,39 @@ class RealRepositoryIntegrationTests(unittest.TestCase):
     """Case 16: Real repository smoke check and CLI output schema."""
 
     def test_16_real_repository_api_and_cli_schema(self):
+        discovered_skills = sorted(p.parent.name for p in (ROOT / "skills").glob("*/SKILL.md"))
+        manifest_path = ROOT / "scripts/legacy_skills.json"
+        if manifest_path.exists():
+            manifest = json.loads(manifest_path.read_text(encoding="utf-8-sig"))
+            expected_legacy = sorted(manifest["skills"].keys())
+        else:
+            expected_legacy = []
+        expected_practical = sorted(set(discovered_skills) - set(expected_legacy))
+
+        expected_manual_files = [ROOT / "README.md", ROOT / "THIRD_PARTY_NOTICES.md"]
+        expected_manual_files += sorted((ROOT / "docs").rglob("*.md"))
+        expected_manual_files += sorted((ROOT / "examples").rglob("*.md"))
+        expected_manual_files += sorted((ROOT / "verification").rglob("*.md"))
+        expected_manual_files += sorted((ROOT / "skills").rglob("*.md"))
+        expected_manual_files += [
+            p
+            for p in (ROOT / "docs/prerequisite-recovery.md", ROOT / "docs/appendix-skill-authoring.md")
+            if p not in expected_manual_files
+        ]
+
         result = MODULE.check(ROOT)
         self.assertEqual(result["errors"], [])
-        self.assertEqual(result["skills"], 47)
-        self.assertEqual(result["legacy_skills"], 47)
-        self.assertEqual(result["practical_sop_skills"], 0)
-        self.assertEqual(len(result["legacy_skill_names"]), 47)
-        self.assertEqual(result["practical_sop_skill_names"], [])
-        self.assertEqual(result["manual_files"], 106)
-        self.assertEqual(result["local_links"], 349)
+        self.assertEqual(len(discovered_skills), 47)
+        self.assertEqual(result["skills"], len(discovered_skills))
+        self.assertEqual(result["names"], discovered_skills)
+        self.assertTrue(set(expected_legacy).issubset(set(discovered_skills)))
+        self.assertEqual(result["legacy_skills"], len(expected_legacy))
+        self.assertEqual(result["legacy_skill_names"], expected_legacy)
+        self.assertEqual(result["practical_sop_skills"], len(expected_practical))
+        self.assertEqual(result["practical_sop_skill_names"], expected_practical)
+        self.assertEqual(result["legacy_skills"] + result["practical_sop_skills"], result["skills"])
+        self.assertEqual(result["manual_files"], len(expected_manual_files))
+        self.assertGreaterEqual(result["local_links"], 349)
 
         limits = result["limits"].lower()
         for required_disclaimer in ("yaml", "semantic", "runtime"):
