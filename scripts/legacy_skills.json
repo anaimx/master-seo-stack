@@ -3,9 +3,6 @@
   "hash_algorithm": "sha256-lf-utf8",
   "note": "Shrinking baseline manifest of unchanged legacy-v1 skills. Remove a skill entry when migrating it to practical-sop. Never add new skills here.",
   "skills": {
-    "agent-readiness": {
-      "SKILL.md": "a86cf8a4d2bd42e732dab3b2ed8b9a3de0dbb1c48e5b83d36998e1bd25d52d34"
-    },
     "ai-visibility-tracking": {
       "SKILL.md": "a06eac37deea30306504e256464c5925722645e28cacb8a63171d868cc6bf020"
     },
