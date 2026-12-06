@@ -3,41 +3,6 @@
   "hash_algorithm": "sha256-lf-utf8",
   "note": "Shrinking baseline manifest of unchanged legacy-v1 skills. Remove a skill entry when migrating it to practical-sop. Never add new skills here.",
   "skills": {
-    "citation-source-analysis": {
-      "SKILL.md": "e135f5004feebfec389f35c56f3f4a8154bdcd1e21d21b3307a1e8bc064b8537",
-      "references/source-integrity.md": "6abf6156aa05d670c1e8fdf20eaee9f24d1dee4b05749692289ff216e1cf47e3"
-    },
-    "comparison-pages": {
-      "SKILL.md": "440c6e2f305812932e98920f6f24c649e03389c43447421e2c3676ea02733ac4",
-      "references/automotive-comparisons.md": "8aca62149424cdf02a6485ef808b554180d2e35d6ac7ddcc7fe7377efb54a621"
-    },
-    "competitor-gap-analysis": {
-      "SKILL.md": "0b4f497c2ca54a674fae1ce89147c0a3814968eeb90c79475241ad32a001dd3e"
-    },
-    "content-brief": {
-      "SKILL.md": "741b7f1190c933fb1db2c1654850237498e902fc5a6acc585cb934ce08c20424",
-      "references/automotive-calculations.md": "be84f718ec85f24089a74178ec7116858194ff7406466e00e72fa7506a387d97",
-      "references/automotive-evidence.md": "6beba506c8fc6aeb62259a50c5c232a683e4df1f59067039d9b9434a9e9c56e3"
-    },
-    "content-optimization": {
-      "SKILL.md": "47f137866665f457bda17df623c8ac64c86a89bf5fedca7a128bdaf0d8479ec4"
-    },
-    "content-writing": {
-      "SKILL.md": "c11539dc55324d0940e944421031c923a8ce920192e832f77541ebf9fcab427b",
-      "references/operator-evidence-loop.md": "c09ce7dff01be1a8a7a0fb463e17f8e0681c84f958f8ffe36fef9aba6d4b2ece"
-    },
-    "custom-extraction": {
-      "SKILL.md": "40f74ee33fd907ae52150b58bcc1362b4433e617c9baa0c41f27ec5a8dbc3417",
-      "references/platform-access.md": "1f5491ab33524e7ab67875794e8b01b45445aee3357323be6d19d52a5e182da5",
-      "references/video-and-comment-evidence.md": "5b9c29a993f3775699820de2e58341b398b6f371ef35a39167fa2bda11e8b010"
-    },
-    "domain-recon": {
-      "SKILL.md": "530cf443c783d74c90c7dcd8c4cb703318380393a3212e0ee8c1b2f476441e39"
-    },
-    "ecommerce-seo": {
-      "SKILL.md": "c4a657bff89d092266e82b7e5d3dd26c19fc3123f01ade43881efb33bc85c8a6",
-      "references/commerce-discovery.md": "87471250f74e1a940ad25ed72b5d1a4279204b8a1eb796cf5cf08b1c20d24626"
-    },
     "geo-content-optimization": {
       "SKILL.md": "c952cd205389ae820488f3168d8db4a29692d92b8e36c8ee2b187ac6a8da5291",
       "references/factor-evidence.md": "d86c34fd05f166ec47bcddfa1f477e984fa9fae9d0663d6cf1129a1b24d112de"

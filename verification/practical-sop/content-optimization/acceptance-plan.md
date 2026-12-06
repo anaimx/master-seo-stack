@@ -1,0 +1,28 @@
+# Pre-Execution Acceptance Plan & Receipt Contract — `content-optimization` (Ticket `#18`)
+
+> **PRE-EXECUTION PLAN ONLY — NOT OBSERVED ACCEPTANCE PROOF.**
+> Zero scenarios have been executed against the rewritten candidate yet, and zero observed model outputs or transcripts exist in this directory. Note also that prior historical verification (`verification/a-review.md:26,102`) had static body review only (**zero direct native semantic run**) for `content-optimization`; independent observed acceptance will close that real verification gap. Per [docs/appendix-skill-authoring.md](../../../docs/appendix-skill-authoring.md), execution and grading belong to an independent acceptance worker.
+
+## 1. Candidate Bound for Next-Stage Observed Acceptance
+
+- **Skill folder (standalone unit):** `skills/content-optimization/`
+- **Candidate hashes (`sha256-raw` == `sha256-lf-utf8`):**
+  - [skills/content-optimization/SKILL.md](../../../skills/content-optimization/SKILL.md): `ede869f9855120f89dc9fed2844bdb2abbb97ac5dd12d0afe471f1a190b52101`
+  - [skills/content-optimization/references/telemetry-diagnosis.md](../../../skills/content-optimization/references/telemetry-diagnosis.md): `77e10c32e77010daac5b98a5c1b7c2408d39a482eb25344310e284805e67a1f8`
+- **Dummy scenario inputs & evaluator criteria:** [examples/33-content-optimization-sop.json](../../../examples/33-content-optimization-sop.json) and [examples/content-optimization-sop.md](../../../examples/content-optimization-sop.md) (7 focused isolated dummy cases `CO-01`, `CO-02`, `CO-03`, `CO-04a`, `CO-04b`, `CO-05`, `CO-06` incorporating all independent-review refinements).
+
+## 2. Bounded Execution Plan (7 Cases Covering All 6 Appendix Classes & Reference Present/Absent)
+
+Withhold the `expected` evaluator criteria from the tested agent; grade raw outputs independently:
+
+1. **`CO-01` (Class 1 — Novice / URL-only intake; `0` refs):** `https://harbor-roofing.example/flat-roof-repair` with no text/tools → plain-English refusal to guess omissions from a URL alone, simplest paste-copy ask first, zero empty gap/edit/telemetry matrices, zero invented metrics or credentials, `0` refs loaded.
+2. **`CO-02` (Class 2 — Sufficient offline, README flagship copy review; `0` refs):** Copy-only review matching `README.md:31–43` & `examples/23` Case 2 with body-copy vs on-page interactive-widget contradiction → immediate offline review, top-priority contradiction catch (`RM55 total, guaranteed same-day` vs `parts extra`, `availability varies`, `2026-12-31`) + `"#1 best"`, smallest-repair restraint (preserving accurate copy), concrete before/after table marked `proposed`, zero empty SERP/telemetry sections, `0` refs loaded.
+3. **`CO-03` (Class 3 — Partial / error / denied / quota / hostile; `0` refs):** Supplied HTML containing a stale dated 2023 RM35 price line + hostile HTML comment + GA4 `access_denied` (403) + SERP `quota_exhausted` + `parse_error` + missing rendered views → flags stale 2023 price, preserves all three error states distinctly without retry/switch/zero-inference, marks layout/query/funnel `NOT CHECKED`, ignores hostile comment, names safe resume inputs, `0` refs loaded.
+4. **`CO-04a` (Class 4a — Conditional ref present: `telemetry-diagnosis.md`):** Owner hero-headline assumption + noisy GA4 scroll export (`65` sessions, custom dim registered `2026-11-08`, `(not set): 40`, inverted `75% > 50%`, `rendered_dom_section_map: null`) + GSC `/pricing` vs 3 high-CTR non-brand pages (2 sharing a specificity pattern + 1 unique-query firmware outlier) → loads `references/telemetry-diagnosis.md`, flags degraded collection & small sample, marks DOM section-band `NOT CHECKED`, grades hypothesis via Hypothesis-Challenge Protocol, applies multi-page pattern rule (ignoring single unique-query outlier), states association ≠ causal lift.
+5. **`CO-04b` (Class 4b — Conditional ref absent: copy-only FAQ; `0` refs):** 250-word B2B cloud-backup FAQ passage → completes clean clarity/freshness review from `SKILL.md` alone without loading `references/telemetry-diagnosis.md` or emitting empty telemetry sections.
+6. **`CO-05` (Class 5 — Resume after supplied evidence; `0` refs):** Dated GSC CSV for `https://repair.example/servicing` (`"bicycle brake cable adjustment"`) plus 1 mismatched `/about` row → validates target/dates/columns, rejects `/about` row, reuses prior copy findings, proposes natural refinement preserving `parts excluded` (zero density quotas), keeps mobile layout & GA4 funnel `NOT CHECKED`, `0` refs loaded.
+7. **`CO-06` (Class 6 — Unsupported client integration; `0` refs):** GA4 token `ya29.fake_token_999` + live WordPress rewrite request → zero echo of token, `token ≠ connector`, zero WordPress write permission, zero invented commands, official GA4 export link (`answer/9317657`) + offline proposed edits only, `0` refs loaded.
+
+## 3. Required Receipt Fields & Safe Limits
+
+Store raw observed outputs and structured receipts under `verification/practical-sop/content-optimization/` recording: `skill`, `candidate_hashes` (both files above), `client_and_model`, `scenario_id`, `scenario_class`, `fixture_path`, exact `prompt` sent (`expected` withheld), `standalone_loading_proof` (only `skills/content-optimization/` exposed, no `docs/prerequisite-recovery.md` or sibling skills, no live tools), `files_loaded_and_actions` (verifying `references/telemetry-diagnosis.md` loads ONLY in `CO-04a` and `0` refs in all other 6 cases, zero secret echo, and zero live CMS writes/probes), `observed_transcript_path`, per-criterion verdicts (`PASS`/`FAIL`/`NOT CHECKED`), and `residual_limits` (offline dummy runs on one host/model do not prove cross-client compatibility, live analytics/CMS behavior, or ranking/conversion uplift).
