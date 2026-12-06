@@ -3,18 +3,6 @@
   "hash_algorithm": "sha256-lf-utf8",
   "note": "Shrinking baseline manifest of unchanged legacy-v1 skills. Remove a skill entry when migrating it to practical-sop. Never add new skills here.",
   "skills": {
-    "ai-visibility-tracking": {
-      "SKILL.md": "a06eac37deea30306504e256464c5925722645e28cacb8a63171d868cc6bf020"
-    },
-    "backlink-analysis": {
-      "SKILL.md": "f9c64da6fc6a5e08d6673e95d0cf46bb595db2ca5015c34afc879f6836ebeb6e",
-      "references/common-crawl-evidence.md": "cadb3184026bbafce3fc8a96e8a8a2ee9fa0a3efc95751df37f6bb9a5e756fa8",
-      "references/link-risk-defense.md": "e04217af16bb33ba4a0d3733ad3bf90759529a2e86b7f85bc6858889455f61f0"
-    },
-    "business-context": {
-      "SKILL.md": "5d423c23435bcc59eada18229a673b4e5fac373ed45a7b5e442de1b0d914d38c",
-      "references/cohort-selection.md": "7c279ff42cf590c2dee9df5479d6e16a0f80b0dbc25828484bcecbec71d51edb"
-    },
     "citation-source-analysis": {
       "SKILL.md": "e135f5004feebfec389f35c56f3f4a8154bdcd1e21d21b3307a1e8bc064b8537",
       "references/source-integrity.md": "6abf6156aa05d670c1e8fdf20eaee9f24d1dee4b05749692289ff216e1cf47e3"
