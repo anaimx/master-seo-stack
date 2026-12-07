@@ -1,0 +1,119 @@
+{
+  "baseline_commit": "9c482123c4ca5a1912446cd7ea8e2e4cc1d707d7",
+  "hash_algorithm": "sha256-lf-utf8",
+  "note": "Shrinking baseline manifest of unchanged legacy-v1 skills. Remove a skill entry when migrating it to practical-sop. Never add new skills here.",
+  "skills": {
+    "geo-content-optimization": {
+      "SKILL.md": "c952cd205389ae820488f3168d8db4a29692d92b8e36c8ee2b187ac6a8da5291",
+      "references/factor-evidence.md": "d86c34fd05f166ec47bcddfa1f477e984fa9fae9d0663d6cf1129a1b24d112de"
+    },
+    "geo-query-research": {
+      "SKILL.md": "8c17ccd2f2a0c94c28b15c3560fdbabf8e5f0bd53f88527ee3934b9c90de96cf"
+    },
+    "gsc-opportunities": {
+      "SKILL.md": "a9da7a94ceae5494aa6ec50da26bb37e7cc254fc4dd2e7168cd6e7c04840cdbc",
+      "references/traffic-anomalies.md": "08ab985ea6ad90d575f5b5c192326aee2307cb1798b0722a43e4c3885f377e4a"
+    },
+    "image-seo": {
+      "SKILL.md": "2982699b31b3087febafaf0533b89166173c980345ea2bb704e9700bd0ab669c",
+      "references/approved-media-handoff.md": "afb9e08715cfbefe66ea8dd7dbabf0e57299c9b9bf86ef4dd824a16a6a404dd0"
+    },
+    "indexing-diagnostics": {
+      "SKILL.md": "30457919d0487cba4bb98d7a5813a9757ea7bc04327b1f0104d40e67d701377a"
+    },
+    "internal-linking": {
+      "SKILL.md": "f7999527649f2c7fe6110f17f32ecdf4deb67849d0d8439e3ea6817af8eaaec2"
+    },
+    "international-seo": {
+      "SKILL.md": "af5bd1fd287368cbf6f5a06448c8b0e3eac64f31ab6756657feef0f3543491ac"
+    },
+    "keyword-clustering": {
+      "SKILL.md": "b4353243ebae5b6cf75357c61a20b20b5ca2ca05f56b9b15e22da86b7621ae39"
+    },
+    "keyword-page-mapping": {
+      "SKILL.md": "eb8850e303761649a2f1265052fafc754230a8ee09ebba39bd8cf84748453f90"
+    },
+    "keyword-research": {
+      "SKILL.md": "bf0b0ad8c76bf4e2ae4d2a2fac23ae8012c6b14718a311ef70f18709a26c4d25",
+      "references/automotive-data-joins.md": "66b2d3ffcb6f7daac0a8ed20d4673321b523357860aa690e89bc967dfb0c1721",
+      "references/provider-workload-costs.md": "9d3258577c1d06b6f3a9727ce08626b8e3027788711a88b4b6fa9377821e27ed"
+    },
+    "link-prospecting": {
+      "SKILL.md": "ddddc6604da326a4e7c7c6541aa46d21828db4531dc6d757636f3ac60e974edf"
+    },
+    "link-reclamation": {
+      "SKILL.md": "9102df59ecf0f160b9a8b1aca44013d0c89b887dbadd8a4f456204330258f8e1"
+    },
+    "local-seo": {
+      "SKILL.md": "3f96bede799c39286039299125e2d1e9215fc51eb32dd6226678f1160a893382"
+    },
+    "maps-visibility": {
+      "SKILL.md": "7bd532e45b0860f5832a0dfd594d37f6ec1022781717b4a866589bc86ee51cf0"
+    },
+    "organic-analytics": {
+      "SKILL.md": "61ab0a31b34f9fbfddba3a9ff559594434d6bea032849fc6df712cebc4f01ab1",
+      "references/form-funnel-diagnostics.md": "c64ed47d40eca1ed1749e2192b7f11ad05f8df072968b0a8c0abbd2ebb7951bc",
+      "references/provider-export-semantics.md": "37b990ff025ff65777896976fa63c7847b6f9a89a54420f517542fa81396536f"
+    },
+    "page-seo-audit": {
+      "SKILL.md": "22a7f62afe8501bf5127e9798a3c39b6f4d813e5bbdd9a67cb3d81ddfca31a13"
+    },
+    "programmatic-seo": {
+      "SKILL.md": "652575e77850463a8c413b6648f3b2793f05bf40c21ee7f302502980236ca273"
+    },
+    "rank-tracking": {
+      "SKILL.md": "b0617186449f8b7883e4a83354fc99b889fa54cbef27121b8019245283190231"
+    },
+    "real-user-monitoring": {
+      "SKILL.md": "3d61ab733e528e595b22072fd1dce22a8517dddcb3a54df21150fc17215e6f18"
+    },
+    "robots-analysis": {
+      "SKILL.md": "0558bb173e5d58a28af5bcd920ec5f86db11ab81343dd1c22dc5ab643c5944c2"
+    },
+    "seo-change-monitoring": {
+      "SKILL.md": "1aaf5be2b39496727f9f74def195c916bda0779f930ac5e92b0b8b7149a52833"
+    },
+    "seo-next-actions": {
+      "SKILL.md": "afec0d29e78c22c66ed896424447f768c45e920ee1cc8c4476e078acc52a5c10",
+      "references/tool-translation.md": "2f9edfcb255b01abee6271128270c20d7e3578dbde8cbb1cd5078933248d22e6"
+    },
+    "seo-publishing": {
+      "SKILL.md": "c677afafb199b337c1d08b7ab5936431ff45344a653b5479ca3de7442865a8af"
+    },
+    "seo-release-checks": {
+      "SKILL.md": "201dc6a52a4366547194ec70303ebc85215d2287b5146e4a604b4459cc68a946",
+      "references/automotive-claims.md": "cb0f03467e58b59ecf12e13b029af88827f0eeb1ae8c815fe38ba0b43529ddd3",
+      "references/lab-assertions.md": "b341c1ca429b2be04f2ebd7aca307c75b962c1023d915ce5bf3a0c21cabc5208"
+    },
+    "seo-reporting": {
+      "SKILL.md": "7a61fe509b208f0eb08799245ad1d375ed39d8c485be7483723edb9094009609"
+    },
+    "seo-strategy": {
+      "SKILL.md": "f0c0e1a21c340a4888bf51e14377f4d6f548c95a932012d76af2339d2e1ea861",
+      "references/publisher-strategy.md": "8df2601699d6c1755fdd3ac7daad723ecf7125b8d90d77f7f9b35da627440e66"
+    },
+    "serp-analysis": {
+      "SKILL.md": "e140edb4e82052e441bebcfd23573ef8542d0fb471d19d1d3f8addb3ad027868"
+    },
+    "site-seo-audit": {
+      "SKILL.md": "77e9ec9f04336de27f79ddb32ca6b9751e2e99ed8984c8cbb58015bae7011769"
+    },
+    "sitemap-management": {
+      "SKILL.md": "0f6b86d140d8a55d500dfb65f510af5af57d6ddebed56e29d41f0948865e6707"
+    },
+    "technical-seo": {
+      "SKILL.md": "527cc49a35beb9911a517df1d66cfc57f3fa00cb7ce222b3cd7033055f149155",
+      "references/migration-verification.md": "57071f6507a58a7872686c7d178d818cec02a29adf328f4e83fade9d3929ac26",
+      "references/search-risk-defense.md": "28997409e64bef4e3062f4b24396aefe52074e0b70d5ad4ff7fde7b5b21ed8a5"
+    },
+    "url-submission": {
+      "SKILL.md": "60c1bfbc786b8028ff07e74e785c6efefe194d4475302c011a13f37aa1e70a96"
+    },
+    "web-archive-research": {
+      "SKILL.md": "012e8c4aca160d649df4fbbdfd7fe908036b1ecaa573f07ee2182c0394a4f912"
+    },
+    "web-performance": {
+      "SKILL.md": "d1f2d339701eb256990e8e0497daa454d05dcaf0eefb5cb48afc14cfc084999f"
+    }
+  }
+}

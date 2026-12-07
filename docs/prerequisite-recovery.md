@@ -14,7 +14,7 @@ A URL is a target, not proof the client can retrieve HTML, render a page, access
 
 ## What the agent should do
 
-1. Read the selected skill's **Prerequisite recovery** section before executing its procedure. Match inputs to the requested output, rather than blocking a simple review on optional advanced measurements.
+1. Read the selected skill's intake and conditional recovery guidance before acting (migrated practical SOPs place missing-input and recovery branches beside the relevant steps; unchanged legacy skills use a **Prerequisite recovery** section). Match inputs to the requested output, rather than blocking a simple review on optional advanced measurements.
 2. Inventory existing uploads, pasted text, prior valid captures and actually exposed tools. Verify scope and permissions without probing accounts, credentials or paid services just to discover whether they work.
 3. Choose the simplest sufficient route: supplied material first; an existing authorized client capability next; a new account/API only when necessary and explicitly chosen. Do not collect again when an existing valid export answers the question.
 4. Complete supported work and label its limits. Keep unavailable checks separate from observed failures or measured zero. If a smaller deliverable changes the user's requested scope, offer it as partial work, not completion of the original request.

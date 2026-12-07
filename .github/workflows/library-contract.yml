@@ -17,5 +17,5 @@ jobs:
           python-version: '3.12'
       - name: Validate skill contracts and repository links
         run: python scripts/check_library.py
-      - name: Exercise recovery contract enforcement
+      - name: Exercise library and migration contract tests
         run: python -m unittest discover -s tests -v

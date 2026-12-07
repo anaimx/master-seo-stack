@@ -167,9 +167,9 @@ You do not need to learn every skill name. Start with the task links above. The 
 
 ## For contributors and future AI sessions
 
-Adding a skill or a new feature? Read the [skill-authoring appendix](docs/appendix-skill-authoring.md). It explains how to preserve plain-English guidance, help users with missing information, and check new skills before sharing them.
+Adding or migrating a skill, or adding a new feature? Read the [skill-authoring appendix](docs/appendix-skill-authoring.md). It defines the practical SOP authoring standard, 9-dimension review rubric, source-comparison record, observed offline scenario checks, and shrinking migration contract (`scripts/legacy_skills.json`).
 
-Run `python scripts/check_library.py`, `python -m unittest discover -s tests -v` and `git diff --check` after editing. The [Library contract workflow](.github/workflows/library-contract.yml) runs the structural validator and regression tests on pushes and pull requests. These checks do not prove that every AI app can install or execute the skills.
+Run `python scripts/check_library.py`, `python -m unittest discover -s tests -v` and `git diff --check` after editing. The [Library contract workflow](.github/workflows/library-contract.yml) runs the structural validator and regression tests on pushes and pull requests. Structural checks do not prove English readability, domain accuracy, or that every AI app can install or execute the skills.
 
 ## Evidence and permissions
 
