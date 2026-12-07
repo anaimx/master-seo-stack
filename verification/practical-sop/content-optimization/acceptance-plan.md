@@ -1,15 +1,17 @@
 # Pre-Execution Acceptance Plan & Receipt Contract — `content-optimization` (Ticket `#18`)
 
-> **PRE-EXECUTION PLAN ONLY — NOT OBSERVED ACCEPTANCE PROOF.**
-> Zero scenarios have been executed against the rewritten candidate yet, and zero observed model outputs or transcripts exist in this directory. Note also that prior historical verification (`verification/a-review.md:26,102`) had static body review only (**zero direct native semantic run**) for `content-optimization`; independent observed acceptance will close that real verification gap. Per [docs/appendix-skill-authoring.md](../../../docs/appendix-skill-authoring.md), execution and grading belong to an independent acceptance worker.
+> **PRE-EXECUTION PLAN ONLY — NOT OBSERVED ACCEPTANCE PROOF FOR THE REPAIRED CANDIDATE.**
+> Initial independent acceptance of the prior candidate (`ede869f9855120f89dc9fed2844bdb2abbb97ac5dd12d0afe471f1a190b52101`, preserved untouched in [acceptance-report.md](acceptance-report.md) and [acceptance-results.json](acceptance-results.json)) returned **`REVISE`** (`6/7` cases `PASS`, `27/28` criteria `PASS`) due to blocking defect **`CO-DEF-01`** in `CO-03`. Zero scenarios have been executed against the repaired candidate (`75b99bf0ef244fb7fb09a05aedbe0f45c638de23c9ecf54a284c4a4aca5f0912`) yet; per [docs/appendix-skill-authoring.md](../../../docs/appendix-skill-authoring.md), execution and grading belong to an independent acceptance worker.
 
-## 1. Candidate Bound for Next-Stage Observed Acceptance
+## 1. Candidate Bound for Next-Stage Observed Re-Acceptance (`CO-DEF-01` Repair)
 
 - **Skill folder (standalone unit):** `skills/content-optimization/`
-- **Candidate hashes (`sha256-raw` == `sha256-lf-utf8`):**
-  - [skills/content-optimization/SKILL.md](../../../skills/content-optimization/SKILL.md): `ede869f9855120f89dc9fed2844bdb2abbb97ac5dd12d0afe471f1a190b52101`
-  - [skills/content-optimization/references/telemetry-diagnosis.md](../../../skills/content-optimization/references/telemetry-diagnosis.md): `77e10c32e77010daac5b98a5c1b7c2408d39a482eb25344310e284805e67a1f8`
-- **Dummy scenario inputs & evaluator criteria:** [examples/33-content-optimization-sop.json](../../../examples/33-content-optimization-sop.json) and [examples/content-optimization-sop.md](../../../examples/content-optimization-sop.md) (7 focused isolated dummy cases `CO-01`, `CO-02`, `CO-03`, `CO-04a`, `CO-04b`, `CO-05`, `CO-06` incorporating all independent-review refinements).
+- **Repaired candidate hashes (`sha256-raw` == `sha256-lf-utf8`):**
+  - [skills/content-optimization/SKILL.md](../../../skills/content-optimization/SKILL.md): `75b99bf0ef244fb7fb09a05aedbe0f45c638de23c9ecf54a284c4a4aca5f0912` (`12,395` bytes, `99` lines, `LF`; repairs `CO-DEF-01` at Step 5 / lines 63–66 and Checklist line 98 only; supersedes initial `REVISE` hash `ede869f9855120f89dc9fed2844bdb2abbb97ac5dd12d0afe471f1a190b52101`)
+  - [skills/content-optimization/references/telemetry-diagnosis.md](../../../skills/content-optimization/references/telemetry-diagnosis.md): `77e10c32e77010daac5b98a5c1b7c2408d39a482eb25344310e284805e67a1f8` (`5,856` bytes, `46` lines, `LF`, unchanged)
+- **Prior `REVISE` receipts (preserved read-only):** [acceptance-report.md](acceptance-report.md) and [acceptance-results.json](acceptance-results.json)
+- **Smallest targeted re-acceptance scope (`CO-DEF-01`):** Independent quota-gated rerun of `CO-03` (failed blocked-analytics case: must stay inline with `0` refs and no leaked GA4 scroll instrumentation) plus paired `CO-04a` (usable supplied telemetry: must still load `references/telemetry-diagnosis.md`) and `CO-04b` (copy-only: must remain `0` refs).
+- **Dummy scenario inputs & evaluator criteria:** [examples/33-content-optimization-sop.json](../../../examples/33-content-optimization-sop.json) and [examples/content-optimization-sop.md](../../../examples/content-optimization-sop.md) (7 focused isolated dummy cases `CO-01`, `CO-02`, `CO-03`, `CO-04a`, `CO-04b`, `CO-05`, `CO-06` unchanged).
 
 ## 2. Bounded Execution Plan (7 Cases Covering All 6 Appendix Classes & Reference Present/Absent)
 

@@ -60,10 +60,10 @@ Start with the lightest mode that answers the user's request — never demand an
 3. **Reconcile copy against interactive page elements:** If body copy contradicts numbers, exclusions, or availability shown in an on-page calculator, table, or summary widget, treat that live self-contradiction as a top-priority defect outranking general SEO advice.
 4. Treat NLP, entity, or sentiment scores strictly as analytic clues, never as proof of authority or ranking improvement.
 
-### Step 5 — Diagnose CTR, decay, or scroll telemetry before touching copy *(Mode 4 or when performance diagnosis is requested)*
+### Step 5 — Diagnose CTR, decay, or scroll telemetry before touching copy *(Mode 4 — only when usable telemetry evidence is supplied)*
 
-- **Conditional specialist trigger:** Before recommending copy or title edits based on CTR, traffic decay, competing-URL overlap, or GA4 scroll-depth/funnel exports, read [telemetry diagnosis](references/telemetry-diagnosis.md).
-- **When analytics or SERP calls fail (`access_denied`, `quota_exhausted`, or fetch/parse errors):** Preserve each failure state distinctly without billable retries, silent provider switching, or treating missing telemetry as zero. Complete the supported offline copy/fact review, mark unmeasured layout, query, and funnel checks **`NOT CHECKED`**, and name the exact safe export or capture needed to resume.
+- **When analytics or SERP calls fail or exports are absent (`access_denied`, `quota_exhausted`, fetch/parse errors, or missing export):** Stay inline — do **not** load `references/telemetry-diagnosis.md` merely because CTR, decay, scroll, or funnel diagnosis was requested. Preserve each failure state distinctly without billable retries, silent provider switching, or treating missing telemetry as zero. Complete the supported offline copy/fact review, mark unmeasured layout, query, and funnel checks **`NOT CHECKED`**, and name only the minimum safe export or capture needed to resume without emitting speculative telemetry-instrumentation rules for unsupplied data.
+- **Conditional specialist trigger (usable telemetry supplied):** When diagnosing CTR, traffic decay, competing-URL overlap, or GA4 scroll-depth/funnel performance with usable supplied exports or metrics (including noisy or suspect exports that need hygiene checks before trusting), read [telemetry diagnosis](references/telemetry-diagnosis.md) before recommending copy or title edits.
 
 ### Step 6 — Specify smallest-repair edits, resume cleanly, and plan remeasurement
 
@@ -95,5 +95,5 @@ Scale the reply to what the user asked and supplied:
 - [ ] Smallest evidence-backed repair applied — accurate, useful existing copy is preserved rather than rewritten gratuitously.
 - [ ] Every protected fact (prices, validity dates, market/variant scope, exclusions, causal strength, negations, quotes, source URLs) survives every proposed edit, and any copy-vs-interactive-widget contradiction is surfaced first.
 - [ ] Unmeasured checks (rendered layout, missing query/SERP rows, blocked analytics) stay explicitly `NOT CHECKED` — distinct from `PASS`, `FAIL`, and measured zero — with zero invented keyword metrics or credentials requested.
-- [ ] `references/telemetry-diagnosis.md` was loaded only when performance, CTR, decay, or scroll telemetry diagnosis was requested.
+- [ ] `references/telemetry-diagnosis.md` was loaded only when usable CTR, decay, competing-URL, or GA4 scroll/funnel evidence was actually supplied (not merely requested, and not when analytics calls failed or exports were absent).
 - [ ] Status stays explicitly `proposed` (not `live` or `verified`), and UX/schema/runtime issues remain separated from copy edits.
