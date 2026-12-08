@@ -3,10 +3,6 @@
   "hash_algorithm": "sha256-lf-utf8",
   "note": "Shrinking baseline manifest of unchanged legacy-v1 skills. Remove a skill entry when migrating it to practical-sop. Never add new skills here.",
   "skills": {
-    "geo-content-optimization": {
-      "SKILL.md": "c952cd205389ae820488f3168d8db4a29692d92b8e36c8ee2b187ac6a8da5291",
-      "references/factor-evidence.md": "d86c34fd05f166ec47bcddfa1f477e984fa9fae9d0663d6cf1129a1b24d112de"
-    },
     "geo-query-research": {
       "SKILL.md": "8c17ccd2f2a0c94c28b15c3560fdbabf8e5f0bd53f88527ee3934b9c90de96cf"
     },
