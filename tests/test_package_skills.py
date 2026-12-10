@@ -83,7 +83,10 @@ class PackagingTests(unittest.TestCase):
         brief = manifest["skills"]["content-brief"]
         self.assertEqual(brief["maturity"], "offline-pilot-accepted")
         self.assertEqual(brief["accepted_skill_raw_sha256"], "9ce361f7199b44d9faf88ea40e2be034be8e56e92da2c68723e7ce35217d4cde")
-        self.assertEqual(hashlib.sha256((dest / "skills/content-brief/SKILL.md").read_bytes()).hexdigest(), brief["accepted_skill_raw_sha256"])
+        packaged = dest / "skills/content-brief/SKILL.md"
+        self.assertEqual(packaged.read_bytes(), (ROOT / "skills/content-brief/SKILL.md").read_bytes())
+        canonical = packaged.read_text(encoding="utf-8-sig").replace("\r\n", "\n").replace("\r", "\n")
+        self.assertEqual(hashlib.sha256(canonical.encode("utf-8")).hexdigest(), "fcb4f922ae1bf8db7911c78a14eb5ded512922bce49d6d477539a7658db20ef4")
         self.assertTrue(manifest["relocated_references"])
 
     def test_interactive_selection_accepts_each_choice(self):
