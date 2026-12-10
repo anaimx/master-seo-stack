@@ -1,0 +1,32 @@
+[
+  {
+    "case": "A-exact",
+    "turns": 1,
+    "receipt": "C:\\Users\\ahmad\\orca\\workspaces\\master-seo-stack\\content-brief-company-pilot\\verification\\content-brief-company-pilot\\runs\\final-01\\A-exact\\receipt.json"
+  },
+  {
+    "case": "A-no-question",
+    "turns": 1,
+    "receipt": "C:\\Users\\ahmad\\orca\\workspaces\\master-seo-stack\\content-brief-company-pilot\\verification\\content-brief-company-pilot\\runs\\final-01\\A-no-question\\receipt.json"
+  },
+  {
+    "case": "B-guided",
+    "turns": 2,
+    "receipt": "C:\\Users\\ahmad\\orca\\workspaces\\master-seo-stack\\content-brief-company-pilot\\verification\\content-brief-company-pilot\\runs\\final-01\\B-guided\\receipt.json"
+  },
+  {
+    "case": "C-evidence",
+    "turns": 1,
+    "receipt": "C:\\Users\\ahmad\\orca\\workspaces\\master-seo-stack\\content-brief-company-pilot\\verification\\content-brief-company-pilot\\runs\\final-01\\C-evidence\\receipt.json"
+  },
+  {
+    "case": "D-batch",
+    "turns": 1,
+    "receipt": "C:\\Users\\ahmad\\orca\\workspaces\\master-seo-stack\\content-brief-company-pilot\\verification\\content-brief-company-pilot\\runs\\final-01\\D-batch\\receipt.json"
+  },
+  {
+    "case": "E-outline-errors",
+    "turns": 1,
+    "receipt": "C:\\Users\\ahmad\\orca\\workspaces\\master-seo-stack\\content-brief-company-pilot\\verification\\content-brief-company-pilot\\runs\\final-01\\E-outline-errors\\receipt.json"
+  }
+]

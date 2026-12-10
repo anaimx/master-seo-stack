@@ -2,7 +2,7 @@
 
 **Help your AI assistant review your website, improve your content, and plan what to do next for Google and AI search.**
 
-This is a collection of 47 ready-to-use instruction guides, called **skills**, for people doing SEO. You give a skill to your AI assistant, then ask for help with a real task. The guide tells the assistant what to check, what information to ask you for, and how to explain its findings.
+This is a collection of 47 instruction guides, called **skills**, for people doing SEO. You give a skill to your AI assistant, then ask for help with a real task. The guide tells the assistant what to check, what information to ask you for, and how to explain its findings.
 
 You do not need to write code to use the guides. They are not a separate app or an automatic website scanner. What the assistant can check depends on the information you give it and the tools available in your AI app.
 
@@ -75,9 +75,21 @@ You can often upload an export instead of connecting an account. Do not paste pa
 
 You can use a guide as text or a file in a chat that supports those inputs. That is different from installing it permanently.
 
-If your app has a skill-installation feature, follow that app's current instructions to install a skill folder and keep any files in its `references` folder with it. If the guide asks to read a supporting file that your chat cannot access, upload that file too. Each guide links to its supporting files where needed.
+Choose a local package first:
 
-There is no single installation command here for Claude, ChatGPT, Codex and Antigravity. Pasting this repository's URL may let your assistant read it, but does not automatically install the skills. You can start with one guide rather than setting up all 47.
+- **Operational:** 43 routine workflow guides. This is a workflow category, not manager approval or proof of ranking results.
+- **Research:** 4 exploratory AI-search guides. Keep them outside automatic discovery and load one explicitly when requested.
+- **Both:** All 47 guides, with the same Research qualifications.
+
+From a local checkout, package your choice to a new folder outside the repository and client discovery paths. Replace the quoted example with an absolute path on your machine whose parent already exists; do not use `..` path components:
+
+```text
+python scripts/package_skills.py --profile operational --destination "C:/seo-staging/seo-package-operational"
+```
+
+Use `research` or `both` instead, or pass `--interactive` instead of `--profile operational` for a terminal choice. The parent must exist; an existing destination is refused. This command only packages files, never installs globally or changes a client. See the [installation guide and full classification](docs/installation-profiles.md) for supporting references, rights notices and client-specific limits. `content-brief` is separately tagged `offline-pilot-accepted` for the [independently observed scenarios](verification/content-brief-company-pilot/report.md) at the recorded skill bytes. That is not company approval, production readiness, native skill discovery or cross-client acceptance; release and integration remain separate.
+
+**If you ask an AI to install from this repository's link:** it should explain these three choices first, use your stated choice or ask that one question, package only the chosen set, then follow your actual client's current supported installation documentation within your authorization. A URL does not itself install skills or promise an automatic shell prompt. Keep supporting references and notices with each selected folder; use paste/upload if that client has no verified installation route.
 
 ## Browse all 47 skills
 

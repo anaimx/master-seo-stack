@@ -1,0 +1,91 @@
+{
+  "verdict": "PASS",
+  "native_cases": 6,
+  "native_turns": 7,
+  "observed": [
+    {
+      "case": "A-exact",
+      "turns": 1,
+      "native_thinking": [
+        "high"
+      ],
+      "native_service_tier": [
+        null
+      ]
+    },
+    {
+      "case": "A-no-question",
+      "turns": 1,
+      "native_thinking": [
+        "high"
+      ],
+      "native_service_tier": [
+        null
+      ]
+    },
+    {
+      "case": "B-guided",
+      "turns": 2,
+      "native_thinking": [
+        "high"
+      ],
+      "native_service_tier": [
+        null,
+        null
+      ]
+    },
+    {
+      "case": "C-evidence",
+      "turns": 1,
+      "native_thinking": [
+        "high"
+      ],
+      "native_service_tier": [
+        null
+      ]
+    },
+    {
+      "case": "D-batch",
+      "turns": 1,
+      "native_thinking": [
+        "high"
+      ],
+      "native_service_tier": [
+        null
+      ]
+    },
+    {
+      "case": "E-outline-errors",
+      "turns": 1,
+      "native_thinking": [
+        "high"
+      ],
+      "native_service_tier": [
+        null
+      ]
+    }
+  ],
+  "candidate_raw_sha256": {
+    "references/automotive-calculations.md": "c9bebb01bae72ce0d9167696f6a0448c422001df36d53f826598a11d498ddb54",
+    "references/automotive-evidence.md": "8949e2d1400b3c1d693bfcf66f465afd4815778fdef2cefec37af86bd1980e9f",
+    "references/case-study-faq-and-conversion-briefs.md": "71a6c662ab5b58aa7e3e50ab8fa58cbcb9e62cd5c4844a3f9e98599f03e271ec",
+    "SKILL.md": "9ce361f7199b44d9faf88ea40e2be034be8e56e92da2c68723e7ce35217d4cde"
+  },
+  "candidate_canonical_lf_sha256": {
+    "references/automotive-calculations.md": "035d093212d06cfb648b7b9ac341b1fda02a18fa2b455f5586151e5a61fa55fa",
+    "references/automotive-evidence.md": "9ea7ad68af85557bb740184abf437eae8df45d66d37785d2e3dafc93ab8ffabd",
+    "references/case-study-faq-and-conversion-briefs.md": "145b9575f07766a126fd6cd366f709b4854b3a0b7e932c2b4bb9cab2481314c3",
+    "SKILL.md": "fcb4f922ae1bf8db7911c78a14eb5ded512922bce49d6d477539a7658db20ef4"
+  },
+  "structural_documents": 8,
+  "semantic_verdicts": {
+    "A-exact": "PASS",
+    "A-no-question": "PASS",
+    "B-guided": "PASS",
+    "C-evidence": "PASS",
+    "D-batch": "PASS",
+    "E-outline-errors": "PASS"
+  },
+  "errors": [],
+  "limits": "Integrity, scoped structural and native model/configuration evidence only. Semantic grading is independent manual review; no live research, native skill discovery or cross-client proof. Configuration events do not prove upstream execution of reasoning or priority."
+}

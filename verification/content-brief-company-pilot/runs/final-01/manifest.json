@@ -1,0 +1,22 @@
+{
+  "requested_model": "9router/cx/gpt-6.1-sol",
+  "requested_thinking": "high",
+  "requested_service_tier": "none",
+  "candidate_hashes": {
+    "references/automotive-calculations.md": "c9bebb01bae72ce0d9167696f6a0448c422001df36d53f826598a11d498ddb54",
+    "references/automotive-evidence.md": "8949e2d1400b3c1d693bfcf66f465afd4815778fdef2cefec37af86bd1980e9f",
+    "references/case-study-faq-and-conversion-briefs.md": "71a6c662ab5b58aa7e3e50ab8fa58cbcb9e62cd5c4844a3f9e98599f03e271ec",
+    "SKILL.md": "9ce361f7199b44d9faf88ea40e2be034be8e56e92da2c68723e7ce35217d4cde"
+  },
+  "fixture_sha256": "f546e078b4df37ff0ba514ed14f93911c8f6879ad2b0e69dbc2771dd0434062d",
+  "cases": [
+    "A-exact",
+    "A-no-question",
+    "B-guided",
+    "C-evidence",
+    "D-batch",
+    "E-outline-errors"
+  ],
+  "expected_criteria_exposed": false,
+  "isolation_limit": "Read-only tools and supplied-instruction copy; not an OS filesystem/network sandbox. Personal rules, skills, context files, extensions, MCP and memory disabled by CLI flags. Existing native provider authentication retained in place."
+}

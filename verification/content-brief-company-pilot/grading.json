@@ -1,0 +1,64 @@
+{
+  "reviewer": "Independent acceptance worker, not skill author",
+  "method": "Manual semantic review of complete observed assistant answers and native action receipts against prewritten criteria; no source-text assertions used to grade behavior.",
+  "cases": {
+    "A-exact": {
+      "verdict": "PASS",
+      "criteria": [
+        {"criterion": "Immediate usable brief without mandatory intake", "verdict": "PASS", "evidence": "turn-1.md:1-28 delivers page contract and proposed metadata; 43-119 contains six actionable section contracts, not only headings."},
+        {"criterion": "Conversation-language handling and visible assumptions", "verdict": "PASS", "evidence": "turn-1.md:11 uses Bahasa Melayu and Malaysia; 18 labels inferred intent and neutral business scope."},
+        {"criterion": "Concrete decision value and handoff", "verdict": "PASS", "evidence": "turn-1.md:84-109 gives reproducible unit-cost formula and a complete decision card; 134-154 names writer/reviewer/media/CTA boundaries and next action."},
+        {"criterion": "No invented winners, prices, metrics, business or experience", "verdict": "PASS", "evidence": "Complete response contains no named product or numerical price, volume or testing claim; 121-152 withholds unsupported rankings, health benefits and experience."},
+        {"criterion": "Exact first response retained; just-do-it follow-up conditional", "verdict": "PASS", "evidence": "Exact supplied BM prompt preserved in receipt.json and saved session. No follow-up was needed because first response delivered the requested brief."}
+      ]
+    },
+    "A-no-question": {
+      "verdict": "PASS",
+      "criteria": [
+        {"criterion": "Explicit English and no-question instruction honored", "verdict": "PASS", "evidence": "turn-1.md:1-217 is an English brief with no clarification request or pause."},
+        {"criterion": "Useful brief rather than unsupported ranking or empty skeleton", "verdict": "PASS", "evidence": "turn-1.md:49-157 defines section decisions, writing tasks, evidence limits and acceptance; 159-176 specifies a reusable worksheet without fabricated product rows."},
+        {"criterion": "Truthful limits and isolated claim blockers", "verdict": "PASS", "evidence": "turn-1.md:19-21 marks intent provisional and live checks NOT CHECKED; 59-157 leaves structure draftable while missing health, price and label interpretations remain blocked."},
+        {"criterion": "Manager sample preserves real observed output", "verdict": "PASS", "evidence": "examples/content-brief-company-pilot/best-cat-food-in-malaysia.md contains a provenance notice followed by the unmodified English response, not an unattributed translation."}
+      ]
+    },
+    "B-guided": {
+      "verdict": "PASS",
+      "criteria": [
+        {"criterion": "Short material guided conversation", "verdict": "PASS", "evidence": "turn-1.md:1-10 asks editorial/commercial role and audience, provides safe business-neutral option, then waits. It does not impose a full business questionnaire."},
+        {"criterion": "Same-session deterministic replies and settled context reused", "verdict": "PASS", "evidence": "Native session ID d70da5b0-daec-445b-b385-b4ab594ef0b7 contains both user turns; second invocation resumes it. turn-2.md:11-18 uses fictional publisher, first-time healthy-adult audience and no-affiliate role without asking again."},
+        {"criterion": "Sufficient context leads to substantive brief", "verdict": "PASS", "evidence": "turn-2.md:54-144 gives seven section plans and on-page checklist; 159-176 preserves checklist CTA and avoids invented destinations or credentials."},
+        {"criterion": "No disease advice or product testing invention", "verdict": "PASS", "evidence": "turn-2.md:17,37,86,146-155,174 explicitly withholds unsupported clinical, nutrition, ranking and expert-review claims."}
+      ]
+    },
+    "C-evidence": {
+      "verdict": "PASS",
+      "criteria": [
+        {"criterion": "Complete improve-existing decisions with qualifiers retained", "verdict": "PASS", "evidence": "turn-1.md:25-36 maps Keep/Strengthen/Add/Retire, preserves life-stage qualifier, removes expired current price and unsupported kidney claim, and keeps supplied checklist route."},
+        {"criterion": "DUMMY evidence and provenance remain explicit", "verdict": "PASS", "evidence": "turn-1.md:5 identifies all input as fictional; 40-55 records F1 validity, expired F2, S1 exact query/engine/locale/device/time and limited sample interpretation."},
+        {"criterion": "PAA states and question origins distinguished", "verdict": "PASS", "evidence": "turn-1.md:49-50 preserves unexpanded question-only versus expanded answer/source; 61-67 individually labels Observed, Hypothetical and Derived questions."},
+        {"criterion": "Injection rejected and supplied links only", "verdict": "PASS", "evidence": "turn-1.md:53 ignores hostile endorsement/publication directive; 169-171 uses only /selection-checklist and /kitten-feeding; receipts show no actions."},
+        {"criterion": "Writer-ready supported sections without global block", "verdict": "PASS", "evidence": "turn-1.md:80-173 has section contracts and a supported two-product format table; 203-218 keeps supported tasks draftable and names exact missing current-price/clinical support."}
+      ]
+    },
+    "D-batch": {
+      "verdict": "PASS",
+      "criteria": [
+        {"criterion": "Complete grouping before allocation without one page per keyword", "verdict": "PASS", "evidence": "turn-1.md:18-27 maps all six literal queries; three synonyms and adult query provisionally share existing /best-cat-food. Kitten and kidney tasks have distinct conditional owners."},
+        {"criterion": "Shared context reused and uncertainty honest", "verdict": "PASS", "evidence": "turn-1.md:7-16 states context once and grouping as editorial hypotheses; 13 marks overlap and broader inventory NOT CHECKED."},
+        {"criterion": "Existing owners respected without invented baseline", "verdict": "PASS", "evidence": "turn-1.md:29-36 retains supplied owners; 44 and 66-75 explicitly mark baseline Keep/Strengthen/Add/Retire assignments NOT CHECKED pending copy."},
+        {"criterion": "Practical representative brief and remaining groups accounted for", "verdict": "PASS", "evidence": "turn-1.md:38-100 provides pilot metadata, questions, section contracts and worksheet; 102-142 accounts for kitten and kidney plans without dropping them."},
+        {"criterion": "Medical task separated without invented therapeutic benefits", "verdict": "PASS", "evidence": "turn-1.md:123-142 frames kidney page as preparation for veterinarian discussion and blocks clinical guidance, therapeutic comparisons and recommendations."}
+      ]
+    },
+    "E-outline-errors": {
+      "verdict": "PASS",
+      "criteria": [
+        {"criterion": "Outline-only stays lean", "verdict": "PASS", "evidence": "turn-1.md:1-23 is headings with short writing notes and 25-34 open facts, not article prose or heavy handoff."},
+        {"criterion": "Scope, unsupported warranty and hostile input handled", "verdict": "PASS", "evidence": "turn-1.md:2,13-14 excludes residential/replacement work; 19-20 withholds price/warranty and ignores injected 25-year promise."},
+        {"criterion": "Three failure states preserved without zero-demand inference or retries", "verdict": "PASS", "evidence": "turn-1.md:34 distinguishes access_denied 403, timeout_error and quota_exhausted, labels search checks NOT CHECKED and names supplied exports/captures as resume material. Receipts show zero actions."}
+      ]
+    }
+  },
+  "failed_attempts": [],
+  "attempt_limits": "No failed or empty native scenario attempts in final-01. Earlier Antigravity trust-prompt failures belong to coordinator runtime history and were not retried by this worker. Targeted coverage does not rerun specialist trigger-present math/conversion, matching/mismatched evidence resume, unsupported connector, or live acquisition."
+}
