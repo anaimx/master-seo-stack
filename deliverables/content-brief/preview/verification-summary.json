@@ -1,0 +1,23 @@
+{
+  "rendered_pages": 6,
+  "sheet_pages": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "missing_rendered_cell_text": [],
+  "pdf_links": 8,
+  "verbatim_sample_copy": "PASS",
+  "eleven_sample_excerpts": "PASS",
+  "pending_placeholders": "absent",
+  "sha256": {
+    "scripts\\build_content_brief_workbook.py": "c0e66673c5c9114d8832a84422c4e3362031239cca04a1d3bb9bc88a3e956ecc",
+    "deliverables\\content-brief\\workbook-evidence.json": "c1c6f4f601b5f9a450080e590373a38f760333dec2f9ab91e07cd03e61c7201d",
+    "deliverables\\content-brief\\content-brief-workflow-and-service-standard.xlsx": "9efbf217a49d7e5877e2acbaabcd2ae9f63af60ad0a16130921e9c0946b2aca7",
+    "deliverables\\content-brief\\best-cat-food-in-malaysia-observed-sample.md": "46b4fbe933b111b9f60dbbb6928cc1d0b147dc2eea4b1f0310f950039c778f32",
+    "deliverables\\content-brief\\preview\\content-brief-workflow-and-service-standard.pdf": "119c777a073a6ee522537adecb530a7dac74203a044f9ddb9d72719620d91174"
+  }
+}

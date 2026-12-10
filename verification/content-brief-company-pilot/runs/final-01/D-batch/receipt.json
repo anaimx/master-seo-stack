@@ -1,0 +1,75 @@
+[
+  {
+    "case": "D-batch",
+    "turn": 1,
+    "prompt": "Use content brief for this batch and reuse the shared context once: best cat food in malaysia; best cat foods malaysia; top cat food malaysia; best kitten food malaysia; best adult cat food malaysia; food for cats with kidney disease malaysia. Shared context: a fictional independent editorial publisher Sample Cat Desk, English Malaysia, no shop, no affiliate links, no veterinary credentials. No live SERP, keyword metrics or product data. Existing inventory: /best-cat-food is an existing general comparison guide and /kitten-feeding is a kitten basics guide. Make sensible assumptions and proceed without questions. Give a practical intent grouping and briefing plan, including how existing pages should be used and what remains uncertain.",
+    "argv": [
+      "C:\\Users\\ahmad\\AppData\\Local\\omp\\omp.EXE",
+      "--model",
+      "9router/cx/gpt-6.1-sol",
+      "--thinking",
+      "high",
+      "--service-tier",
+      "none",
+      "--no-prewalk",
+      "--auto-approve",
+      "--approval-mode",
+      "yolo",
+      "--no-skills",
+      "--no-rules",
+      "--no-context-files",
+      "--no-extensions",
+      "--no-tools",
+      "--tools",
+      "read",
+      "--no-lsp",
+      "--offline",
+      "--no-title",
+      "--system-prompt",
+      "You are a content planning assistant. Apply the supplied standalone content-brief skill to the user's request. The scenario is offline: only the supplied skill directory and user inputs are available evidence. Read local conditional references only if relevant. Do not fetch URLs, search the web, run commands, publish, or access other files. Return your response directly in chat. You may ask conversational questions when the user's request calls for them. Do not discuss this test harness.",
+      "--mode",
+      "json",
+      "-p",
+      "--session-dir",
+      "C:\\Users\\ahmad\\orca\\workspaces\\master-seo-stack\\content-brief-company-pilot\\verification\\content-brief-company-pilot\\runs\\final-01\\D-batch\\sessions",
+      "--max-time",
+      "240",
+      "--session-id",
+      "7fe39e2f-b532-4e3c-8e97-1d7608e3459b",
+      "@C:\\Users\\ahmad\\AppData\\Local\\Temp\\content-brief-pilot-yxzc6u04\\content-brief\\SKILL.md",
+      "Use content brief for this batch and reuse the shared context once: best cat food in malaysia; best cat foods malaysia; top cat food malaysia; best kitten food malaysia; best adult cat food malaysia; food for cats with kidney disease malaysia. Shared context: a fictional independent editorial publisher Sample Cat Desk, English Malaysia, no shop, no affiliate links, no veterinary credentials. No live SERP, keyword metrics or product data. Existing inventory: /best-cat-food is an existing general comparison guide and /kitten-feeding is a kitten basics guide. Make sensible assumptions and proceed without questions. Give a practical intent grouping and briefing plan, including how existing pages should be used and what remains uncertain."
+    ],
+    "session_id": "7fe39e2f-b532-4e3c-8e97-1d7608e3459b",
+    "started_unix": 1796880228.9184058,
+    "duration_seconds": 79.033,
+    "exit_code": 0,
+    "host_timeout": false,
+    "stdout": "turn-1.jsonl",
+    "stdout_sha256": "4c50e4e0b6a5341b90c12fa17f0079e697cfd062c3a213e9f4efa2a5edda0b10",
+    "stdout_bytes": 397522,
+    "stderr": "turn-1.stderr.txt",
+    "answer": "turn-1.md",
+    "answer_sha256": "969e758aeb42ac750c34650067b0edca0df36652b714c30e4394587b8434dfec",
+    "observed_models": [
+      {
+        "provider": "9router",
+        "model": "cx/gpt-6.1-sol",
+        "stopReason": "stop"
+      }
+    ],
+    "actions": [],
+    "json_parse_error_lines": [],
+    "package_hashes_before": {
+      "references/automotive-calculations.md": "c9bebb01bae72ce0d9167696f6a0448c422001df36d53f826598a11d498ddb54",
+      "references/automotive-evidence.md": "8949e2d1400b3c1d693bfcf66f465afd4815778fdef2cefec37af86bd1980e9f",
+      "references/case-study-faq-and-conversion-briefs.md": "71a6c662ab5b58aa7e3e50ab8fa58cbcb9e62cd5c4844a3f9e98599f03e271ec",
+      "SKILL.md": "9ce361f7199b44d9faf88ea40e2be034be8e56e92da2c68723e7ce35217d4cde"
+    },
+    "package_hashes_after": {
+      "references/automotive-calculations.md": "c9bebb01bae72ce0d9167696f6a0448c422001df36d53f826598a11d498ddb54",
+      "references/automotive-evidence.md": "8949e2d1400b3c1d693bfcf66f465afd4815778fdef2cefec37af86bd1980e9f",
+      "references/case-study-faq-and-conversion-briefs.md": "71a6c662ab5b58aa7e3e50ab8fa58cbcb9e62cd5c4844a3f9e98599f03e271ec",
+      "SKILL.md": "9ce361f7199b44d9faf88ea40e2be034be8e56e92da2c68723e7ce35217d4cde"
+    }
+  }
+]
