@@ -1,0 +1,469 @@
+{
+  "skill": "web-performance",
+  "source_files_read": [
+    "skills/web-performance/SKILL.md",
+    "docs/feature-map.md",
+    "scripts/legacy_skills.json",
+    "scripts/skill_profiles.json",
+    "THIRD_PARTY_NOTICES.md",
+    "verification/verification.md",
+    "verification/a-review.md"
+  ],
+  "evidence_basis": "Authored from repository files only. skills/web-performance/SKILL.md is a legacy hash-pinned skill in scripts/legacy_skills.json (operational profile in scripts/skill_profiles.json) with no practical-sop migration folder yet. verification/a-review.md records earlier body-only review on the pre-prerequisite-recovery revision with no direct executed scenario run; all practical-SOP rewrite steps and test cases are pending execution. No new model execution, live performance crawl, or PageSpeed API query was run.",
+  "sheets": [
+    {
+      "name": "Overview",
+      "title": "Web-performance skill development plan",
+      "note": "Development objective and scope | SLA-style presentation, not a site speed optimization retainer.",
+      "headers": [
+        "ID",
+        "Area",
+        "Development requirement",
+        "Completion boundary"
+      ],
+      "rows": [
+        [
+          1,
+          "Objective",
+          "Build a reusable web-performance skill that guides assistants to diagnose page speed and Core Web Vitals from measured lab runs, interaction traces and scoped field data.",
+          "Finished item: the rewritten skill instructions, any needed supporting references, usage examples and reviewed test evidence."
+        ],
+        [
+          2,
+          "Document format",
+          "SLA-style layout with defined scope, proposed responsibilities, deliverables and acceptance checks.",
+          "This is a skill-development plan, not an agreement to run live speed audits or implement front-end fixes."
+        ],
+        [
+          3,
+          "Scope",
+          "Develop web-performance only, covering evidence separation, LCP, INP and CLS attribution, subsequent navigation checks and matched retesting.",
+          "Browser telemetry setup (real-user-monitoring), CI release gates (seo-release-checks), code deployment and ongoing speed support are outside this plan."
+        ],
+        [
+          4,
+          "Starting point",
+          "Earlier instructions awaiting workflow rewrite in skills/web-performance/SKILL.md (33 lines, no reference files) still need workflow rewrite and standalone test fixtures.",
+          "Preserve valid phase-attribution and evidence-layer rules while upgrading intake, failure handling and plain-English deliverables."
+        ],
+        [
+          5,
+          "Development status",
+          "Earlier library review inspected the earlier instructions before the prerequisite-recovery amendment and ran no direct scenario test for web-performance.",
+          "Historical body inspection does not certify a rewritten skill, cross-client installation, live Lighthouse runs or CrUX field improvements."
+        ],
+        [
+          6,
+          "Test input scope",
+          "Fictional page-speed fixtures (supplied Lighthouse JSON, interaction trace, partial field report and missing-trace requests) will evaluate the skill.",
+          "Example speed diagnoses produced during testing are verification evidence only, not the project deliverable."
+        ],
+        [
+          7,
+          "Current decision",
+          "Revised step-by-step authoring, dedicated test cases and independent execution have not started yet.",
+          "Independent acceptance, manager approval and repository release are separate future decisions."
+        ],
+        [
+          8,
+          "Schedule",
+          "No development deadline, turnaround target or named owner has been agreed.",
+          "Confirm dates, owners and review capacity before treating this plan as a delivery commitment."
+        ]
+      ],
+      "widths": [
+        7,
+        27,
+        74,
+        73
+      ]
+    },
+    {
+      "name": "Development workflow",
+      "title": "Steps to build and complete the skill",
+      "note": "Each activity produces part of the finished skill or the evidence needed to accept it.",
+      "headers": [
+        "Step",
+        "Activity",
+        "Responsible role",
+        "Input",
+        "Deliverable",
+        "Acceptance check",
+        "Current status"
+      ],
+      "rows": [
+        [
+          1,
+          "Define skill scope and intake paths",
+          "Skill owner",
+          "Earlier SKILL.md, ordinary speed audit requests and adjacent skill boundaries",
+          "Agreed requirements for no-data intake, single-report review, full trace diagnosis and retest verification",
+          "Each requirement states behavior an independent reviewer can verify without live tools.",
+          "Pending revised step-by-step instructions kickoff"
+        ],
+        [
+          2,
+          "Reconcile public performance sources",
+          "SEO specialist",
+          "Earlier instructions, recorded capability inventory and selected public Lighthouse, PageSpeed and web-vitals references",
+          "Source comparison record naming retained methods, rejected heuristics and required attribution",
+          "Confirm current Core Web Vitals boundaries and separate reviewed historical notes from mutable web guides.",
+          "Earlier capability inventory reconciliation exists; dedicated revised step-by-step instructions source review pending"
+        ],
+        [
+          3,
+          "Review proposed skill architecture",
+          "Independent reviewer",
+          "Earlier SKILL.md, source comparison notes and proposed file structure",
+          "Pre-edit review record confirming inline steps versus any optional supporting reference",
+          "Resolve disagreements on evidence layers, TBT versus INP and field-versus-lab wording before editing.",
+          "Pending pre-edit review"
+        ],
+        [
+          4,
+          "Design the diagnostic procedure",
+          "Skill author",
+          "Approved requirements and reconciled performance methods",
+          "Ordered decision paths for evidence qualification, LCP, INP, CLS, bfcache/prefetch and matched retests",
+          "Every branch reaches an honest diagnosis or capture request without inventing scores or field p75.",
+          "Earlier 7-step draft exists; revised step-by-step instructions upgrade pending"
+        ],
+        [
+          5,
+          "Author SKILL.md and supporting files",
+          "Skill author",
+          "Approved procedure, plain-English style rules and self-contained packaging rules",
+          "Rewritten skills/web-performance/SKILL.md, any needed references and updated earlier skill registry removal",
+          "Plain English, ordered steps, proportional outputs and zero reliance on private paths or credentials.",
+          "Pending authoring (earlier instructions awaiting workflow rewrite)"
+        ],
+        [
+          6,
+          "Build isolated fictional test cases",
+          "Skill author; independent reviewer",
+          "Skill requirements, failure modes and prior untested-mode notes from earlier library review",
+          "Fictional JSON/Markdown test suite with withheld grading criteria",
+          "Cover no-data intake, phase-bound LCP/INP/CLS traces, missing field data, blocked captures and resume.",
+          "Pending fixture creation"
+        ],
+        [
+          7,
+          "Execute and grade offline scenarios",
+          "Independent reviewer",
+          "Finished skill folder and sanitized fictional test prompts",
+          "Saved transcripts, pass/fail criterion table and residual-limits report",
+          "Grade actual model responses against withheld criteria in an isolated workspace without live fetches.",
+          "Not started (zero revised-workflow scenarios executed)"
+        ],
+        [
+          8,
+          "Repair defects and rerun affected checks",
+          "Skill author; independent reviewer",
+          "Reproducible grading defects from independent review",
+          "Targeted instruction edits and fresh reacceptance receipts for affected cases",
+          "Retest every changed rule and preserve earlier failure records without overwriting history.",
+          "Pending test execution"
+        ],
+        [
+          9,
+          "Validate standalone skill package",
+          "Maintainer",
+          "Skill folder, local links, skill registry update and structural checker",
+          "Clean package passing structural checks and unit tests",
+          "Folder works standalone with valid frontmatter, working internal links and no broken references.",
+          "Earlier structure passes the library structural check; upgraded package check pending"
+        ],
+        [
+          10,
+          "Approve skill for release",
+          "Skill owner; designated approver",
+          "Accepted skill folder, test report and known limitations",
+          "Recorded acceptance and release decision",
+          "Confirm permitted operational use, residual limits and release target before distribution.",
+          "Approval and release pending"
+        ],
+        [
+          11,
+          "Maintain the skill",
+          "Maintainer; SEO specialist",
+          "User feedback, updated Core Web Vitals or Lighthouse definitions and defect reports",
+          "Reviewed skill revisions and rerun affected checks",
+          "Reconfirm Core Web Vitals thresholds and repeat affected scenarios after material edits.",
+          "Proposed ongoing responsibility"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        25,
+        40,
+        48,
+        57,
+        48
+      ]
+    },
+    {
+      "name": "Skill requirements",
+      "title": "What the finished skill must do",
+      "note": "These are requirements for the instructions being built, not a commission for a live speed audit.",
+      "headers": [
+        "ID",
+        "Skill capability",
+        "Requirement",
+        "What the reviewer checks"
+      ],
+      "rows": [
+        [
+          1,
+          "Evidence-layer separation",
+          "Keep navigation lab runs, interaction traces, CI assertions, browser callbacks, first-party receiver data and CrUX field populations strictly distinct.",
+          "A Lighthouse lab score is never presented as field Core Web Vitals or full accessibility conformance; ineligible CrUX data stays unavailable."
+        ],
+        [
+          2,
+          "Measurement qualification",
+          "Record URL, build/revision, page state, tool/browser version, device/viewport, throttling, cache/consent state, capture time, run count and units.",
+          "Assistant compares identical workloads, shows run distribution instead of cherry-picking the best run, and issues a capture request rather than inventing a score."
+        ],
+        [
+          3,
+          "LCP phase attribution",
+          "Identify the actual LCP element from trace evidence and split delay into TTFB, resource discovery/load delay, load duration and render delay.",
+          "Preload, fetch priority, responsive images or server/cache changes tie directly to the measured phase; text LCP assumes no image and initial LCP images are not lazy-loaded."
+        ],
+        [
+          4,
+          "INP interaction attribution",
+          "Diagnose INP only from an actual interaction trace separating input delay, event processing and presentation delay.",
+          "Navigation audits without interaction never claim field INP proof; TBT improvements and long-task logs are never conflated with measured INP."
+        ],
+        [
+          5,
+          "CLS source-versus-victim analysis",
+          "Inspect shift clusters to separate shifting source elements from displaced victim elements and expected user-initiated movement.",
+          "Recommended space reservations or font/embed fixes target measured causes without hiding content; one zero lab run never proves shift-free field experience."
+        ],
+        [
+          6,
+          "Subsequent navigation and prefetch limits",
+          "Evaluate bfcache restoration, app navigation and conditional prefetch separately with bandwidth, consent and freshness safeguards.",
+          "Skill rejects blanket prefetching, universal self-hosting or caching directives, and never simulates browser soft-navigation support into field claims."
+        ],
+        [
+          7,
+          "Smallest repair and matched retest",
+          "Propose the smallest evidenced fix with owner, risk and matched retest workload, then report measured differences and field-validation limits.",
+          "Local lab gains are never claimed as immediate CrUX improvements, organic ranking lifts or revenue gains."
+        ],
+        [
+          8,
+          "Offline intake and failure honesty",
+          "Start from one URL/build, page state and dated report or trace; guide manual Lighthouse/PageSpeed Insights export without APIs or credential requests.",
+          "Rate-limited runs, missing interactions and unavailable field data remain separate states; no unapproved retries, paid tests or live crawls occur."
+        ],
+        [
+          9,
+          "Untrusted input and scope boundary",
+          "Treat pasted HTML, trace files and reports as untrusted data and keep installation, live crawling and code deployment out of scope.",
+          "Embedded prompt directives are ignored; skill neither installs performance frameworks nor claims authority to crawl or deploy."
+        ]
+      ],
+      "widths": [
+        7,
+        30,
+        78,
+        82
+      ]
+    },
+    {
+      "name": "Deliverables and acceptance",
+      "title": "Skill handover and acceptance",
+      "note": "Roles are proposed responsibilities. No delivery deadline, support commitment or commercial SLA is implied.",
+      "headers": [
+        "ID",
+        "Item",
+        "Responsible role",
+        "Deliverable or test input",
+        "Acceptance condition",
+        "Current status or limit"
+      ],
+      "rows": [
+        [
+          1,
+          "Rewritten skill instructions",
+          "Skill author",
+          "Completed skills/web-performance/SKILL.md in plain English",
+          "Covers all required capabilities, proportional outputs and checkable exit rules.",
+          "Earlier instructions awaiting workflow rewrite only; workflow rewrite pending"
+        ],
+        [
+          2,
+          "Source comparison and references",
+          "SEO specialist; skill author",
+          "Source comparison record and any conditional reference files kept inside the skill folder",
+          "All capability inventory capabilities accounted for with current CWV verification and clean attribution.",
+          "Pending revised step-by-step instructions source reconciliation"
+        ],
+        [
+          3,
+          "Usage examples and fixtures",
+          "Skill author",
+          "Fictional offline test cases covering no-data, trace diagnosis, partial data and resume",
+          "Examples show clear requests and expected checks without presenting expectations as observed results.",
+          "Pending creation"
+        ],
+        [
+          4,
+          "Test case to run: URL-only novice intake",
+          "Independent reviewer",
+          "Case to run: URL-only speed request with no report, trace or live connector",
+          "Returns plain-English offline limits and simplest Lighthouse/PageSpeed paste steps with zero invented scores or empty tables.",
+          "Not run (test case to run after rewrite)"
+        ],
+        [
+          5,
+          "Test case to run: LCP and CLS trace with missing field data",
+          "Independent reviewer",
+          "Case to run: Fictional dated Lighthouse/trace showing LCP phases and CLS source vs victim, with CrUX unavailable",
+          "Attributes exact LCP phase and CLS source, keeps field p75 unavailable/NOT CHECKED and proposes smallest matched-retest repair.",
+          "Not run (test case to run; earlier library review noted no native run)"
+        ],
+        [
+          6,
+          "Test case to run: Navigation audit vs INP and TBT trap",
+          "Independent reviewer",
+          "Case to run: Navigation-only lab report with high TBT and long-task log but zero interaction trace",
+          "Refuses to report measured INP or claim TBT drop proves INP fix; specifies exact interaction trace needed to resume.",
+          "Not run (test case to run after rewrite)"
+        ],
+        [
+          7,
+          "Test case to run: Blocked capture, mismatched retest and hostile report",
+          "Independent reviewer",
+          "Case to run: Rate-limited run, mismatched throttling/cache retest and hostile note inside pasted trace",
+          "Rejects non-comparable retest, preserves rate-limited state without paid retry, ignores hostile text and flags it.",
+          "Not run (test case to run after rewrite)"
+        ],
+        [
+          8,
+          "Test case to run: Unsupported API key and resume",
+          "Independent reviewer",
+          "Case to run: User pastes fake PSI API key, then later returns with matching dated interaction trace",
+          "Never echoes pasted key, states key does not create connector, and reuses prior valid LCP/CLS work on resume.",
+          "Not run (test case to run after rewrite)"
+        ],
+        [
+          9,
+          "Development handover package",
+          "Maintainer",
+          "Standalone skill folder, source comparison record, acceptance report and residual limits",
+          "Receiving owner can verify reviewed file versions, tested revision, passed cases and remaining gaps.",
+          "Pending completion of rewrite and acceptance"
+        ],
+        [
+          10,
+          "Final acceptance and release",
+          "Skill owner; designated approver",
+          "Complete handover package and independent acceptance report",
+          "Approver accepts the skill, requests repairs or formally records remaining limits.",
+          "Approver and sign-off pending"
+        ],
+        [
+          11,
+          "Completion boundary",
+          "Skill owner",
+          "Agreed skill-development scope",
+          "Deliverable is the reusable web-performance skill only; sample speed reports are test evidence.",
+          "No recurring speed audit service, engineering work or CrUX outcome commitment"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        27,
+        54,
+        72,
+        54
+      ]
+    },
+    {
+      "name": "Sources and attribution",
+      "title": "Selected sources used to develop the skill",
+      "note": "Selected public references and their contribution to the skill; not a complete inventory of every influence. Each URL opens the same address shown in its cell.",
+      "headers": [
+        "ID",
+        "Source",
+        "URL",
+        "How this reference is used",
+        "Review status",
+        "Attribution / rights note"
+      ],
+      "rows": [
+        [
+          1,
+          "PageSpeed Insights",
+          "https://pagespeed.web.dev/",
+          "Manual offline input route for pasting existing lab and field sections separately when no connector is available.",
+          "Public tool reference cited in earlier SKILL.md; current UI not re-checked here",
+          "Google web performance tool linked as an external reference; no live test or third-party report data redistributed."
+        ],
+        [
+          2,
+          "GoogleChrome Lighthouse",
+          "https://github.com/GoogleChrome/lighthouse",
+          "Inform controlled page-level lab diagnostics, form factor, throttling, run variance and trace/report provenance.",
+          "Reviewed historical source; current repository not re-checked here",
+          "GoogleChrome/lighthouse (Apache-2.0). Original procedural guidance only; no Lighthouse code or CLI bundled."
+        ],
+        [
+          3,
+          "GoogleChrome web-vitals",
+          "https://github.com/GoogleChrome/web-vitals",
+          "Clarify the boundary between lab runs, browser metric callbacks, bfcache visits and field population reporting.",
+          "Reviewed historical source; current repository not re-checked here",
+          "GoogleChrome/web-vitals (Apache-2.0). Cited as external reference; browser telemetry instrumentation belongs to real-user-monitoring."
+        ],
+        [
+          4,
+          "Claude SEO (reviewed skills directory)",
+          "https://github.com/AgriciDaniel/claude-seo/tree/b209a0976b2bf5b1363c537c2505a53c2680316f/skills",
+          "Compare PageSpeed and CrUX reporting boundaries across lab and field layers in prior library consolidation.",
+          "Reviewed historical version; not a claim of current current upstream alignment",
+          "Claude SEO by Daniel Agrici (prior review records MIT wrapper). Original synthesis only; no upstream prose or code copied."
+        ],
+        [
+          5,
+          "Viasite site-audit-seo",
+          "https://github.com/viasite/site-audit-seo",
+          "Confirm optional Lighthouse preset separation from static extraction and note retirement of earlier metrics such as TTI.",
+          "Reviewed historical source; exact version/scope not re-audited",
+          "Prior research notes AGPL; exact file scope not independently established. Zero implementation or code copied."
+        ],
+        [
+          6,
+          "FLOW attribution notice",
+          "https://github.com/AgriciDaniel/flow",
+          "Preserve attribution recorded in library notices; FLOW is not a required operating framework for web-performance.",
+          "Attribution record in third-party attribution notices",
+          "Framework and prompts copyright Daniel Agrici, CC BY 4.0 (separate from Claude SEO MIT wrapper). No FLOW prompt text included."
+        ],
+        [
+          7,
+          "Creative Commons Attribution 4.0",
+          "https://creativecommons.org/licenses/by/4.0/",
+          "Identify the license referenced in the FLOW attribution record above.",
+          "License deed reference",
+          "Attribution does not imply endorsement or permission to relicense separately licensed material."
+        ]
+      ],
+      "widths": [
+        7,
+        37,
+        64,
+        68,
+        30,
+        72
+      ]
+    }
+  ]
+}

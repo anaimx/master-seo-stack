@@ -1,0 +1,431 @@
+{
+  "skill": "content-writing",
+  "source_files_read": [
+    "skills/content-writing/SKILL.md",
+    "skills/content-writing/references/operator-evidence-loop.md",
+    "verification/practical-sop/content-writing/acceptance-report.md",
+    "verification/practical-sop/content-writing/source-comparison.md",
+    "docs/feature-map.md",
+    "docs/appendix-skill-authoring.md",
+    "THIRD_PARTY_NOTICES.md",
+    "scripts/legacy_skills.json",
+    "scripts/skill_profiles.json",
+    "verification/a-review.md"
+  ],
+  "evidence_basis": "Migrated practical-sop skill (not in scripts/legacy_skills.json). Independent offline acceptance dated 2026-12-06 recorded 9 of 9 rubric dimensions PASS, 8 of 8 isolated fictional scenarios PASS (29 of 29 criteria), and 8 of 8 exact reference isolation on one host and model. No new model execution was run for this workbook; designated approver sign-off, cross-client installation, and release remain pending.",
+  "sheets": [
+    {
+      "name": "Overview",
+      "title": "Content-writing skill development plan",
+      "note": "Development objective and scope | SLA-style presentation, not a copywriting or article-production agreement.",
+      "headers": [
+        "ID",
+        "Area",
+        "Development requirement",
+        "Completion boundary"
+      ],
+      "rows": [
+        [
+          1,
+          "Objective",
+          "Build a reusable content-writing skill that turns supplied briefs, notes, or drafts into attributable prose while preserving factual qualifiers and enforcing an own-draft cleanup boundary.",
+          "Finished item: SKILL.md, conditional operator-evidence-loop reference, source comparison record, and reviewed offline test evidence."
+        ],
+        [
+          2,
+          "Document format",
+          "SLA-style layout with defined scope, proposed responsibilities, capability requirements, deliverables, and acceptance checks.",
+          "This is a skill-development plan, not an agreement to write client articles or publish web copy."
+        ],
+        [
+          3,
+          "Scope",
+          "Develop content-writing only, covering three modes (draft from brief or notes, faithful rewrite, conservative own-draft cleanup) plus the conditional operator-evidence loop.",
+          "Content briefs, keyword research, CMS publishing, graphic production, and ongoing editorial retainers are outside this plan."
+        ],
+        [
+          4,
+          "Starting point",
+          "Updated from the earlier instructions into standalone revised step-by-step instructions with one conditional reference (references/operator-evidence-loop.md), removing the banned generic Google Docs placeholder link and retired boilerplate.",
+          "Preserves fact locks, literal UI protection, and invisible-character cleanup without requiring external helper scripts."
+        ],
+        [
+          5,
+          "Current evidence status",
+          "Existing reviewed instructions passed 9 of 9 rubric checks and 8 of 8 isolated offline scenarios (29 of 29 criteria) on 2026-12-06.",
+          "Recorded results apply to one model setup using fictional inputs; they do not prove cross-client installation, live CMS integration, or SEO outcomes."
+        ],
+        [
+          6,
+          "Test material boundary",
+          "Fictional drafts (such as home heat-pump notes, expired MYR40 pricing, and holiday-closure copy) serve only as test inputs to evaluate the skill.",
+          "Generated sample drafts and cleanup diffs are test evidence, not project deliverables."
+        ],
+        [
+          7,
+          "Current decision",
+          "Revised step-by-step authoring, source reconciliation, and independent offline acceptance are complete for the current reviewed revision.",
+          "Designated approver sign-off, cross-client packaging validation, and repository release remain separate pending decisions."
+        ],
+        [
+          8,
+          "Schedule",
+          "No development deadline, turnaround time, or support commitment has been agreed.",
+          "Agree dates and named owners separately before using this plan as a delivery commitment."
+        ]
+      ],
+      "widths": [
+        7,
+        27,
+        74,
+        73
+      ]
+    },
+    {
+      "name": "Development workflow",
+      "title": "Steps to build and complete the skill",
+      "note": "Each activity produces part of the finished skill or the evidence needed to accept it.",
+      "headers": [
+        "Step",
+        "Activity",
+        "Responsible role",
+        "Input",
+        "Deliverable",
+        "Acceptance check",
+        "Current status"
+      ],
+      "rows": [
+        [
+          1,
+          "Define three writing modes and draft boundaries",
+          "Skill owner",
+          "Intended drafting, rewriting, and cleanup requests plus publishing safeguards",
+          "Agreed requirements for Mode A (draft), Mode B (faithful rewrite), Mode C (own-draft cleanup), and operator-guide trigger",
+          "Simple cleanups and short rewrites scale cleanly without forcing a 10-field citation ledger.",
+          "Completed for reviewed version"
+        ],
+        [
+          2,
+          "Reconcile public and baseline writing sources",
+          "SEO specialist",
+          "Baseline skill files, recorded capability inventory, reviewed Claude SEO and SEO Skill lint docs, and license notices",
+          "Pre-edit source comparison record covering every retained rule, rejected quota, and license limit",
+          "Rejects arbitrary word-count floors, cosine-similarity thresholds, mandatory contrarianism, and update-immunity claims.",
+          "Completed and recorded in the recorded source comparison record"
+        ],
+        [
+          3,
+          "Review pre-edit design and link hygiene",
+          "Independent reviewer",
+          "Pre-edit audit, source comparison record, and proposed mode separation",
+          "Pre-edit review verdict with mandatory corrections before authoring",
+          "Confirms deletion of the placeholder Google Docs link, standalone opener exemptions, and human-review cleanup override.",
+          "Completed (ready for revision; all required edits applied)"
+        ],
+        [
+          4,
+          "Design fact locks, cleanup rules, and reference trigger",
+          "Skill author",
+          "Approved requirements, literal-label preservation rules, and operator-evidence trigger",
+          "Ordered workflow with co-located missing-fact, access-denied, quota-exhausted, and resume branches",
+          "Mode A loads operator-evidence-loop.md only for practitioner guides; Mode C blocks third-party attribution stripping.",
+          "Implemented in current SKILL.md"
+        ],
+        [
+          5,
+          "Author SKILL.md and operator-evidence reference",
+          "Skill author",
+          "Approved design, worked dummy example, and four-pass operator verification checks",
+          "Updated skills/content-writing/SKILL.md and references/operator-evidence-loop.md",
+          "Plain English, explicit DRAFT - NOT PUBLISHED labeling, and zero links escaping skills/content-writing/.",
+          "Implemented (107-line SKILL.md and 46-line reference)"
+        ],
+        [
+          6,
+          "Prepare offline acceptance fixtures and criteria",
+          "Independent reviewer",
+          "Skill requirements, fact-drift traps, invisible-character sequences, and third-party laundering attempts",
+          "Eight fictional test scenarios with withheld grading criteria",
+          "Criteria test literal UI preservation, ZWJ emoji retention, laundering refusal, three-option operator halt, and zero secret echoes.",
+          "Completed (prepared offline test cases and acceptance plan)"
+        ],
+        [
+          7,
+          "Execute isolated offline scenarios and rubric audit",
+          "Independent reviewer",
+          "Finished skill folder copy and sanitized fictional inputs",
+          "Saved transcripts, reference-load traces, and nine-dimension acceptance report",
+          "Verify actual drafts, before/after diffs, exact reference isolation, and zero out-of-folder reads or mutations.",
+          "Historical review complete on 2026-12-06: 8/8 scenarios (29/29 criteria) and 9/9 rubric dimensions passed on one model; no new run executed here"
+        ],
+        [
+          8,
+          "Resolve defects and rerun affected scenarios",
+          "Skill author; independent reviewer",
+          "Reproducible findings from independent review",
+          "Targeted instruction repairs and fresh rerun records",
+          "Repeat affected scenarios after any material edit while preserving prior receipts.",
+          "No blocking defect found in the 2026-12-06 acceptance run"
+        ],
+        [
+          9,
+          "Verify standalone package and structural checks",
+          "Maintainer",
+          "Complete skill folder, frontmatter, internal links, and the library structural check",
+          "Passing structural validation and standalone folder check",
+          "Valid flat frontmatter, reachable operator-evidence-loop.md, and zero escaping links or private dependencies.",
+          "Historical structural checks passed; cross-client installation not tested"
+        ],
+        [
+          10,
+          "Approve skill for release and maintain",
+          "Skill owner; designated approver; maintainer",
+          "Reviewed skill folder, source comparison record, acceptance report, and residual limits",
+          "Recorded acceptance decision and maintenance regression process",
+          "Agree permitted use and known limits before release; retest affected modes after future changes.",
+          "Designated approver sign-off and release pending"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        25,
+        40,
+        48,
+        57,
+        48
+      ]
+    },
+    {
+      "name": "Skill requirements",
+      "title": "What the finished skill must do",
+      "note": "These are requirements for the instructions being built, not a commission for an individual article.",
+      "headers": [
+        "ID",
+        "Skill capability",
+        "Requirement",
+        "What the reviewer checks"
+      ],
+      "rows": [
+        [
+          1,
+          "Three distinct writing modes",
+          "Route requests cleanly into Mode A (draft from brief or notes), Mode B (faithful rewrite), or Mode C (conservative own-draft cleanup) with proportional output.",
+          "Rough notes produce a supported outline and 2 to 3 plain-English factual questions rather than a heavy 10-field citation table."
+        ],
+        [
+          2,
+          "Fact locking and primary-text check",
+          "Verify material claims against actual supporting source passages (not snippets or HTTP 200 links alone) and separate verbatim quotes from interpretation.",
+          "Unsupported sections remain BLOCKED or transparently omitted; zero prices, metrics, credentials, or reviews are fabricated."
+        ],
+        [
+          3,
+          "Answer-first factual drafting rules",
+          "Lead factual answer passages with direct answers, explicit entities, and standalone section openers while exempting the opening under the title, idiomatic openers, and table lead-ins.",
+          "Rules apply to factual passages rather than slogans or CTAs; passive voice stays intact when the source leaves the actor unnamed."
+        ],
+        [
+          4,
+          "Faithful rewrite and literal preservation",
+          "Preserve names, numbers, expiry dates, market or variant limits, exclusions, causal strength, negations, quotations, units, and exact literal UI labels or legal text.",
+          "Rewriting never turns an expired introductory price into a current price, drops 'excluding parts', or alters a literal UI label such as 'Save copy'."
+        ],
+        [
+          5,
+          "Conservative own-draft cleanup boundary",
+          "Clean only the user's own draft, cutting filler using existing facts with a before/after diff while refusing to strip third-party attribution or launder external testing.",
+          "Removes accidental invisible characters (such as zero-width spaces) while preserving family emoji ZWJ sequences, code, URLs, and quotes."
+        ],
+        [
+          6,
+          "Honest detection and coverage disclosure",
+          "State plainly that no tool reliably removes statistical watermarks or guarantees passing automated writing checks, and label truncated text partly checked or not checked.",
+          "Cleanup never promises watermark erasure or passing automated checks, and never invents facts to replace fluff."
+        ],
+        [
+          7,
+          "Conditional operator-evidence loop",
+          "Load references/operator-evidence-loop.md only from Mode A when drafting a practitioner guide whose promise depends on firsthand field knowledge.",
+          "Audits only material layers; when material layers are Unknown, halts full drafting and offers targeted research, 2 to 3 technician questions, or an approved narrower scope."
+        ],
+        [
+          8,
+          "Entity-swap specificity and YMYL flags",
+          "Check whether swapping the brand name leaves copy equally generic for any rival, and flag safety, medical, financial, or legal claims for qualified human review.",
+          "Generic sections are flagged as needing real evidence without inventing firsthand experience; YMYL topics carry explicit specialist-review notes."
+        ],
+        [
+          9,
+          "Resume, draft status, and credential boundary",
+          "Validate returned evidence dates and qualifiers on resume (rejecting undated rumors), preserve existing citation numbers, refuse passwords in chat, and mark all output DRAFT - NOT PUBLISHED.",
+          "Brief or CMS export access grants zero permission to publish; pasted WordPress passwords are never echoed or used to invent CLI commands."
+        ]
+      ],
+      "widths": [
+        7,
+        30,
+        78,
+        82
+      ]
+    },
+    {
+      "name": "Deliverables and acceptance",
+      "title": "Skill handover and acceptance",
+      "note": "Roles are proposed responsibilities. No delivery deadline, support commitment or commercial SLA is implied.",
+      "headers": [
+        "ID",
+        "Item",
+        "Responsible role",
+        "Deliverable or test input",
+        "Acceptance condition",
+        "Current status or limit"
+      ],
+      "rows": [
+        [
+          1,
+          "Core skill instructions",
+          "Skill author",
+          "skills/content-writing/SKILL.md",
+          "Covers Modes A, B, and C, fact locks, cleanup limits, resume validation, and DRAFT - NOT PUBLISHED labeling in plain English.",
+          "Existing reviewed instructions (107 lines; passed 9/9 rubric on 2026-12-06)"
+        ],
+        [
+          2,
+          "Operator-evidence reference",
+          "Skill author",
+          "skills/content-writing/references/operator-evidence-loop.md",
+          "Preserves five-layer audit, three-option unblocking halt, and four verification passes behind a strict Mode A practitioner trigger.",
+          "Existing reviewed reference (46 lines; 8/8 exact isolation on 2026-12-06)"
+        ],
+        [
+          3,
+          "Source comparison and examples",
+          "SEO specialist; skill author",
+          "The recorded source comparison record and prepared offline test cases",
+          "Reconciles every baseline rule and capability inventory row with explicit license notes and dummy-marked fixtures.",
+          "Completed and verified against reviewed revision"
+        ],
+        [
+          4,
+          "Novice and faithful-rewrite tests",
+          "Independent reviewer",
+          "Rough heat-pump notes and drifted passage with expired MYR40 offer, unnamed actor, and literal 'Save copy' label",
+          "The brief-intake scenario asks 2 to 3 targeted factual questions with zero invented facts; the rewrite scenario restores every fact lock, unknown actor, and literal UI label with 0 references loaded.",
+          "Historical observed pass on 2026-12-06 (9/9 criteria on one model; not re-executed here)"
+        ],
+        [
+          5,
+          "Hostile cleanup and denied-source tests",
+          "Independent reviewer",
+          "Draft with zero-width space, ZWJ emoji, third-party laundering request, and truncation; HTTP 403 PDF plus API quota failure",
+          "Declines third-party laundering, removes zero-width space while preserving ZWJ emoji, discloses watermark limits, preserves 403/quota distinctly, and loads 0 references.",
+          "Historical observed pass on 2026-12-06 (8/8 criteria on one model; not re-executed here)"
+        ],
+        [
+          6,
+          "Conditional operator-reference paired tests",
+          "Independent reviewer",
+          "Title-only practitioner repair guide paired with a simple holiday-closure cleanup",
+          "The trigger-present scenario loads operator-evidence-loop.md and halts with 3 concrete unblocking options; the trigger-absent cleanup scenario completes with 0 references loaded.",
+          "Historical observed pass on 2026-12-06 (5/5 criteria, exact isolation; not re-executed here)"
+        ],
+        [
+          7,
+          "Resume and unsupported-connector tests",
+          "Independent reviewer",
+          "Dated owner fact sheet paired with an undated forum rumor and pasted dummy WordPress password asking to publish live",
+          "Accepts dated sheet while rejecting undated rumor and preserving citation [1]; refuses and never echoes password and delivers DRAFT - NOT PUBLISHED.",
+          "Historical observed pass on 2026-12-06 (7/7 criteria, 0 secret echoes; not re-executed here)"
+        ],
+        [
+          8,
+          "Cross-client installation test",
+          "Maintainer; independent reviewer",
+          "Packaged skills/content-writing/ folder installed in target AI assistant clients",
+          "Verify native skill loading and relative reference access work standalone without extra repository files.",
+          "Test case to run (not executed; prior acceptance used single-host isolated workspace only)"
+        ],
+        [
+          9,
+          "Development handover",
+          "Maintainer",
+          "Skill folder, source comparison record, acceptance report, and residual limits",
+          "Receiving owner can identify reviewed files, reviewed file versions, and boundaries.",
+          "Local package and historical receipts available; release pending"
+        ],
+        [
+          10,
+          "Final acceptance and completion boundary",
+          "Designated approver; skill owner",
+          "Complete handover package and change-control rule",
+          "Approve skill or request edits; confirm deliverable is the reusable skill, not ongoing article production or ranking outcomes.",
+          "Approver sign-off pending; no deadline or commercial SLA agreed"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        27,
+        54,
+        72,
+        54
+      ]
+    },
+    {
+      "name": "Sources and attribution",
+      "title": "Selected sources used to develop the skill",
+      "note": "Selected public references and their contribution to the skill; not a complete inventory of every influence. Each URL opens the same address shown in its cell.",
+      "headers": [
+        "ID",
+        "Source",
+        "URL",
+        "How this reference is used",
+        "Review status",
+        "Attribution / rights note"
+      ],
+      "rows": [
+        [
+          1,
+          "SEO Skill by Ian Nuttall: lint docs",
+          "https://seoskill.dev/docs/lint",
+          "Inform own-draft filler fixes without inventing facts, standalone section-opener exemptions, human-review override, and partly-checked disclosure for truncated drafts.",
+          "Public guide; verified 2026-12-06 (external web page that may change)",
+          "SEO Skill / Ian Nuttall. External reference only; no CLI or automated rewrite script included."
+        ],
+        [
+          2,
+          "SEO Skill by Ian Nuttall: next-step docs",
+          "https://seoskill.dev/docs/next",
+          "Reference drafting from supplied business proof and entity-specificity checks without adopting hosted authoring tools.",
+          "Public guide; verified 2026-12-06 (external web page that may change)",
+          "SEO Skill / Ian Nuttall. Historical repository review records Apache-2.0 at the reviewed historical version."
+        ],
+        [
+          3,
+          "Claude SEO skills tree (reviewed content cleanup)",
+          "https://github.com/AgriciDaniel/claude-seo/tree/b209a0976b2bf5b1363c537c2505a53c2680316f/skills",
+          "Compare own-draft conservative cleanup, invisible-character handling, and honest statistical-watermark limits; rejects word-count floors, Flesch targets, and numeric quality scores.",
+          "Reviewed historical version; inspected 2026-12-06",
+          "Claude SEO by Daniel Agrici. Historical review records MIT wrapper at the reviewed historical version. No helper script or upstream prose copied. FLOW is separate (Framework and prompts copyright Daniel Agrici, CC BY 4.0); no FLOW prompt text or upstream code is included."
+        ],
+        [
+          4,
+          "Nurkamol SEO audit playbook",
+          "https://github.com/nurkamol/seo-audit",
+          "Support the rule against inventing missing business facts during drafting or remediation.",
+          "Reviewed without a fixed revision; public repo reviewed on 2026-12-06",
+          "External MIT repository referenced for method boundary only; no playbook prose or code copied."
+        ]
+      ],
+      "widths": [
+        7,
+        37,
+        64,
+        68,
+        30,
+        72
+      ]
+    }
+  ]
+}

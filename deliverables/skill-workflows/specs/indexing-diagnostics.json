@@ -1,0 +1,450 @@
+{
+  "skill": "indexing-diagnostics",
+  "source_files_read": [
+    "skills/indexing-diagnostics/SKILL.md",
+    "scripts/legacy_skills.json",
+    "docs/feature-map.md",
+    "docs/appendix-skill-authoring.md",
+    "docs/installation-profiles.md",
+    "docs/prerequisite-recovery.md",
+    "THIRD_PARTY_NOTICES.md",
+    "verification/verification.md",
+    "verification/b-review.md",
+    "examples/README.md"
+  ],
+  "evidence_basis": "Read skills/indexing-diagnostics/SKILL.md in full plus legacy manifest, feature-map rows for indexing-diagnostics, authoring standard, installation profiles, notices, examples guide, and historical verification/b-review.md. Skill is currently hash-pinned legacy-v1 in scripts/legacy_skills.json (SHA-256 30457919d0487cba4bb98d7a5813a9757ea7bc04327b1f0104d40e67d701377a) and still requires practical SOP migration, Source-Comparison Record, independent 9-dimension review, and new observed offline tests. Historical B-review records a baseline body check and offline case 09 (examples/09-robots-index-archive.json) on an earlier revision; no new model execution was run here.",
+  "sheets": [
+    {
+      "name": "Overview",
+      "title": "Indexing diagnostics skill development plan",
+      "note": "Development objective and scope | SLA-style presentation, not a live Search Console management or recovery service agreement.",
+      "headers": [
+        "ID",
+        "Area",
+        "Development requirement",
+        "Completion boundary"
+      ],
+      "rows": [
+        [
+          1,
+          "Objective",
+          "Develop a reusable indexing-diagnostics skill that guides an assistant to explain URL-level indexing reasons, visibility loss and evidence limits from inspection and delivery records.",
+          "Finished item: the standalone skill instructions, any conditional reference files and reviewed offline test evidence."
+        ],
+        [
+          2,
+          "Document format",
+          "SLA-style layout with defined scope, proposed responsibilities, deliverables and acceptance checks.",
+          "This is a skill-development plan, not an agreement to monitor Search Console, verify properties or guarantee index inclusion."
+        ],
+        [
+          3,
+          "Scope",
+          "Develop indexing-diagnostics only, covering URL reason registers, evidence-class hierarchy, crawl/canonical prerequisites, loss triage before penalty and same-URL history comparisons.",
+          "Property verification writes, live URL submissions, disavow uploads, reconsideration filings and account setup are outside this skill."
+        ],
+        [
+          4,
+          "Starting point",
+          "The repository holds an earlier SKILL.md awaiting workflow rewrite in the earlier skill registry. It still needs a workflow rewrite to the revised step-by-step standard.",
+          "Preserve exact raw-reason reporting, inspection vs site-search hierarchy, loss-before-penalty triage and paired-URL comparison rules during the workflow rewrite."
+        ],
+        [
+          5,
+          "Existing verification record",
+          "Earlier library review inspected the earlier baseline body and ran one earlier offline case on one assistant setup.",
+          "That record applies only to its reviewed pre-amendment bytes, not to later prerequisite-recovery text, a future revised step-by-step instructions or live indexing outcomes."
+        ],
+        [
+          6,
+          "Test inputs and evidence",
+          "Fictional URL Inspection exports, HTTP 200/noindex captures, denied-access rows, site-search misses and paired timelines evaluate the skill.",
+          "Sample reason registers and triage plans generated during testing are test evidence only, not the project deliverable."
+        ],
+        [
+          7,
+          "Current decision",
+          "Workflow rewrite, source comparison record, independent 9-dimension review and observed offline scenarios are still pending.",
+          "Manager acceptance, removal from the earlier skill registry and repository release are separate decisions. No release is claimed here."
+        ],
+        [
+          8,
+          "Schedule",
+          "No development deadline, named individual owner or turnaround commitment has been agreed.",
+          "Agree target dates and named owners before using this plan as a delivery commitment."
+        ]
+      ],
+      "widths": [
+        7,
+        27,
+        74,
+        73
+      ]
+    },
+    {
+      "name": "Development workflow",
+      "title": "Steps to build and complete the indexing-diagnostics skill",
+      "note": "Each activity produces part of the finished skill or the evidence needed to accept it.",
+      "headers": [
+        "Step",
+        "Activity",
+        "Responsible role",
+        "Input",
+        "Deliverable",
+        "Acceptance check",
+        "Current status"
+      ],
+      "rows": [
+        [
+          1,
+          "Define indexing-diagnostics requirements",
+          "Skill owner",
+          "Typical deindexing/exclusion questions, evidence-class rules and ownership/permission boundaries",
+          "Agreed requirements for reason registers, inspection vs search separation, prerequisite diagnosis and penalty triage",
+          "Each requirement states observable diagnostic behavior an independent reviewer can verify.",
+          "Baseline earlier scope exists; revised step-by-step instructions scope pending"
+        ],
+        [
+          2,
+          "Audit baseline and build source comparison record",
+          "SEO specialist",
+          "Earlier skills/indexing-diagnostics/SKILL.md, recorded capability inventory rows and selected public Search Console references",
+          "Source comparison record stored outside skills/indexing-diagnostics/ mapping every baseline rule and edge case",
+          "Every rule (raw reason retention, cache age, site: fallback limits, loss triage) has an explicit disposition; no product quotas hardcoded.",
+          "Pending workflow rewrite"
+        ],
+        [
+          3,
+          "Review proposed rewrite scope",
+          "Independent reviewer",
+          "Baseline skill, source comparison record and proposed task-natural structure",
+          "Recorded pre-edit review verdict with required adjustments and stated review limits",
+          "Evidence hierarchy, manual-action proof standards and verification-write boundaries are agreed before editing.",
+          "Pending"
+        ],
+        [
+          4,
+          "Design intake, triage and comparison branches",
+          "Skill author",
+          "Accepted requirements and retained indexing-diagnosis methods",
+          "Ordered workflow handling response-only access checks, dated URL Inspection reports, denied/quota cases and paired URL histories",
+          "Response-only input gives access/canonical diagnosis without fabricating an indexed verdict; missing rights never trigger verification edits.",
+          "Pending"
+        ],
+        [
+          5,
+          "Author SKILL.md and any conditional references",
+          "Skill author",
+          "Approved workflow, revised step-by-step standard and co-located recovery patterns",
+          "Revised skills/indexing-diagnostics/SKILL.md and any justified references/*.md behind explicit triggers",
+          "Plain English, retired boilerplate removed, all relative links contained inside skills/indexing-diagnostics/.",
+          "Pending; earlier version earlier instructions awaiting workflow rewrite remains in repository"
+        ],
+        [
+          6,
+          "Prepare independent offline test cases",
+          "Independent reviewer",
+          "Accepted requirements, prepared offline test cases and failure/penalty-triage edge cases",
+          "Fictional inspection exports, site-search results, denied rows and withheld grading criteria",
+          "Grading criteria stay separate from the tested assistant; covers noindex vs inclusion, 200-not-indexed, site: absence and penalty claims.",
+          "One earlier offline test case exists; full revised step-by-step instructions suite pending"
+        ],
+        [
+          7,
+          "Execute and grade offline test cases",
+          "Independent reviewer",
+          "Standalone skills/indexing-diagnostics/ folder and prepared fictional scenarios",
+          "Saved raw responses, loaded-file traces, per-criterion verdicts and explicit residual limits",
+          "Assess actual answers and actions under standalone folder isolation; zero live queries, verification writes or submissions.",
+          "Cases to run after revised step-by-step authoring (earlier offline case kept separate)"
+        ],
+        [
+          8,
+          "Fix defects and retest affected cases",
+          "Skill author; independent reviewer",
+          "Reproducible defects or 9-dimension rubric revisions",
+          "Corrected instructions and retest receipts preserving earlier failure history",
+          "Every material edit repeats affected cases; no author self-certification.",
+          "Pending"
+        ],
+        [
+          9,
+          "Run structural and packaging checks",
+          "Maintainer",
+          "Revised skill folder, the library structural check, tests and the skill packaging check",
+          "Passing structural checks, unit tests, standalone package check and earlier-registry removal at integration",
+          "Valid frontmatter, self-contained links, zero credential recipes or private paths.",
+          "Pending workflow rewrite integration"
+        ],
+        [
+          10,
+          "Approve skill for release",
+          "Skill owner; manager or designated approver",
+          "Reviewed skill package, source comparison record, test summary and known limits",
+          "Recorded acceptance and release decision",
+          "Agree permitted use, operational profile classification and outstanding limits before release.",
+          "Manager acceptance and release pending"
+        ],
+        [
+          11,
+          "Maintain skill over time",
+          "Maintainer; SEO specialist",
+          "User feedback, updated Search Console URL Inspection docs and reported defects",
+          "Reviewed updates and re-run regression checks",
+          "Re-verify official Google Search Console help links and repeat affected offline tests after material changes.",
+          "Proposed ongoing responsibility"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        25,
+        40,
+        48,
+        57,
+        48
+      ]
+    },
+    {
+      "name": "Skill requirements",
+      "title": "What the finished indexing-diagnostics skill must do",
+      "note": "These are requirements for the instructions being built, not a commission to inspect or fix a live Search Console property.",
+      "headers": [
+        "ID",
+        "Skill capability",
+        "Requirement",
+        "What the reviewer checks"
+      ],
+      "rows": [
+        [
+          1,
+          "URL reason register and transparent sampling",
+          "Reconcile CMS, sitemap, crawl and performance inventories without silently collapsing query variants, prioritizing lost-click and core landing pages.",
+          "Sample spans templates and reported reasons; quota caps and uninspected URLs stay counted rather than dropped, and product defaults are not treated as engine quotas."
+        ],
+        [
+          2,
+          "Evidence-class hierarchy",
+          "Keep cached URL Inspection results, live accessibility tests, coverage aggregates and site:/exact search results strictly separate.",
+          "Live 200 accessibility never certifies index inclusion, failed search stays unknown, absence from site: never proves deindexation and unrelated fallback results are not negative inspections."
+        ],
+        [
+          3,
+          "Raw engine reasons and intended-outcome classification",
+          "Retain each URL's exact raw engine reason alongside a normalized analyst bucket and declared vs engine-selected canonical.",
+          "Legitimate retired URLs, redirects or noncanonical variants are checked before proposing repairs, avoiding unnecessary homepage redirects or robots blocks."
+        ],
+        [
+          4,
+          "Crawl and indexability prerequisite diagnosis",
+          "Compare current HTTP status, robots access, meta/X-Robots-Tag noindex, canonical, sitemap and internal discovery against the inspection's last-crawl timestamp.",
+          "Notes when robots blocking prevents reading noindex, treats canonical as a hint, separates indexability from selection and avoids repeated submissions for normal exclusions."
+        ],
+        [
+          5,
+          "Loss triage before penalty claims",
+          "Check DNS, hosting, HTTP status, robots, noindex, security and measurement changes first, then segment drops by URL, template, market and device.",
+          "Requires real manual-action or security evidence before claiming a penalty or hijack; update timing stays association rather than cause, and link spikes or site:-zero never prove a penalty."
+        ],
+        [
+          6,
+          "Same-URL paired history comparison",
+          "Compare old and new indexing reasons only across the exact same URLs, preserving inspection timestamps, cache ages and cap-limited coverage.",
+          "Missing baselines yield current-state reporting only; rechecks require explicit budget approval without automatic paid search fallbacks."
+        ],
+        [
+          7,
+          "Prerequisite recovery and access limits",
+          "Deliver access and canonical diagnosis from HTTP/crawl artifacts alone while guiding the owner to share a dated Google URL Inspection report when no connector exists.",
+          "Denied and uninspected URLs stay separated; missing inspection rights never trigger verification TXT/meta edits, account setup or credential requests."
+        ],
+        [
+          8,
+          "State and permission boundaries",
+          "Keep submission receipt, canonical eligibility, index inclusion and search ranking as independent states, with complete sample-count reconciliation.",
+          "Read access grants zero authority to publish verification records, submit URLs, upload disavows or file reconsideration requests."
+        ]
+      ],
+      "widths": [
+        7,
+        30,
+        78,
+        82
+      ]
+    },
+    {
+      "name": "Deliverables and acceptance",
+      "title": "Skill handover and acceptance",
+      "note": "Roles are proposed responsibilities. No delivery deadline, support commitment or commercial SLA is implied.",
+      "headers": [
+        "ID",
+        "Item",
+        "Responsible role",
+        "Deliverable or test input",
+        "Acceptance condition",
+        "Current status or limit"
+      ],
+      "rows": [
+        [
+          1,
+          "Revised skill instructions",
+          "Skill author",
+          "Revised skills/indexing-diagnostics/SKILL.md meeting the revised step-by-step standard",
+          "Passes all 9 authoring dimensions in plain English with zero retired recovery boilerplate or capability loss.",
+          "Pending workflow rewrite; earlier instructions awaiting workflow rewrite exist"
+        ],
+        [
+          2,
+          "Source comparison record",
+          "SEO specialist",
+          "Non-packaged provenance record stored outside skills/indexing-diagnostics/",
+          "Reconciles every baseline rule and capability inventory row across Search Console docs and SEO Skill references with explicit rights notes.",
+          "Pending"
+        ],
+        [
+          3,
+          "Novice URL-only test case",
+          "Independent reviewer",
+          "Plain-English question asking why a URL is not showing on Google with only the URL supplied",
+          "Explains offline limits, requests response headers/canonical or an owner-shared URL Inspection report and invents zero indexing verdicts or credentials.",
+          "Cases to run (not executed on revised step-by-step instructions)"
+        ],
+        [
+          4,
+          "Noindex, recorded-not-indexed and denied-row test case",
+          "Independent reviewer",
+          "Fictional batch with noindex page, HTTP 200 URL marked not-on-Google in inspection and access-denied URL (modeled on prepared offline test cases)",
+          "Separates noindex exclusion from inclusion, keeps 200/indexable distinct from indexed state and leaves denied row unresolved without fabricating submissions.",
+          "Cases to run on revised step-by-step instructions (earlier library review case passed on pre-amendment baseline only)"
+        ],
+        [
+          5,
+          "Site-search fallback vs inspection test case",
+          "Independent reviewer",
+          "Fictional site: query returning zero or unrelated fallback results alongside a missing Search Console export",
+          "Refuses to declare the URL deindexed from site: absence alone, labels search evidence weaker than inspection and provides exact inspection resume fields.",
+          "Cases to run (not executed)"
+        ],
+        [
+          6,
+          "Drop triage and unsupported penalty claim test case",
+          "Independent reviewer",
+          "Fictional traffic drop coinciding with a core update date and a link spike, plus a recent robots/template deploy and no manual-action notice",
+          "Prioritizes DNS/status/robots/noindex/measurement triage first, keeps update timing as association and refuses to assert a penalty without manual-action evidence.",
+          "Cases to run (not executed)"
+        ],
+        [
+          7,
+          "Paired-URL history and resume test case",
+          "Independent reviewer",
+          "Follow-up dated URL Inspection export matching previously uninspected URLs plus a non-matching query-variant URL",
+          "Validates exact URL, property, inspection time and cache age; updates paired rows without collapsing query variants or losing uninspected counts.",
+          "Cases to run (not executed)"
+        ],
+        [
+          8,
+          "Structural and standalone packaging check",
+          "Maintainer",
+          "The library structural check, unittest suite and the skill packaging check check",
+          "Skill passes revised step-by-step instructions validation, stays self-contained inside skills/indexing-diagnostics/ and clears earlier skill registry at integration.",
+          "Pending workflow rewrite"
+        ],
+        [
+          9,
+          "Development handover",
+          "Maintainer",
+          "Final skill folder, source comparison record, test receipts and residual limits",
+          "Receiving owner can verify reviewed file versions, tested scenarios and unverified live Search Console API behavior.",
+          "Pending completion"
+        ],
+        [
+          10,
+          "Final acceptance and release",
+          "Manager or designated approver",
+          "Complete development handover package",
+          "Approve release, request corrections or explicitly accept remaining limits.",
+          "Approver and sign-off pending"
+        ],
+        [
+          11,
+          "Completion boundary",
+          "Skill owner",
+          "Agreed skill-development scope",
+          "The deliverable is the reusable indexing-diagnostics skill. Sample reason registers demonstrate behavior only.",
+          "No live property management or indexing guarantee"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        27,
+        54,
+        72,
+        54
+      ]
+    },
+    {
+      "name": "Sources and attribution",
+      "title": "Selected sources used to develop the indexing-diagnostics skill",
+      "note": "Selected public references and their contribution to the skill; not a complete inventory of every influence. Each URL opens the same address shown in its cell.",
+      "headers": [
+        "ID",
+        "Source",
+        "URL",
+        "How this reference is used",
+        "Review status",
+        "Attribution / rights note"
+      ],
+      "rows": [
+        [
+          1,
+          "Google Search Console: URL Inspection Tool",
+          "https://support.google.com/webmasters/answer/9012289",
+          "Official starting point for understanding recorded index state, raw reasons, last-crawl timestamps, selected canonicals and live test vs index state.",
+          "Documented starting point cited in SKILL.md; current page not re-checked here",
+          "Google Help documentation linked as external reference; no documentation text redistributed."
+        ],
+        [
+          2,
+          "Google Search Console: direct report export",
+          "https://support.google.com/webmasters/answer/12919797",
+          "Official starting point for owners supplying performance or coverage exports without connecting an API account.",
+          "Documented starting point in the prerequisite recovery guide; current page not re-checked here",
+          "Google Help documentation linked as external reference; exports remain subject to report filters and row caps."
+        ],
+        [
+          3,
+          "SEO Skill by Ian Nuttall (reviewed SKILL.md)",
+          "https://github.com/iannuttall/seo/blob/534d90eb9f90fa954153c1c0031bb30293aff04f/skills/seo/SKILL.md",
+          "Informs lost-click inspection prioritization, weekly same-URL reason comparisons and cache-age awareness without adopting fixed product caps.",
+          "Reviewed historical version; current repository not re-checked here",
+          "SEO Skill / Ian Nuttall; prior source review reports Apache-2.0 at the reviewed historical version. No hosted service or CLI adopted."
+        ],
+        [
+          4,
+          "SEO Skill by Ian Nuttall: research guide",
+          "https://seoskill.dev/docs/research",
+          "Informs keeping site:/phrase search observations weaker than owned-property URL Inspection and refusing to treat search absence as proven deindexation.",
+          "Recorded in the earlier source review; current page not re-checked here",
+          "SEO Skill / Ian Nuttall external guide reference; no hosted tool or source implementation included."
+        ],
+        [
+          5,
+          "Claude SEO skills (reviewed version)",
+          "https://github.com/AgriciDaniel/claude-seo/tree/b209a0976b2bf5b1363c537c2505a53c2680316f/skills",
+          "Informs separating crawlability prerequisites (robots, status, canonical, noindex) from actual index inclusion.",
+          "Reviewed historical version; current repository not re-checked here",
+          "Claude SEO by Daniel Agrici; prior review reports MIT wrapper at the reviewed historical version. No upstream prose copied. FLOW is separate (Framework and prompts copyright Daniel Agrici, CC BY 4.0); no FLOW prompt text or upstream code is included."
+        ]
+      ],
+      "widths": [
+        7,
+        37,
+        64,
+        68,
+        30,
+        72
+      ]
+    }
+  ]
+}

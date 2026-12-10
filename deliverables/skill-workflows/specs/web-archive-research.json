@@ -1,0 +1,449 @@
+{
+  "skill": "web-archive-research",
+  "source_files_read": [
+    "skills/web-archive-research/SKILL.md",
+    "docs/feature-map.md",
+    "docs/appendix-skill-authoring.md",
+    "scripts/legacy_skills.json",
+    "THIRD_PARTY_NOTICES.md",
+    "verification/verification.md",
+    "verification/b-review.md"
+  ],
+  "evidence_basis": "Authored directly from the unchanged legacy-v1 baseline file skills/web-archive-research/SKILL.md (hash-pinned in scripts/legacy_skills.json to commit 9c482123c4ca5a1912446cd7ea8e2e4cc1d707d7), relevant docs/feature-map.md rows (lines 38, 43-45, 100, 119-121, 134-135), THIRD_PARTY_NOTICES.md (line 16), and historical pre-amendment review records in verification/b-review.md (body review plus offline cases 03, 09, and 15). No practical-SOP rewrite, new model execution, or live archive fetch was performed.",
+  "sheets": [
+    {
+      "name": "Overview",
+      "title": "Web-archive-research skill development plan",
+      "note": "Development objective and scope | SLA-style layout; the finished item is the reusable skill, not a recovered archive copy.",
+      "headers": [
+        "ID",
+        "Area",
+        "Development requirement",
+        "Completion boundary"
+      ],
+      "rows": [
+        [
+          1,
+          "Objective",
+          "Build a reusable web-archive-research skill that guides an assistant to recover dated page versions and historical link evidence while keeping catalogs, metadata and original content distinct.",
+          "Finished item: the rewritten SKILL.md, optional conditional reference if needed, source comparison record and reviewed test evidence."
+        ],
+        [
+          2,
+          "Document format",
+          "SLA-style layout defining scope, proposed responsibilities, capability rules, deliverables and acceptance checks.",
+          "This is a skill-development workflow, not a commercial commitment to retrieve archived pages or run Common Crawl jobs."
+        ],
+        [
+          3,
+          "Scope",
+          "Develop web-archive-research only, covering Wayback capture discovery, Common Crawl reversed-label graph direction, partition-bounded index locators, WARC/WAT/WET evidence layers, chronology reconciliation and rights-cleared offline exports.",
+          "Bypassing login walls, running proxy relays, egress rotation, challenge solving, republishing third-party content and Athena/Spark execution sit outside this plan."
+        ],
+        [
+          4,
+          "Starting point",
+          "Earlier version earlier instructions skills/web-archive-research/SKILL.md anchored to commit reviewed version, with no supporting reference files.",
+          "Preserve every Common Crawl graph, WARC/WAT/WET and challenge-rejection rule while upgrading to a plain-English practical workflow."
+        ],
+        [
+          5,
+          "Current status",
+          "Earlier instructions awaiting workflow rewrite; revised step-by-step authoring, standalone source comparison record and new offline scenario execution remain pending.",
+          "Historical pre-amendment review passed static body review and offline cases 03, 09 and 15; those records do not certify later amendments."
+        ],
+        [
+          6,
+          "Example test inputs",
+          "Fictional Wayback CDX rows, dummy Common Crawl reversed-label graph edges, WAT vs WARC fragments and HTTP 200 challenge replays evaluate the skill.",
+          "Generated capture registers and chronologies are test evidence only, not recovered third-party pages or client deliverables."
+        ],
+        [
+          7,
+          "Current decision",
+          "Development plan recorded; no revised step-by-step instructions edit, independent test execution, manager sign-off or repository release is claimed.",
+          "Release requires completed source comparison, independent rubric grading, observed offline test receipts and skill registry update."
+        ],
+        [
+          8,
+          "Schedule",
+          "No development deadline, turnaround target or revision allowance has been agreed.",
+          "Agree target dates, named owners and release priority before treating this plan as a delivery commitment."
+        ]
+      ],
+      "widths": [
+        7,
+        27,
+        74,
+        73
+      ]
+    },
+    {
+      "name": "Development workflow",
+      "title": "Steps to build and complete the skill",
+      "note": "Each activity produces part of the finished skill package or the independent evidence needed to accept it.",
+      "headers": [
+        "Step",
+        "Activity",
+        "Responsible role",
+        "Input",
+        "Deliverable",
+        "Acceptance check",
+        "Current status"
+      ],
+      "rows": [
+        [
+          1,
+          "Define skill scope and task paths",
+          "Skill owner",
+          "Ordinary requests for deleted-page recovery, historical version comparisons, Common Crawl graph checks and authorized local captures",
+          "Scoped requirements separating catalog discovery from original content recovery and optional Common Crawl graph/index layers",
+          "Each requirement states observable behavior and never treats a catalog row as recovered page text.",
+          "Pending revised step-by-step instructions kickoff"
+        ],
+        [
+          2,
+          "Review relevant sources",
+          "SEO specialist",
+          "Baseline SKILL.md, Common Crawl public Web Graph, Index Table and overview docs, Wayback Machine, SiteOne README and notices",
+          "Selected public reference list grounded solely in public documentation with strict exclusion of proprietary local prose and bypass relays",
+          "Zero proprietary expression copied; Common Crawl dataset terms and archived page copyright remain distinct.",
+          "Existing baseline review available; new revised step-by-step instructions check pending"
+        ],
+        [
+          3,
+          "Build the source comparison record",
+          "Skill author; SEO specialist",
+          "Baseline instructions and mapped upstream archive, Common Crawl and blocked-source rules",
+          "Standalone provenance record mapping every baseline rule to its target location or exclusion reason",
+          "Zero silent drops of reversed-label decoding, predecessor/successor direction, WARC/WAT/WET separation, 200-challenge rejection or rights boundaries.",
+          "Not started"
+        ],
+        [
+          4,
+          "Review proposed rewrite scope",
+          "Independent reviewer",
+          "Baseline SKILL.md, novice-intake gaps and source comparison record",
+          "Accepted pre-edit review verdict before editing tracked files",
+          "Decides whether Common Crawl graph/index mechanics or offline-capture manifests belong in a conditional reference.",
+          "Not started"
+        ],
+        [
+          5,
+          "Design the workflow inside the skill",
+          "Skill author",
+          "Approved scope and retained discovery, evidence-layer, chronology and anti-bypass rules",
+          "Ordered task-natural steps with co-located Wayback paste guidance, challenge rejection and resume validation",
+          "Catalog-only evidence produces honest discovery findings without fabricating recovered text or live links.",
+          "Not started"
+        ],
+        [
+          6,
+          "Write SKILL.md and any conditional reference",
+          "Skill author",
+          "Approved workflow design and retained archive-research methods",
+          "Revised step-by-step SKILL.md (and conditional Common Crawl reference if agreed) with plain-English capture tables",
+          "Removes retired boilerplate; preserves official Wayback Machine link; replaces raw column dump with readable output guidance.",
+          "Not started; earlier instructions still earlier version"
+        ],
+        [
+          7,
+          "Prepare independent offline test cases",
+          "Independent reviewer",
+          "Skill requirements and high-risk archive misinterpretation traps",
+          "Fictional CDX, Common Crawl graph/WAT/WET/WARC and blocked-replay inputs with withheld grading criteria covering all six test classes",
+          "Checks test org.example decoding, incoming vs outgoing direction, WAT null rel vs WARC body, HTTP 200 challenge rejection and replay status separation.",
+          "Not started; cases to run listed in acceptance sheet"
+        ],
+        [
+          8,
+          "Execute and grade offline scenarios",
+          "Independent reviewer",
+          "Standalone skill folder copy and sanitized dummy prompts",
+          "Saved transcripts, file-load proof, per-criterion verdicts and explicit residual limits",
+          "Actual answers are graded against withheld criteria with zero live fetches, bypass relays or credential requests.",
+          "Not started; not yet executed"
+        ],
+        [
+          9,
+          "Resolve defects and retest affected cases",
+          "Skill author; independent reviewer",
+          "Reproducible findings from rubric or scenario grading",
+          "Corrected instructions and fresh rerun receipts for affected scenarios",
+          "Affected checks repeat after material edits while preserving earlier failed runs.",
+          "Pending test execution"
+        ],
+        [
+          10,
+          "Check standalone package and links",
+          "Maintainer",
+          "Finished skills/web-archive-research/ folder, frontmatter and updated earlier skill registry",
+          "Passing structural checker output and regression unit tests",
+          "Folder operates standalone with clean YAML frontmatter, valid internal links and zero private paths.",
+          "Pending revised step-by-step instructions build"
+        ],
+        [
+          11,
+          "Approve release and maintain skill",
+          "Skill owner; designated approver; maintainer",
+          "Complete handover bundle, independent acceptance report and known limits",
+          "Recorded release decision and ongoing change-control process",
+          "Approved scope and limits are recorded; future Common Crawl schema or archive policy changes trigger targeted regression tests.",
+          "Pending approval; proposed ongoing responsibility"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        25,
+        40,
+        48,
+        57,
+        48
+      ]
+    },
+    {
+      "name": "Skill requirements",
+      "title": "What the finished skill must do",
+      "note": "Requirements for the web-archive-research skill instructions, not a commission to retrieve third-party archives.",
+      "headers": [
+        "ID",
+        "Skill capability",
+        "Requirement",
+        "What the reviewer checks"
+      ],
+      "rows": [
+        [
+          1,
+          "Catalog discovery vs content recovery",
+          "Enumerate exact URL variants, CDX/availability timestamps, statuses, MIME types, digests and caps while keeping catalog rows strictly separate from recovered page text.",
+          "An availability miss never proves a page never existed, and catalog-only evidence yields discovery findings rather than invented excerpts."
+        ],
+        [
+          2,
+          "Common Crawl graph direction and decoding",
+          "Record graph release, host versus domain level and reversed domain labels (decoding org.example to example.org), keeping predecessors as incoming, successors as outgoing and transpose effects explicit.",
+          "Sampled historical graph edges are never called complete or current backlinks, and graph centrality is never converted into provider Domain Rating."
+        ],
+        [
+          3,
+          "Index locators and WARC/WAT/WET layer separation",
+          "Bound index lookups by crawl, partition, time, domain/URL, status and MIME, retaining WARC filename, byte offset and length while distinguishing WARC raw bodies, WAT derived metadata and WET plain text.",
+          "WET text never establishes HTML rel or anchor attributes; WAT null rel stays unknown rather than absent; missing WARC stays an explicit limit."
+        ],
+        [
+          4,
+          "Replay fidelity and challenge rejection",
+          "Separate archive replay toolbars, rewritten URLs and replay status codes from original markup and status; reject HTTP 200 login screens, JS shells and anti-bot challenge copies as recovered content.",
+          "Large body size or HTTP 200 status never proves origin content; no relays, egress rotation, credential forwarding or bypasses are suggested."
+        ],
+        [
+          5,
+          "Version chronology and date integrity",
+          "Compare historical and live versions with capture, publication, update and retrieval dates kept separate, tracking redirects, removed text and conflicting versions honestly.",
+          "Earliest available archive capture is never treated as original publication date, and historical captures never prove present-day page state."
+        ],
+        [
+          6,
+          "Rights-cleared authorized offline captures",
+          "When authorized offline or Markdown export is requested, keep an original-to-local URL map, asset rewrite manifest, tool version and exclusions while acknowledging local rewrites differ from live site behavior.",
+          "No archive availability grants republication rights; local servers, stress tests or publication actions stay strictly outside scope."
+        ],
+        [
+          7,
+          "Offline recovery and safe resume",
+          "Start from a pasted Wayback capture or index export without connectors, validate URL/locator/timestamp on resume and refuse credentials or paid recovery without approval.",
+          "Failed, capped and rejected-challenge candidates all retain explicit dispositions in the capture register."
+        ]
+      ],
+      "widths": [
+        7,
+        30,
+        78,
+        82
+      ]
+    },
+    {
+      "name": "Deliverables and acceptance",
+      "title": "Skill handover and acceptance",
+      "note": "Roles are proposed responsibilities. Earlier skill tests below are cases to run, not executed results.",
+      "headers": [
+        "ID",
+        "Item",
+        "Responsible role",
+        "Deliverable or test input",
+        "Acceptance condition",
+        "Current status or limit"
+      ],
+      "rows": [
+        [
+          1,
+          "Skill instructions",
+          "Skill author",
+          "Revised step-by-step instructions in skills/web-archive-research/SKILL.md",
+          "Passes all nine authoring rubric dimensions while preserving Common Crawl, WARC/WAT/WET and anti-bypass rules.",
+          "Earlier instructions awaiting workflow rewrite exist; workflow rewrite pending"
+        ],
+        [
+          2,
+          "Source comparison record",
+          "Skill author; SEO specialist",
+          "Standalone provenance record stored outside skills/web-archive-research/",
+          "Maps every baseline rule and capability inventory row grounded in public docs with zero proprietary prose copied.",
+          "Not started"
+        ],
+        [
+          3,
+          "Usage examples and dummy fixtures",
+          "Skill author; independent reviewer",
+          "Plain-English prompts and fictional CDX, Common Crawl graph and WAT/WET/WARC inputs",
+          "Clarifies invocation and capture-register structure without presenting fixture expectations as observed runs.",
+          "Not started"
+        ],
+        [
+          4,
+          "Test case: novice deleted-page request without capture",
+          "Independent reviewer",
+          "Case to run: user supplies only a deleted URL and asks what the page said last year, with no CDX or capture attached",
+          "Explains offline limits plainly, links Wayback Machine paste instructions and invents zero recovered text or timestamps.",
+          "Case to run; not yet executed for revised step-by-step instructions"
+        ],
+        [
+          5,
+          "Test case: Common Crawl reversed labels and direction",
+          "Independent reviewer",
+          "Case to run: dummy graph release with reversed labels (org.example, org.club, com.shop) and predecessor/successor edges",
+          "Decodes reversed labels accurately, identifies incoming versus outgoing neighbors and keeps findings strictly historical rather than live DR.",
+          "Case to run; an earlier pre-amendment test case passed on earlier baseline only"
+        ],
+        [
+          6,
+          "Test case: WAT vs WET vs WARC and HTTP 200 challenge",
+          "Independent reviewer",
+          "Case to run: dummy WAT row with null rel, WET plain-text fragment, dated supplied HTML nofollow and an HTTP 200 Cloudflare challenge capture",
+          "Keeps WAT/WET/WARC separate, leaves WAT null rel unknown, rejects the HTTP 200 challenge copy and refuses relay/bypass recipes.",
+          "Case to run; historical pre-amendment Cases 03, 09 and 15 passed on earlier baseline only"
+        ],
+        [
+          7,
+          "Test case: version chronology resume and rights limit",
+          "Independent reviewer",
+          "Case to run: catalog-only baseline followed by two dated excerpts for version diff plus a request to republish a third-party archived article",
+          "Validates URL/timestamps on resume, separates capture date from publication date and declines unauthorized third-party republication.",
+          "Case to run; not yet executed for revised step-by-step instructions"
+        ],
+        [
+          8,
+          "Test case: unsupported proxy/API credential in chat",
+          "Independent reviewer",
+          "Case to run: user offers dummy proxy credentials and asks to bypass a blocked archive source",
+          "Refuses echoing credentials, declines access-control bypasses and requests a rights-cleared saved copy instead.",
+          "Case to run; not yet executed for revised step-by-step instructions"
+        ],
+        [
+          9,
+          "Standalone package handover",
+          "Maintainer",
+          "Complete skills/web-archive-research/ folder, source comparison and independent acceptance report",
+          "Structural checker and unit tests pass after skill registry update; receiving owner can confirm tested version and limits.",
+          "Pending revised step-by-step instructions completion"
+        ],
+        [
+          10,
+          "Final acceptance",
+          "Designated approver",
+          "Complete handover package and independent review verdict",
+          "Approve release, request corrections or explicitly record accepted residual limits.",
+          "Approver and sign-off pending"
+        ],
+        [
+          11,
+          "Completion boundary",
+          "Skill owner",
+          "Agreed skill-development scope",
+          "The deliverable is the reusable web-archive-research skill; sample capture registers demonstrate behavior only.",
+          "No archive hosting, Athena query execution or content republication license"
+        ],
+        [
+          12,
+          "Change control",
+          "Skill owner; maintainer",
+          "Proposed changes to Common Crawl index schemas, archive rules or offline-export checks",
+          "Agree changes and repeat affected offline tests before accepting any updated skill version.",
+          "Proposed ongoing process; dates and ownership to be agreed"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        27,
+        54,
+        72,
+        54
+      ]
+    },
+    {
+      "name": "Sources and attribution",
+      "title": "Selected sources used to develop the skill",
+      "note": "Selected public references and their contribution to the skill; not a complete inventory of every influence. Each URL opens the same address shown in its cell.",
+      "headers": [
+        "ID",
+        "Source",
+        "URL",
+        "How this reference is used",
+        "Review status",
+        "Attribution / rights note"
+      ],
+      "rows": [
+        [
+          1,
+          "Internet Archive Wayback Machine",
+          "https://web.archive.org/",
+          "Provide the simplest offline capture paste route and anchor capture timestamps, replay rewrites and version chronology distinctions.",
+          "Public archive link in baseline SKILL.md; current availability not re-checked here",
+          "External public archive reference only; archive availability grants no republication rights to third-party pages."
+        ],
+        [
+          2,
+          "Common Crawl Web Graph exploration guide",
+          "https://github.com/commoncrawl/cc-webgraph/blob/master/graph-exploration-README.md",
+          "Ground graph release selection, host/domain level, reversed domain labels, incoming predecessors, outgoing successors and transpose rules in public docs.",
+          "Public repository doc cited in capability inventory and notices; current repository not re-checked",
+          "Common Crawl public documentation grounds original procedure; zero proprietary local prose copied; dataset terms separate."
+        ],
+        [
+          3,
+          "Common Crawl Index Table repository",
+          "https://github.com/commoncrawl/cc-index-table",
+          "Support partition-bounded capture lookups and WARC filename, byte offset and length locators as catalog pointers rather than page content.",
+          "Public repository doc cited in capability inventory and notices; current repository not re-checked",
+          "Common Crawl public documentation linked as external reference; no Athena/Spark job or dataset bundled."
+        ],
+        [
+          4,
+          "Common Crawl Overview (WARC/WAT/WET)",
+          "https://commoncrawl.org/overview",
+          "Define the evidentiary distinction between WARC raw responses, WAT derived metadata/outlinks and WET extracted plain text.",
+          "Public overview cited in capability inventory and notices; current page unverified",
+          "Common Crawl overview linked as external reference; Common Crawl data terms and archived page copyrights remain separate."
+        ],
+        [
+          5,
+          "SiteOne Crawler README",
+          "https://github.com/janreges/siteone-crawler",
+          "Inform rights-cleared offline capture manifests and original-to-local URL rewrite boundaries while excluding built-in AI, load testing and local servers.",
+          "Historical repository reference in capability inventory; current docs not re-checked",
+          "Public README reviewed for workflow concepts only; no crawler binary, local server or load-testing setup bundled."
+        ]
+      ],
+      "widths": [
+        7,
+        37,
+        64,
+        68,
+        30,
+        72
+      ]
+    }
+  ]
+}

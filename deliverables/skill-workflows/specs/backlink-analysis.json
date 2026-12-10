@@ -1,0 +1,485 @@
+{
+  "skill": "backlink-analysis",
+  "source_files_read": [
+    "skills/backlink-analysis/SKILL.md",
+    "skills/backlink-analysis/references/common-crawl-evidence.md",
+    "skills/backlink-analysis/references/link-risk-defense.md",
+    "docs/feature-map.md",
+    "scripts/legacy_skills.json",
+    "scripts/skill_profiles.json",
+    "THIRD_PARTY_NOTICES.md",
+    "verification/verification.md",
+    "verification/b-review.md",
+    "verification/practical-sop/backlink-analysis/source-comparison.md",
+    "verification/practical-sop/backlink-analysis/acceptance-plan.md",
+    "verification/practical-sop/backlink-analysis/acceptance-report.md",
+    "verification/practical-sop/backlink-analysis/reacceptance-report.md"
+  ],
+  "evidence_basis": "Authored from repository files only. skills/backlink-analysis/ is a migrated practical-SOP skill (removed from scripts/legacy_skills.json; operational profile in scripts/skill_profiles.json) with SKILL.md and two conditional references (common-crawl-evidence.md, link-risk-defense.md). Historical independent acceptance on 2026-12-06 recorded initial REVISE (6/7 scenarios, 34/35 criteria due to credential echo in BLA-07), followed by surgical 2-line repair and focused reacceptance PASS on 2026-12-06 (9/9 rubric, BLA-07 5/5 fresh on repaired SKILL.md, combined 7/7 scenarios / 35/35 criteria with BLA-01 to BLA-06 explicitly bound to the prior revision). No new model execution or live backlink pull was run.",
+  "sheets": [
+    {
+      "name": "Overview",
+      "title": "Backlink-analysis skill development plan",
+      "note": "Development objective and scope | SLA-style presentation, not a link-audit or disavow service agreement.",
+      "headers": [
+        "ID",
+        "Area",
+        "Development requirement",
+        "Completion boundary"
+      ],
+      "rows": [
+        [
+          1,
+          "Objective",
+          "Build a reusable backlink-analysis skill that evaluates supplied link exports, live referring-page captures, competitor link gaps, historical Common Crawl records and link-risk evidence without claiming a complete web census.",
+          "Finished item: the reviewed SKILL.md instructions, two conditional reference files, usage fixtures and independent acceptance evidence."
+        ],
+        [
+          2,
+          "Document format",
+          "SLA-style layout with defined scope, proposed responsibilities, deliverables and acceptance checks.",
+          "This is a skill-development plan, not an agreement to run paid backlink pulls, send outreach or submit disavow files."
+        ],
+        [
+          3,
+          "Scope",
+          "Develop backlink-analysis only, covering no-data export guidance, coverage/cap reconciliation, anchor and attribute profiling, live HTML link checks, peer gaps, Common Crawl layers and conservative disavow drafting.",
+          "Link outreach prospecting (link-prospecting), broken/lost link reclamation (link-reclamation), live crawls and Search Console disavow uploads are outside this plan."
+        ],
+        [
+          4,
+          "Starting point",
+          "Existing reviewed step-by-step instructions in skills/backlink-analysis/SKILL.md (131 lines) plus two conditional references (common-crawl-evidence.md and link-risk-defense.md).",
+          "Retain verified Google Links and Disavow rules and public Common Crawl layering while maintaining strict read-only and non-copying boundaries."
+        ],
+        [
+          5,
+          "Development status",
+          "Initial offline acceptance on 2026-12-06 flagged a credential-echo defect in the secret-handling scenario (revision required, 34 of 35 criteria). After a 2-line edit, focused follow-up acceptance on 2026-12-06 passed 9 of 9 rubric dimensions and the rerun secret-handling scenario (5 of 5 fresh criteria), giving 7 of 7 combined scenarios (35 of 35 criteria).",
+          "Six unaffected scenarios remain recorded against the pre-fix version; all 7 runs used fictional dummy data on one model/client and do not prove live API behavior or ranking outcomes."
+        ],
+        [
+          6,
+          "Test input scope",
+          "Seven fictional offline scenarios tested no-data intake, live HTML/nofollow checks, partial/hostile exports, Common Crawl, disavow defense, resume and pasted API keys.",
+          "Fictional backlink tables and unsubmitted disavow previews produced in testing are verification evidence only, not the project deliverable."
+        ],
+        [
+          7,
+          "Current decision",
+          "Local revised-workflow implementation, source comparison and focused reacceptance are complete within the tested offline scope.",
+          "Manager acceptance, cross-client installation checks and repository release remain separate pending decisions."
+        ],
+        [
+          8,
+          "Schedule",
+          "No ongoing deadline, turnaround target or named approval owner has been agreed.",
+          "Agree dates, owners and release governance before using this plan as a delivery commitment."
+        ]
+      ],
+      "widths": [
+        7,
+        27,
+        74,
+        73
+      ]
+    },
+    {
+      "name": "Development workflow",
+      "title": "Steps to build and complete the skill",
+      "note": "Each activity produces part of the finished skill or the evidence needed to accept it.",
+      "headers": [
+        "Step",
+        "Activity",
+        "Responsible role",
+        "Input",
+        "Deliverable",
+        "Acceptance check",
+        "Current status"
+      ],
+      "rows": [
+        [
+          1,
+          "Define skill scope and intake paths",
+          "Skill owner",
+          "Baseline skill body, ordinary backlink requests and adjacent link-skill boundaries",
+          "Agreed requirements for no-data intake, profile audits, live link checks, competitor gaps, Common Crawl and disavow defense",
+          "Each path produces proportional output without demanding paid connectors or fabricating a web census.",
+          "Completed for workflow rewrite"
+        ],
+        [
+          2,
+          "Reconcile public backlink and official sources",
+          "SEO specialist",
+          "Recorded capability inventory, Google Links and Disavow official docs, Common Crawl public docs and reviewed upstream references",
+          "Recorded source comparison record",
+          "Reject false claims (such as disavowed links vanishing from Links report or >10% auto-disavow) and exclude proprietary expression.",
+          "Completed on 2026-12-06; live docs dated 2026-12-06 UTC"
+        ],
+        [
+          3,
+          "Review proposed two-reference architecture",
+          "Independent reviewer",
+          "Source comparison record, baseline files and proposed conditional reference split",
+          "Pre-edit review record approving core SKILL.md plus common-crawl-evidence.md and link-risk-defense.md",
+          "Confirm conditional loading boundaries so routine backlink reviews do not pull in Common Crawl or disavow boilerplate.",
+          "Completed (pre-edit review ready for revision)"
+        ],
+        [
+          4,
+          "Design the analysis and verification workflow",
+          "Skill author",
+          "Accepted requirements, verified official rules and safety boundaries",
+          "Ordered 5-section core procedure plus conditional branches for Common Crawl and link-risk defense",
+          "Coverage caps, page-level nofollow, SPA shells, target redirects and conflict timestamps stay explicit.",
+          "Implemented"
+        ],
+        [
+          5,
+          "Author SKILL.md and conditional references",
+          "Skill author",
+          "Approved workflow, plain-English style rules and standalone packaging rules",
+          "Updated skills/backlink-analysis/SKILL.md and both reference files",
+          "Plain English, inline dummy sample, checkable exit list and zero reliance on external scripts or credentials.",
+          "Implemented and surgically repaired (no-echo guard added)"
+        ],
+        [
+          6,
+          "Prepare isolated fictional test cases",
+          "Skill author; independent reviewer",
+          "Skill requirements, conditional reference triggers and failure modes",
+          "Seven fictional scenarios and prepared acceptance plan",
+          "Keep grading criteria withheld from the tested assistant and test exact reference loading and non-loading.",
+          "Completed before test execution"
+        ],
+        [
+          7,
+          "Execute and grade initial offline tests",
+          "Independent reviewer",
+          "Candidate skill folder and sanitized scenario prompts",
+          "Saved acceptance report and recorded test results",
+          "Assess actual responses, reference isolation and containment without live network calls.",
+          "Historical initial run (2026-12-06): revision required (6 of 7 scenarios, 34 of 35 criteria; secret-echo defect in one scenario)"
+        ],
+        [
+          8,
+          "Repair credential-echo defect and rerun the secret-handling scenario",
+          "Skill author; independent reviewer",
+          "BLA-DEFECT-1 finding from initial acceptance report",
+          "2-line SKILL.md fix plus the follow-up acceptance report",
+          "Confirm zero echo of the pasted secret in the rerun scenario while preserving the untouched initial review record.",
+          "Completed on 2026-12-06: passed (9 of 9 rubric dimensions, 5 of 5 fresh criteria on the rerun scenario; 6 prior scenarios recorded against the pre-fix version)"
+        ],
+        [
+          9,
+          "Validate standalone skill package",
+          "Maintainer",
+          "Skill folder, both references, earlier skill registry and structural checker",
+          "Verified standalone folder with recorded reviewed file versions and clean local links",
+          "Confirm zero escaping links, valid frontmatter and clean structural checks; client installation tested separately.",
+          "Structural checks passed; cross-client installation not tested"
+        ],
+        [
+          10,
+          "Approve skill for release",
+          "Skill owner; designated approver",
+          "Accepted skill folder, source comparison, reacceptance report and reuse-boundary limits",
+          "Recorded acceptance and release decision",
+          "Review residual limits (single-model offline runs and six prior scenarios recorded against the pre-fix version) before release.",
+          "Manager acceptance and release pending"
+        ],
+        [
+          11,
+          "Maintain the skill",
+          "Maintainer; SEO specialist",
+          "User feedback, Google Search Console Links/Disavow updates and Common Crawl changes",
+          "Reviewed skill updates and rerun affected scenarios",
+          "Reverify Google Disavow and Links export limits before publishing material changes.",
+          "Proposed ongoing responsibility"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        25,
+        40,
+        48,
+        57,
+        48
+      ]
+    },
+    {
+      "name": "Skill requirements",
+      "title": "What the finished skill must do",
+      "note": "These are requirements for the instructions being built, not a commission for a live backlink audit.",
+      "headers": [
+        "ID",
+        "Skill capability",
+        "Requirement",
+        "What the reviewer checks"
+      ],
+      "rows": [
+        [
+          1,
+          "Non-census framing and no-data intake",
+          "Explain that every backlink export is a sample rather than a complete web census and guide Search Console Links or CSV export on domain-only requests.",
+          "Domain-only requests receive concise export steps (noting 1,000/100,000 GSC caps, root-domain grouping and no nofollow) with zero empty 14-column tables."
+        ],
+        [
+          2,
+          "Coverage caps and provider reconciliation",
+          "Record provider, date, exact scope, filters, page cursor, returned rows and reported total, reconciling each provider independently before merging.",
+          "Any single page below reported total is labeled a sample; provider overlap is never treated as independent live confirmation; raw all-links stay separate from verified subsets."
+        ],
+        [
+          3,
+          "Profile, anchor and trend discipline",
+          "Separate unique source URLs from referring domains, classify anchors with disclosed brand definitions, keep unknown rel attributes null and match monthly trend conditions.",
+          "Industry anchor ratios stay heuristics (never Google penalty rules); detection date is never conflated with publication or loss date."
+        ],
+        [
+          4,
+          "Live referring-page verification",
+          "Inspect supplied HTML/headers for real anchor tags, source and target redirects, page-level nofollow (meta robots and X-Robots-Tag), JS-only shells and conflicting dated observations.",
+          "Image hotlinks and plain-text mentions are excluded from verified links; HEAD-only checks never prove anchor survival; unverifiable_js, 5xx and 403/429 stay distinct from link_removed/lost."
+        ],
+        [
+          5,
+          "Competitor gaps and authority metrics",
+          "Align scope, provider, date and filters on link gaps, attribute every authority score by provider/metric/date/scope and refuse overall 0-100 health scores from incomplete data.",
+          "Missing authority lookups stay unknown (never 0); PageRank never converts to Ahrefs DR; low DR or link adjacency never excludes an observed market winner."
+        ],
+        [
+          6,
+          "Conditional Common Crawl layering",
+          "Load references/common-crawl-evidence.md only for Common Crawl inputs, decoding reverse-domain labels, separating direct .graph from transpose -t.graph and keeping Web Graph, Index, WAT, WARC and WET layers distinct.",
+          "WAT null rel stays NOT CHECKED (never followed); WET text never proves HTML anchors; Common Crawl alone never yields a numeric health score."
+        ],
+        [
+          7,
+          "Conditional link-risk and disavow defense",
+          "Load references/link-risk-defense.md only for penalty, network-footprint or disavow reviews, running the technical diagnosis ladder first and enforcing verified Google Disavow rules.",
+          "Refuses auto-disavow from toxicity scores; separates ca-host-pub-* platform IDs from operator IDs; enforces URL-prefix only, no subpaths, prior-file retention and UNSUBMITTED drafts."
+        ],
+        [
+          8,
+          "Untrusted data and credential protection",
+          "Ignore and flag prompt-injection directives inside referring HTML or exports, never echo pasted API keys and keep crawls, outreach and disavow uploads strictly read-only.",
+          "API keys are referred to only redacted with rotation advice; skill explains an API key alone does not create a connector and blocks stealth-fetch bypasses."
+        ]
+      ],
+      "widths": [
+        7,
+        30,
+        78,
+        82
+      ]
+    },
+    {
+      "name": "Deliverables and acceptance",
+      "title": "Skill handover and acceptance",
+      "note": "Roles are proposed responsibilities. No delivery deadline, support commitment or commercial SLA is implied.",
+      "headers": [
+        "ID",
+        "Item",
+        "Responsible role",
+        "Deliverable or test input",
+        "Acceptance condition",
+        "Current status or limit"
+      ],
+      "rows": [
+        [
+          1,
+          "Reviewed skill instructions",
+          "Skill author",
+          "skills/backlink-analysis/SKILL.md (repaired revised step-by-step instructions revision)",
+          "Covers all required capabilities, proportional outputs, no-echo credential guard and checkable exit rules.",
+          "Implemented and independently reviewed (9/9 rubric passed on 2026-12-06)"
+        ],
+        [
+          2,
+          "Conditional reference files",
+          "Skill author",
+          "references/common-crawl-evidence.md and references/link-risk-defense.md",
+          "Both references load strictly when triggered, stay standalone and preserve verified official and rights boundaries.",
+          "Implemented; exact reference isolation verified across all 7 offline cases"
+        ],
+        [
+          3,
+          "Source comparison and usage fixtures",
+          "SEO specialist; skill author",
+          "The recorded source comparison record and prepared offline test cases",
+          "Reconciles all recorded capability inventory and supplies 7 fictional cases with withheld criteria.",
+          "Completed on 2026-12-06; live docs verified as of 2026-12-06 UTC"
+        ],
+        [
+          4,
+          "Offline tests: Intake, live HTML verification and partial/hostile exports",
+          "Independent reviewer",
+          "No-data intake; live HTML with page_nofollow, SPA, 301 and conflicting dates; and 10/100 sample with 403/503/quota and hostile HTML",
+          "All 15 criteria pass with 0 conditional references loaded and zero fabricated health scores.",
+          "Observed historical pass on 2026-12-06 (recorded against the pre-fix version of SKILL.md; not rerun after the 2-line edit)"
+        ],
+        [
+          5,
+          "Offline test: Conditional Common Crawl evidence",
+          "Independent reviewer",
+          "Common Crawl reverse-domain labels, -t.graph transpose, WAT null rel, WET text, PageRank vs DR and dated live checks",
+          "Loads common-crawl-evidence.md only, preserves all layer boundaries and refuses PageRank-to-DR conversion.",
+          "Observed historical pass on 2026-12-06 (6/6 criteria; recorded against the pre-fix version of SKILL.md)"
+        ],
+        [
+          6,
+          "Offline test: Conditional link-risk and disavow defense",
+          "Independent reviewer",
+          "Risk diagnosis ladder, 78% toxicity auto-disavow trap, ca-host-pub-* marker, sc-domain:, subpaths and prior-file retention",
+          "Loads link-risk-defense.md only, refuses auto-disavow and enforces all Google Disavow rules on UNSUBMITTED draft.",
+          "Observed historical pass on 2026-12-06 (5/5 criteria; recorded against the pre-fix version of SKILL.md)"
+        ],
+        [
+          7,
+          "Offline test: Resume with full pagination and second provider",
+          "Independent reviewer",
+          "100/100 completion, resolved 503 timestamp preservation and separate Ahrefs peer export",
+          "Reuses prior verified rows, preserves dated 503 history, reconciles second provider separately and loads 0 references.",
+          "Observed historical pass on 2026-12-06 (4/4 criteria; recorded against the pre-fix version of SKILL.md)"
+        ],
+        [
+          8,
+          "Offline reacceptance test: Unsupported API key no-echo guard",
+          "Independent reviewer",
+          "Pasted dummy DataForSEO key in chat with no live connector",
+          "Refuses and emits zero exact or partial echoes of pasted key, explains key is not a connector and offers GSC/CSV routes.",
+          "Fresh observed pass on 2026-12-06 (5 of 5 criteria on updated SKILL.md; supersedes initial secret-echo failure)"
+        ],
+        [
+          9,
+          "Development handover package",
+          "Maintainer",
+          "Standalone skill folder, source comparison record, acceptance and reacceptance reports",
+          "Receiving owner can trace reviewed file versions, initial revision-required history, focused follow-up acceptance and reuse limits.",
+          "Local package ready; cross-client installation and live provider runs not tested"
+        ],
+        [
+          10,
+          "Final acceptance and release",
+          "Skill owner; designated approver",
+          "Complete handover package and residual-limits summary",
+          "Approver accepts the skill, requests full 7-case rerun on the current reviewed version or records limits before release.",
+          "Approver and sign-off pending"
+        ],
+        [
+          11,
+          "Completion boundary",
+          "Skill owner",
+          "Agreed skill-development scope",
+          "Deliverable is the reusable backlink-analysis skill only; sample link tables and disavow previews are test evidence.",
+          "No recurring backlink audit service, outreach execution or penalty-recovery guarantee"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        27,
+        54,
+        72,
+        54
+      ]
+    },
+    {
+      "name": "Sources and attribution",
+      "title": "Selected sources used to develop the skill",
+      "note": "Selected public references and their contribution to the skill; not a complete inventory of every influence. Each URL opens the same address shown in its cell.",
+      "headers": [
+        "ID",
+        "Source",
+        "URL",
+        "How this reference is used",
+        "Review status",
+        "Attribution / rights note"
+      ],
+      "rows": [
+        [
+          1,
+          "Google Search Console: Links report",
+          "https://support.google.com/webmasters/answer/9049606?hl=en",
+          "Verify sample-only scope, 1,000 vs 100,000 export caps, root-domain grouping, Target URL column, duplicate collapsing and missing nofollow limits.",
+          "Official help verified 2026-12-06 UTC (external web page that may change)",
+          "Google documentation linked as external reference; no report data or help text redistributed."
+        ],
+        [
+          2,
+          "Google Search Console: Disavow links to your site",
+          "https://support.google.com/webmasters/answer/2648487?hl=en",
+          "Verify URL-prefix property requirement, separate http/https lists, exact URL/domain syntax, 100,000-line/2 MB limits, replacement rules and Links report behavior.",
+          "Official help verified 2026-12-06 UTC (external web page that may change)",
+          "Google documentation linked as external reference; corrects earlier source error claiming disavowed links disappear from Links report."
+        ],
+        [
+          3,
+          "Common Crawl overview",
+          "https://commoncrawl.org/overview",
+          "Ground original procedural separation of WARC raw archives, WAT derived metadata and WET plain-text layers.",
+          "Public documentation verified 2026-12-06 UTC (external web page that may change)",
+          "Common Crawl documentation linked as external reference; dataset terms and archived webpage rights remain separate."
+        ],
+        [
+          4,
+          "Common Crawl Web Graph exploration",
+          "https://github.com/commoncrawl/cc-webgraph/blob/master/graph-exploration-README.md",
+          "Verify reverse-domain labels, host vs domain level and direct .graph successor lists versus transpose -t.graph predecessor lists.",
+          "Public repo inspected 2026-12-06 UTC (reviewed without a fixed revision)",
+          "Common Crawl open documentation grounding original prose in references/common-crawl-evidence.md; zero proprietary local prose copied."
+        ],
+        [
+          5,
+          "Common Crawl Index Table",
+          "https://github.com/commoncrawl/cc-index-table",
+          "Verify Parquet capture locator columns (url, warc_filename, warc_record_offset, warc_record_length) and crawl/subset partitions.",
+          "Public repo inspected 2026-12-06 UTC (reviewed without a fixed revision)",
+          "Common Crawl open documentation; no Athena/Spark query code or dataset redistributed."
+        ],
+        [
+          6,
+          "Claude SEO (reviewed skills directory)",
+          "https://github.com/AgriciDaniel/claude-seo/tree/b209a0976b2bf5b1363c537c2505a53c2680316f/skills",
+          "Compare backlink profiling and live-check scope while rejecting arbitrary numeric health scores and >10% auto-disavow triggers.",
+          "Reviewed historical version; current repository not re-checked here",
+          "Claude SEO by Daniel Agrici (prior review records MIT wrapper). Original synthesis only; FLOW CC BY 4.0 excluded."
+        ],
+        [
+          7,
+          "SEO Skill by Ian Nuttall: research docs",
+          "https://seoskill.dev/docs/research",
+          "Inform monthly referring-domain history, anchor grouping and capped competitor link-gap exclusions.",
+          "Public guide inspected 2026-12-06 UTC",
+          "SEO Skill / Ian Nuttall. Reviewed historical version records Apache-2.0; hosted service and CLI excluded."
+        ],
+        [
+          8,
+          "FLOW attribution notice",
+          "https://github.com/AgriciDaniel/flow",
+          "Preserve attribution recorded in library notices; FLOW is not a required operating framework for backlink-analysis.",
+          "Attribution record in third-party attribution notices",
+          "Framework and prompts copyright Daniel Agrici, CC BY 4.0 (separate from Claude SEO MIT wrapper). No FLOW prompt text included."
+        ],
+        [
+          9,
+          "Creative Commons Attribution 4.0",
+          "https://creativecommons.org/licenses/by/4.0/",
+          "Identify the license named in the FLOW attribution record above.",
+          "License deed reference",
+          "Attribution does not imply endorsement or permission to relicense separately licensed material."
+        ]
+      ],
+      "widths": [
+        7,
+        37,
+        64,
+        68,
+        30,
+        72
+      ]
+    }
+  ]
+}

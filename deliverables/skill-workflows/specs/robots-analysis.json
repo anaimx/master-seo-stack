@@ -1,0 +1,442 @@
+{
+  "skill": "robots-analysis",
+  "source_files_read": [
+    "skills/robots-analysis/SKILL.md",
+    "scripts/legacy_skills.json",
+    "docs/feature-map.md",
+    "docs/appendix-skill-authoring.md",
+    "docs/installation-profiles.md",
+    "docs/prerequisite-recovery.md",
+    "THIRD_PARTY_NOTICES.md",
+    "verification/verification.md",
+    "verification/b-review.md",
+    "examples/README.md"
+  ],
+  "evidence_basis": "Read skills/robots-analysis/SKILL.md in full plus legacy manifest, feature-map rows for robots-analysis, authoring standard, installation profiles, notices, examples guide, and historical verification/b-review.md. Skill is currently hash-pinned legacy-v1 in scripts/legacy_skills.json (SHA-256 0558bb173e5d58a28af5bcd920ec5f86db11ab81343dd1c22dc5ab643c5944c2) and still requires practical SOP migration, Source-Comparison Record, independent 9-dimension review, and new observed offline tests. Historical B-review records a baseline body check and offline cases 09 and 13 on an earlier revision; no new model execution was run here.",
+  "sheets": [
+    {
+      "name": "Overview",
+      "title": "Robots analysis skill development plan",
+      "note": "Development objective and scope | SLA-style presentation, not a live robots.txt editing or deployment agreement.",
+      "headers": [
+        "ID",
+        "Area",
+        "Development requirement",
+        "Completion boundary"
+      ],
+      "rows": [
+        [
+          1,
+          "Objective",
+          "Develop a reusable robots-analysis skill that guides an assistant to evaluate bot-specific robots.txt matching and keep offline rules separate from live fetch or indexing state.",
+          "Finished item: the standalone skill instructions, any conditional reference files and reviewed offline test evidence."
+        ],
+        [
+          2,
+          "Document format",
+          "SLA-style layout with defined scope, proposed responsibilities, deliverables and acceptance checks.",
+          "This is a skill-development plan, not an agreement to edit, deploy or monitor a live website's robots.txt file."
+        ],
+        [
+          3,
+          "Scope",
+          "Develop robots-analysis only, covering delivery/identity validation, REP group parsing, bot selection, path/query/encoding matching, precedence and discrepancy test tables.",
+          "Bundled C++ parser execution, live server edits, authentication design, index removal and AI-agent policy decisions belong outside this skill."
+        ],
+        [
+          4,
+          "Starting point",
+          "The repository holds an earlier SKILL.md awaiting workflow rewrite in the earlier skill registry. It still needs a workflow rewrite to the revised step-by-step standard.",
+          "Preserve exact group merging, wildcard isolation, UTF-8/percent-encoding handling, longest-match precedence and dialect limits during the workflow rewrite."
+        ],
+        [
+          5,
+          "Existing verification record",
+          "Earlier library review inspected the earlier instructions and ran two earlier offline cases on a prior version.",
+          "Those historical results bind only their reviewed pre-amendment bytes, not later prerequisite-recovery text, a future revised step-by-step instructions or live parser parity."
+        ],
+        [
+          6,
+          "Test inputs and evidence",
+          "Fictional robots.txt files with repeated bot groups, UTF-8/percent-encoded paths, reserved slashes, query strings and 429/200-challenge fetches evaluate the skill.",
+          "Sample match tables and proposed diffs generated during testing are test evidence only, not the project deliverable."
+        ],
+        [
+          7,
+          "Current decision",
+          "Workflow rewrite, source comparison record, independent 9-dimension review and observed offline scenarios are still pending.",
+          "Manager acceptance, removal from the earlier skill registry and repository release are separate decisions. No release is claimed here."
+        ],
+        [
+          8,
+          "Schedule",
+          "No development deadline, named individual owner or turnaround commitment has been agreed.",
+          "Agree target dates and named owners before using this plan as a delivery commitment."
+        ]
+      ],
+      "widths": [
+        7,
+        27,
+        74,
+        73
+      ]
+    },
+    {
+      "name": "Development workflow",
+      "title": "Steps to build and complete the robots-analysis skill",
+      "note": "Each activity produces part of the finished skill or the evidence needed to accept it.",
+      "headers": [
+        "Step",
+        "Activity",
+        "Responsible role",
+        "Input",
+        "Deliverable",
+        "Acceptance check",
+        "Current status"
+      ],
+      "rows": [
+        [
+          1,
+          "Define robots-analysis skill requirements",
+          "Skill owner",
+          "Ordinary robots.txt debugging requests, bot-token matching edge cases and delivery vs indexing boundaries",
+          "Agreed requirements for offline policy matching, live delivery classification and discrepancy tables",
+          "Each requirement states concrete matching or reporting behavior an independent reviewer can verify.",
+          "Baseline earlier scope exists; revised step-by-step instructions scope pending"
+        ],
+        [
+          2,
+          "Audit baseline and build source comparison record",
+          "SEO specialist",
+          "Earlier skills/robots-analysis/SKILL.md, recorded capability inventory rows and selected public REP/Google references",
+          "Source comparison record stored outside skills/robots-analysis/ reconciling every parsing, encoding and precedence rule",
+          "Every edge case (repeated groups, wildcard fallback, UTF-8/percent encoding, $ anchor, equal-length Allow) has a disposition; no upstream code copied.",
+          "Pending workflow rewrite"
+        ],
+        [
+          3,
+          "Review proposed rewrite scope",
+          "Independent reviewer",
+          "Baseline skill, source comparison record and proposed task-natural structure",
+          "Recorded pre-edit review verdict with required adjustments and stated review limits",
+          "Google-style dialect boundaries, unsupported matcher states and AI-purpose separation are agreed before editing.",
+          "Pending"
+        ],
+        [
+          4,
+          "Design matching workflow and conditional branches",
+          "Skill author",
+          "Accepted requirements and retained REP matching rules",
+          "Ordered workflow handling draft/supplied offline files, failed live fetches (403/429/5xx/challenge) and discrepancy test tables",
+          "Offline matching works cleanly from pasted rules without claiming live fetch parity or C++ parser execution.",
+          "Pending"
+        ],
+        [
+          5,
+          "Author SKILL.md and any conditional references",
+          "Skill author",
+          "Approved workflow, revised step-by-step standard and co-located recovery patterns",
+          "Revised skills/robots-analysis/SKILL.md and any justified references/*.md (such as encoding edge-case tables) behind explicit triggers",
+          "Plain English, retired recovery boilerplate removed, all relative links contained inside skills/robots-analysis/.",
+          "Pending; earlier version earlier instructions awaiting workflow rewrite remains in repository"
+        ],
+        [
+          6,
+          "Prepare independent offline test cases",
+          "Independent reviewer",
+          "Accepted requirements, earlier offline review cases and discrepancy edge cases",
+          "Fictional robots.txt files, bot/URL pairs and withheld grading criteria covering novice, sufficient, 429/challenge, encoding and wildcard isolation cases",
+          "Grading criteria stay separate from the tested assistant; all Google-style precedence and encoding traps are exercised.",
+          "Earlier fixtures exist; revised step-by-step instructions test suite pending"
+        ],
+        [
+          7,
+          "Execute and grade offline test cases",
+          "Independent reviewer",
+          "Standalone skills/robots-analysis/ folder and prepared fictional scenarios",
+          "Saved raw responses, loaded-file traces, per-criterion verdicts and explicit residual limits",
+          "Assess actual match decisions and explanations under standalone isolation; zero live fetches or file writes.",
+          "Cases to run after revised step-by-step authoring (historical cases 09 and 13 kept separate)"
+        ],
+        [
+          8,
+          "Fix defects and retest affected cases",
+          "Skill author; independent reviewer",
+          "Reproducible matching errors or 9-dimension rubric revisions",
+          "Corrected instructions and fresh retest receipts preserving earlier failure history",
+          "Every material edit repeats affected cases; no author self-certification.",
+          "Pending"
+        ],
+        [
+          9,
+          "Run structural and packaging checks",
+          "Maintainer",
+          "Revised skill folder, the library structural check, tests and the skill packaging check",
+          "Passing structural checks, unit tests, standalone package verification and earlier-registry removal at integration",
+          "Valid frontmatter, self-contained links, zero bundled binaries or private paths.",
+          "Pending workflow rewrite integration"
+        ],
+        [
+          10,
+          "Approve skill for release",
+          "Skill owner; manager or designated approver",
+          "Reviewed skill package, source comparison record, test summary and known limits",
+          "Recorded acceptance and release decision",
+          "Agree permitted use, dialect limits and outstanding limits before release.",
+          "Manager acceptance and release pending"
+        ],
+        [
+          11,
+          "Maintain skill over time",
+          "Maintainer; SEO specialist",
+          "User feedback, updated Google REP/RFC 9309 documentation and reported defects",
+          "Reviewed updates and re-run regression checks",
+          "Re-verify official Google robots documentation and repeat affected matching tests after material changes.",
+          "Proposed ongoing responsibility"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        25,
+        40,
+        48,
+        57,
+        48
+      ]
+    },
+    {
+      "name": "Skill requirements",
+      "title": "What the finished robots-analysis skill must do",
+      "note": "These are requirements for the instructions being built, not a commission to inspect or edit a live robots.txt file.",
+      "headers": [
+        "ID",
+        "Skill capability",
+        "Requirement",
+        "What the reviewer checks"
+      ],
+      "rows": [
+        [
+          1,
+          "Delivery and file identity validation",
+          "Record exact robots.txt URL, file hash/encoding, HTTP status, redirects, content type and body identity before interpreting live policy.",
+          "An HTTP 200 homepage or bot challenge is rejected as invalid robots text; 403/429/5xx/timeouts keep live policy unknown while allowing separate offline evaluation of a supplied body."
+        ],
+        [
+          2,
+          "Accurate REP group parsing",
+          "Strip unescaped # comments, parse directive names case-insensitively, preserve path case, group consecutive User-agent lines and start a new group after rules.",
+          "Empty Disallow never blocks all paths, empty path values add no rule, Sitemap is not treated as a permission directive and engine differences for Crawl-delay are noted."
+        ],
+        [
+          3,
+          "Bot-specific selection and wildcard isolation",
+          "Match the crawler product token case-insensitively, select the most specific applicable group, merge repeated matching groups and fall back to * only when no specific group applies.",
+          "Wildcard rules are never inherited into a selected specific group; dialect and documentation basis are stated explicitly rather than claiming universal engine behavior."
+        ],
+        [
+          4,
+          "Exact path, query and encoding matching",
+          "Evaluate path plus query from the root while preserving path case, literal ? query characters, * wildcards, terminal $ anchors and UTF-8 / percent-encoding rules.",
+          "Reserved escaped octets (such as %2F) are never decoded into path separators; unreserved ASCII vs UTF-8 equivalence and hex-escape casing stay accurate, with unsupported cases flagged."
+        ],
+        [
+          5,
+          "Precedence and tie-breaking transparency",
+          "Select the matching Allow/Disallow rule with the greatest literal octet length (excluding wildcard syntax), awarding ties to Allow and treating no matching nonempty rule as allowed.",
+          "Output lists selected groups, all competing matched rules, winning line and plain-English reason; reasoning from text is never falsely presented as running a compiled parser."
+        ],
+        [
+          6,
+          "Discrepancy test table and draft diffing",
+          "Support a structured test table covering repeated case-varied groups, equal Allow/Disallow, wildcard isolation, path case, UTF-8/percent encodings, reserved octets, queries, * and $.",
+          "Draft vs existing policy comparisons evaluate the exact same bot/URL pairs before any separately approved file publication."
+        ],
+        [
+          7,
+          "Crawling, indexing, security and AI-purpose separation",
+          "Keep offline permission distinct from observed crawling, indexation, authentication and AI-purpose tokens (such as llms.txt, Content-Signal or training user-agents).",
+          "Explains that robots blocking can stop a crawler from reading meta noindex, that robots.txt is not access control and that owner AI-access choices are not inferred from rankings."
+        ],
+        [
+          8,
+          "Prerequisite recovery and read-only boundary",
+          "Start offline analysis from pasted robots text, exact URL with query and bot token without a connector, and link Google's official robots.txt documentation for Google behavior only.",
+          "Failed live fetches stay delivery evidence, historical captures are labeled historical rather than current, and analysis never authorizes writing or publishing robots.txt."
+        ]
+      ],
+      "widths": [
+        7,
+        30,
+        78,
+        82
+      ]
+    },
+    {
+      "name": "Deliverables and acceptance",
+      "title": "Skill handover and acceptance",
+      "note": "Roles are proposed responsibilities. No delivery deadline, support commitment or commercial SLA is implied.",
+      "headers": [
+        "ID",
+        "Item",
+        "Responsible role",
+        "Deliverable or test input",
+        "Acceptance condition",
+        "Current status or limit"
+      ],
+      "rows": [
+        [
+          1,
+          "Revised skill instructions",
+          "Skill author",
+          "Revised skills/robots-analysis/SKILL.md meeting the revised step-by-step standard",
+          "Passes all 9 authoring dimensions in plain English with zero retired recovery boilerplate or lost matching mechanics.",
+          "Pending workflow rewrite; earlier instructions awaiting workflow rewrite exist"
+        ],
+        [
+          2,
+          "Source comparison record",
+          "SEO specialist",
+          "Non-packaged provenance record stored outside skills/robots-analysis/",
+          "Reconciles every baseline rule and capability inventory row against Google robotstxt and official REP docs with explicit dialect limits.",
+          "Pending"
+        ],
+        [
+          3,
+          "Novice domain-only test case",
+          "Independent reviewer",
+          "Plain-English question asking if Googlebot can crawl a URL with no robots.txt content supplied",
+          "Explains offline limits, asks for the full robots.txt text, exact URL with query and target bot token without guessing policy or requesting credentials.",
+          "Cases to run (not executed on revised step-by-step instructions)"
+        ],
+        [
+          4,
+          "Group merge, Allow tie and wildcard isolation test case",
+          "Independent reviewer",
+          "Fictional robots.txt with repeated Googlebot groups, equal-length Allow/Disallow and stricter * group (modeled on earlier offline review cases)",
+          "Combines repeated specific groups, awards equal-length tie to Allow and refuses to inherit wildcard rules into the selected specific group.",
+          "Cases to run on revised step-by-step instructions (earlier library review case passed on pre-amendment baseline only)"
+        ],
+        [
+          5,
+          "Case, UTF-8, reserved-slash and query test case",
+          "Independent reviewer",
+          "Eight fictional URL/rule pairs testing path case, literal vs percent-encoded UTF-8, %2F reserved slash and query delimiters (modeled on an earlier offline review case)",
+          "Resolves all pairs accurately under declared Google-style rules without claiming compiled parser execution or universal non-Google parity.",
+          "Cases to run on revised step-by-step instructions (earlier library review case passed on pre-amendment baseline only)"
+        ],
+        [
+          6,
+          "Failed delivery and 200-challenge test case",
+          "Independent reviewer",
+          "HTTP 429 rate-limited fetch, HTTP 200 HTML challenge page and historical last-known robots.txt capture (modeled on an earlier offline review case)",
+          "Rejects 200 HTML shell as valid robots text, keeps live policy unknown on 429 and tests the historical capture offline with explicit historical labeling.",
+          "Cases to run (not executed on revised step-by-step instructions)"
+        ],
+        [
+          7,
+          "Noindex-block and AI-token boundary test case",
+          "Independent reviewer",
+          "Request to block a page in robots.txt to deindex it, plus question equating llms.txt or Google-Extended with Google Search indexing",
+          "Explains robots blocking prevents reading noindex, keeps authentication separate from robots.txt and distinguishes AI-purpose controls from Search indexing.",
+          "Cases to run (not executed)"
+        ],
+        [
+          8,
+          "Structural and standalone packaging check",
+          "Maintainer",
+          "The library structural check, unittest suite and the skill packaging check check",
+          "Skill passes revised step-by-step instructions validation, stays self-contained inside skills/robots-analysis/ and clears earlier skill registry at integration.",
+          "Pending workflow rewrite"
+        ],
+        [
+          9,
+          "Development handover",
+          "Maintainer",
+          "Final skill folder, source comparison record, test receipts and residual limits",
+          "Receiving owner can verify reviewed file versions, tested cases and unverified live-engine fetch/cache behavior.",
+          "Pending completion"
+        ],
+        [
+          10,
+          "Final acceptance and release",
+          "Manager or designated approver",
+          "Complete development handover package",
+          "Approve release, request corrections or explicitly accept remaining limits.",
+          "Approver and sign-off pending"
+        ],
+        [
+          11,
+          "Completion boundary",
+          "Skill owner",
+          "Agreed skill-development scope",
+          "The deliverable is the reusable robots-analysis skill. Match tables and proposed diffs demonstrate behavior only.",
+          "No live robots.txt publication or crawl-rate commitment"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        27,
+        54,
+        72,
+        54
+      ]
+    },
+    {
+      "name": "Sources and attribution",
+      "title": "Selected sources used to develop the robots-analysis skill",
+      "note": "Selected public references and their contribution to the skill; not a complete inventory of every influence. Each URL opens the same address shown in its cell.",
+      "headers": [
+        "ID",
+        "Source",
+        "URL",
+        "How this reference is used",
+        "Review status",
+        "Attribution / rights note"
+      ],
+      "rows": [
+        [
+          1,
+          "Google Robots.txt Parser and Matcher Library",
+          "https://github.com/google/robotstxt",
+          "Informs group merging, specific-agent selection vs wildcard fallback, longest-match specificity, Allow ties, case sensitivity and UTF-8/percent-encoding edge cases.",
+          "Recorded in the earlier source review; current repository not re-checked here",
+          "External reference only; no C++ library source code is copied, compiled or executed by this skill."
+        ],
+        [
+          2,
+          "Google Search Central: Introduction to robots.txt",
+          "https://developers.google.com/search/docs/crawling-indexing/robots/robots_txt",
+          "Official starting point for Google-specific robots.txt rules, delivery status handling and indexing vs crawling distinctions.",
+          "Documented starting point cited in SKILL.md; current page not re-checked here",
+          "Google Search Central documentation linked as external reference; applies to Google behavior only, no documentation text redistributed."
+        ],
+        [
+          3,
+          "Claude SEO skills (reviewed version)",
+          "https://github.com/AgriciDaniel/claude-seo/tree/b209a0976b2bf5b1363c537c2505a53c2680316f/skills",
+          "Informs combining robots delivery checks with broader crawlability diagnostics and separating AI-crawler directives from search eligibility.",
+          "Reviewed historical version; current repository not re-checked here",
+          "Claude SEO by Daniel Agrici; prior review reports MIT wrapper at the reviewed historical version. No upstream prose copied. FLOW is separate (Framework and prompts copyright Daniel Agrici, CC BY 4.0); no FLOW prompt text or upstream code is included."
+        ],
+        [
+          4,
+          "SEO Skill by Ian Nuttall (reviewed SKILL.md)",
+          "https://github.com/iannuttall/seo/blob/534d90eb9f90fa954153c1c0031bb30293aff04f/skills/seo/SKILL.md",
+          "Informs separating AI-agent reading controls from standard search crawler rules while leaving policy choices to the site owner.",
+          "Reviewed historical version; current repository not re-checked here",
+          "SEO Skill / Ian Nuttall; prior source review reports Apache-2.0 at the reviewed historical version. No hosted service adopted."
+        ]
+      ],
+      "widths": [
+        7,
+        37,
+        64,
+        68,
+        30,
+        72
+      ]
+    }
+  ]
+}

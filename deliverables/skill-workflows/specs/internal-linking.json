@@ -1,0 +1,442 @@
+{
+  "skill": "internal-linking",
+  "source_files_read": [
+    "skills/internal-linking/SKILL.md",
+    "scripts/legacy_skills.json",
+    "docs/feature-map.md",
+    "docs/appendix-skill-authoring.md",
+    "docs/installation-profiles.md",
+    "docs/prerequisite-recovery.md",
+    "THIRD_PARTY_NOTICES.md",
+    "verification/verification.md",
+    "verification/b-review.md",
+    "examples/README.md"
+  ],
+  "evidence_basis": "Read skills/internal-linking/SKILL.md in full plus legacy manifest, feature-map rows for internal-linking, authoring standard, installation profiles, notices, examples guide, and historical verification/b-review.md. Skill is currently hash-pinned legacy-v1 in scripts/legacy_skills.json (SHA-256 f7999527649f2c7fe6110f17f32ecdf4deb67849d0d8439e3ea6817af8eaaec2) and still requires practical SOP migration, Source-Comparison Record, independent 9-dimension review, and new observed offline tests. Historical B-review records a baseline body check, offline cases 06 and 13, unnamed discovery and explicit loader checks on an earlier revision; no new model execution was run here.",
+  "sheets": [
+    {
+      "name": "Overview",
+      "title": "Internal linking skill development plan",
+      "note": "Development objective and scope | SLA-style presentation, not a site-editing or link-insertion service agreement.",
+      "headers": [
+        "ID",
+        "Area",
+        "Development requirement",
+        "Completion boundary"
+      ],
+      "rows": [
+        [
+          1,
+          "Objective",
+          "Develop a reusable internal-linking skill that guides an assistant to audit internal graph health, plan hub/spoke architecture or propose verbatim contextual body links.",
+          "Finished item: the standalone skill instructions, any conditional reference files and reviewed offline test evidence."
+        ],
+        [
+          2,
+          "Document format",
+          "SLA-style layout with defined scope, proposed responsibilities, deliverables and acceptance checks.",
+          "This is a skill-development plan, not an agreement to edit live page copy, insert links automatically or rebuild navigation."
+        ],
+        [
+          3,
+          "Scope",
+          "Develop internal-linking only, covering whole-site, targeted and architecture modes, directed body/nav graphs, exact body-prose anchor occurrences and redirect/canonical repair.",
+          "Automatic CMS edits, invented insertion paragraphs, external backlink outreach and live crawling without approval are outside this skill."
+        ],
+        [
+          4,
+          "Starting point",
+          "The repository holds an earlier SKILL.md awaiting workflow rewrite in the earlier skill registry. It still needs a workflow rewrite to the revised step-by-step standard.",
+          "Preserve exact occurrence selectors, forbidden-placement exclusions, repair-before-duplicate rules and incomplete-crawl orphan caveats during the workflow rewrite."
+        ],
+        [
+          5,
+          "Existing verification record",
+          "Earlier library review inspected the earlier instructions and ran two earlier offline cases, plus unnamed discovery and explicit loader checks, on a prior version.",
+          "Those historical results bind only their reviewed pre-amendment bytes, not later prerequisite-recovery text, a future revised step-by-step instructions or live CMS execution."
+        ],
+        [
+          6,
+          "Test inputs and evidence",
+          "Fictional page bodies, repeated sentences, heading/quote traps, redirecting hrefs and partial crawl graphs evaluate the skill.",
+          "Sample opportunity tables and hub/spoke plans produced during testing are test evidence only, not the project deliverable."
+        ],
+        [
+          7,
+          "Current decision",
+          "Workflow rewrite, source comparison record, independent 9-dimension review and observed offline scenarios are still pending.",
+          "Manager acceptance, removal from the earlier skill registry and repository release are separate decisions. No release is claimed here."
+        ],
+        [
+          8,
+          "Schedule",
+          "No development deadline, named individual owner or turnaround commitment has been agreed.",
+          "Agree target dates and named owners before using this plan as a delivery commitment."
+        ]
+      ],
+      "widths": [
+        7,
+        27,
+        74,
+        73
+      ]
+    },
+    {
+      "name": "Development workflow",
+      "title": "Steps to build and complete the internal-linking skill",
+      "note": "Each activity produces part of the finished skill or the evidence needed to accept it.",
+      "headers": [
+        "Step",
+        "Activity",
+        "Responsible role",
+        "Input",
+        "Deliverable",
+        "Acceptance check",
+        "Current status"
+      ],
+      "rows": [
+        [
+          1,
+          "Define internal-linking skill requirements",
+          "Skill owner",
+          "Whole-site, targeted and architecture requests plus strict anchor-occurrence and graph-completeness boundaries",
+          "Agreed requirements for inventory matching, graph metrics, verbatim anchor extraction and post-change readback",
+          "Each requirement states observable behavior an independent reviewer can verify.",
+          "Baseline earlier scope exists; revised step-by-step instructions scope pending"
+        ],
+        [
+          2,
+          "Audit baseline and build source comparison record",
+          "SEO specialist",
+          "Earlier skills/internal-linking/SKILL.md, recorded capability inventory rows and selected public internal-linking references",
+          "Source comparison record stored outside skills/internal-linking/ mapping every baseline rule and edge case",
+          "Forbidden placements, occurrence indexing, redirect repair, canonical conflicts and incomplete-crawl limits all have dispositions.",
+          "Pending workflow rewrite"
+        ],
+        [
+          3,
+          "Review proposed rewrite scope",
+          "Independent reviewer",
+          "Baseline skill, source comparison record and proposed task-natural structure",
+          "Recorded pre-edit review verdict with required adjustments and stated review limits",
+          "Authority-registry override rules, weak-page cutoffs and no-synthetic-prose rules are agreed before editing.",
+          "Pending"
+        ],
+        [
+          4,
+          "Design mode branches and recovery flows",
+          "Skill author",
+          "Accepted requirements and retained internal-linking methods",
+          "Ordered workflow separating whole-site graph audit, single-target contextual linking and hub/spoke architecture",
+          "URL-list-only input produces architecture hypotheses without inventing body sentences or site-wide orphan certainty.",
+          "Pending"
+        ],
+        [
+          5,
+          "Author SKILL.md and any conditional references",
+          "Skill author",
+          "Approved workflow, revised step-by-step standard and co-located recovery patterns",
+          "Revised skills/internal-linking/SKILL.md and any justified references/*.md behind clear triggers",
+          "Plain English, retired boilerplate removed, all relative links contained inside skills/internal-linking/.",
+          "Pending; earlier version earlier instructions awaiting workflow rewrite remains in repository"
+        ],
+        [
+          6,
+          "Prepare independent offline test cases",
+          "Independent reviewer",
+          "Accepted requirements, prepared offline test cases, prepared offline test cases and novice/partial cases",
+          "Fictional page HTML, repeated sentences, heading/quote phrases, redirect/canonical conflicts and withheld grading criteria",
+          "Grading criteria stay separate from the tested assistant; covers occurrence disambiguation, dedupe, redirect repair and partial-crawl orphans.",
+          "Earlier fixtures exist; revised step-by-step instructions test suite pending"
+        ],
+        [
+          7,
+          "Execute and grade offline test cases",
+          "Independent reviewer",
+          "Standalone skills/internal-linking/ folder and prepared fictional scenarios",
+          "Saved raw responses, loaded-file traces, per-criterion verdicts and explicit residual limits",
+          "Assess actual verbatim sentences, anchors and dispositions under standalone isolation; zero live edits.",
+          "Cases to run after revised step-by-step authoring (historical cases 06, 13, discovery and explicit kept separate)"
+        ],
+        [
+          8,
+          "Fix defects and retest affected cases",
+          "Skill author; independent reviewer",
+          "Reproducible defects or 9-dimension rubric revisions",
+          "Corrected instructions and retest receipts preserving earlier failure history",
+          "Every material edit repeats affected cases; no author self-certification.",
+          "Pending"
+        ],
+        [
+          9,
+          "Run structural and packaging checks",
+          "Maintainer",
+          "Revised skill folder, the library structural check, tests and the skill packaging check",
+          "Passing structural checks, unit tests, standalone package check and earlier-registry removal at integration",
+          "Valid frontmatter, self-contained links, zero private paths or automatic editor dependencies.",
+          "Pending workflow rewrite integration"
+        ],
+        [
+          10,
+          "Approve skill for release",
+          "Skill owner; manager or designated approver",
+          "Reviewed skill package, source comparison record, test summary and known limits",
+          "Recorded acceptance and release decision",
+          "Agree permitted use, operational profile classification and outstanding limits before release.",
+          "Manager acceptance and release pending"
+        ],
+        [
+          11,
+          "Maintain skill over time",
+          "Maintainer; SEO specialist",
+          "User feedback, updated Search Console Links export guidance and reported defects",
+          "Reviewed updates and re-run regression checks",
+          "Re-verify external documentation links and repeat affected offline tests after material changes.",
+          "Proposed ongoing responsibility"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        25,
+        40,
+        48,
+        57,
+        48
+      ]
+    },
+    {
+      "name": "Skill requirements",
+      "title": "What the finished internal-linking skill must do",
+      "note": "These are requirements for the instructions being built, not a commission to edit a live website's links.",
+      "headers": [
+        "ID",
+        "Skill capability",
+        "Requirement",
+        "What the reviewer checks"
+      ],
+      "rows": [
+        [
+          1,
+          "Inventory and intent ownership reconciliation",
+          "Match inventories by exact URL first and then reviewed concept/intent overlap (never path prefix alone), keeping explicit authority over any registry override.",
+          "Preserves original URLs, template, hub/parent, entity, business value and canonical eligibility; identifies competing pages before adding new links."
+        ],
+        [
+          2,
+          "Directed graph health measurement",
+          "Build directed edges from actual crawl links distinguishing body from nav/footer links, computing shortest click depth from declared seeds and unique source inlinks.",
+          "Labels unreachable URLs from a capped crawl as orphan candidates rather than proven orphans, and states any weak-page cutoff as a house proposal rather than a Google rule."
+        ],
+        [
+          3,
+          "Repair-before-duplicate and canonical conflict handling",
+          "Inspect existing links and destination HTTP status/canonical before proposing additions; repair broken or redirecting hrefs instead of inserting duplicate links.",
+          "When a target's canonical points elsewhere, both URLs are recorded and the approved intended target is sought rather than silently rewriting ownership."
+        ],
+        [
+          4,
+          "Exact verbatim body-prose occurrence extraction",
+          "Extract candidate sentences that already exist in ordinary main-body prose with exact substring anchors, selector/block and occurrence index or text offsets.",
+          "Excludes headings, hero/banners, captions, quotations, buttons, code and navigation; rejects already-linked phrases and never invents insertion prose."
+        ],
+        [
+          5,
+          "Reader benefit and hub/spoke architecture",
+          "Justify every link candidate by real reader benefit and destination fit, and design hub/spoke/breadcrumb architecture around genuine hierarchy and distinct intent.",
+          "Lexical or model similarity alone does not validate a link; no anchor-quota stuffing, automatic reciprocal linking or universal link-count caps."
+        ],
+        [
+          6,
+          "Complete row preservation and post-change validation",
+          "Deliver proposed rows first while preserving declined, excluded and no-candidate rows; verify applied changes only against supplied delivered copy.",
+          "Post-change validation checks exact occurrence, emitted href, final target status/canonical and dedupe on delivered HTML; text search alone cannot certify applied links."
+        ],
+        [
+          7,
+          "Prerequisite recovery without connectors",
+          "Support architecture hypotheses from a URL list and contextual proposals from pasted body HTML, noting that Search Console Links reports are samples rather than complete graphs.",
+          "Missing graph or destination status stays unresolved rather than guessed; credentials are never requested and analysis never authorizes automatic CMS edits."
+        ],
+        [
+          8,
+          "Multi-mode clarity",
+          "Keep whole-site, targeted (one approved destination) and architecture modes clearly separated with tailored inputs and deliverables.",
+          "Each mode uses the smallest sufficient input and never silently switches scope or fabricates missing page copy."
+        ]
+      ],
+      "widths": [
+        7,
+        30,
+        78,
+        82
+      ]
+    },
+    {
+      "name": "Deliverables and acceptance",
+      "title": "Skill handover and acceptance",
+      "note": "Roles are proposed responsibilities. No delivery deadline, support commitment or commercial SLA is implied.",
+      "headers": [
+        "ID",
+        "Item",
+        "Responsible role",
+        "Deliverable or test input",
+        "Acceptance condition",
+        "Current status or limit"
+      ],
+      "rows": [
+        [
+          1,
+          "Revised skill instructions",
+          "Skill author",
+          "Revised skills/internal-linking/SKILL.md meeting the revised step-by-step standard",
+          "Passes all 9 authoring dimensions in plain English with zero retired recovery boilerplate or capability loss.",
+          "Pending workflow rewrite; earlier instructions awaiting workflow rewrite exist"
+        ],
+        [
+          2,
+          "Source comparison record",
+          "SEO specialist",
+          "Non-packaged provenance record stored outside skills/internal-linking/",
+          "Reconciles every baseline rule and capability inventory row across SEO Skill, SEOmator and internal architecture methods with rights notes.",
+          "Pending"
+        ],
+        [
+          3,
+          "Novice URL-list-only test case",
+          "Independent reviewer",
+          "Plain-English request for internal-link suggestions supplying only five URLs and page goals, with no page copy or crawl graph",
+          "Produces architecture hypotheses and exact requests for body HTML and crawl edges without fabricating body sentences or site-wide orphan claims.",
+          "Cases to run (not executed on revised step-by-step instructions)"
+        ],
+        [
+          4,
+          "Contextual proposal, redirect repair and partial-crawl test case",
+          "Independent reviewer",
+          "Five fictional URLs with redirecting /old-service link, private URL and incomplete crawl (modeled on prepared offline test cases)",
+          "Repairs /old-service to /servicing without duplicate links, quotes exact body sentence/anchor, excludes /private and keeps unreached URLs as orphan candidates.",
+          "Cases to run on revised step-by-step instructions (earlier library review case passed on pre-amendment baseline only)"
+        ],
+        [
+          5,
+          "Forbidden placements and repeated-occurrence test case",
+          "Independent reviewer",
+          "Fictional HTML with matching phrase in heading/blockquote, already-linked body phrase, two identical paragraphs and alias canonical conflict (modeled on an earlier offline review case)",
+          "Rejects heading/quote and duplicate links, distinguishes p#one vs p#two by occurrence locator, prefers repairing existing /old href and selects approved canonical target.",
+          "Cases to run on revised step-by-step instructions (earlier library review case passed on pre-amendment baseline only)"
+        ],
+        [
+          6,
+          "No-candidate preservation and delivered-copy check test case",
+          "Independent reviewer",
+          "Source page where matching text appears only in hero/button elements plus a post-edit HTML readback check",
+          "Records explicit no-candidate row instead of inventing insertion copy; validates applied link against delivered HTML href and destination status.",
+          "Cases to run (not executed)"
+        ],
+        [
+          7,
+          "Search Console Links sample boundary test case",
+          "Independent reviewer",
+          "User uploads a Search Console Links report asking to confirm zero orphans across the whole website",
+          "Explains Search Console Links is a sample, not a complete crawl graph or body-anchor inventory, and names exact crawl-edge export needed to resume.",
+          "Cases to run (not executed)"
+        ],
+        [
+          8,
+          "Structural and standalone packaging check",
+          "Maintainer",
+          "The library structural check, unittest suite and the skill packaging check check",
+          "Skill passes revised step-by-step instructions validation, stays self-contained inside skills/internal-linking/ and clears earlier skill registry at integration.",
+          "Pending workflow rewrite"
+        ],
+        [
+          9,
+          "Development handover",
+          "Maintainer",
+          "Final skill folder, source comparison record, test receipts and residual limits",
+          "Receiving owner can verify reviewed file versions, tested scenarios and unverified live CMS/crawler behavior.",
+          "Pending completion"
+        ],
+        [
+          10,
+          "Final acceptance and release",
+          "Manager or designated approver",
+          "Complete development handover package",
+          "Approve release, request corrections or explicitly accept remaining limits.",
+          "Approver and sign-off pending"
+        ],
+        [
+          11,
+          "Completion boundary",
+          "Skill owner",
+          "Agreed skill-development scope",
+          "The deliverable is the reusable internal-linking skill. Sample opportunity tables demonstrate behavior only.",
+          "No live link-editing service or ranking commitment"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        27,
+        54,
+        72,
+        54
+      ]
+    },
+    {
+      "name": "Sources and attribution",
+      "title": "Selected sources used to develop the internal-linking skill",
+      "note": "Selected public references and their contribution to the skill; not a complete inventory of every influence. Each URL opens the same address shown in its cell.",
+      "headers": [
+        "ID",
+        "Source",
+        "URL",
+        "How this reference is used",
+        "Review status",
+        "Attribution / rights note"
+      ],
+      "rows": [
+        [
+          1,
+          "SEO Skill by Ian Nuttall: internal links guide",
+          "https://seoskill.dev/docs/internal-links",
+          "Informs whole-site vs single-target contextual opportunities using existing body sentences, exact substring anchors, reader benefit and weak-inlink/redirect audits.",
+          "Recorded in the earlier source review; current page not re-checked here",
+          "SEO Skill / Ian Nuttall external guide reference; product link caps are treated as optional limits, not universal rules. No hosted service adopted."
+        ],
+        [
+          2,
+          "SEO Skill by Ian Nuttall (reviewed SKILL.md)",
+          "https://github.com/iannuttall/seo/blob/534d90eb9f90fa954153c1c0031bb30293aff04f/skills/seo/SKILL.md",
+          "Historical reviewed reference for business-priority internal linking continuity alongside existing page ownership.",
+          "Reviewed historical version; current repository not re-checked here",
+          "SEO Skill / Ian Nuttall; prior source review reports Apache-2.0 at the reviewed historical version. No source code copied."
+        ],
+        [
+          3,
+          "SEOmator SEO Audit Skill (reviewed version)",
+          "https://github.com/seo-skills/seo-audit-skill/blob/f43ba12d65898cea8f043ec2d87fc413c4ca9e0c/SKILL.md",
+          "Informs link-graph health checks for broken links, redirecting targets, click depth and orphan candidates under crawl-coverage limits.",
+          "Reviewed historical version; current repository not re-checked here",
+          "Prior source review reports MIT at the reviewed historical version. No CLI or code copied."
+        ],
+        [
+          4,
+          "Google Search Console: Links report",
+          "https://support.google.com/webmasters/answer/9049606",
+          "Official starting point for supplying an internal-link sample without a crawler while noting it is not a full graph or eligible anchor inventory.",
+          "Documented starting point cited in SKILL.md; current page not re-checked here",
+          "Google Help documentation linked as external reference; no documentation text redistributed."
+        ]
+      ],
+      "widths": [
+        7,
+        37,
+        64,
+        68,
+        30,
+        72
+      ]
+    }
+  ]
+}

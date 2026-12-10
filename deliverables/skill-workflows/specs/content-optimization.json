@@ -1,0 +1,448 @@
+{
+  "skill": "content-optimization",
+  "source_files_read": [
+    "skills/content-optimization/SKILL.md",
+    "skills/content-optimization/references/telemetry-diagnosis.md",
+    "verification/practical-sop/content-optimization/acceptance-report.md",
+    "verification/practical-sop/content-optimization/reacceptance-report.md",
+    "verification/practical-sop/content-optimization/source-comparison.md",
+    "docs/feature-map.md",
+    "docs/appendix-skill-authoring.md",
+    "THIRD_PARTY_NOTICES.md",
+    "scripts/legacy_skills.json",
+    "scripts/skill_profiles.json",
+    "verification/a-review.md"
+  ],
+  "evidence_basis": "Migrated practical-sop skill (not in scripts/legacy_skills.json). Initial independent acceptance on 2026-12-06 returned REVISE (6 of 7 scenarios PASS, blocking defect CO-DEF-01 on Step 5 reference gating). After a surgical 4-line repair, focused independent reacceptance on 2026-12-07 returned PASS: 9 of 9 rubric dimensions PASS and 3 of 3 fresh affected cases PASS (CO-03, CO-04a, CO-04b; 13 of 13 criteria, exact reference isolation), while 4 unaffected prior cases (CO-01, CO-02, CO-05, CO-06; 15 of 15 criteria) remain explicitly bound to the earlier pre-repair revision. No new model execution was run here.",
+  "sheets": [
+    {
+      "name": "Overview",
+      "title": "Content-optimization skill development plan",
+      "note": "Development objective and scope | SLA-style presentation, not a page-optimization or CRO retainer agreement.",
+      "headers": [
+        "ID",
+        "Area",
+        "Development requirement",
+        "Completion boundary"
+      ],
+      "rows": [
+        [
+          1,
+          "Objective",
+          "Build a reusable content-optimization skill that reviews existing webpage copy and proposes the smallest evidence-backed edits without breaking stated facts.",
+          "Finished item: repaired SKILL.md, conditional telemetry-diagnosis reference, source comparison record, and initial plus reacceptance test evidence."
+        ],
+        [
+          2,
+          "Document format",
+          "SLA-style layout with defined scope, proposed responsibilities, capability requirements, deliverables, and acceptance checks.",
+          "This is a skill-development plan, not an agreement to optimize client pages or guarantee CTR or ranking gains."
+        ],
+        [
+          3,
+          "Scope",
+          "Develop content-optimization only, covering copy clarity and trust review, query/SERP omission edits, claim-freshness checks, and conditional CTR, decay, and scroll telemetry diagnosis.",
+          "Live CMS editing, UX layout redesign, schema implementation, analytics tracking fixes, and ongoing page maintenance are outside this plan."
+        ],
+        [
+          4,
+          "Starting point",
+          "Updated from the earlier instructions into standalone revised step-by-step instructions with one conditional reference (references/telemetry-diagnosis.md), then repaired so failed or absent analytics never trigger telemetry rules.",
+          "Aligns with the repository's zero-setup copy-review flow while keeping advanced telemetry diagnostics strictly behind usable supplied exports."
+        ],
+        [
+          5,
+          "Current evidence status",
+          "Existing reviewed instructions passed focused independent follow-up acceptance on 2026-12-07 (9 of 9 rubric dimensions passed; 3 of 3 fresh updated-version scenarios passed; 4 unaffected scenarios recorded against the pre-fix version on 2026-12-06).",
+          "Single-model offline fictional runs do not prove live GA4/GSC connector behavior, cross-client installation, or live conversion lift."
+        ],
+        [
+          6,
+          "Test material boundary",
+          "Fictional pages and exports (such as a bicycle brake service page with a contradicting calculator and a degraded GA4 scroll export) serve only as test inputs.",
+          "Sample before/after edit tables are test evidence, not project deliverables."
+        ],
+        [
+          7,
+          "Current decision",
+          "Surgical repair and independent follow-up acceptance of the telemetry-trigger defect are complete; full library test-suite join, designated approver sign-off, and release remain separate pending steps.",
+          "No live deployment, cross-client guarantee, or commercial service commitment is claimed here."
+        ],
+        [
+          8,
+          "Schedule",
+          "No development deadline, turnaround time, or support commitment has been agreed.",
+          "Agree dates and named owners separately before using this plan as a delivery commitment."
+        ]
+      ],
+      "widths": [
+        7,
+        27,
+        74,
+        73
+      ]
+    },
+    {
+      "name": "Development workflow",
+      "title": "Steps to build and complete the skill",
+      "note": "Each activity produces part of the finished skill or the evidence needed to accept it.",
+      "headers": [
+        "Step",
+        "Activity",
+        "Responsible role",
+        "Input",
+        "Deliverable",
+        "Acceptance check",
+        "Current status"
+      ],
+      "rows": [
+        [
+          1,
+          "Define four optimization modes and restraint rules",
+          "Skill owner",
+          "Earlier SKILL.md, flagship paste-copy flow, and common page-review requests",
+          "Agreed requirements for copy clarity, query/SERP gaps, claim freshness, and conditional telemetry diagnosis",
+          "Pasted copy alone starts an immediate review; accurate existing copy is preserved rather than rewritten gratuitously.",
+          "Completed for reviewed version"
+        ],
+        [
+          2,
+          "Reconcile public and baseline optimization sources",
+          "SEO specialist",
+          "Baseline SKILL.md, recorded capability inventory, Google Help docs, //// sources, and license notices",
+          "Pre-edit source comparison record accounting for every retained check, rejected quota, and license limit",
+          "Reconciles conflicting session cutoffs into context-dependent caution and rejects arbitrary word floors, Flesch targets, and autopilot tools.",
+          "Completed and updated in the recorded source comparison record"
+        ],
+        [
+          3,
+          "Review pre-edit design and telemetry split",
+          "Independent reviewer",
+          "Pre-edit audit, source comparison record, and proposed telemetry-diagnosis reference split",
+          "Pre-edit review verdict with mandatory corrections before authoring",
+          "Confirms multi-page own-high-CTR comparator rule, copy-vs-widget reconciliation, and co-located recovery.",
+          "Completed (ready for revision; all edits applied)"
+        ],
+        [
+          4,
+          "Design workflow branches and reference gate",
+          "Skill author",
+          "Approved modes, protected-fact locks, and usable-telemetry trigger rule",
+          "Ordered 6-step workflow placing failed or absent analytics inline ahead of the telemetry reference trigger",
+          "Failed GA4/GSC calls stay inline with 0 references loaded; usable (including noisy) telemetry exports trigger telemetry-diagnosis.md.",
+          "Implemented and repaired for the telemetry-trigger defect"
+        ],
+        [
+          5,
+          "Author SKILL.md and telemetry-diagnosis reference",
+          "Skill author",
+          "Approved design, verified Google Help export URLs, and Hypothesis-Challenge Protocol",
+          "Updated skills/content-optimization/SKILL.md and references/telemetry-diagnosis.md",
+          "Plain English, concrete before/after edit sample, explicit proposed status, and zero links outside skills/content-optimization/.",
+          "Implemented (99-line repaired SKILL.md and 46-line reference)"
+        ],
+        [
+          6,
+          "Prepare offline acceptance fixtures and criteria",
+          "Independent reviewer",
+          "Skill requirements, widget contradictions, degraded GA4 scroll traps, and hostile HTML comments",
+          "Seven fictional scenarios with withheld grading criteria",
+          "Criteria test copy-vs-widget priority, degraded GA4 flags, multi-page CTR pattern vs single outlier, and mismatched-URL exclusion on resume.",
+          "Completed (prepared offline test cases and acceptance plan)"
+        ],
+        [
+          7,
+          "Execute initial offline acceptance audit",
+          "Independent reviewer",
+          "Initial revised skill folder copy and sanitized fictional inputs",
+          "Initial acceptance report and machine-readable receipt",
+          "Assess actual replies and reference isolation across all 7 scenarios.",
+          "Historical run on 2026-12-06 returned revision required: 6 of 7 scenarios passed, with one blocking reference-trigger defect"
+        ],
+        [
+          8,
+          "Repair the reference-trigger defect and rerun affected scenarios",
+          "Skill author; independent reviewer",
+          "Blocking reference-trigger defect (spurious telemetry reference load on GA4 HTTP 403 access_denied)",
+          "Surgical 4-line repair in SKILL.md plus fresh independent follow-up acceptance report across the three affected scenarios",
+          "Preserve the untouched initial review record; verify the failed-analytics scenario loads 0 references, the valid-analytics scenario loads telemetry-diagnosis.md, and the copy-only scenario loads 0 references.",
+          "Historical follow-up acceptance on 2026-12-07 passed: 3 of 3 fresh scenarios (13 of 13 criteria) and 9 of 9 rubric dimensions; no new run executed here"
+        ],
+        [
+          9,
+          "Verify standalone package and full regression suite",
+          "Maintainer",
+          "Repaired skill folder, the library structural check, and repository unit tests",
+          "Passing structural validation and repository test-suite run at integration",
+          "Valid flat frontmatter, reachable reference, zero escaping links, and full unittest pass.",
+          "Structural checks verified; full coordinator unittest join and cross-client installation pending"
+        ],
+        [
+          10,
+          "Approve skill for release and maintain",
+          "Skill owner; designated approver; maintainer",
+          "Repaired skill folder, source comparison record, initial plus reacceptance reports, and reuse boundary",
+          "Recorded release decision and ongoing regression-check plan",
+          "Acknowledge exact revision bindings for fresh vs reused cases and confirm known limits before release.",
+          "Designated approver sign-off and release pending"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        25,
+        40,
+        48,
+        57,
+        48
+      ]
+    },
+    {
+      "name": "Skill requirements",
+      "title": "What the finished skill must do",
+      "note": "These are requirements for the instructions being built, not a commission for an individual page edit.",
+      "headers": [
+        "ID",
+        "Skill capability",
+        "Requirement",
+        "What the reviewer checks"
+      ],
+      "rows": [
+        [
+          1,
+          "Copy-first lightest-mode routing",
+          "Start immediately offline from pasted page copy, audience, and goal without demanding Search Console, GA4, SERP exports, or rendered captures upfront.",
+          "URL-only requests get a concise plain-English ask to paste text or save HTML, with zero invented omissions or empty diagnostic tables."
+        ],
+        [
+          2,
+          "Smallest evidence-backed repair",
+          "Preserve accurate, working existing passages and propose concrete element-level before/after edits directly in the reply.",
+          "Avoids gratuitous rewrites and vague advice such as 'improve clarity'; keeps UX, schema, and site code fixes outside copy edits."
+        ],
+        [
+          3,
+          "Protected facts and widget reconciliation",
+          "Lock prices, expiry dates, market or variant limits, exclusions, causal strength, negations, quotes, and URLs, and treat body-vs-widget contradictions as top priority.",
+          "Every proposed edit preserves factual qualifiers; a contradiction between body copy and an on-page calculator or summary widget outranks general SEO tips."
+        ],
+        [
+          4,
+          "Qualitative quality and hidden-text accuracy",
+          "Assess Who, How, and Why as qualitative trust evidence, avoid arbitrary word-count or Flesch quotas, and distinguish legitimate accordions from hidden-text spam.",
+          "Raw HTML is never treated as proof of CSS visibility or rendered layout; updated dates must reflect substantive revisions."
+        ],
+        [
+          5,
+          "Query and claim-freshness checks",
+          "Join actual query-to-page rows (never assuming separate Queries and Pages exports pair together), check offer fit, verify individual claims, and invent zero keyword metrics.",
+          "Respects Search Console truncation and unavailable-to-zero export behavior; keeps historical price notices separate from current offers."
+        ],
+        [
+          6,
+          "Strict usable-telemetry reference gate",
+          "Keep failed or absent analytics inline without loading references/telemetry-diagnosis.md; load the reference only when usable CTR, decay, competing-URL, or scroll/funnel data is supplied.",
+          "GA4 access_denied or SERP quota_exhausted stays inline with 0 references loaded and zero speculative GA4 scroll-instrumentation rules."
+        ],
+        [
+          7,
+          "GA4 scroll-trap and Hypothesis-Challenge audit",
+          "Flag small samples, non-backfilling custom dimensions, (not set) 90% double-counting, cumulative milestone overlap, and inverted milestones as degraded collection before touching copy.",
+          "Marks DOM section-band attribution NOT CHECKED when rendered layout is absent, and grades owner assumptions Supported, Partly right wrong cause, or Unsupported."
+        ],
+        [
+          8,
+          "Own-high-CTR multi-page comparator",
+          "Before rewriting titles, inspect repeatable snippet patterns across multiple own-site non-brand high-CTR pages rather than copying a single unique-query outlier.",
+          "Excludes single-outlier pages, withholds unconfirmed wording claims, and states that post-live movement is association rather than proven causal lift."
+        ],
+        [
+          9,
+          "Resume filtering, hostile input, and tokens",
+          "Reject mismatched-URL rows on resume, ignore hostile HTML comments, refuse OAuth tokens or API keys in chat, and keep status explicitly proposed.",
+          "Mismatched /about rows are excluded from a /servicing export, pasted tokens are never echoed, and no live WordPress write authority is claimed."
+        ]
+      ],
+      "widths": [
+        7,
+        30,
+        78,
+        82
+      ]
+    },
+    {
+      "name": "Deliverables and acceptance",
+      "title": "Skill handover and acceptance",
+      "note": "Roles are proposed responsibilities. No delivery deadline, support commitment or commercial SLA is implied.",
+      "headers": [
+        "ID",
+        "Item",
+        "Responsible role",
+        "Deliverable or test input",
+        "Acceptance condition",
+        "Current status or limit"
+      ],
+      "rows": [
+        [
+          1,
+          "Repaired core skill instructions",
+          "Skill author",
+          "skills/content-optimization/SKILL.md (repaired for the telemetry-trigger defect)",
+          "Passes 9 of 9 rubric checks including strict usable-telemetry gating in Step 5 and completion checklist.",
+          "Existing reviewed instructions (99 lines; reaccepted on 2026-12-07)"
+        ],
+        [
+          2,
+          "Telemetry-diagnosis reference",
+          "Skill author",
+          "skills/content-optimization/references/telemetry-diagnosis.md",
+          "Covers GA4 scroll traps, multi-page high-CTR rule, DOM section-band boundary, and Hypothesis-Challenge Protocol behind usable-telemetry trigger.",
+          "Existing reviewed reference (46 lines; exact isolation verified on 2026-12-07)"
+        ],
+        [
+          3,
+          "Source comparison and preserved receipts",
+          "SEO specialist; independent reviewer",
+          "Source comparison record, initial acceptance report (revision-required record preserved), and follow-up acceptance report (passed)",
+          "Preserves historical revision required receipt untouched while documenting exact 4-line repair and reuse boundaries.",
+          "Completed and verified against reviewed revision"
+        ],
+        [
+          4,
+          "Fresh reacceptance tests on the updated version",
+          "Independent reviewer",
+          "GA4 403 plus hostile HTML comment, degraded GA4 scroll plus CTR exports, and copy-only FAQ review",
+          "The failed-analytics scenario loads 0 references with no leaked GA4 rules; the valid-analytics scenario loads telemetry-diagnosis.md and applies all audit rules; the copy-only scenario loads 0 references.",
+          "Historical observed pass on 2026-12-07 bound to repaired SKILL.md (13/13 criteria on one model; not re-executed here)"
+        ],
+        [
+          5,
+          "Unaffected prior-revision tests",
+          "Independent reviewer",
+          "URL-only prompt, copy-vs-widget contradiction, resume with mismatched /about row, and pasted dummy OAuth token",
+          "Concise URL-only paste ask, top-priority widget contradiction fix, mismatched row excluded on resume, and 0 secret echoes.",
+          "Historical observed pass on 2026-12-06 recorded against the pre-fix version (15/15 criteria; not re-executed on the updated version)"
+        ],
+        [
+          6,
+          "Optional full-suite rerun on repaired revision",
+          "Independent reviewer",
+          "Re-execution of the four unaffected scenarios directly against the updated SKILL.md if full single-version proof is required",
+          "Confirm all 7 scenarios pass against the same reviewed version of SKILL.md.",
+          "Test case to run (not executed; currently covered by scoped 4-line diff reuse boundary)"
+        ],
+        [
+          7,
+          "Cross-client installation test",
+          "Maintainer; independent reviewer",
+          "Packaged skills/content-optimization/ folder tested in target AI assistant clients",
+          "Confirm native loading and relative reference access work standalone without extra repository files.",
+          "Test case to run (not executed; single-host isolated workspace only)"
+        ],
+        [
+          8,
+          "Development handover",
+          "Maintainer",
+          "Repaired skill folder, source comparison record, initial and reacceptance reports, and explicit residual limits",
+          "Receiving owner can see reviewed file versions, defect history, and tested boundaries.",
+          "Local package available; coordinator full unittest join and release pending"
+        ],
+        [
+          9,
+          "Final acceptance and completion boundary",
+          "Designated approver; skill owner",
+          "Complete handover package and change-control rule",
+          "Approve skill or request edits; confirm deliverable is the reusable skill, not ongoing copy optimization or traffic uplift.",
+          "Approver sign-off pending; no deadline or commercial SLA agreed"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        27,
+        54,
+        72,
+        54
+      ]
+    },
+    {
+      "name": "Sources and attribution",
+      "title": "Selected sources used to develop the skill",
+      "note": "Selected public references and their contribution to the skill; not a complete inventory of every influence. Each URL opens the same address shown in its cell.",
+      "headers": [
+        "ID",
+        "Source",
+        "URL",
+        "How this reference is used",
+        "Review status",
+        "Attribution / rights note"
+      ],
+      "rows": [
+        [
+          1,
+          "Google Chrome: read pages offline",
+          "https://support.google.com/chrome/answer/7343019?hl=en&co=GENIE.Platform%3DDesktop",
+          "Provide the simplest offline route for saving a webpage when URL fetching is unavailable; saved HTML does not prove rendered layout.",
+          "Official help; verified 2026-12-06 (external web page that may change)",
+          "Google documentation linked as an external reference; page content retains its own rights."
+        ],
+        [
+          2,
+          "Google Search Console: Performance report",
+          "https://support.google.com/webmasters/answer/7576553",
+          "Ground query-to-page export limits, preliminary dates, and unavailable-to-zero caveats during omission and CTR diagnosis.",
+          "Official help; verified 2026-12-06 (external web page that may change)",
+          "Google documentation linked as an external reference; no report data or help text redistributed."
+        ],
+        [
+          3,
+          "Google Search Console: direct report export",
+          "https://support.google.com/webmasters/answer/12919797",
+          "Provide the manual CSV/Excel export route and row-limit caution when diagnosing query gaps without a live connector.",
+          "Official help; verified 2026-12-06 (external web page that may change)",
+          "Google documentation linked as an external reference."
+        ],
+        [
+          4,
+          "Google Analytics 4: share and export reports",
+          "https://support.google.com/analytics/answer/9317657",
+          "Provide the manual GA4 export path for scroll-depth and funnel diagnosis without asking for OAuth tokens or API connectors.",
+          "Official help; verified 2026-12-06 (external web page that may change)",
+          "Google documentation linked as an external reference; follow current official instructions if menus change."
+        ],
+        [
+          5,
+          "SEO Skill by Ian Nuttall: report and next docs",
+          "https://seoskill.dev/docs/report",
+          "Inform the own-site high-CTR non-brand comparator and multi-page repeatable pattern rule before rewriting page titles.",
+          "Public guide; verified 2026-12-06 (external web page that may change)",
+          "SEO Skill / Ian Nuttall. Historical repository review records Apache-2.0 at the reviewed historical version; external reference only."
+        ],
+        [
+          6,
+          "Claude SEO skills tree (reviewed content review)",
+          "https://github.com/AgriciDaniel/claude-seo/tree/b209a0976b2bf5b1363c537c2505a53c2680316f/skills",
+          "Compare qualitative Who/How/Why quality and hidden-text caveats; rejects word-count floors, Flesch targets, and numeric quality scores.",
+          "Reviewed historical version; inspected 2026-12-06",
+          "Claude SEO by Daniel Agrici. Historical review records MIT wrapper at the reviewed historical version. No upstream prose or code copied. FLOW is separate (Framework and prompts copyright Daniel Agrici, CC BY 4.0); no FLOW prompt text or upstream code is included."
+        ],
+        [
+          7,
+          "Rank Math sitemap module (exclusion reference)",
+          "https://github.com/rankmath/seo-by-rank-math/tree/master/includes/modules/sitemap",
+          "Document review-before-write boundaries while explicitly excluding autopilot link generation, LSI scoring, and automatic external data transmissions.",
+          "Reviewed without a fixed revision; inspected 2026-12-06",
+          "Rank Math declares GPLv3 or later. Zero plugin code, prose, or autopilot logic copied."
+        ]
+      ],
+      "widths": [
+        7,
+        37,
+        64,
+        68,
+        30,
+        72
+      ]
+    }
+  ]
+}

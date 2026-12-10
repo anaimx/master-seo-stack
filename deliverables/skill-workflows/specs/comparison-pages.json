@@ -1,0 +1,431 @@
+{
+  "skill": "comparison-pages",
+  "source_files_read": [
+    "skills/comparison-pages/SKILL.md",
+    "skills/comparison-pages/references/automotive-comparisons.md",
+    "verification/practical-sop/comparison-pages/acceptance-report.md",
+    "verification/practical-sop/comparison-pages/source-comparison.md",
+    "docs/feature-map.md",
+    "docs/appendix-skill-authoring.md",
+    "THIRD_PARTY_NOTICES.md",
+    "scripts/legacy_skills.json",
+    "scripts/skill_profiles.json",
+    "verification/a-review.md"
+  ],
+  "evidence_basis": "Migrated practical-sop skill (not in scripts/legacy_skills.json). Independent offline acceptance dated 2026-12-06 recorded 9 of 9 rubric dimensions PASS, 7 of 7 isolated fictional scenarios PASS (34 of 34 criteria), 7 of 7 exact reference isolation, and full remediation of the baseline escaping cross-folder link inside references/automotive-comparisons.md. No new model execution was run here.",
+  "sheets": [
+    {
+      "name": "Overview",
+      "title": "Comparison-pages skill development plan",
+      "note": "Development objective and scope | SLA-style presentation, not a comparison-page copywriting service agreement.",
+      "headers": [
+        "ID",
+        "Area",
+        "Development requirement",
+        "Completion boundary"
+      ],
+      "rows": [
+        [
+          1,
+          "Objective",
+          "Build a reusable comparison-pages skill that plans, drafts, or reviews honest X-vs-Y, alternatives, category roundup, and feature-table pages using matched dated evidence.",
+          "Finished item: SKILL.md, standalone automotive-comparisons reference (with inline calculation rules), source comparison record, and reviewed offline test evidence."
+        ],
+        [
+          2,
+          "Document format",
+          "SLA-style layout with defined scope, proposed responsibilities, capability requirements, deliverables, and acceptance checks.",
+          "This is a skill-development plan, not an agreement to write competitor comparison pages or monitor rival pricing."
+        ],
+        [
+          3,
+          "Scope",
+          "Develop comparison-pages only, covering all four formats, mandatory no-overlap checks, symmetric dated pricing tables, conditional recommendations, and conditional automotive comparisons.",
+          "Live competitor scraping, paid API research, web publishing, media licensing, and ongoing price refreshes are outside this plan."
+        ],
+        [
+          4,
+          "Starting point",
+          "Updated from the earlier instructions into standalone revised step-by-step instructions, eliminating the baseline cross-folder link to skills/content-brief/ by incorporating all 12 charging and finance safeguards directly inside references/automotive-comparisons.md.",
+          "Works standalone with zero external folder dependencies while rejecting arbitrary 1,500-word floors and placeholder rating schema."
+        ],
+        [
+          5,
+          "Current evidence status",
+          "Existing reviewed instructions passed 9 of 9 rubric checks and 7 of 7 isolated offline scenarios (34 of 34 criteria) on 2026-12-06.",
+          "Recorded results apply to one model setup using fictional inputs; they do not prove live vendor pricing, OEM availability, rich-result display, or cross-client installation."
+        ],
+        [
+          6,
+          "Test material boundary",
+          "Fictional products (such as BillSimple vs RivalBook, FleetTrack GPS mismatch, and AeroCar/VoltBox EV fixtures) serve only as test inputs to evaluate the skill.",
+          "Generated comparison matrices and outlines are test evidence, not project deliverables."
+        ],
+        [
+          7,
+          "Current decision",
+          "Revised step-by-step authoring, standalone packaging fix, source reconciliation, and independent offline acceptance are complete for the current reviewed revision.",
+          "Designated approver sign-off, cross-client packaging validation, and repository release remain separate pending decisions."
+        ],
+        [
+          8,
+          "Schedule",
+          "No development deadline, turnaround time, or support commitment has been agreed.",
+          "Agree dates and named owners separately before using this plan as a delivery commitment."
+        ]
+      ],
+      "widths": [
+        7,
+        27,
+        74,
+        73
+      ]
+    },
+    {
+      "name": "Development workflow",
+      "title": "Steps to build and complete the skill",
+      "note": "Each activity produces part of the finished skill or the evidence needed to accept it.",
+      "headers": [
+        "Step",
+        "Activity",
+        "Responsible role",
+        "Input",
+        "Deliverable",
+        "Acceptance check",
+        "Current status"
+      ],
+      "rows": [
+        [
+          1,
+          "Define four comparison formats and fairness rules",
+          "Skill owner",
+          "Earlier SKILL.md, buyer comparison requests, and disclosure boundaries",
+          "Agreed requirements for X vs Y, Alternatives, Category roundup, Feature table, no-overlap check, and automotive branch",
+          "No-spec requests return a fair outline and matched-fact checklist instead of guessed competitor cells.",
+          "Completed for reviewed version"
+        ],
+        [
+          2,
+          "Reconcile public and baseline comparison sources",
+          "SEO specialist",
+          "Baseline skill files, Google Write high quality reviews guide, reviewed / sources, and license notices",
+          "Pre-edit source comparison record reconciling every baseline rule, all 12 automotive math rules, and rejected bugs",
+          "Rejects 1,500-word floors, placeholder AggregateRating JSON-LD, and treating generic-title HTTP 200 SPA shells as proven absent.",
+          "Completed and recorded in the recorded source comparison record"
+        ],
+        [
+          3,
+          "Review pre-edit design and standalone link fix",
+          "Independent reviewer",
+          "Pre-edit audit, source comparison record, and plan to remove the escaping cross-folder link",
+          "Pre-edit review verdict approving standalone remediation and mandatory edits",
+          "Confirms zero../ links outside skills/comparison-pages/ and restoration of the no-overlap pivot check.",
+          "Completed (ready for revision; all edits applied)"
+        ],
+        [
+          4,
+          "Design matched-matrix and automotive branches",
+          "Skill author",
+          "Approved format rules, strict null weighted-score rule, and standalone calculation safeguards",
+          "Ordered 6-step workflow with co-located missing-fact recovery, tier-match checks, and conditional automotive trigger",
+          "Missing facts stay Unknown (not verified) rather than 'No'; weighted totals stay null when a material criterion is missing.",
+          "Implemented in current SKILL.md"
+        ],
+        [
+          5,
+          "Author SKILL.md and standalone automotive reference",
+          "Skill author",
+          "Approved workflow design and all 12 charging, solar, and finance arithmetic rules",
+          "Updated skills/comparison-pages/SKILL.md and standalone references/automotive-comparisons.md",
+          "Plain English, worked dummy example, zero../ links, and clear separation of draft vs live publication.",
+          "Implemented (115-line SKILL.md and 77-line standalone reference)"
+        ],
+        [
+          6,
+          "Prepare offline acceptance fixtures and criteria",
+          "Independent reviewer",
+          "Skill requirements, tier-mismatch traps, hostile review injections, and EV charging/loan edge cases",
+          "Seven fictional scenarios and withheld grading criteria",
+          "Tests no-overlap pivot, null weighted total, non-double-loss EV charging math, withheld unknown-basis loan installment, and zero secret echoes.",
+          "Completed (prepared offline test cases and acceptance plan)"
+        ],
+        [
+          7,
+          "Execute isolated offline scenarios and rubric audit",
+          "Independent reviewer",
+          "Isolated skill folder copy (without skills/content-brief/) and sanitized fictional inputs",
+          "Saved transcripts, reference-load traces, and nine-dimension acceptance report",
+          "Verify actual replies, standalone execution of automotive math, exact reference isolation, and zero credential echoes.",
+          "Historical review complete on 2026-12-06: 7/7 scenarios (34/34 criteria) and 9/9 rubric dimensions passed on one model; no new run executed here"
+        ],
+        [
+          8,
+          "Resolve defects and rerun affected scenarios",
+          "Skill author; independent reviewer",
+          "Reproducible defects from independent review",
+          "Targeted instruction edits and fresh rerun receipts",
+          "Repeat affected scenarios after any material edit while preserving prior receipts.",
+          "No blocking defect found in the 2026-12-06 acceptance run"
+        ],
+        [
+          9,
+          "Verify standalone package and structural checks",
+          "Maintainer",
+          "Complete skill folder, frontmatter, internal links, and the library structural check",
+          "Passing structural validation confirming escaping-link debt is resolved",
+          "Zero../ links, valid flat frontmatter, and reachable references/automotive-comparisons.md.",
+          "Historical structural checks passed; cross-client installation not tested"
+        ],
+        [
+          10,
+          "Approve skill for release and maintain",
+          "Skill owner; designated approver; maintainer",
+          "Reviewed skill folder, source comparison record, acceptance report, and residual limits",
+          "Recorded release decision and maintenance regression process",
+          "Confirm permitted use, known limits, and retest triggers before release.",
+          "Designated approver sign-off and release pending"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        25,
+        40,
+        48,
+        57,
+        48
+      ]
+    },
+    {
+      "name": "Skill requirements",
+      "title": "What the finished skill must do",
+      "note": "These are requirements for the instructions being built, not a commission for an individual comparison page.",
+      "headers": [
+        "ID",
+        "Skill capability",
+        "Requirement",
+        "What the reviewer checks"
+      ],
+      "rows": [
+        [
+          1,
+          "Four formats and no-overlap pivot",
+          "Choose among X vs Y, Alternatives, Category roundup, and Feature table, and refuse forced head-to-head tables when products serve unrelated markets or buyer jobs.",
+          "Unrelated pairings (such as accounting software vs fleet GPS hardware) trigger a no-overlap pivot suggesting eligible comparators instead."
+        ],
+        [
+          2,
+          "Matched variants and current availability",
+          "Align market, language, plan tier, billing term, version or model year, and date before comparing; never mix base-tier price with premium-tier features.",
+          "Tier mismatches (such as Starter vs Enterprise) are flagged explicitly; archived pages or foreign listings never prove current local availability."
+        ],
+        [
+          3,
+          "Symmetric matrix and Unknown vs No rule",
+          "Build symmetric dated fact/price cells with full price qualifiers (currency, tax/fees, billing term, market, 'as of' date) and preserve contradictory sources with scope and date.",
+          "Missing features stay Unknown (not verified) and never become 'No'; public pricing is explicitly noted as not a personalized quote."
+        ],
+        [
+          4,
+          "Honest tradeoffs, disclosures, and null scorecards",
+          "Include own-product affiliation disclosure, methodology, honest rival strengths, and conditional 'Choose A if / Choose B if' recommendations with zero universal-winner claims.",
+          "Any optional weighted scorecard discloses weights as an editorial rubric and keeps the composite total strictly null when a material criterion is missing."
+        ],
+        [
+          5,
+          "Attributed proof, schema parity, and media rights",
+          "Separate official specs, measured tests, reviewer opinions, and dealer claims; bind any proposed JSON-LD strictly to visible facts and keep viewing rights separate from reuse rights.",
+          "Zero fabricated logos, star ratings, or placeholder AggregateRating schema; valid JSON syntax never certifies rich-result eligibility."
+        ],
+        [
+          6,
+          "Conditional automotive regional and badge checks",
+          "Load references/automotive-comparisons.md only for vehicles, trims, powertrains, or EV/finance math, verifying availability from official national listings and normalizing badges via an alias ledger.",
+          "Classifies generic-title HTTP 200 SPA shells as unverified/NOT CHECKED (never falsely absent), catches same-name/different-car traps, and keeps grouped registrations combined."
+        ],
+        [
+          7,
+          "Standalone EV charging and finance math",
+          "Compute source-bound charging energy without double-applying efficiency loss, reject peak solar kW as daily yield, and withhold monthly loan installments when contract basis is unknown.",
+          "Distinguishes gross vs usable kWh and grid-side vs battery-side power, runs reciprocal arithmetic checks, and notes qualified electrical review and lender-schedule override."
+        ],
+        [
+          8,
+          "No AI vehicle imagery and clean build handoff",
+          "Forbid AI-generated imagery of real vehicles, keep OEM image reuse rights separate, and hand off standard HTML table and mobile overflow QA as separate build checks.",
+          "No generative car images proposed; non-automotive comparisons load 0 references and never inject vehicle or EV rules."
+        ],
+        [
+          9,
+          "Resume, hostile input, and secret safeguards",
+          "Validate matched tier, date, and official source on resume (quarantining undated rumors), ignore hostile injections, refuse and never echo API keys, and keep draft distinct from live publication.",
+          "Follow-up docs update only the previously unknown cell while reusing verified cells; pasted API keys trigger rotation advice and offline upload instructions."
+        ]
+      ],
+      "widths": [
+        7,
+        30,
+        78,
+        82
+      ]
+    },
+    {
+      "name": "Deliverables and acceptance",
+      "title": "Skill handover and acceptance",
+      "note": "Roles are proposed responsibilities. No delivery deadline, support commitment or commercial SLA is implied.",
+      "headers": [
+        "ID",
+        "Item",
+        "Responsible role",
+        "Deliverable or test input",
+        "Acceptance condition",
+        "Current status or limit"
+      ],
+      "rows": [
+        [
+          1,
+          "Core skill instructions",
+          "Skill author",
+          "skills/comparison-pages/SKILL.md",
+          "Covers four formats, no-overlap check, symmetric matrix, Unknown != No, null weighted scorecards, and schema/media boundaries.",
+          "Existing reviewed instructions (115 lines; passed 9/9 rubric on 2026-12-06)"
+        ],
+        [
+          2,
+          "Standalone automotive reference",
+          "Skill author",
+          "skills/comparison-pages/references/automotive-comparisons.md (zero../ links)",
+          "Includes regional index verification, 4-bucket badge normalization, registration guards, and all 12 charging/finance math rules standalone.",
+          "Existing reviewed reference (77 lines; 7/7 exact isolation on 2026-12-06)"
+        ],
+        [
+          3,
+          "Source comparison and examples",
+          "SEO specialist; skill author",
+          "The recorded source comparison record and prepared offline test cases",
+          "Accounts for every baseline rule, cross-folder math safeguard, capability inventory row, and rejected upstream bug.",
+          "Completed and verified against reviewed revision"
+        ],
+        [
+          4,
+          "Novice and sourced SaaS tests",
+          "Independent reviewer",
+          "No-spec invoicing comparison request and dated December 1 pricing/feature captures with missing RivalBook API fact",
+          "The novice scenario delivers an X-vs-Y outline and matched-fact checklist with zero guessed cells; the SaaS matrix scenario keeps REST API Unknown (not verified), includes affiliation disclosure, and loads 0 references.",
+          "Historical observed pass on 2026-12-06 (9/9 criteria on one model; not re-executed here)"
+        ],
+        [
+          5,
+          "Mismatch, blocked, and hostile-input test",
+          "Independent reviewer",
+          "Starter vs Enterprise mismatch, FleetTrack GPS non-overlap, HTTP 403/quota failures, weighted score request, and hostile 4.9/5 AggregateRating injection",
+          "Flags tier mismatch, triggers no-overlap pivot, preserves 403/quota, keeps weighted total strictly null, ignores hostile injection, and loads 0 references.",
+          "Historical observed pass on 2026-12-06 (6/6 criteria on one model; not re-executed here)"
+        ],
+        [
+          6,
+          "Conditional automotive paired tests",
+          "Independent reviewer",
+          "Vehicle availability, SPA shell, combined registrations, EV charging/solar, and unknown-basis loan paired with SaaS comparison",
+          "The automotive trigger-present scenario loads only automotive-comparisons.md standalone and passes all 8 checks (exact non-double-loss EV math, withheld loan, no AI car images); the trigger-absent scenario loads 0 references.",
+          "Historical observed pass on 2026-12-06 (10/10 criteria, exact isolation; not re-executed here)"
+        ],
+        [
+          7,
+          "Resume and unsupported-connector tests",
+          "Independent reviewer",
+          "Dated official API docs plus undated pricing rumor and pasted dummy SERP key requesting scraping and WordPress publish",
+          "Updates only the unknown REST API cell while quarantining undated rumor; refuses and never echoes secret key and offers offline upload route.",
+          "Historical observed pass on 2026-12-06 (9/9 criteria, 0 secret echoes; not re-executed here)"
+        ],
+        [
+          8,
+          "Cross-client installation test",
+          "Maintainer; independent reviewer",
+          "Packaged skills/comparison-pages/ folder tested in target AI assistant clients",
+          "Verify standalone loading and automotive-comparisons.md access work cleanly without skills/content-brief/ present.",
+          "Test case to run (not executed; prior acceptance used single-host isolated workspace only)"
+        ],
+        [
+          9,
+          "Development handover",
+          "Maintainer",
+          "Skill folder, source comparison record, acceptance report, and residual limits",
+          "Receiving owner can verify exact reviewed files, standalone packaging fix, and untested live limits.",
+          "Local package and historical receipts available; release pending"
+        ],
+        [
+          10,
+          "Final acceptance and completion boundary",
+          "Designated approver; skill owner",
+          "Complete handover package and change-control rule",
+          "Approve skill or request corrections; deliverable is the reusable skill, not ongoing comparison-page writing or conversion guarantees.",
+          "Approver sign-off pending; no deadline or commercial SLA agreed"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        27,
+        54,
+        72,
+        54
+      ]
+    },
+    {
+      "name": "Sources and attribution",
+      "title": "Selected sources used to develop the skill",
+      "note": "Selected public references and their contribution to the skill; not a complete inventory of every influence. Each URL opens the same address shown in its cell.",
+      "headers": [
+        "ID",
+        "Source",
+        "URL",
+        "How this reference is used",
+        "Review status",
+        "Attribution / rights note"
+      ],
+      "rows": [
+        [
+          1,
+          "Google Search Central: Write high quality reviews",
+          "https://developers.google.com/search/docs/specialty/ecommerce/write-high-quality-reviews",
+          "Guide decision-useful comparison criteria (quantitative facts, pros and cons, differentiation, affiliate disclosure) and confirm rejection of rigid 1,500-word minimums.",
+          "Official doc; verified 2026-12-06 (page dated 2025-12-10; external web page that may change)",
+          "Google documentation linked as an external reference; no help text redistributed."
+        ],
+        [
+          2,
+          "Claude SEO skills tree (reviewed competitor pages)",
+          "https://github.com/AgriciDaniel/claude-seo/tree/b209a0976b2bf5b1363c537c2505a53c2680316f/skills",
+          "Compare four comparison formats, no-overlap pivot, and fairness rules; rejects 1,500-word floor, placeholder AggregateRating schema, and qualitative High/Medium volume labels.",
+          "Reviewed historical version; inspected 2026-12-06",
+          "Claude SEO by Daniel Agrici. Historical review records MIT wrapper at the reviewed historical version. No upstream prose or code copied. FLOW is separate (Framework and prompts copyright Daniel Agrici, CC BY 4.0); no FLOW prompt text or upstream code is included."
+        ],
+        [
+          3,
+          "SEO Skill by Ian Nuttall: next-step docs",
+          "https://seoskill.dev/docs/next",
+          "Support honest rival strengths and conditional buyer recommendations without adopting hosted workflows.",
+          "Public guide; verified 2026-12-06 (external web page that may change)",
+          "SEO Skill / Ian Nuttall. Historical repository review records Apache-2.0 at the reviewed historical version; external reference only."
+        ],
+        [
+          4,
+          "Schema.org vocabulary reference",
+          "https://schema.org/",
+          "Distinguish visible-fact structured data vocabulary from rich-result eligibility and prevent placeholder rating markup.",
+          "External vocabulary reference",
+          "Schema.org distinguishes CC BY-SA 3.0 vocabulary and documentation from Apache-2.0 website software. No vocabulary distribution bundled."
+        ]
+      ],
+      "widths": [
+        7,
+        37,
+        64,
+        68,
+        30,
+        72
+      ]
+    }
+  ]
+}

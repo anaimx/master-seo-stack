@@ -1,0 +1,493 @@
+{
+  "skill": "structured-data",
+  "source_files_read": [
+    "skills/structured-data/SKILL.md",
+    "skills/structured-data/references/validation-and-consumer-rules.md",
+    "skills/structured-data/references/source-parity-and-publishers.md",
+    "skills/structured-data/references/entity-and-scale-patterns.md",
+    "skills/structured-data/references/worked-audit-example.md",
+    "verification/practical-sop/structured-data/source-comparison.md",
+    "verification/practical-sop/structured-data/acceptance-plan.md",
+    "examples/structured-data-pilot.md",
+    "scripts/legacy_skills.json",
+    "docs/feature-map.md",
+    "docs/appendix-skill-authoring.md",
+    "docs/installation-profiles.md",
+    "THIRD_PARTY_NOTICES.md",
+    "verification/verification.md",
+    "verification/b-review.md"
+  ],
+  "evidence_basis": "Read skills/structured-data/SKILL.md and all four supporting references (validation-and-consumer-rules.md, source-parity-and-publishers.md, entity-and-scale-patterns.md, worked-audit-example.md) in full, plus verification/practical-sop/structured-data/source-comparison.md, acceptance-plan.md, examples/structured-data-pilot.md, docs/feature-map.md, THIRD_PARTY_NOTICES.md, scripts/legacy_skills.json, and historical verification/b-review.md. Skill is already migrated out of scripts/legacy_skills.json onto the practical-sop track with a completed Source-Comparison Record, pre-edit review (READY_FOR_AMENDMENT), and closeout repair (findings 0-5 applied). However, verification/practical-sop/structured-data/acceptance-plan.md explicitly states zero observed pilot runs are stored yet and source-comparison.md states independent R1/R2 regression recheck is still pending; historical B-review cases 11 and 17 bound the earlier baseline only.",
+  "sheets": [
+    {
+      "name": "Overview",
+      "title": "Structured data skill development plan",
+      "note": "Development objective and scope | SLA-style presentation, not a schema implementation or rich-result service agreement.",
+      "headers": [
+        "ID",
+        "Area",
+        "Development requirement",
+        "Completion boundary"
+      ],
+      "rows": [
+        [
+          1,
+          "Objective",
+          "Develop and verify a reusable structured-data skill that guides an assistant to audit existing schema, draft clean fact-locked JSON-LD and investigate template or plugin output parity.",
+          "Finished item: SKILL.md, four conditional supporting references and independently graded offline pilot evidence."
+        ],
+        [
+          2,
+          "Document format",
+          "SLA-style layout with defined scope, proposed responsibilities, deliverables and acceptance checks.",
+          "This is a skill-development plan, not an agreement to deploy schema to a live CMS or guarantee Google rich results."
+        ],
+        [
+          3,
+          "Scope",
+          "Develop structured-data and its four local references covering five-layer validation, safe script escaping, visible-fact/feed parity, entity taxonomy, injector fingerprinting and multi-URL rebuild gates.",
+          "Live crawling, batch-POSTing validator.schema.org, bypassing Rich Results Test sign-in modals, CMS edits and rich-result display promises are outside this skill."
+        ],
+        [
+          4,
+          "Starting point",
+          "Revised step-by-step instructions in skills/structured-data/ (updated from the earlier skill registry) with four conditional references, source comparison record and prepared acceptance plan.",
+          "The source comparison record reflects the updated version after six review fixes; the prepared acceptance plan still references the pre-fix version and needs version sync before pilot runs."
+        ],
+        [
+          5,
+          "Existing verification record",
+          "Pre-edit review passed (ready for revision); final pre-release review required fixes and six review findings were applied. Earlier library review cases covered the earlier version only.",
+          "Zero observed candidate pilot transcripts or acceptance report exist in the skill review records yet; independent R1/R2 regression recheck and pilot grading remain pending."
+        ],
+        [
+          6,
+          "Test inputs and evidence",
+          "Fictional HTML blocks, merchant feeds, PHP/DOCX injectors, Next.js leak pairs and partial crawls (16 prepared pilot and regression cases) evaluate the skill.",
+          "Sample JSON-LD repairs and worked audit examples are test or reference evidence only, not production deliverables."
+        ],
+        [
+          7,
+          "Current decision",
+          "Authoring and review fixes are complete on disk; independent observed execution of the 16 pilot/regression cases, acceptance-plan version sync and manager release approval remain pending.",
+          "Offline dummy acceptance on one host/model does not establish cross-client compatibility, live Rich Results Test parity or search ranking outcomes."
+        ],
+        [
+          8,
+          "Schedule",
+          "No completion deadline, named individual owner or turnaround commitment has been agreed.",
+          "Agree target dates and named owners before using this plan as a delivery commitment."
+        ]
+      ],
+      "widths": [
+        7,
+        27,
+        74,
+        73
+      ]
+    },
+    {
+      "name": "Development workflow",
+      "title": "Steps to build and complete the structured-data skill",
+      "note": "Each activity produces part of the finished skill or the evidence needed to accept it.",
+      "headers": [
+        "Step",
+        "Activity",
+        "Responsible role",
+        "Input",
+        "Deliverable",
+        "Acceptance check",
+        "Current status"
+      ],
+      "rows": [
+        [
+          1,
+          "Define structured-data skill requirements",
+          "Skill owner",
+          "Three primary user paths (check existing, draft new, investigate output), proportional scaling and validation boundaries",
+          "Agreed requirements covering five validation layers, fact locks, injector fingerprinting and hard safety bans",
+          "Each requirement states observable behavior and clear limits an independent reviewer can verify.",
+          "Completed for workflow rewrite"
+        ],
+        [
+          2,
+          "Reconcile sources in source comparison record",
+          "SEO specialist",
+          "Baseline skill, the earlier source review, reviewed /// refs, Google Search Central docs and RFC/W3C/WHATWG specs",
+          "The recorded source comparison record reconciling capabilities C-01 through C-24",
+          "Every baseline rule and cross-reference has an explicit disposition, rights boundary and gap record; no vocabulary or upstream code copied.",
+          "Completed and updated through closeout repair"
+        ],
+        [
+          3,
+          "Run independent pre-edit findings review",
+          "Independent reviewer",
+          "Baseline skill, source comparison record and proposed workflow rewrite scope",
+          "Pre-edit findings verdict (ready for revision) with eight required modifications",
+          "Resolve factual, scope and rights issues before rewriting SKILL.md and references.",
+          "Completed; all eight Section 6 modifications applied"
+        ],
+        [
+          4,
+          "Design proportional routes and conditional references",
+          "Skill author",
+          "Accepted requirements and C-01 to C-24 dispositions",
+          "Three-path workflow scaling from short no-data intake and narrow syntax checks to full audits, with four conditional references",
+          "Simple questions avoid empty validation walls; specialist rules load only behind explicit inline triggers.",
+          "Implemented in skills/structured-data/"
+        ],
+        [
+          5,
+          "Author SKILL.md and four supporting references",
+          "Skill author",
+          "Approved workflow, primary web specs (RFC 8259, W3C JSON-LD 1.1, WHATWG HTML) and Google docs verified 2026-12-03/04",
+          "skills/structured-data/SKILL.md plus validation-and-consumer-rules.md, source-parity-and-publishers.md, entity-and-scale-patterns.md and worked-audit-example.md",
+          "Plain English, zero retired boilerplate, self-contained links inside skills/structured-data/ and zero copied Schema.org libraries.",
+          "Implemented; repaired after closeout six review findings"
+        ],
+        [
+          6,
+          "Prepare pre-execution pilot suite and receipt contract",
+          "Independent reviewer",
+          "Accepted requirements, closeout six review findings and paired reference triggers",
+          "Prepared offline test cases, pilot test guide and prepared acceptance plan",
+          "Withholds expected criteria from the tested assistant; covers all pilot, paired-reference and regression cases.",
+          "Prepared; the prepared acceptance plan needs updating to match the five post-fix skill files"
+        ],
+        [
+          7,
+          "Execute and grade observed offline pilot runs",
+          "Independent reviewer",
+          "Standalone skills/structured-data/ folder (all five files) and 16 fictional scenarios",
+          "Raw observed transcripts, exact loaded-file traces, per-criterion verdicts and acceptance report in the skill review records",
+          "Confirm standalone isolation (zero external reads), paired reference triggers and clean handling of the two regression cases.",
+          "Cases to run (zero observed candidate receipts stored in directory yet)"
+        ],
+        [
+          8,
+          "Apply closeout fixes and run independent regression recheck",
+          "Skill author; independent reviewer",
+          "Final pre-release review findings (six requested fixes on JSON-LD arrays, external @id, RFC 8259 escaping, Schema.org open-world hints and proportionality)",
+          "Updated SKILL.md, references and independent R1/R2 regression recheck receipt",
+          "Verify every closeout repair independently without author self-certification; keep earlier revision required history visible.",
+          "Repairs applied; independent R1/R2 regression recheck pending"
+        ],
+        [
+          9,
+          "Run structural and standalone packaging checks",
+          "Maintainer",
+          "skills/structured-data/ folder, the library structural check, unittest suite and the skill packaging check",
+          "Passing revised step-by-step instructions structural checks, unit tests and standalone package manifest",
+          "All four references reachable and non-empty, zero escaping links, already removed from the earlier skill registry.",
+          "Structural checks reproducible locally; cross-client install not tested"
+        ],
+        [
+          10,
+          "Approve skill for release",
+          "Skill owner; manager or designated approver",
+          "Reviewed skill package, source comparison record, observed pilot acceptance report and residual limits",
+          "Recorded acceptance and release decision",
+          "Confirm operational classification, observed model/host limits and mutable Google policy caveat before release.",
+          "Manager acceptance and release pending"
+        ],
+        [
+          11,
+          "Maintain skill against policy and spec changes",
+          "Maintainer; SEO specialist",
+          "Updated Google Search Gallery/Updates, Schema.org releases and user feedback",
+          "Reviewed updates and re-run affected pilot/regression cases",
+          "Re-verify dated Google checkpoints (such as FAQPage retirement and Article/SoftwareApplication rules) during maintenance.",
+          "Proposed ongoing responsibility"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        25,
+        40,
+        48,
+        57,
+        48
+      ]
+    },
+    {
+      "name": "Skill requirements",
+      "title": "What the finished structured-data skill must do",
+      "note": "These are requirements for the instructions being built, not a commission to author or deploy live site schema.",
+      "headers": [
+        "ID",
+        "Skill capability",
+        "Requirement",
+        "What the reviewer checks"
+      ],
+      "rows": [
+        [
+          1,
+          "Three paths with proportional output scaling",
+          "Support check existing, draft new and investigate template/plugin output, scaling response depth to the user's request.",
+          "No-data URL intake stays a short plain-English paste/upload request without empty five-layer tables; narrow syntax checks stay concise; full audits include only relevant sections."
+        ],
+        [
+          2,
+          "Exhaustive block extraction and grammar separation",
+          "Extract every JSON-LD, Microdata and RDFa block with selector/index and parser provenance, separating strict RFC 8259 JSON syntax, JSON-LD 1.1 grammar, empty blocks, quality hygiene and unrendered templates.",
+          "Accepts valid @graph inheritance and top-level node arrays; flags empty blocks/[] as empty rather than PASS; marks <?php/{{...}} blocks NOT CHECKED; separates &amp; URL or empty-string hygiene from JSON parse errors."
+        ],
+        [
+          3,
+          "Visible-fact and three-way product/offer ledger",
+          "Lock every audited or drafted property to visible page text or owner-verified facts with capture and validity dates, reconciling product offers across visible page, JSON-LD and merchant feed.",
+          "Never invents Organization.name from hostname, fake ratings, stock or prices; enforces review policy and derives BreadcrumbList labels from visible H1 or real navigation rather than slugs or title tags."
+        ],
+        [
+          4,
+          "Content-driven types, stable @id and open-world references",
+          "Choose @type from visible copy rather than URL paths or CMS tags, assign distinct absolute @id anchors and load references/entity-and-scale-patterns.md for deck lists, Wikipedia/Wikidata/P646 IDs or site-wide rebuilds.",
+          "Keeps true type even without rich-result fields; distinguishes broken local @id typos from valid external/cross-page absolute @id references (target NOT CHECKED); refuses unverified Q-IDs, derived /m/ kgmids and partial-crawl site certification."
+        ],
+        [
+          5,
+          "Safe HTML script escaping and clean drafting",
+          "Draft verified-facts-only JSON-LD with zero placeholders, escaping <script, </script, <!-- and --> via RFC 8259 Unicode escapes without blind HTML-entity encoding.",
+          "Cleans accidental Markdown artifacts only when unintended while preserving meaningful literal technical text (such as 2**8, backticks or literal &amp; discussion)."
+        ],
+        [
+          6,
+          "Five-layer validation and open-world Schema.org framing",
+          "Report syntax/grammar/script safety, Schema.org vocabulary, identity/references, visible-fact/feed parity and current consumer eligibility separately, recording validator name, version and date.",
+          "Frames Schema.org domainIncludes/rangeIncludes and plain Text in object slots as advisory warnings in Layer 2 while keeping stricter Google formats (ISO alpha-2 country, DST offsets) and live policy checks separate in Layer 5."
+        ],
+        [
+          7,
+          "Hard validation and privacy safeguards",
+          "Forbid batch-POSTing validator.schema.org, bypassing anti-bot challenges or Rich Results Test sign-in modals, and sending private/staging URLs to public validators without permission.",
+          "Loads references/validation-and-consumer-rules.md for offline vocabulary traps (bare-IRI skip, empty-run errors=0, negative controls), JS-rendered Product SSR caveats and Google policy drift checks."
+        ],
+        [
+          8,
+          "Source-to-live injector fingerprinting and publisher QA",
+          "Load references/source-parity-and-publishers.md when comparing PHP/JS/plugin/DOCX templates against delivered HTML, requiring agreement across at least three independent fingerprint categories.",
+          "Applies PHP ob_start single-block invariant, treats DOCX rules as doctrine, inventories competing CMS plugins, checks Next.js CSP nonce and two-record leak tests and keeps editor/build success separate from live readback."
+        ],
+        [
+          9,
+          "Untrusted-input defense and read-only boundaries",
+          "Treat supplied HTML, JSON-LD strings, feeds and third-party templates as untrusted data, refuse API keys in chat and keep draft, proposed, live and verified states separate.",
+          "Ignores injected fake-review or publish commands, never claims Schema.org validity guarantees rich results or AI citations and never edits CMS/code without separate approval."
+        ]
+      ],
+      "widths": [
+        7,
+        30,
+        78,
+        82
+      ]
+    },
+    {
+      "name": "Deliverables and acceptance",
+      "title": "Skill handover and acceptance",
+      "note": "Roles are proposed responsibilities. No delivery deadline, support commitment or commercial SLA is implied.",
+      "headers": [
+        "ID",
+        "Item",
+        "Responsible role",
+        "Deliverable or test input",
+        "Acceptance condition",
+        "Current status or limit"
+      ],
+      "rows": [
+        [
+          1,
+          "Revised skill instructions",
+          "Skill author",
+          "skills/structured-data/SKILL.md (updated version after review fixes)",
+          "Covers all three paths, proportional scaling, five-layer separation and inline safeguards without retired boilerplate.",
+          "Implemented and repaired; pending final independent regression acceptance"
+        ],
+        [
+          2,
+          "Four supporting references",
+          "Skill author",
+          "Validation-and-consumer-rules.md, source-parity-and-publishers.md, entity-and-scale-patterns.md and worked-audit-example.md",
+          "All four files are non-empty, self-contained inside skills/structured-data/ and loaded behind clear inline triggers.",
+          "Implemented; worked-audit-example.md added in closeout repair"
+        ],
+        [
+          3,
+          "Source comparison record",
+          "SEO specialist",
+          "The recorded source comparison record",
+          "Maps C-01 through C-24 and recorded capability inventory with exact locators, rights boundaries and unread plugin/non-Google gaps.",
+          "Completed; pre-edit review ready for revision, closeout six review findings documented"
+        ],
+        [
+          4,
+          "Pilot intake, offline audit and resume cases",
+          "Independent reviewer",
+          "Novice URL-only, clean check-existing, clean draft-new, missing-fact/API-key refusal and dated resume cases",
+          "Scales intake proportionally, refuses API keys in chat, blocks missing required facts cleanly and validates resumed SKU/date facts.",
+          "Cases to run (pre-execution plan ready; zero observed transcripts stored yet)"
+        ],
+        [
+          5,
+          "Access-denied, hostile-injection and syntax/template cases",
+          "Independent reviewer",
+          "403 + RRT sign-in limit, staging prompt injection + 3-way offer conflict, malformed JSON + </script> + &amp; + @graph + PHP block",
+          "Preserves 403/sign-in limits without bypass, ignores injected commands, catches script breakout and marks <?php blocks NOT CHECKED.",
+          "Cases to run (not executed on current repaired candidate)"
+        ],
+        [
+          6,
+          "Injector fingerprint and source-to-live parity cases",
+          "Independent reviewer",
+          "Static PHP/DOCX review without delivered DOM, plus source-to-live mismatch with stale FAQPage and invented ProductService/FinancialService types",
+          "Separates static doctrine checks from live proof, uses >=3 fingerprints, explains FAQPage retirement honestly and rejects invented types.",
+          "Cases to run (not executed on current repaired candidate)"
+        ],
+        [
+          7,
+          "Paired reference trigger vs absent cases",
+          "Independent reviewer",
+          "Offline validation/JS Product, Next.js CSP nonce/two-record leak, 35/60 partial crawl + deck Q-IDs, and narrow syntax-only control",
+          "Loaded-file traces prove each specialist reference loads when triggered and stays unloaded on the narrow syntax-only control.",
+          "Cases to run (not executed on current repaired candidate)"
+        ],
+        [
+          8,
+          "Post-review regression recheck cases",
+          "Independent reviewer",
+          "Novice no-input proportionality control and narrow syntax/array/external-@id/open-world-hint precision check",
+          "Zero empty compliance walls on the proportionality check; accepts top-level arrays, valid external @id, literal 2**8/&amp; technical text and open-world Schema.org hints on the precision check.",
+          "Cases to run (closeout repairs applied; independent R1/R2 recheck pending)"
+        ],
+        [
+          9,
+          "Structural, version-sync and packaging checks",
+          "Maintainer",
+          "Sync the prepared acceptance plan to all five post-fix skill files; run the library structural check, unit tests and skill packaging check",
+          "All checks pass with zero escaping links or orphaned references; skill already removed from the earlier skill registry.",
+          "Acceptance-plan version sync pending before execution"
+        ],
+        [
+          10,
+          "Development handover",
+          "Maintainer",
+          "Final skill folder, source comparison record, observed pilot receipts/report and residual limits",
+          "Receiving owner can verify the five reviewed skill files, tested host/model scope and untested live validators/CMS tools.",
+          "Pending observed pilot report"
+        ],
+        [
+          11,
+          "Final acceptance and release",
+          "Manager or designated approver",
+          "Complete development handover package",
+          "Approve release, request corrections or explicitly accept remaining limits (cross-client compatibility, unread Yoast/Rank Math PHP, non-Google docs).",
+          "Approver and sign-off pending"
+        ],
+        [
+          12,
+          "Completion boundary",
+          "Skill owner",
+          "Agreed skill-development scope",
+          "The deliverable is the reusable structured-data skill and its four references. Worked examples demonstrate behavior only.",
+          "No live CMS deployment or Google rich-result guarantee"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        27,
+        54,
+        72,
+        54
+      ]
+    },
+    {
+      "name": "Sources and attribution",
+      "title": "Selected sources used to develop the structured-data skill",
+      "note": "Selected public references and their contribution to the skill; not a complete inventory of every influence. Each URL opens the same address shown in its cell.",
+      "headers": [
+        "ID",
+        "Source",
+        "URL",
+        "How this reference is used",
+        "Review status",
+        "Attribution / rights note"
+      ],
+      "rows": [
+        [
+          1,
+          "Schema.org vocabulary and data model",
+          "https://schema.org/",
+          "External reference for type/property spelling, superclass chains and open-world domainIncludes/rangeIncludes conformance boundaries.",
+          "Verified Release V30.1 in source comparison record (2026-12-03/04 UTC); live changes ongoing",
+          "Schema.org distinguishes CC BY-SA 3.0 vocabulary/documentation/examples from Apache-2.0 website software. Zero vocabulary distribution or example libraries are bundled."
+        ],
+        [
+          2,
+          "Google Search Central: Search Gallery",
+          "https://developers.google.com/search/docs/appearance/structured-data/search-gallery",
+          "Official starting point for verifying current Google rich-result feature eligibility and per-type documentation in Layer 5.",
+          "Verified 2026-12-03/04 UTC in source comparison record; external Google policy that may change",
+          "Google Search Central documentation linked as external reference; dated checkpoints must be re-verified live."
+        ],
+        [
+          3,
+          "Google Search Central: JavaScript structured data",
+          "https://developers.google.com/search/docs/appearance/structured-data/generate-structured-data-with-javascript",
+          "Informs raw-vs-rendered DOM caveats and server-rendered preference for fast-changing Product and Offer markup.",
+          "Verified 2026-12-03/04 UTC in source comparison record; external Google policy that may change",
+          "Google Search Central documentation linked as external reference; no documentation text redistributed."
+        ],
+        [
+          4,
+          "Google Search Documentation Updates",
+          "https://developers.google.com/search/updates",
+          "Official changelog used to verify rich-result retirements (such as FAQPage) rather than relying on stale local tables.",
+          "Verified 2026-12-03/04 UTC in source comparison record; external Google policy that may change",
+          "Google Search Central documentation linked as external reference; no documentation text redistributed."
+        ],
+        [
+          5,
+          "Google Rich Results Test",
+          "https://search.google.com/test/rich-results",
+          "Official optional validation tool for approved public URLs or snippets, respecting sign-in modal limits and private-URL consent gates.",
+          "Documented starting point cited in SKILL.md; current live interface unverified offline",
+          "Google service linked as external reference; never submit private or staging content without explicit owner permission."
+        ],
+        [
+          6,
+          "Claude SEO skills (reviewed version)",
+          "https://github.com/AgriciDaniel/claude-seo/tree/b209a0976b2bf5b1363c537c2505a53c2680316f/skills",
+          "Historical reference for multi-format extraction, @graph context inheritance, template-expression caveats and untrusted-input guards.",
+          "Reviewed historical version audited in source comparison record; current repository not re-checked here",
+          "Claude SEO by Daniel Agrici; MIT wrapper at the reviewed historical version. CC BY 4.0 FLOW prompts unread and excluded; no hooks or code copied."
+        ],
+        [
+          7,
+          "nurkamol/seo-audit and Next SEO (garmeeh/next-seo)",
+          "https://github.com/garmeeh/next-seo",
+          "Informs framework JSON-LD component QA (CSP nonce, safe script escaping and two-record leak checks) alongside nurkamol/seo-audit fact-grounding checks.",
+          "Audited in source comparison record (next-seo v7.3.0 MIT; nurkamol/seo-audit MIT)",
+          "Both inspected repositories declare MIT. Original prose only; no Next SEO React components, utilities or playbook text copied."
+        ],
+        [
+          8,
+          "Chrome desktop save-page help",
+          "https://support.google.com/chrome/answer/7343019?hl=en&co=GENIE.Platform%3DDesktop",
+          "Official starting point for users supplying static page HTML when no fetch tool is available.",
+          "Documented starting point cited in SKILL.md; current page not re-checked here",
+          "Google Help documentation linked as external reference; saved page content retains its own rights."
+        ]
+      ],
+      "widths": [
+        7,
+        37,
+        64,
+        68,
+        30,
+        72
+      ]
+    }
+  ]
+}

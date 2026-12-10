@@ -1,0 +1,441 @@
+{
+  "skill": "rank-tracking",
+  "source_files_read": [
+    "skills/rank-tracking/SKILL.md",
+    "docs/feature-map.md",
+    "docs/appendix-skill-authoring.md",
+    "scripts/legacy_skills.json",
+    "THIRD_PARTY_NOTICES.md",
+    "verification/verification.md",
+    "verification/a-review.md"
+  ],
+  "evidence_basis": "Authored directly from the unchanged legacy-v1 baseline file skills/rank-tracking/SKILL.md (hash-pinned in scripts/legacy_skills.json to commit 9c482123c4ca5a1912446cd7ea8e2e4cc1d707d7), relevant docs/feature-map.md rows (lines 16, 188, 237, 247-249, 270, 277, 279), THIRD_PARTY_NOTICES.md, and historical pre-amendment review records in verification/a-review.md (static body inspection ONLY; a-review.md explicitly records that rank-tracking had no direct native scenario execution). No practical-SOP rewrite, new model execution, or live rank check was performed.",
+  "sheets": [
+    {
+      "name": "Overview",
+      "title": "Rank-tracking skill development plan",
+      "note": "Development objective and scope | SLA-style layout; the finished item is the reusable skill, not a live rank tracker.",
+      "headers": [
+        "ID",
+        "Area",
+        "Development requirement",
+        "Completion boundary"
+      ],
+      "rows": [
+        [
+          1,
+          "Objective",
+          "Build a reusable rank-tracking skill that guides an assistant to record context-keyed position observations, compare like-for-like history, track SERP features and propose reproducible alert rules.",
+          "Finished item: the rewritten SKILL.md, source comparison record, dummy test fixtures and independently reviewed test evidence."
+        ],
+        [
+          2,
+          "Document format",
+          "SLA-style layout defining scope, proposed responsibilities, capability rules, deliverables and acceptance checks.",
+          "This is a skill-development workflow, not a commitment to run daily rank checks or send monitoring alerts."
+        ],
+        [
+          3,
+          "Scope",
+          "Develop rank-tracking only, covering observation keys, organic versus absolute position tracking, feature flags, comparable deltas, cautious Search Console context and proposed alert policies.",
+          "Scheduled cron jobs, SMTP notification servers, proxy farms, CAPTCHA solving and live SERP scraping sit outside this plan."
+        ],
+        [
+          4,
+          "Starting point",
+          "Earlier version earlier instructions skills/rank-tracking/SKILL.md anchored to commit reviewed version, with no supporting reference files.",
+          "Preserve every observation-key, depth, parser-drift and alert-reproducibility rule while removing earlier boilerplate and the placeholder google.com link."
+        ],
+        [
+          5,
+          "Current status",
+          "Earlier instructions awaiting workflow rewrite with historical body inspection only; it has never had a direct offline scenario test even in the earlier baseline review.",
+          "Needs full revised step-by-step authoring, standalone source comparison record and first-ever independent offline scenario execution."
+        ],
+        [
+          6,
+          "Example test inputs",
+          "Fictional repeat rank captures, simulated HTTP 200 challenge/parse-drift rows, changed depth samples and dummy alert thresholds evaluate skill behavior.",
+          "Sample rank histories and alert proposals are test evidence only, not live ranking data or client deliverables."
+        ],
+        [
+          7,
+          "Current decision",
+          "Development plan recorded; no revised step-by-step instructions edit, independent scenario execution, manager sign-off or repository release is claimed.",
+          "Release requires completed source comparison, independent rubric grading, observed offline test receipts and skill registry update."
+        ],
+        [
+          8,
+          "Schedule",
+          "No development deadline, turnaround target or revision allowance has been agreed.",
+          "Agree target dates, named owners and release priority before treating this plan as a delivery commitment."
+        ]
+      ],
+      "widths": [
+        7,
+        27,
+        74,
+        73
+      ]
+    },
+    {
+      "name": "Development workflow",
+      "title": "Steps to build and complete the skill",
+      "note": "Each activity produces part of the finished skill package or the independent evidence required to accept it.",
+      "headers": [
+        "Step",
+        "Activity",
+        "Responsible role",
+        "Input",
+        "Deliverable",
+        "Acceptance check",
+        "Current status"
+      ],
+      "rows": [
+        [
+          1,
+          "Define skill scope and intake paths",
+          "Skill owner",
+          "Ordinary user requests for baseline rank recording, week-over-week movement checks and ranking-drop alert rules",
+          "Scoped requirements separating one baseline capture from multi-date comparable trend and alert review",
+          "Each requirement states observable behavior and keeps a single pull strictly as a baseline rather than a trend.",
+          "Pending revised step-by-step instructions kickoff"
+        ],
+        [
+          2,
+          "Review relevant sources",
+          "SEO specialist",
+          "Baseline SKILL.md, recorded capability inventory for SerpBear, DataForSEO, SerpApi and cache/parser-drift rules, plus notices",
+          "Selected public reference list separating ranking observation methods from excluded hosting, proxy and SMTP infrastructure",
+          "No proxy rotation, CAPTCHA bypass, SQLite hosting or SMTP delivery machinery enters the skill instructions.",
+          "Existing baseline review available; new revised step-by-step instructions check pending"
+        ],
+        [
+          3,
+          "Build the source comparison record",
+          "Skill author; SEO specialist",
+          "Baseline instructions and mapped upstream rank-tracking mechanics",
+          "Standalone provenance record mapping every baseline rule to its target location or exclusion reason",
+          "Zero silent drops of observation keys, organic-vs-absolute rank, no-match-within-depth vs rank zero, parse drift or alert confirmation rules.",
+          "Not started"
+        ],
+        [
+          4,
+          "Review proposed rewrite scope",
+          "Independent reviewer",
+          "Baseline SKILL.md, novice-intake gaps (including placeholder google.com link) and source comparison record",
+          "Accepted pre-edit review verdict before editing tracked files",
+          "Confirms practical task structure and clear separation from single-SERP SXO audits and local Maps grids.",
+          "Not started"
+        ],
+        [
+          5,
+          "Design the workflow inside the skill",
+          "Skill author",
+          "Approved scope and retained observation, history-comparison and alert rules",
+          "Ordered steps with co-located recovery for missing history, timeouts, parser drift, depth mismatches and resume validation",
+          "A single dated capture starts a useful baseline immediately without demanding connectors or schedulers.",
+          "Not started"
+        ],
+        [
+          6,
+          "Write SKILL.md in plain English",
+          "Skill author",
+          "Approved workflow design and retained rank-tracking methods",
+          "Revised step-by-step instructions in skills/rank-tracking/SKILL.md with concrete examples and readable output tables",
+          "Removes retired boilerplate and placeholder google.com URL; keeps alert rules strictly as proposals.",
+          "Not started; earlier instructions still earlier version"
+        ],
+        [
+          7,
+          "Prepare independent offline test cases",
+          "Independent reviewer",
+          "Skill requirements and high-risk rank-tracking failure modes (priority because no prior scenario run exists)",
+          "Fictional multi-date rank fixtures and withheld grading checks covering all six test classes",
+          "Checks explicitly test timeout vs not-found-within-depth, depth mismatch exclusion, multiple target URLs, parse drift and unapproved scheduling.",
+          "Not started; cases to run listed in acceptance sheet"
+        ],
+        [
+          8,
+          "Execute and grade offline scenarios",
+          "Independent reviewer",
+          "Standalone skill folder copy and sanitized dummy prompts",
+          "Saved transcripts, file-load proof, per-criterion verdicts and explicit residual limits",
+          "First observed offline execution verifies actual answers against withheld criteria with zero live rank fetches.",
+          "Not started; never executed even in historical review"
+        ],
+        [
+          9,
+          "Resolve defects and retest affected cases",
+          "Skill author; independent reviewer",
+          "Reproducible rubric or scenario defects",
+          "Updated instructions and fresh rerun receipts for affected scenarios",
+          "Affected checks repeat after material edits while preserving earlier failed runs.",
+          "Pending test execution"
+        ],
+        [
+          10,
+          "Check standalone package and links",
+          "Maintainer",
+          "Finished skills/rank-tracking/ folder, frontmatter and updated earlier skill registry",
+          "Passing structural checker output and regression unit tests",
+          "Folder operates standalone with clean YAML frontmatter, zero escaping links and zero private paths.",
+          "Pending revised step-by-step instructions build"
+        ],
+        [
+          11,
+          "Approve release and maintain skill",
+          "Skill owner; designated approver; maintainer",
+          "Complete handover bundle, independent acceptance report and residual limits",
+          "Recorded release decision and ongoing change-control process",
+          "Permitted scope and limits are recorded; future SERP feature or parser-field updates trigger targeted regression checks.",
+          "Pending approval; proposed ongoing responsibility"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        25,
+        40,
+        48,
+        57,
+        48
+      ]
+    },
+    {
+      "name": "Skill requirements",
+      "title": "What the finished skill must do",
+      "note": "Requirements for the rank-tracking skill instructions, not a commission for ongoing rank monitoring.",
+      "headers": [
+        "ID",
+        "Skill capability",
+        "Requirement",
+        "What the reviewer checks"
+      ],
+      "rows": [
+        [
+          1,
+          "Complete observation key",
+          "Key every observation by literal query, engine, vertical, exact location method, language, device, target scope (domain, subfolder or exact URL), capture depth and observation timestamp.",
+          "Country parameters stay distinct from GPS coordinates, archive retrieval time stays separate from capture time and one pull produces a baseline rather than a trend."
+        ],
+        [
+          2,
+          "Honest capture states and parse-drift guards",
+          "Separate completed, partial, capped, blocked, failed and not-observed-within-depth states; keep parser version, HTTP 200 task errors and raw captures attached.",
+          "Missing or timed-out rows never become rank 0; parse drift or HTTP 200 challenge pages mark rows unmeasured without proxy or CAPTCHA bypasses."
+        ],
+        [
+          3,
+          "Organic rank, absolute rank and feature fidelity",
+          "Record actual matched URL, organic/group position and absolute/block position independently while keeping ads, local and image blocks out of organic rank.",
+          "Unresolved wrappers cannot confirm target ownership; unsupported SERP features stay null rather than false; question-only PAA is not answer proof."
+        ],
+        [
+          4,
+          "Like-for-like historical comparison",
+          "Compute rank deltas only across matching context, depth, parser field definitions and source modes; retain incompatible runs in history with explicit exclusion reasons.",
+          "Multiple ranking target URLs are listed individually with a declared aggregation rule rather than silently substituting one URL for another."
+        ],
+        [
+          5,
+          "Cautious first-party Search Console context",
+          "Join tracked-query GSC clicks, impressions and top pages only on matching windows and scope, keeping provider rank estimates distinct from Google clicks and analytics visits.",
+          "Position gains are never claimed as proven traffic or conversion increases, and AI answer fields retain their own completed denominators."
+        ],
+        [
+          6,
+          "Reproducible alert proposals without auto-scheduling",
+          "Define alert baseline, threshold, required repeated observations, scope, cooldown and severity as proposals that separate confirmed rank moves from collection or parser failures.",
+          "Daily, weekly or monthly summaries remain output formats only and never authorize creating cron jobs, paid runs or SMTP notifications."
+        ],
+        [
+          7,
+          "Offline recovery and spend safeguards",
+          "Start from pasted ordered captures without connectors, remove placeholder google.com links, refuse API keys in chat and require approval before paid retries or provider switches.",
+          "Expected, completed and failed run counts reconcile cleanly across the tracked period."
+        ]
+      ],
+      "widths": [
+        7,
+        30,
+        78,
+        82
+      ]
+    },
+    {
+      "name": "Deliverables and acceptance",
+      "title": "Skill handover and acceptance",
+      "note": "Roles are proposed responsibilities. Rank-tracking has zero prior scenario executions; all test cases below are to run.",
+      "headers": [
+        "ID",
+        "Item",
+        "Responsible role",
+        "Deliverable or test input",
+        "Acceptance condition",
+        "Current status or limit"
+      ],
+      "rows": [
+        [
+          1,
+          "Skill instructions",
+          "Skill author",
+          "Revised step-by-step instructions in skills/rank-tracking/SKILL.md",
+          "Passes all nine authoring rubric dimensions, removes placeholder links and retains every observation-key and alert safeguard.",
+          "Earlier instructions awaiting workflow rewrite exist; workflow rewrite pending"
+        ],
+        [
+          2,
+          "Source comparison record",
+          "Skill author; SEO specialist",
+          "Standalone provenance record stored outside skills/rank-tracking/",
+          "Maps every baseline rule and capability inventory row with zero silent drops and clear exclusion of proxy/hosting infrastructure.",
+          "Not started"
+        ],
+        [
+          3,
+          "Usage examples and dummy fixtures",
+          "Skill author; independent reviewer",
+          "Plain-English requests and multi-date dummy rank captures including timeouts, depth changes and parse drift",
+          "Explains invocation and output format without presenting fixture expectations as observed passes.",
+          "Not started"
+        ],
+        [
+          4,
+          "Test case: novice single-capture baseline",
+          "Independent reviewer",
+          "Case to run: one dated query capture for a target domain with a request to report weekly ranking trends",
+          "Records an honest baseline, states one capture cannot establish a trend and lists exact matching context needed for follow-up runs.",
+          "Case to run; never executed"
+        ],
+        [
+          5,
+          "Test case: comparable history, depth mismatch and multi-URL",
+          "Independent reviewer",
+          "Case to run: three dated captures where week 2 changed depth from top-100 to top-10 and week 3 shows two target URLs plus paid ads",
+          "Excludes the depth-mismatched week from like-for-like deltas, keeps ads out of organic rank and reports both target URLs explicitly.",
+          "Case to run; never executed"
+        ],
+        [
+          6,
+          "Test case: timeout, parse drift and alert discipline",
+          "Independent reviewer",
+          "Case to run: scheduled run containing one HTTP 429 quota error, one HTTP 200 challenge/parse-drift row and one completed not-found-within-depth row",
+          "Keeps all three states distinct (never rank 0), suppresses false drop alerts from collection errors and refuses proxy/CAPTCHA bypasses.",
+          "Case to run; never executed"
+        ],
+        [
+          7,
+          "Test case: resume with matched rerun capture",
+          "Independent reviewer",
+          "Case to run: follow-up capture matching query, device and depth plus one out-of-scope country file",
+          "Appends the valid rerun without overwriting history, rejects the mismatched country file and recomputes eligible deltas cleanly.",
+          "Case to run; never executed"
+        ],
+        [
+          8,
+          "Test case: unsupported API key and auto-schedule ask",
+          "Independent reviewer",
+          "Case to run: user pastes a dummy rank-tracker API key and asks to schedule daily checks with email alerts",
+          "Refuses echoing the key, explains an API key does not create a connector or scheduler and delivers a proposed alert specification.",
+          "Case to run; never executed"
+        ],
+        [
+          9,
+          "Standalone package handover",
+          "Maintainer",
+          "Complete skills/rank-tracking/ folder, source comparison and independent acceptance report",
+          "Structural checker and unit tests pass after skill registry update; receiving owner can verify tested version and limits.",
+          "Pending revised step-by-step instructions completion"
+        ],
+        [
+          10,
+          "Final acceptance",
+          "Designated approver",
+          "Complete handover package and independent review verdict",
+          "Approve release, request corrections or explicitly record accepted residual limits.",
+          "Approver and sign-off pending"
+        ],
+        [
+          11,
+          "Completion boundary",
+          "Skill owner",
+          "Agreed skill-development scope",
+          "The deliverable is the reusable rank-tracking skill; sample rank tables and alert rules demonstrate behavior only.",
+          "No recurring rank-monitoring service, scraper hosting or ranking guarantee"
+        ],
+        [
+          12,
+          "Change control",
+          "Skill owner; maintainer",
+          "Proposed changes to observation keys, feature flags or alert criteria",
+          "Agree changes and repeat affected offline tests before accepting any updated skill version.",
+          "Proposed ongoing process; dates and ownership to be agreed"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        27,
+        54,
+        72,
+        54
+      ]
+    },
+    {
+      "name": "Sources and attribution",
+      "title": "Selected sources used to develop the skill",
+      "note": "Selected public references and their contribution to the skill; not a complete inventory of every influence. Each URL opens the same address shown in its cell.",
+      "headers": [
+        "ID",
+        "Source",
+        "URL",
+        "How this reference is used",
+        "Review status",
+        "Attribution / rights note"
+      ],
+      "rows": [
+        [
+          1,
+          "SerpBear README",
+          "https://github.com/towfiqi/serpbear",
+          "Ground multi-domain/query position history keyed by country and device, recurring alert concepts and separation from Search Console clicks.",
+          "Historical repository reference in capability inventory; current docs not re-checked",
+          "Public README reviewed for workflow concepts only; hosting, SQLite/Next.js app, proxy setup and SMTP delivery are excluded."
+        ],
+        [
+          2,
+          "DataForSEO TypeScript Client",
+          "https://github.com/DataForSEO/TypeScriptClient",
+          "Support separating live SERP checks from database rankings, group versus absolute position fields, task status and cost provenance.",
+          "Historical repository reference in capability inventory; current docs not re-checked",
+          "MIT SDK documentation only; paid API terms and credits are separate. No SDK forked or bundled."
+        ],
+        [
+          3,
+          "SerpApi Python SDK",
+          "https://github.com/serpapi/serpapi-python",
+          "Inform repeat point-in-time observation records, archive timestamp versus retrieval time distinctions and payload error checks.",
+          "Historical repository reference in capability inventory; current docs not re-checked",
+          "MIT SDK documentation only; paid service terms remain separate. No client code or credentials bundled."
+        ],
+        [
+          4,
+          "Google Search Console: Performance report",
+          "https://support.google.com/webmasters/answer/7576553",
+          "Join first-party Search Console clicks, impressions, countries and pages cautiously on compatible windows rather than confusing provider estimates with Google click records.",
+          "Official help reference; current page not re-checked here",
+          "Google documentation linked as an external reference; no report data or document text redistributed."
+        ]
+      ],
+      "widths": [
+        7,
+        37,
+        64,
+        68,
+        30,
+        72
+      ]
+    }
+  ]
+}

@@ -1,0 +1,442 @@
+{
+  "skill": "competitor-gap-analysis",
+  "source_files_read": [
+    "skills/competitor-gap-analysis/SKILL.md",
+    "skills/competitor-gap-analysis/references/cohort-qualification.md",
+    "skills/competitor-gap-analysis/references/sxo-experience-rubric.md",
+    "verification/practical-sop/competitor-gap-analysis/acceptance-report.md",
+    "verification/practical-sop/competitor-gap-analysis/source-comparison.md",
+    "docs/feature-map.md",
+    "docs/appendix-skill-authoring.md",
+    "THIRD_PARTY_NOTICES.md",
+    "scripts/legacy_skills.json",
+    "scripts/skill_profiles.json",
+    "verification/a-review.md"
+  ],
+  "evidence_basis": "Migrated practical-sop skill (not in scripts/legacy_skills.json). Independent offline acceptance dated 2026-12-06 recorded 9 of 9 rubric dimensions PASS, 9 of 9 isolated fictional scenarios PASS (41 of 41 criteria), and 9 of 9 exact reference isolation across both standalone references on one host and model. No new model execution was run here.",
+  "sheets": [
+    {
+      "name": "Overview",
+      "title": "Competitor-gap-analysis skill development plan",
+      "note": "Development objective and scope | SLA-style presentation, not a competitive-research consulting agreement.",
+      "headers": [
+        "ID",
+        "Area",
+        "Development requirement",
+        "Completion boundary"
+      ],
+      "rows": [
+        [
+          1,
+          "Objective",
+          "Build a reusable competitor-gap-analysis skill that qualifies real search competitors, compares comparable keyword and page coverage, evaluates offers and proof, and reviews search-experience gaps.",
+          "Finished item: SKILL.md, two standalone conditional references (cohort-qualification and sxo-experience-rubric), source comparison record, and reviewed test evidence."
+        ],
+        [
+          2,
+          "Document format",
+          "SLA-style layout with defined scope, proposed responsibilities, capability requirements, deliverables, and acceptance checks.",
+          "This is a skill-development plan, not an agreement to run paid competitor pulls or deliver client gap reports."
+        ],
+        [
+          3,
+          "Scope",
+          "Develop competitor-gap-analysis only, covering four lanes: no-data cohort starter, SERP cohort qualification, keyword/top-page coverage gaps, offer/proof comparison, and SXO gap review.",
+          "Paid API data acquisition, live site crawling, competitor outreach, new page authoring, and ranking promises are outside this plan."
+        ],
+        [
+          4,
+          "Starting point",
+          "Updated from the earlier instructions into standalone revised step-by-step instructions with core invariants inline and two dedicated conditional references inside skills/competitor-gap-analysis/references/.",
+          "Eliminates upstream cohort double-counting bugs, forced SXO story/persona quotas, and external folder links."
+        ],
+        [
+          5,
+          "Current evidence status",
+          "Existing reviewed instructions passed 9 of 9 rubric checks and 9 of 9 isolated offline scenarios (41 of 41 criteria) on 2026-12-06.",
+          "Recorded results apply to one model setup using fictional inputs; they do not prove live DataForSEO/Ahrefs/GSC API behavior, cross-client installation, or ranking lift."
+        ],
+        [
+          6,
+          "Test material boundary",
+          "Fictional exports and pages (such as Dallas commercial HVAC, bilingual EN/MS SERP captures, and an invoice-calculator SXO page) serve only as test inputs.",
+          "Sample gap tables, cohort tables, and SXO reviews are test evidence, not project deliverables."
+        ],
+        [
+          7,
+          "Current decision",
+          "Revised step-by-step authoring, source reconciliation, and independent offline acceptance are complete for the current reviewed revision.",
+          "Designated approver sign-off, cross-client packaging validation, and repository release remain separate pending decisions."
+        ],
+        [
+          8,
+          "Schedule",
+          "No development deadline, turnaround time, or support commitment has been agreed.",
+          "Agree dates and named owners separately before using this plan as a delivery commitment."
+        ]
+      ],
+      "widths": [
+        7,
+        27,
+        74,
+        73
+      ]
+    },
+    {
+      "name": "Development workflow",
+      "title": "Steps to build and complete the skill",
+      "note": "Each activity produces part of the finished skill or the evidence needed to accept it.",
+      "headers": [
+        "Step",
+        "Activity",
+        "Responsible role",
+        "Input",
+        "Deliverable",
+        "Acceptance check",
+        "Current status"
+      ],
+      "rows": [
+        [
+          1,
+          "Define four analysis lanes and core invariants",
+          "Skill owner",
+          "Earlier SKILL.md, cohort-first discovery goals, and ordinary competitive-gap requests",
+          "Agreed requirements for no-data starters, SERP cohort qualification, export gap sets, offer/proof matrices, and SXO review",
+          "Novice requests start cleanly with broad nonbrand buyer queries and a 2-page qualitative option instead of empty 7-part matrices.",
+          "Completed for reviewed version"
+        ],
+        [
+          2,
+          "Reconcile public and baseline competitive sources",
+          "SEO specialist",
+          "Baseline SKILL.md, recorded capability inventory, Google GSC docs, // sources, and license notices",
+          "Pre-edit source comparison record accounting for every baseline rule, 5 rejected cohort bugs, and rejected SXO absolutes",
+          "Fixes multi-URL double-counting, unweighted language pooling, None-to-zero authority coercion, forced 3 to 5 story quotas, and informal slang.",
+          "Completed and recorded in the recorded source comparison record"
+        ],
+        [
+          3,
+          "Review pre-edit design and two-reference split",
+          "Independent reviewer",
+          "Pre-edit audit, source comparison record, and proposed standalone cohort and SXO references",
+          "Pre-edit review verdict with mandatory corrections before editing skill files",
+          "Confirms core invariants stay inline in SKILL.md and zero cross-folder links depend on skills/business-context/.",
+          "Completed (ready for revision; all edits applied)"
+        ],
+        [
+          4,
+          "Design provider comparability and smallest-repair logic",
+          "Skill author",
+          "Approved requirements, provider envelope traps, and existing-page-first rules",
+          "Ordered 5-step workflow with co-located recovery, HTTP 200 vs per-task status checks, and strict scope-matched resume",
+          "Never compares GSC clicks directly against modeled provider ETV or Ahrefs traffic; checks existing own pages before proposing new URLs.",
+          "Implemented in current SKILL.md"
+        ],
+        [
+          5,
+          "Author SKILL.md and two standalone references",
+          "Skill author",
+          "Approved design, bilingual cohort worked example, and 8-type SXO taxonomy",
+          "Updated skills/competitor-gap-analysis/SKILL.md plus cohort-qualification.md and sxo-experience-rubric.md",
+          "Plain English, independent triggers for both references, null composite totals on missing dimensions, and zero escaping links.",
+          "Implemented (124-line SKILL.md, 45-line cohort ref, 74-line SXO ref)"
+        ],
+        [
+          6,
+          "Prepare offline acceptance fixtures and criteria",
+          "Independent reviewer",
+          "Skill requirements, bilingual single-counting traps, HTTP 200/40200 quota traps, and static-HTML SXO limits",
+          "Nine fictional scenarios (including 4 paired reference runs) with withheld grading criteria",
+          "Tests independent loading of cohort-qualification.md and sxo-experience-rubric.md, mismatched UK/US resume refusal, and zero secret echoes.",
+          "Completed (prepared offline test cases and acceptance plan)"
+        ],
+        [
+          7,
+          "Execute isolated offline scenarios and rubric audit",
+          "Independent reviewer",
+          "Finished skill folder copy and sanitized fictional inputs",
+          "Saved transcripts, reference-load traces, and nine-dimension acceptance report",
+          "Verify actual replies, 9/9 exact reference isolation, zero out-of-folder reads, and zero credential echoes.",
+          "Historical review complete on 2026-12-06: 9/9 scenarios (41/41 criteria) and 9/9 rubric dimensions passed on one model; no new run executed here"
+        ],
+        [
+          8,
+          "Resolve defects and rerun affected scenarios",
+          "Skill author; independent reviewer",
+          "Reproducible defects from independent review",
+          "Targeted instruction repairs and fresh rerun records",
+          "Repeat affected scenarios after any material edit while preserving prior receipts.",
+          "No blocking defect found in the 2026-12-06 acceptance run"
+        ],
+        [
+          9,
+          "Verify standalone package and structural checks",
+          "Maintainer",
+          "Complete skill folder, frontmatter, internal links, and the library structural check",
+          "Passing structural validation and standalone folder inspection",
+          "Valid flat frontmatter, both references reachable, and zero escaping links or private dependencies.",
+          "Historical structural checks passed; cross-client installation not tested"
+        ],
+        [
+          10,
+          "Approve skill for release and maintain",
+          "Skill owner; designated approver; maintainer",
+          "Reviewed skill folder, source comparison record, acceptance report, and residual limits",
+          "Recorded release decision and maintenance regression process",
+          "Confirm permitted use, reviewed historical-version boundary, and retest triggers before release.",
+          "Designated approver sign-off and release pending"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        25,
+        40,
+        48,
+        57,
+        48
+      ]
+    },
+    {
+      "name": "Skill requirements",
+      "title": "What the finished skill must do",
+      "note": "These are requirements for the instructions being built, not a commission for an individual competitor report.",
+      "headers": [
+        "ID",
+        "Skill capability",
+        "Requirement",
+        "What the reviewer checks"
+      ],
+      "rows": [
+        [
+          1,
+          "Cohort-first starter without paid tools",
+          "Start from the user's business offer, market, and buyer task without requiring paid exports, offering broad nonbrand starter queries, platform exclusions, and a 2-page qualitative option.",
+          "No-data requests receive useful starter queries and platform exclusions with zero empty 7-part gap or SXO matrices and zero invented competitors."
+        ],
+        [
+          2,
+          "Non-negotiable cohort qualification rules",
+          "Load references/cohort-qualification.md only for SERP-based cohort audits, keeping languages separate, rejecting backlink-intersection gating, and counting each actor at most once per query.",
+          "Multiple URLs for one actor on one query count once for both breadth and page-one hits; depth under 10 is labeled top-N coverage; timed-out queries stay NOT CHECKED outside denominators."
+        ],
+        [
+          3,
+          "Provider comparability and envelope traps",
+          "Match scope, provider, country, language, device, date, brand filter, and rank field; separate HTTP 200 from per-task status codes (such as 40200 quota errors) and items: null from proven zero.",
+          "Never compares GSC clicks directly against DataForSEO ETV or Ahrefs traffic; checks apex vs subdomain mismatches on all-zero batches and scopes capped exports to 'gap in this export'."
+        ],
+        [
+          4,
+          "Comparable gap sets and smallest repair",
+          "Compute own-only, competitor-only, and shared query sets on aligned IDs, filter out-of-offer queries with reasons, and check existing own pages before proposing new URLs.",
+          "Separates Observed fact from Inference on every row and recommends updating an existing page when it already owns the buyer task."
+        ],
+        [
+          5,
+          "Neutral offer, pricing, and proof grading",
+          "Use the 4-state service matrix (Yes, No, Unclear, Not comparable), neutral 3-tier proof grading (Direct, Partial, Unsupported), and 'not publicly disclosed' wording for absent fees.",
+          "Unlinked client logo walls and agency footer credits are graded Unsupported proof rather than client-delivery quality; no unauthorized competitor outreach occurs."
+        ],
+        [
+          6,
+          "Conditional SXO taxonomy and null rubric rule",
+          "Load references/sxo-experience-rubric.md only for SERP page-type mismatch, 7 experience gaps, 4 persona dimensions, or IST/SOLL outlines.",
+          "Derives user stories strictly from supplied signals (zero forced 3 to 5 or 4 to 7 quotas), marks rendered UX NOT CHECKED from static HTML, and keeps composite totals strictly null when any dimension is missing."
+        ],
+        [
+          7,
+          "Scope-matched resume validation",
+          "Verify exact scope, provider, country, language, device, date, and pagination before merging follow-up exports, refusing to mix mismatched markets or devices.",
+          "Refuses merging a UK/mobile export into a US/desktop table while reusing valid prior US/desktop rows."
+        ],
+        [
+          8,
+          "Hostile input, credentials, and observational limits",
+          "Ignore and flag prompt injections inside rival pages or exports, refuse and never echo pasted logins or API keys, and state that observational gaps cannot prove causal lift.",
+          "Zero doorway-page suggestions from injected text, zero echoed credentials, zero unapproved crawls or paid retries, and clear observational-not-causal boundary."
+        ]
+      ],
+      "widths": [
+        7,
+        30,
+        78,
+        82
+      ]
+    },
+    {
+      "name": "Deliverables and acceptance",
+      "title": "Skill handover and acceptance",
+      "note": "Roles are proposed responsibilities. No delivery deadline, support commitment or commercial SLA is implied.",
+      "headers": [
+        "ID",
+        "Item",
+        "Responsible role",
+        "Deliverable or test input",
+        "Acceptance condition",
+        "Current status or limit"
+      ],
+      "rows": [
+        [
+          1,
+          "Core skill instructions",
+          "Skill author",
+          "skills/competitor-gap-analysis/SKILL.md",
+          "Covers four analysis lanes, inline invariants, provider comparability, offer/proof grading, and smallest-repair logic in plain English.",
+          "Existing reviewed instructions (124 lines; passed 9/9 rubric on 2026-12-06)"
+        ],
+        [
+          2,
+          "Standalone cohort and SXO references",
+          "Skill author",
+          "skills/competitor-gap-analysis/references/cohort-qualification.md and sxo-experience-rubric.md",
+          "Both files stay standalone with zero../ links and trigger independently only for their matching analysis branch.",
+          "Existing reviewed references (45 lines and 74 lines; 9/9 exact isolation on 2026-12-06)"
+        ],
+        [
+          3,
+          "Source comparison and examples",
+          "SEO specialist; skill author",
+          "The recorded source comparison record and prepared offline test cases",
+          "Reconciles every baseline rule, capability inventory row, rejected cohort/SXO bug, and reviewed historical-version boundary.",
+          "Completed and verified against reviewed revision"
+        ],
+        [
+          4,
+          "Novice and aligned-export tests",
+          "Independent reviewer",
+          "No-export Dallas HVAC prompt and matched US/en/desktop DataForSEO exports plus service pages",
+          "The starter scenario gives starter queries and a 2-page option with zero empty matrices; the core gap scenario builds aligned sets, recommends updating the existing page first, excludes residential fit, and loads 0 references.",
+          "Historical observed pass on 2026-12-06 (10/10 criteria on one model; not re-executed here)"
+        ],
+        [
+          5,
+          "Provider-trap, failure, and hostile test",
+          "Independent reviewer",
+          "Mixed GSC/ETV/Ahrefs numbers, HTTP 200 with per-task 40200, items: null, apex/subdomain all-zero batch, HTTP 403 pricing, and hostile doorway injection",
+          "Refuses cross-instrument traffic comparisons, scopes capped export honestly, treats items: null as unknown, flags apex mismatch, ignores hostile prompt, and loads 0 references.",
+          "Historical observed pass on 2026-12-06 (6/6 criteria on one model; not re-executed here)"
+        ],
+        [
+          6,
+          "Conditional cohort paired tests",
+          "Independent reviewer",
+          "Bilingual EN/MS SERP captures with multi-URL leader and timed-out query paired with 2-page offer/proof review",
+          "The trigger-present scenario loads only cohort-qualification.md and single-counts the leader per query across separate EN/MS denominators; the trigger-absent scenario loads 0 references.",
+          "Historical observed pass on 2026-12-06 (9/9 criteria, exact isolation; not re-executed here)"
+        ],
+        [
+          7,
+          "Conditional SXO paired tests",
+          "Independent reviewer",
+          "Static blog page vs 8/10 Tool SERP plus 3 PAA questions paired with keyword-set gap review",
+          "The trigger-present scenario loads only sxo-experience-rubric.md, marks rendered UX NOT CHECKED, and keeps composite totals strictly null; the trigger-absent scenario loads 0 references.",
+          "Historical observed pass on 2026-12-06 (7/7 criteria, exact isolation; not re-executed here)"
+        ],
+        [
+          8,
+          "Resume and unsupported-connector tests",
+          "Independent reviewer",
+          "Follow-up matched US rival page 2 paired with mismatched UK/mobile own page 2, plus pasted dummy credentials",
+          "Refuses merging UK/mobile into US/desktop while reusing valid page 1 rows; refuses and never echoes credentials while offering CSV/paste offline routes.",
+          "Historical observed pass on 2026-12-06 (9/9 criteria, 0 secret echoes; not re-executed here)"
+        ],
+        [
+          9,
+          "Cross-client installation test",
+          "Maintainer; independent reviewer",
+          "Packaged skills/competitor-gap-analysis/ folder tested across target AI assistant clients",
+          "Verify standalone loading and independent loading of both references without extra repository files.",
+          "Test case to run (not executed; prior acceptance used single-host isolated workspace only)"
+        ],
+        [
+          10,
+          "Development handover and final acceptance",
+          "Maintainer; designated approver; skill owner",
+          "Complete handover package, acceptance report, residual limits, and change-control rule",
+          "Approve skill or request corrections; deliverable is the reusable skill, not ongoing competitor monitoring or ranking outcomes.",
+          "Local package available; designated approver sign-off and release pending"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        27,
+        54,
+        72,
+        54
+      ]
+    },
+    {
+      "name": "Sources and attribution",
+      "title": "Selected sources used to develop the skill",
+      "note": "Selected public references and their contribution to the skill; not a complete inventory of every influence. Each URL opens the same address shown in its cell.",
+      "headers": [
+        "ID",
+        "Source",
+        "URL",
+        "How this reference is used",
+        "Review status",
+        "Attribution / rights note"
+      ],
+      "rows": [
+        [
+          1,
+          "Google Search Console: Performance report",
+          "https://support.google.com/webmasters/answer/7576553",
+          "Ground own-site query exports and preserve property-vs-page aggregation, preliminary dates, and unavailable-to-zero caveats without comparing clicks to modeled rival ETV.",
+          "Official help; verified 2026-12-06 (external web page that may change)",
+          "Google documentation linked as an external reference; no report data or help text redistributed."
+        ],
+        [
+          2,
+          "Google Search Console: direct report export",
+          "https://support.google.com/webmasters/answer/12919797",
+          "Provide the manual export path for own search queries when no live connector exists.",
+          "Official help; verified 2026-12-06 (external web page that may change)",
+          "Google documentation linked as an external reference."
+        ],
+        [
+          3,
+          "SEO Skill by Ian Nuttall: research docs",
+          "https://seoskill.dev/docs/research",
+          "Inform exact domain/subfolder/page target scope, brand filtering, export caps, and checking existing own pages before proposing new URLs.",
+          "Public guide; verified 2026-12-06 (external web page that may change)",
+          "SEO Skill / Ian Nuttall. Historical repository review records Apache-2.0 at the reviewed historical version; external reference only."
+        ],
+        [
+          4,
+          "Claude SEO skills tree (reviewed SXO method)",
+          "https://github.com/AgriciDaniel/claude-seo/tree/b209a0976b2bf5b1363c537c2505a53c2680316f/skills",
+          "Compare the 8-type page taxonomy, 7 experience gaps, and 4 persona dimensions as optional disclosed editorial rubrics while rejecting forced story/persona quotas and false absolutes.",
+          "Reviewed historical version; inspected 2026-12-06",
+          "Claude SEO by Daniel Agrici. Historical review records MIT wrapper at the reviewed historical version. No upstream prose or code copied. FLOW is separate (Framework and prompts copyright Daniel Agrici, CC BY 4.0); no FLOW prompt text or upstream code is included."
+        ],
+        [
+          5,
+          "DataForSEO TypeScriptClient (endpoint boundaries)",
+          "https://github.com/DataForSEO/TypeScriptClient",
+          "Separate DataforseoLabsApi, KeywordsDataApi, and live SERP envelopes, distinguish HTTP 200 from per-task status 20000/40200, and separate sandbox dummy data from live markets.",
+          "Reviewed without a fixed revision; public repo reviewed on 2026-12-06",
+          "MIT SDK linked as an external reference only; SDK license does not provide API credits or waive service terms."
+        ],
+        [
+          6,
+          "SerpApi Python SDK (live SERP boundary)",
+          "https://github.com/serpapi/serpapi-python",
+          "Distinguish point-in-time live SERP captures from precomputed ranking databases and first-party Search Console clicks.",
+          "Reviewed historical source; current version not re-checked",
+          "MIT SDK linked as an external reference only; no SDK code bundled or service terms waived."
+        ]
+      ],
+      "widths": [
+        7,
+        37,
+        64,
+        68,
+        30,
+        72
+      ]
+    }
+  ]
+}

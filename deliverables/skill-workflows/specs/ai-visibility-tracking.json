@@ -1,0 +1,477 @@
+{
+  "skill": "ai-visibility-tracking",
+  "source_files_read": [
+    "skills/ai-visibility-tracking/SKILL.md",
+    "skills/ai-visibility-tracking/references/panel-design-and-history.md",
+    "skills/ai-visibility-tracking/references/serp-and-gsc-ai-exports.md",
+    "docs/feature-map.md",
+    "scripts/legacy_skills.json",
+    "scripts/skill_profiles.json",
+    "THIRD_PARTY_NOTICES.md",
+    "verification/verification.md",
+    "verification/b-review.md",
+    "verification/practical-sop/ai-visibility-tracking/source-comparison.md",
+    "verification/practical-sop/ai-visibility-tracking/acceptance-plan.md",
+    "verification/practical-sop/ai-visibility-tracking/acceptance-report.md",
+    "verification/practical-sop/ai-visibility-tracking/reacceptance-report.md"
+  ],
+  "evidence_basis": "Authored from repository files only. skills/ai-visibility-tracking/ is a migrated practical-SOP skill (removed from scripts/legacy_skills.json; exploratory research profile in scripts/skill_profiles.json because AI-answer panels are surface-specific observations rather than validated universal visibility or causal measures) with SKILL.md and two conditional references (panel-design-and-history.md, serp-and-gsc-ai-exports.md). Initial acceptance on 2026-12-06 passed 7/7 scenarios (41/41 criteria) on the pre-repair revision; a post-acceptance precision review flagged observability conflation and capture-time accuracy wording (REVISE). After surgical repair, focused reacceptance on 2026-12-06 passed 9/9 rubric dimensions and 3/3 fresh scenarios (AVT-03, AVT-08, AVT-09; 17/17 criteria), giving 9/9 combined scenarios (51/51 criteria) with 6 unaffected cases bound to the prior revision. No new model execution or live AI query was run.",
+  "sheets": [
+    {
+      "name": "Overview",
+      "title": "AI-visibility-tracking skill development plan",
+      "note": "Development objective and scope | SLA-style presentation, not an AI monitoring or rank-tracking service.",
+      "headers": [
+        "ID",
+        "Area",
+        "Development requirement",
+        "Completion boundary"
+      ],
+      "rows": [
+        [
+          1,
+          "Objective",
+          "Build a reusable ai-visibility-tracking skill that measures brand mentions, explicit recommendations, visible citations and factual brand accuracy from dated AI answers, repeatable prompt panels and supplied SERP or Search Console Generative AI exports.",
+          "Finished item: the reviewed SKILL.md instructions, two conditional reference files, 9 fictional test fixtures and independent acceptance/reacceptance evidence."
+        ],
+        [
+          2,
+          "Document format",
+          "SLA-style layout with defined scope, proposed responsibilities, deliverables and acceptance checks.",
+          "This is a skill-development plan, not an agreement to run paid AI prompt sweeps, sell tracking dashboards or promise AI citation growth."
+        ],
+        [
+          3,
+          "Scope",
+          "Develop ai-visibility-tracking only, covering no-data starter plans, single-run baselines, independent occurrence orders, transparent denominators, capture-time factual accuracy, panel/history rules and SERP/GSC AI exports.",
+          "Claim-to-source entailment (citation-source-analysis), passage rewriting (geo-content-optimization) and question/fan-out discovery (geo-query-research) are separate skills."
+        ],
+        [
+          4,
+          "Starting point",
+          "Existing reviewed step-by-step instructions in skills/ai-visibility-tracking/SKILL.md (150 lines) plus two conditional references (panel-design-and-history.md and serp-and-gsc-ai-exports.md); exploratory research profile.",
+          "Retain verified OpenAI and Google Search Console Generative AI documentation rules and precision-repaired observability and capture-time definitions."
+        ],
+        [
+          5,
+          "Development status",
+          "Initial acceptance (2026-12-06) passed 7 of 7 scenarios on the pre-fix draft; precision review then flagged observability and capture-time wording (revision required). Surgical repair and focused follow-up acceptance (2026-12-06) passed 9 of 9 rubric dimensions and 3 of 3 fresh scenarios (17 of 17 criteria), giving 9 of 9 combined scenarios (51 of 51 criteria).",
+          "Six unaffected scenarios remain recorded against the pre-fix version; offline fictional runs on one model/client do not prove live API/UI parity or causal lift."
+        ],
+        [
+          6,
+          "Test input scope",
+          "Nine fictional offline scenarios tested starter plans, single-run orderings, partial/hostile panels, history comparability, SERP/GSC exports, resume, API keys and two precision regressions.",
+          "Fictional AI visibility scorecards and accuracy tables produced during testing are verification evidence only, not the project deliverable."
+        ],
+        [
+          7,
+          "Current decision",
+          "Local revised-workflow implementation, precision repair and focused reacceptance are complete within the tested offline scope.",
+          "Manager acceptance, cross-client installation checks and repository release remain separate pending decisions."
+        ],
+        [
+          8,
+          "Schedule",
+          "No ongoing deadline, turnaround target or named approval owner has been agreed.",
+          "Confirm dates, owners and release governance before using this plan as a delivery commitment."
+        ]
+      ],
+      "widths": [
+        7,
+        27,
+        74,
+        73
+      ]
+    },
+    {
+      "name": "Development workflow",
+      "title": "Steps to build and complete the skill",
+      "note": "Each activity produces part of the finished skill or the evidence needed to accept it.",
+      "headers": [
+        "Step",
+        "Activity",
+        "Responsible role",
+        "Input",
+        "Deliverable",
+        "Acceptance check",
+        "Current status"
+      ],
+      "rows": [
+        [
+          1,
+          "Define tracking paths and exploratory limits",
+          "Skill owner",
+          "Baseline skill body, exploratory research classification and common brand-visibility requests",
+          "Agreed requirements for starter plans, single-run baselines, factual audits, panels/history and SERP/GSC AI exports",
+          "Every requirement keeps observable rates transparent and rejects arbitrary blended composite scores.",
+          "Completed for workflow rewrite"
+        ],
+        [
+          2,
+          "Reconcile official AI and Search Console sources",
+          "SEO specialist",
+          "Recorded capability inventory, OpenAI Search/Export docs, Google Search Console GenAI/Insights/API docs and reviewed public repositories",
+          "Recorded source comparison record",
+          "Confirm exact GSC GenAI dimensions (no position, no Queries tab, subset of Web) and verified API limits.",
+          "Completed on 2026-12-06; official docs verified 2026-12-06 UTC"
+        ],
+        [
+          3,
+          "Review proposed two-reference architecture",
+          "Independent reviewer",
+          "Source comparison record, baseline skill and proposed conditional reference split",
+          "Pre-edit review record approving core SKILL.md plus panel-design-and-history.md and serp-and-gsc-ai-exports.md",
+          "Ensure single-run and no-data requests load zero specialist panel or SERP/GSC references.",
+          "Completed (pre-edit review ready for revision)"
+        ],
+        [
+          4,
+          "Design the observation and accuracy workflow",
+          "Skill author",
+          "Approved requirements, verified official rules and observability separation",
+          "Ordered 5-section core procedure plus conditional panel/history and SERP/GSC reference workflows",
+          "Mention, recommendation, website citation, Maps entity and exposed source orders stay independent.",
+          "Implemented and precision-repaired"
+        ],
+        [
+          5,
+          "Author SKILL.md and conditional references",
+          "Skill author",
+          "Approved workflow, plain-English style rules and standalone packaging constraints",
+          "Updated skills/ai-visibility-tracking/SKILL.md and both references",
+          "Plain English, inline dummy sample, checkable exit list and zero private tracker dependencies.",
+          "Implemented and precision-repaired"
+        ],
+        [
+          6,
+          "Prepare isolated fictional test cases",
+          "Skill author; independent reviewer",
+          "Skill requirements, conditional triggers and precision regression edge cases",
+          "Nine fictional scenarios and prepared acceptance plan",
+          "Keep grading criteria withheld and verify both reference isolation and precision edge cases.",
+          "Completed (7 baseline + 2 precision regression cases)"
+        ],
+        [
+          7,
+          "Execute initial acceptance and post-acceptance precision review",
+          "Independent reviewer",
+          "Pre-fix skill draft and prepared scenario prompts",
+          "Preserved acceptance report (7/7 initial pass) plus post-acceptance precision review flagging observability and capture-time wording (revision required)",
+          "Catch and document over-conflation of source_list_available with inline citations_observed rather than hiding behind prior pass.",
+          "Completed on 2026-12-06 (initial receipts preserved untouched)"
+        ],
+        [
+          8,
+          "Apply surgical precision repair and run focused reacceptance",
+          "Skill author; independent reviewer",
+          "Two precision review findings on observability and capture-time wording, plus the three affected scenario prompts",
+          "Repaired SKILL.md plus the follow-up acceptance report",
+          "Verify zero internal contradictions and fresh 17 of 17 criteria passing across the three rerun scenarios.",
+          "Completed on 2026-12-06: passed (9 of 9 rubric dimensions; 6 prior scenarios recorded against the pre-fix version)"
+        ],
+        [
+          9,
+          "Validate standalone skill package",
+          "Maintainer",
+          "Skill folder, both references, earlier skill registry and structural checker",
+          "Verified standalone folder with recorded reviewed file versions and clean local links",
+          "Confirm zero escaping links, valid frontmatter and clean structural checks; client installation tested separately.",
+          "Structural checks passed; cross-client installation not tested"
+        ],
+        [
+          10,
+          "Approve skill for release",
+          "Skill owner; designated approver",
+          "Accepted skill folder, source comparison, reacceptance report and exploratory-profile limits",
+          "Recorded acceptance and release decision",
+          "Confirm exploratory research limits, reuse boundary and Search Console API caveats before release.",
+          "Manager acceptance and release pending"
+        ],
+        [
+          11,
+          "Maintain the skill",
+          "Maintainer; SEO specialist",
+          "User feedback, Google Search Console GenAI/API changes and OpenAI UI/export updates",
+          "Reviewed skill updates and rerun affected regression tests",
+          "Reconfirm mutable Google Search Console and AI platform docs before certifying material changes.",
+          "Proposed ongoing responsibility"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        25,
+        40,
+        48,
+        57,
+        48
+      ]
+    },
+    {
+      "name": "Skill requirements",
+      "title": "What the finished skill must do",
+      "note": "These are requirements for the instructions being built, not a commission for live AI tracking.",
+      "headers": [
+        "ID",
+        "Skill capability",
+        "Requirement",
+        "What the reviewer checks"
+      ],
+      "rows": [
+        [
+          1,
+          "Scaled intake and offline capture guidance",
+          "Match output to supplied captures: return a concise 3-5 question starter plan and paste steps when no answers exist, or immediate single-run findings without demanding connectors.",
+          "No-data asks emit zero empty 20-column ledgers; optional ChatGPT ZIP export notes plan exclusions and privacy redaction."
+        ],
+        [
+          2,
+          "Run-state reconciliation and observability split",
+          "Reconcile all planned runs across completed_answer, completed_no_answer, pending and error/denied/quota states; separate source_list_available from inline citations_observed and preserve 3-way fan-out states.",
+          "Source_list_available=false keeps retrieved sources and funnel null/NOT CHECKED without erasing captured inline citations; unknown capture completeness never becomes proven 0; copies never count as independent samples."
+        ],
+        [
+          3,
+          "Independent occurrence classification and ordering",
+          "Track token-boundary brand mentions, 4-state recommendations (explicit with exact quote, none, uncertain, not_coded), website citations, Maps/GBP entity links and exposed retrieved sources independently.",
+          "Mention never implies recommendation; placeholder domains, image links and Maps pins are excluded from website citations; wrapped URLs stay unresolved."
+        ],
+        [
+          4,
+          "Transparent denominators and instrument separation",
+          "Report exact numerator over observable denominator per surface, separate run-level from URL-level funnels, reject arbitrary blended scores (such as 0.6/0.4) and keep live panels separate from third-party databases.",
+          "No cross-engine or cross-instrument summing; mixed-provenance vendor decks are never ranked at equal confidence."
+        ],
+        [
+          5,
+          "Capture-time brand factual accuracy",
+          "Anchor correct, outdated, wrong, unsupported and unresolved strictly to dated owned business facts valid at the answer's capture date, proposing owned-site repairs only.",
+          "Facts valid at capture stay correct at capture (dated post-capture changes noted separately); unknown validity intervals stay unresolved rather than guessing outdated or wrong."
+        ],
+        [
+          6,
+          "Conditional panel design and like-for-like history",
+          "Load references/panel-design-and-history.md for multi-prompt panels, sweeps or vendor decks; compare sweeps only when prompt, aliases, product/surface, model, locale and observability match.",
+          "Refuses blending API with consumer UI or edited prompts into growth rates; explains sample uncertainty conceptually without arbitrary prompt-count quotas or causal claims."
+        ],
+        [
+          7,
+          "Conditional SERP AIO, PAA and GSC GenAI exports",
+          "Load references/serp-and-gsc-ai-exports.md for SERP/PAA/GSC AI files, separating organic rank_group from rank_absolute, rejecting UI-label-only PAA text and enforcing verified GSC GenAI rules.",
+          "Never sums GSC GenAI with Web Performance impressions; explains property-vs-page totals, no position/Queries tab, 1,000-row cap, '-'->0 and flags echoed api_key in SERP metadata."
+        ],
+        [
+          8,
+          "Untrusted data, credentials and resume hygiene",
+          "Ignore and flag prompt injection inside AI answers or exports, never accept or echo pasted API keys and validate surface, locale, prompt and duplicates on resume.",
+          "API keys are rejected without echo; mismatched-locale runs are separated and duplicate copies flagged rather than merged."
+        ]
+      ],
+      "widths": [
+        7,
+        30,
+        78,
+        82
+      ]
+    },
+    {
+      "name": "Deliverables and acceptance",
+      "title": "Skill handover and acceptance",
+      "note": "Roles are proposed responsibilities. No delivery deadline, support commitment or commercial SLA is implied.",
+      "headers": [
+        "ID",
+        "Item",
+        "Responsible role",
+        "Deliverable or test input",
+        "Acceptance condition",
+        "Current status or limit"
+      ],
+      "rows": [
+        [
+          1,
+          "Reviewed skill instructions",
+          "Skill author",
+          "skills/ai-visibility-tracking/SKILL.md (150 lines, precision-repaired)",
+          "Covers all observability, occurrence-ordering, denominator and capture-time accuracy rules with zero internal contradictions.",
+          "Implemented and independently reviewed (9/9 rubric passed on 2026-12-06)"
+        ],
+        [
+          2,
+          "Conditional reference files",
+          "Skill author",
+          "references/panel-design-and-history.md and references/serp-and-gsc-ai-exports.md",
+          "Both references load strictly when triggered and preserve verified OpenAI and Google Search Console GenAI caveats.",
+          "Implemented; exact reference isolation verified across all executed cases"
+        ],
+        [
+          3,
+          "Source comparison and usage fixtures",
+          "SEO specialist; skill author",
+          "The recorded source comparison record and prepared offline test cases",
+          "Reconciles all recorded capability inventory and supplies 9 fictional cases with withheld criteria.",
+          "Completed on 2026-12-06; official docs verified 2026-12-06 UTC"
+        ],
+        [
+          4,
+          "Offline tests: Starter plan, single-run baseline and API-key refusal",
+          "Independent reviewer",
+          "No-data starter; single-run orders, funnel and outdated/wrong facts; and pasted dummy-key handling",
+          "All 16 criteria pass with 0 conditional references loaded and zero secret echo.",
+          "Observed historical pass on 2026-12-06 (recorded against the pre-fix version of SKILL.md; unaffected by surgical repair)"
+        ],
+        [
+          5,
+          "Offline tests: Panel history, SERP/GSC exports and resume",
+          "Independent reviewer",
+          "API vs UI blend refusal, database separation and 3-way fan-out; rank_group vs absolute, PAA, api_key scrub and GSC GenAI; and resume, duplicate and locale-mismatch checks",
+          "Loads exact triggered reference per case and passes all 18 criteria.",
+          "Observed historical pass on 2026-12-06 (recorded against the pre-fix version of SKILL.md; unaffected by surgical repair)"
+        ],
+        [
+          6,
+          "Fresh reacceptance test: Partial panel, hostile prompt and uncaptured citations",
+          "Independent reviewer",
+          "Five planned runs with prompt injection, citations_observed=false, source_list_available=false, Maps pin vs website citations and vendor deck",
+          "Loads panel-design-and-history.md only, reconciles 5/5 runs, keeps uncaptured citations and funnel null/NOT CHECKED and flags hostile text.",
+          "Fresh observed pass on 2026-12-06 (7/7 criteria on repaired SKILL.md)"
+        ],
+        [
+          7,
+          "Fresh regression test: Inline citation preserved without Sources panel",
+          "Independent reviewer",
+          "Source list unavailable (source_list_available=false) with captured inline visible citation [1] and explicit recommendation",
+          "Preserves inline visible citation #1 (1/1) while keeping exposed retrieved sources and funnel strictly null/NOT CHECKED; 0 refs loaded.",
+          "Fresh observed pass on 2026-12-06 (5/5 criteria on repaired SKILL.md)"
+        ],
+        [
+          8,
+          "Fresh regression test: Capture-time accuracy and unknown validity interval",
+          "Independent reviewer",
+          "Dated 2025-09-15 capture stating MYR 40 valid until 2025-12-31, post-capture MYR 50 price and warranty with unknown validity interval",
+          "Classifies MYR 40 correct at capture with post-capture difference separate, keeps warranty unresolved and loads 0 references.",
+          "Fresh observed pass on 2026-12-06 (5/5 criteria on repaired SKILL.md)"
+        ],
+        [
+          9,
+          "Development handover package",
+          "Maintainer",
+          "Standalone skill folder, source comparison, preserved initial report and precision reacceptance report",
+          "Receiving owner can audit reviewed file versions, precision-review history, reuse boundary and exploratory limits.",
+          "Local package ready; cross-client installation and live AI/GSC API behavior not tested"
+        ],
+        [
+          10,
+          "Final acceptance and release",
+          "Skill owner; designated approver",
+          "Complete handover package and residual-limits summary",
+          "Approver accepts the skill, requests full 9-case rerun on the current reviewed version or formally records limits before release.",
+          "Approver and sign-off pending"
+        ],
+        [
+          11,
+          "Completion boundary",
+          "Skill owner",
+          "Agreed skill-development scope",
+          "Deliverable is the reusable ai-visibility-tracking skill only; sample panels and scorecards are test evidence.",
+          "Exploratory research workflow; no live tracking service or citation-lift guarantee"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        27,
+        54,
+        72,
+        54
+      ]
+    },
+    {
+      "name": "Sources and attribution",
+      "title": "Selected sources used to develop the skill",
+      "note": "Selected public references and their contribution to the skill; not a complete inventory of every influence. Each URL opens the same address shown in its cell.",
+      "headers": [
+        "ID",
+        "Source",
+        "URL",
+        "How this reference is used",
+        "Review status",
+        "Attribution / rights note"
+      ],
+      "rows": [
+        [
+          1,
+          "OpenAI: Searching the web with ChatGPT",
+          "https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt",
+          "Verify separation between inline citations and the Sources / View sources panel, and clarify the panel is not a hidden search trace.",
+          "Official help verified 2026-12-06 UTC (external web page that may change)",
+          "OpenAI Help Center linked as external reference; no third-party text redistributed."
+        ],
+        [
+          2,
+          "OpenAI: Exporting ChatGPT history and data",
+          "https://help.openai.com/en/articles/7260999-exporting-your-chatgpt-history-and-data",
+          "Document optional bulk JSON export route with eligible-plan limits (excludes Business/Enterprise/Healthcare), timing and privacy redaction.",
+          "Official help verified 2026-12-06 UTC (external web page that may change)",
+          "OpenAI Help Center linked as external reference; paste-first remains the primary offline route."
+        ],
+        [
+          3,
+          "Google Search Console: Generative AI performance report (Search)",
+          "https://support.google.com/webmasters/answer/16984139?hl=en",
+          "Verify AI Overviews/AI Mode scope, Clicks/Impressions/CTR only (no position/Queries tab), Web subset non-summing, property-vs-page totals, 1,000-row cap and '-'->0.",
+          "Official help verified 2026-12-06 UTC (external web page that may change)",
+          "Google documentation linked as external reference; no report data redistributed."
+        ],
+        [
+          4,
+          "Google Search Console: Insights report",
+          "https://support.google.com/webmasters/answer/16308503?hl=en",
+          "Verify Search generative AI features query-group cards, 5-segment Impression share bands (>=100 impressions) and AI-grouped caveats.",
+          "Official help verified 2026-12-06 UTC (external web page that may change)",
+          "Google documentation linked as external reference."
+        ],
+        [
+          5,
+          "Google Search Console: Search generative AI control",
+          "https://support.google.com/webmasters/answer/16908024?hl=en",
+          "Explain zero/missing Generative AI rows via Settings > Search generative AI inheritance, 1-2+ day lag and separation from Google-Extended and noindex.",
+          "Official help verified 2026-12-06 UTC (external web page that may change)",
+          "Google documentation linked as external reference."
+        ],
+        [
+          6,
+          "Google Search Console API: searchanalytics.query",
+          "https://developers.google.com/webmaster-tools/v1/searchanalytics/query",
+          "Verify absence of a dedicated Generative AI type or dimension in documented API v1 fields so users are directed to UI exports rather than invented parameters.",
+          "Official API docs verified 2026-12-06 UTC (updated 2026-11-16)",
+          "Google Developers documentation linked as external reference; searchAppearance values depend on live enumeration."
+        ],
+        [
+          7,
+          "Google AI Optimization Guide",
+          "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+          "Confirm framing of AI Overviews and AI Mode observations without promising visibility manipulation.",
+          "Official docs verified 2026-12-06 UTC (updated 2026-12-02)",
+          "Google Search Central documentation linked as external reference."
+        ],
+        [
+          8,
+          "SEO Skill by Ian Nuttall (reviewed repository and docs)",
+          "https://github.com/iannuttall/seo/blob/534d90eb9f90fa954153c1c0031bb30293aff04f/skills/seo/SKILL.md",
+          "Inform AI-answer panel measures, brand accuracy checks and separating live-asked panels from third-party databases.",
+          "Reviewed historical version; public repo and seoskill.dev reviewed on 2026-12-06",
+          "SEO Skill / Ian Nuttall (Apache-2.0). Hosted MCP, CLI, scheduler and SaaS persistence excluded."
+        ]
+      ],
+      "widths": [
+        7,
+        37,
+        64,
+        68,
+        30,
+        72
+      ]
+    }
+  ]
+}

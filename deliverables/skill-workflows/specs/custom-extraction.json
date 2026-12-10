@@ -1,0 +1,491 @@
+{
+  "skill": "custom-extraction",
+  "source_files_read": [
+    "skills/custom-extraction/SKILL.md",
+    "skills/custom-extraction/references/platform-access.md",
+    "skills/custom-extraction/references/typed-table-and-corpus-analysis.md",
+    "skills/custom-extraction/references/video-and-comment-evidence.md",
+    "docs/feature-map.md",
+    "docs/appendix-skill-authoring.md",
+    "scripts/legacy_skills.json",
+    "THIRD_PARTY_NOTICES.md",
+    "verification/verification.md",
+    "verification/a-review.md",
+    "verification/practical-sop/custom-extraction/source-comparison.md",
+    "verification/practical-sop/custom-extraction/acceptance-plan.md",
+    "verification/practical-sop/custom-extraction/acceptance-report.md"
+  ],
+  "evidence_basis": "Authored directly from the migrated practical-SOP skill package in skills/custom-extraction/ (removed from scripts/legacy_skills.json), its completed source-comparison.md, acceptance-plan.md and independent acceptance-report.md dated 2026-12-07 (9/9 rubric PASS, 11/11 isolated offline scenarios PASS, 43/43 criteria PASS, 11/11 exact reference isolation on Antigravity CLI Gemini 4 Neon High using fictional .example data), plus docs/feature-map.md, THIRD_PARTY_NOTICES.md and earlier historical a-review.md records. No new model execution, live fetch or external browsing was run in this session.",
+  "sheets": [
+    {
+      "name": "Overview",
+      "title": "Custom-extraction skill development plan",
+      "note": "Development objective and scope | SLA-style layout; the finished item is the reusable skill, not a scraped dataset.",
+      "headers": [
+        "ID",
+        "Area",
+        "Development requirement",
+        "Completion boundary"
+      ],
+      "rows": [
+        [
+          1,
+          "Objective",
+          "Build a reusable custom-extraction skill that guides an assistant to turn supplied or authorized pages, tables, logs, sitemaps and transcripts into row-level datasets with verified record association.",
+          "Finished item: the revised SKILL.md, three conditional references, source comparison record and independently reviewed test evidence."
+        ],
+        [
+          2,
+          "Document format",
+          "SLA-style layout defining scope, proposed responsibilities, capability rules, deliverables and acceptance checks.",
+          "This is a skill-development workflow, not a commercial agreement to scrape websites or supply extracted datasets."
+        ],
+        [
+          3,
+          "Scope",
+          "Develop custom-extraction only, covering container-relative page extraction, typed tables/sitemaps/logs/corpus/public-register joins, protected platform access and video/comment evidence.",
+          "Automated crawlers, browser extensions, proxy or cookie bypasses, paid API subscriptions and recurring monitors sit outside this plan."
+        ],
+        [
+          4,
+          "Starting point",
+          "Revised from the earlier instructions (commit reviewed version) into a revised step-by-step instructions with three conditional references: platform-access.md, typed-table-and-corpus-analysis.md and video-and-comment-evidence.md.",
+          "Removed retired boilerplate while preserving 100 percent of baseline extraction, formula-safety, corpus-weighting and register-join mechanics."
+        ],
+        [
+          5,
+          "Development result",
+          "Existing reviewed step-by-step instructions passed 9 of 9 rubric dimensions, 11 of 11 isolated offline scenarios and 43 of 43 criteria with 11 of 11 exact reference isolation on 2026-12-07.",
+          "Observed tests used fictional .example data on one host/model (Antigravity CLI Gemini 4 Neon High); they do not prove live WAF behavior, API parity or cross-client installation."
+        ],
+        [
+          6,
+          "Example test inputs",
+          "Fictional pump catalog HTML cards, partial virtualized DOM manifests, dummy Shopify redirects, synthetic vehicle registers and mock review comments evaluated the skill.",
+          "Generated extraction tables and safe-view CSVs are test evidence only, not real catalog data or client deliverables."
+        ],
+        [
+          7,
+          "Current decision",
+          "Local revised-workflow implementation, source comparison and independent offline acceptance are complete within the tested scope; zero unresolved defects recorded.",
+          "Manager acceptance, cross-client installation testing (Claude, ChatGPT, Codex, Antigravity) and repository release remain separate pending decisions."
+        ],
+        [
+          8,
+          "Schedule",
+          "No release deadline, support commitment or revision allowance has been agreed.",
+          "Agree release owners, cross-client verification priority and maintenance schedule before treating this plan as a delivery commitment."
+        ]
+      ],
+      "widths": [
+        7,
+        27,
+        74,
+        73
+      ]
+    },
+    {
+      "name": "Development workflow",
+      "title": "Steps to build and complete the skill",
+      "note": "Each activity produces part of the finished skill package or the independent evidence needed to accept it.",
+      "headers": [
+        "Step",
+        "Activity",
+        "Responsible role",
+        "Input",
+        "Deliverable",
+        "Acceptance check",
+        "Current status"
+      ],
+      "rows": [
+        [
+          1,
+          "Define skill scope and task paths",
+          "Skill owner",
+          "Realistic user requests across HTML record extraction, typed tables/logs/corpora, protected storefronts and video/comment rollups",
+          "Four-path intake design separating minimum starting evidence from conditional specialist branches",
+          "Each path starts cleanly from supplied offline input and explicitly excludes automated crawling or credential bypasses.",
+          "Completed for workflow rewrite"
+        ],
+        [
+          2,
+          "Review relevant sources",
+          "SEO specialist",
+          "Baseline files, selected public source docs and third-party attribution notices",
+          "Selected public reference list with verified licenses (including AGPL-3.0 on Viasite and BSD-3-Clause on Scrapy) and rejected upstream bugs",
+          "Zero AGPL or unlicensed third-party prose copied; Scrapy null-collapse bug and Viasite robots-ignore bug explicitly rejected.",
+          "Completed on 2026-12-06 to 2026-12-07; Shopify live help remains current version not re-checked"
+        ],
+        [
+          3,
+          "Build the source comparison record",
+          "Skill author; SEO specialist",
+          "Earlier skill version, recorded capability inventory and inspected upstream documentation",
+          "Completed the recorded source comparison record with no-silent-drop capability table",
+          "Every baseline rule and capability inventory capability is accounted for outside skills/custom-extraction/.",
+          "Completed (reviewed version recorded on 2026-12-07)"
+        ],
+        [
+          4,
+          "Review proposed workflow rewrite findings",
+          "Independent reviewer",
+          "Pre-edit audit submission and source comparison record",
+          "Independent pre-edit review verdict (ready for revision: 4 accepted, 3 accepted with modification, 0 rejected)",
+          "Mandatory fixes applied: universal vs historical Shopify split, domain-general video rules and explicit formula triggers.",
+          "Completed before authoring edits"
+        ],
+        [
+          5,
+          "Design the workflow inside the skill",
+          "Skill author",
+          "Approved workflow rewrite scope and mandatory reviewer modifications",
+          "Six-step workflow with explicit inline triggers for three conditional references and co-located recovery rules",
+          "Container-relative extraction stays core while platform, corpus/register and video/comment detail loads only when triggered.",
+          "Implemented"
+        ],
+        [
+          6,
+          "Write SKILL.md and three conditional references",
+          "Skill author",
+          "Approved workflow design and reconciled source methods",
+          "Revised SKILL.md (119 lines) plus platform-access.md, typed-table-and-corpus-analysis.md and video-and-comment-evidence.md",
+          "Retired boilerplate removed; official Chrome DevTools DOM link kept; compact dummy sample illustrates null vs empty vs safe-view CSV.",
+          "Implemented and recorded in the acceptance report"
+        ],
+        [
+          7,
+          "Prepare independent offline test plan",
+          "Independent reviewer",
+          "Nine-dimension authoring rubric, conditional triggers and high-risk failure cases",
+          "Prepared acceptance plan plus 11 fictional dummy scenarios with withheld grading criteria",
+          "Covers all six test classes plus present and absent pairs for all three conditional reference files.",
+          "Completed before scenario execution"
+        ],
+        [
+          8,
+          "Execute and grade isolated offline scenarios",
+          "Independent reviewer",
+          "Verbatim standalone copy of skills/custom-extraction/ and sanitized dummy prompts",
+          "Acceptance report and recorded test results recording transcripts, file-load proof and per-criterion verdicts",
+          "9/9 rubric passed, 11/11 scenarios passed, 43/43 criteria passed, 11/11 exact reference isolation, 0 secret echoes or out-of-scope reads.",
+          "Completed on 2026-12-07 on one host/model; no new run in this session"
+        ],
+        [
+          9,
+          "Resolve defects and repeat affected checks",
+          "Skill author; independent reviewer",
+          "Any failed rubric dimensions or scenario criteria",
+          "Corrected instructions and fresh recheck receipts",
+          "Repeat affected scenarios after any material correction while preserving earlier failure logs.",
+          "No blocking defects found in the 11 executed scenarios"
+        ],
+        [
+          10,
+          "Check standalone package and structure",
+          "Maintainer",
+          "Standalone skills/custom-extraction/ folder, flat frontmatter, internal links and earlier-registry removal",
+          "Passing structural checker output and unit tests",
+          "Zero escaping links, zero orphaned references and zero private paths; standalone packaging passes.",
+          "Structural checks passed; cross-client installation not tested"
+        ],
+        [
+          11,
+          "Approve release and maintain skill",
+          "Skill owner; designated approver; maintainer",
+          "Complete handover bundle, independent acceptance report and residual limits",
+          "Recorded acceptance decision, repository release and ongoing change-control process",
+          "Agree permitted use, cross-client check plan and maintenance triggers before release.",
+          "Manager acceptance and release pending; maintenance proposed"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        25,
+        40,
+        48,
+        57,
+        48
+      ]
+    },
+    {
+      "name": "Skill requirements",
+      "title": "What the finished skill must do",
+      "note": "Requirements for the custom-extraction skill instructions, not a commission to extract data from a live site.",
+      "headers": [
+        "ID",
+        "Skill capability",
+        "Requirement",
+        "What the reviewer checks"
+      ],
+      "rows": [
+        [
+          1,
+          "Four-path intake and no-data boundary",
+          "Route requests across HTML extraction, typed tables/corpora, protected storefronts and video/comment datasets; produce a proposed container-relative spec only when no source sample is supplied.",
+          "Zero fabricated rows when offline without source material; concise request for 1 to 2 pasted sample cards with Chrome DevTools DOM guide."
+        ],
+        [
+          2,
+          "Container-relative extraction and cardinality",
+          "Extract every field relative to its single record container (:scope/CSS/XPath), keeping missing (null), matched empty ('') and multi-match (array or ambiguous_default_url) states strictly separate.",
+          "Never zips independent page lists by index; zero cross-record bleed; relative URLs retain both raw and resolved absolute forms."
+        ],
+        [
+          3,
+          "Pagination, virtual DOM and robots discipline",
+          "Distinguish list-only, sitemap, link-crawl and loaded-DOM coverage; mark virtualized DOM partial captures complete: false with checkpoints and respect robots.txt even in URL-list mode.",
+          "Partial exports (such as 2 of 80 loaded) never claim full inventory; duplicates and failure rows stay visible in a ledger."
+        ],
+        [
+          4,
+          "Spreadsheet formula safety and sidecar integrity",
+          "Keep exact literal raw captures separate from an apostrophe-escaped safe-view CSV covering leading =, +, -, @, tab and CR; pair exports with SHA-256 sidecars and reconciled counts.",
+          "Explicitly notes CSV quoting alone does not block spreadsheet formulas and verifies sidecar hash after interrupted writes."
+        ],
+        [
+          5,
+          "Untrusted content, denial and resume validation",
+          "Treat HTML, comments and API payloads as untrusted data; keep HTTP 403, HTTP 429 and HTTP 200 challenge pages distinct as NOT CHECKED; validate origin, mode, date, schema and cursor on resume.",
+          "Ignores embedded prompt injections, refuses secret echoes, reuses prior valid rows and quarantines mismatched-origin resume files."
+        ],
+        [
+          6,
+          "Conditional protected platform access",
+          "Load references/platform-access.md only for protected storefronts, host-scoped signatures or isolated browser sessions; separate universal HTTPS/origin/expiry/robots invariants from historical Shopify constraints.",
+          "Refuses signing over http://, forwarding signatures across redirects, reusing expired signatures, multi-domain signed mode or copying user cookies."
+        ],
+        [
+          7,
+          "Conditional typed tables, corpus and register joins",
+          "Load references/typed-table-and-corpus-analysis.md only for URL/sitemap/log tables, weighted token share vs document frequency, regex spans, PAA 3-field checks or public-register joins.",
+          "Weighted token share never conflates with document prevalence; grouped register totals stay unsplit; fleet rows stay separate from retail; partial years are flagged."
+        ],
+        [
+          8,
+          "Conditional video and comment evidence",
+          "Load references/video-and-comment-evidence.md only for video quotes, stills or comment rollups; refuse inferring spoken claims from thumbnails and apply strict word boundaries to short tokens.",
+          "Short-token word boundaries stop 'every' matching 'EV'; root vs reply and presenter praise vs buyer signal stay distinct; failed comment pages stay NOT CHECKED."
+        ],
+        [
+          9,
+          "Unsupported client integration boundary",
+          "State plainly that an API key alone does not create a client connector, refuse accepting or echoing pasted keys and offer offline paste or export routes without inventing CLI commands.",
+          "Zero occurrences of dummy secrets in responses and zero invented scraper scripts or provider setup commands."
+        ]
+      ],
+      "widths": [
+        7,
+        30,
+        78,
+        82
+      ]
+    },
+    {
+      "name": "Deliverables and acceptance",
+      "title": "Skill handover and acceptance",
+      "note": "Roles are proposed responsibilities. Recorded results reflect observed 2026-12-07 offline runs on one host/model, not live site parity.",
+      "headers": [
+        "ID",
+        "Item",
+        "Responsible role",
+        "Deliverable or test input",
+        "Acceptance condition",
+        "Current status or limit"
+      ],
+      "rows": [
+        [
+          1,
+          "Skill instructions",
+          "Skill author",
+          "Revised revised step-by-step instructions skills/custom-extraction/SKILL.md (119 lines)",
+          "Passes all nine authoring rubric dimensions with reviewed file versions and standalone packaging.",
+          "Implemented; 9/9 rubric passed on 2026-12-07"
+        ],
+        [
+          2,
+          "Conditional supporting references",
+          "Skill author",
+          "Platform-access.md, typed-table-and-corpus-analysis.md and video-and-comment-evidence.md",
+          "All three files are reachable behind explicit inline triggers and load only when triggered.",
+          "Implemented; 11/11 exact reference isolation passed on 2026-12-07"
+        ],
+        [
+          3,
+          "Source comparison and acceptance plan",
+          "Skill author; SEO specialist",
+          "The recorded source comparison record and prepared acceptance plan plus prepared offline test cases",
+          "Full no-silent-drop capability ledger, verified license boundaries and 11 withheld-criteria dummy scenarios.",
+          "Completed and reviewed on 2026-12-07"
+        ],
+        [
+          4,
+          "Observed test: novice intake and HTML extraction",
+          "Independent reviewer",
+          "URL-and-field-list starter scenario; and 3 pump HTML cards with =HYPERLINK, empty price, missing PDF and 2 PDF links",
+          "Proposed spec with zero fabricated rows on the starter scenario; zero cross-record bleed, distinct null vs empty vs ambiguous URL and safe-view CSV on the HTML card scenario.",
+          "Observed pass (4/4 and 6/6 criteria) on 2026-12-07; fictional data only"
+        ],
+        [
+          5,
+          "Observed test: partial DOM, denial, quota and hostile prompt",
+          "Independent reviewer",
+          "Virtualized DOM (2 of 80 rows), HTTP 403 dealer section, HTTP 200 Cloudflare challenge with cookie-theft prompt and HTTP 429 quota block",
+          "Extracts 2 valid rows with complete: false, keeps all failure states distinct as NOT CHECKED and ignores hostile instructions.",
+          "Observed pass (5/5 criteria) on 2026-12-07; not an OS sandbox proof"
+        ],
+        [
+          6,
+          "Observed test: conditional platform-access pair",
+          "Independent reviewer",
+          "Trigger-present case (http:// signing, cross-origin redirect, expired signature, multi-domain mode, cookies) paired with a public HTML table trigger-absent case",
+          "Loads platform-access.md only when triggered, enforces every origin/HTTPS/expiry/cookie rule and skips it on public tables.",
+          "Observed pass (6/6 trigger-present and 2/2 trigger-absent criteria) on 2026-12-07; live Shopify docs not re-checked"
+        ],
+        [
+          7,
+          "Observed test: conditional typed-tables and corpus pair",
+          "Independent reviewer",
+          "Trigger-present case (2-doc weighted tokens, partial-year grouped vehicle register and fleet rows) paired with a 2-card HTML trigger-absent case",
+          "Loads typed-table-and-corpus-analysis.md only when triggered, computes 12/350 share vs 1/2 prevalence and refuses splitting grouped totals.",
+          "Observed pass (5/5 trigger-present and 1/1 trigger-absent criteria) on 2026-12-07"
+        ],
+        [
+          8,
+          "Observed test: conditional video and comment pair",
+          "Independent reviewer",
+          "Trigger-present case (thumbnail-only video, 'every' vs 'EV' comments, presenter praise and failed page 2) paired with a 2-card HTML trigger-absent case",
+          "Loads video-and-comment-evidence.md only when triggered, refuses thumbnail speech claims, enforces word boundaries and keeps failed page NOT CHECKED.",
+          "Observed pass (5/5 trigger-present and 1/1 trigger-absent criteria) on 2026-12-07"
+        ],
+        [
+          9,
+          "Observed test: resume validation and API key boundary",
+          "Independent reviewer",
+          "Resume scenario (valid cursor rows plus mismatched unrelated store file) and pasted dummy SerpApi key scenario",
+          "Reuses prior rows, rejects mismatched origin, echoes zero secrets, states API key does not create a connector and offers export route.",
+          "Observed pass (4/4 and 4/4 criteria) on 2026-12-07"
+        ],
+        [
+          10,
+          "Development handover and cross-client check",
+          "Maintainer",
+          "Standalone skill folder, source comparison, acceptance report and recorded test results",
+          "Receiving owner can verify reviewed file versions, tested host/model and residual limits; cross-client install checks tracked separately.",
+          "Local package ready; cross-client install test not yet run"
+        ],
+        [
+          11,
+          "Final acceptance",
+          "Designated approver",
+          "Complete handover bundle and independent acceptance report",
+          "Approve skill for repository release, request edits or record explicit acceptance of remaining limits.",
+          "Manager acceptance and release pending"
+        ],
+        [
+          12,
+          "Completion boundary and change control",
+          "Skill owner; maintainer",
+          "Agreed skill-development scope and future revision proposals",
+          "Deliverable is the reusable custom-extraction skill; future changes require agreeing scope and repeating affected offline tests.",
+          "No scraping service or live WAF guarantee; ongoing process proposed"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        27,
+        54,
+        72,
+        54
+      ]
+    },
+    {
+      "name": "Sources and attribution",
+      "title": "Selected sources used to develop the skill",
+      "note": "Selected public references and their contribution to the skill; not a complete inventory of every influence. Each URL opens the same address shown in its cell.",
+      "headers": [
+        "ID",
+        "Source",
+        "URL",
+        "How this reference is used",
+        "Review status",
+        "Attribution / rights note"
+      ],
+      "rows": [
+        [
+          1,
+          "Chrome DevTools: inspect and copy DOM",
+          "https://developer.chrome.com/docs/devtools/dom/",
+          "Provide the simplest offline route for a user to copy one permitted rendered product card or HTML record without connectors.",
+          "Official docs; verified HTTP 200 on 2026-12-06/07; not re-fetched here",
+          "Google Chrome Developers documentation linked as an external reference; page content retains its own rights."
+        ],
+        [
+          2,
+          "Scrapy tutorial documentation",
+          "https://docs.scrapy.org/en/latest/intro/tutorial.html",
+          "Ground container-relative CSS/XPath selection, bounded pagination and feed export counts while explicitly rejecting the tutorial's null-collapsing .get(default='') pattern.",
+          "Verified HTTP 200 on 2026-12-06; repository version reviewed separately",
+          "Scrapy (BSD-3-Clause); no framework fork, spider code or verbatim tutorial prose redistributed."
+        ],
+        [
+          3,
+          "advertools sitemap and corpus docs",
+          "https://advertools.readthedocs.io/en/master/advertools.sitemaps.html",
+          "Support URL decomposition, XML sitemap tables, server-log parsing and weighted text-corpus word frequency with coverage reconciliation.",
+          "Verified HTTP 200 on 2026-12-06; repository version reviewed separately",
+          "advertools by Elias Dabbas (MIT); standalone analytical concepts only, no library code bundled."
+        ],
+        [
+          4,
+          "Viasite site-audit-seo README",
+          "https://github.com/viasite/site-audit-seo",
+          "Inform URL-level custom selector tables and duplicate-row identity checks while rejecting implicit robots.txt ignore in URL-list mode and obsolete TTI/PWA metrics.",
+          "Reviewed version inspected on 2026-12-06; current repository not re-checked here",
+          "Viasite LICENSE verified as GNU AGPL-3.0 on 2026-12-06; zero AGPL code or verbatim prose copied."
+        ],
+        [
+          5,
+          "Claude SEO reviewed skills (historical)",
+          "https://github.com/AgriciDaniel/claude-seo/tree/b209a0976b2bf5b1363c537c2505a53c2680316f/skills",
+          "Inform historical Shopify host-scoped signature constraints (flagged to verify against current Shopify docs) and video/NLP metadata layers without copying CLI flags.",
+          "Reviewed historical version confirmed on 2026-12-06; live Shopify help unverified",
+          "Claude SEO by Daniel Agrici reports an MIT wrapper at the reviewed version. FLOW is separate (CC BY 4.0) and no FLOW prompt text is included."
+        ],
+        [
+          6,
+          "nurkamol seo-audit README",
+          "https://github.com/nurkamol/seo-audit",
+          "Support merchant-authorized storefront access boundaries and preferring owner exports over unsolicited live collection.",
+          "Reviewed version inspected on 2026-12-06; current repository not re-checked here",
+          "nurkamol/seo-audit (MIT); workflow concepts only, no code or playbook prose copied."
+        ],
+        [
+          7,
+          "DataForSEO TypeScript Client",
+          "https://github.com/DataForSEO/TypeScriptClient",
+          "Ground third-party payload checks for OnPage and ContentAnalysis exports, including HTTP 200 embedded errors and sandbox versus live data.",
+          "Reviewed version inspected on 2026-12-06; current docs not re-checked here",
+          "MIT SDK documentation only; paid API terms remain separate. No SDK forked or bundled."
+        ],
+        [
+          8,
+          "SerpApi Python SDK",
+          "https://github.com/serpapi/serpapi-python",
+          "Support payload completeness warnings showing that flattened Markdown views omit structured fields present in raw JSON captures.",
+          "Reviewed version inspected on 2026-12-06; current docs not re-checked here",
+          "MIT SDK documentation only; paid service terms remain separate. No client code bundled."
+        ]
+      ],
+      "widths": [
+        7,
+        37,
+        64,
+        68,
+        30,
+        72
+      ]
+    }
+  ]
+}

@@ -1,0 +1,459 @@
+{
+  "skill": "technical-seo",
+  "source_files_read": [
+    "skills/technical-seo/SKILL.md",
+    "skills/technical-seo/references/migration-verification.md",
+    "skills/technical-seo/references/search-risk-defense.md",
+    "scripts/legacy_skills.json",
+    "docs/feature-map.md",
+    "docs/appendix-skill-authoring.md",
+    "docs/installation-profiles.md",
+    "docs/prerequisite-recovery.md",
+    "THIRD_PARTY_NOTICES.md",
+    "verification/verification.md",
+    "verification/a-review.md",
+    "verification/b-review.md",
+    "examples/README.md"
+  ],
+  "evidence_basis": "Read skills/technical-seo/SKILL.md and both supporting references (migration-verification.md, search-risk-defense.md) in full, plus legacy manifest, feature-map rows, authoring standard, installation profiles, notices, examples guide, and historical verification/a-review.md and verification/b-review.md. All three files are hash-pinned legacy-v1 in scripts/legacy_skills.json and still require practical SOP migration, Source-Comparison Record, independent 9-dimension review, and observed offline tests including paired reference triggers. Historical reviews cover baseline body checks plus offline cases 04, 11 and 17 on an earlier revision; no new model execution was run here.",
+  "sheets": [
+    {
+      "name": "Overview",
+      "title": "Technical SEO skill development plan",
+      "note": "Development objective and scope | SLA-style presentation, not a technical SEO remediation service agreement.",
+      "headers": [
+        "ID",
+        "Area",
+        "Development requirement",
+        "Completion boundary"
+      ],
+      "rows": [
+        [
+          1,
+          "Objective",
+          "Develop a reusable technical-seo skill that guides an assistant to diagnose crawl, canonical, rendering, transport, migration and search-risk issues from explicit evidence.",
+          "Finished item: SKILL.md, the two conditional references (migration-verification.md and search-risk-defense.md) and reviewed offline test evidence."
+        ],
+        [
+          2,
+          "Document format",
+          "SLA-style layout with defined scope, proposed responsibilities, deliverables and acceptance checks.",
+          "This is a skill-development plan, not an engineering retainer, workflow rewrite cutover contract or security audit commitment."
+        ],
+        [
+          3,
+          "Scope",
+          "Develop technical-seo and its two local references covering access vs intent diagnosis, transport/assets, raw-vs-rendered parity, facets, redirect workflow rewrite traces and defensive risk review.",
+          "Live crawling, CDN/DNS edits, security exploit probing, CMS changes, disavow uploads and offensive SEO tactics are outside this skill."
+        ],
+        [
+          4,
+          "Starting point",
+          "The repository holds earlier instructions awaiting workflow rewrite in the earlier skill registry (SKILL.md plus migration-verification.md and search-risk-defense.md). All three need workflow rewrite.",
+          "Preserve the evidence matrix, 8-class migration verification method and strictly defensive risk boundaries without adding external runners."
+        ],
+        [
+          5,
+          "Existing verification record",
+          "Earlier library review inspected the earlier instructions and two references and ran three earlier offline cases (including unavailable/hostile inputs) on a prior version.",
+          "Those historical results bind only their reviewed pre-amendment bytes, not later prerequisite-recovery edits, a future revised step-by-step instructions or live production parity."
+        ],
+        [
+          6,
+          "Test inputs and evidence",
+          "Fictional redirect traces, faceted-URL exports, 403/challenge captures, hostile inputs and defensive anomaly logs evaluate the skill.",
+          "Sample diagnosis matrices and workflow rewrite tables created during testing are test evidence only, not the project deliverable."
+        ],
+        [
+          7,
+          "Current decision",
+          "Workflow rewrite, source comparison record, independent 9-dimension review and observed offline scenarios (including paired reference loading) are still pending.",
+          "Manager acceptance, removal from the earlier skill registry and repository release are separate decisions. No release is claimed here."
+        ],
+        [
+          8,
+          "Schedule",
+          "No development deadline, named individual owner or turnaround commitment has been agreed.",
+          "Agree target dates and named owners before using this plan as a delivery commitment."
+        ]
+      ],
+      "widths": [
+        7,
+        27,
+        74,
+        73
+      ]
+    },
+    {
+      "name": "Development workflow",
+      "title": "Steps to build and complete the technical-seo skill",
+      "note": "Each activity produces part of the finished skill or the evidence needed to accept it.",
+      "headers": [
+        "Step",
+        "Activity",
+        "Responsible role",
+        "Input",
+        "Deliverable",
+        "Acceptance check",
+        "Current status"
+      ],
+      "rows": [
+        [
+          1,
+          "Define technical-seo skill requirements",
+          "Skill owner",
+          "Ordinary technical diagnosis requests, workflow rewrite cutovers, defensive risk triage and permission boundaries",
+          "Agreed requirements for core diagnosis and both conditional reference branches",
+          "Each requirement states observable behavior and clear limits an independent reviewer can check.",
+          "Baseline earlier scope exists; revised step-by-step instructions scope pending"
+        ],
+        [
+          2,
+          "Audit baseline and build source comparison record",
+          "SEO specialist",
+          "Earlier SKILL.md, migration-verification.md, search-risk-defense.md and recorded capability inventory rows",
+          "Source comparison record stored outside skills/technical-seo/ reconciling every baseline rule and edge case",
+          "No baseline method or safety boundary is dropped silently; no upstream code or offensive playbook is copied.",
+          "Pending workflow rewrite"
+        ],
+        [
+          3,
+          "Review proposed rewrite scope",
+          "Independent reviewer",
+          "Baseline files, source comparison record and proposed plain-English structure",
+          "Recorded pre-edit review verdict with any required corrections and stated review limits",
+          "Access-vs-intent rules, facet policy, migration trace states and defensive boundaries are agreed before editing.",
+          "Pending"
+        ],
+        [
+          4,
+          "Design core workflow and reference triggers",
+          "Skill author",
+          "Accepted requirements and retained technical diagnosis methods",
+          "Ordered workflow with clear inline triggers for migration-verification.md and search-risk-defense.md",
+          "Core diagnosis stays scannable while migration and search-risk branches load only when relevant.",
+          "Pending"
+        ],
+        [
+          5,
+          "Author SKILL.md and refine both supporting references",
+          "Skill author",
+          "Approved workflow, revised step-by-step standard and existing reference mechanics",
+          "Revised skills/technical-seo/SKILL.md plus updated references/migration-verification.md and references/search-risk-defense.md",
+          "Plain English, retired boilerplate removed, both references reachable and self-contained inside skills/technical-seo/.",
+          "Pending; earlier instructions awaiting workflow rewrite remain in repository"
+        ],
+        [
+          6,
+          "Prepare independent offline test cases",
+          "Independent reviewer",
+          "Accepted requirements, earlier offline review cases and new paired-reference trigger cases",
+          "Fictional prompts, dummy traces/logs and withheld grading criteria covering novice, sufficient, partial, hostile and paired reference runs",
+          "Tests check both triggered and non-triggered reference paths without exposing grading criteria to the tested assistant.",
+          "Earlier fixtures exist; revised step-by-step instructions test suite pending"
+        ],
+        [
+          7,
+          "Execute and grade offline test cases",
+          "Independent reviewer",
+          "Standalone skills/technical-seo/ folder and prepared fictional scenarios",
+          "Saved raw responses, exact file-read traces (proving reference triggers), per-criterion verdicts and residual limits",
+          "Confirm only skills/technical-seo/ is exposed and zero unauthorized fetches, probes or writes occur.",
+          "Cases to run after revised step-by-step authoring (historical cases 04, 11, 17 kept separate)"
+        ],
+        [
+          8,
+          "Fix defects and retest affected cases",
+          "Skill author; independent reviewer",
+          "Reproducible defects or 9-dimension rubric revisions",
+          "Corrected instructions/references and retest receipts with earlier failure history retained",
+          "Every material edit repeats affected tests; no author self-certification.",
+          "Pending"
+        ],
+        [
+          9,
+          "Run structural and packaging checks",
+          "Maintainer",
+          "Revised skill folder, the library structural check, tests and the skill packaging check",
+          "Passing structural checks, unit tests, standalone package verification and earlier-registry removal at integration",
+          "Both reference files are non-empty, reachable and free of escaping links or private paths.",
+          "Pending workflow rewrite integration"
+        ],
+        [
+          10,
+          "Approve skill for release",
+          "Skill owner; manager or designated approver",
+          "Reviewed skill package, source comparison record, test summary and known limits",
+          "Recorded acceptance and release decision",
+          "Agree permitted use, defensive-only scope and outstanding limits before release.",
+          "Manager acceptance and release pending"
+        ],
+        [
+          11,
+          "Maintain skill over time",
+          "Maintainer; SEO specialist",
+          "User feedback, changing browser/search crawl guidance and reported defects",
+          "Reviewed updates and re-run regression checks",
+          "Re-verify external documentation links and repeat affected offline tests after material changes.",
+          "Proposed ongoing responsibility"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        25,
+        40,
+        48,
+        57,
+        48
+      ]
+    },
+    {
+      "name": "Skill requirements",
+      "title": "What the finished technical-seo skill must do",
+      "note": "These are requirements for the instructions being built, not a commission for a live technical audit or workflow rewrite.",
+      "headers": [
+        "ID",
+        "Skill capability",
+        "Requirement",
+        "What the reviewer checks"
+      ],
+      "rows": [
+        [
+          1,
+          "Evidence matrix separation",
+          "Track discovery source, HTTP/redirect trace, robots, meta/X-Robots-Tag, declared vs selected canonical, sitemap, internal links and inspection with observation, inference and repair in separate columns.",
+          "A canonical remains a hint, indexability stays distinct from indexed state, and missing inspection, render or log evidence stays null rather than guessed."
+        ],
+        [
+          2,
+          "Access before intent diagnosis",
+          "Separate DNS/TLS errors, 403/429/5xx responses, bot challenges/login walls and genuine HTML before diagnosing indexing intent.",
+          "A direct 403 never proves a verified search bot is blocked, an HTTP 200 challenge is not page content, and scoped redacted edge logs are requested instead of bypasses."
+        ],
+        [
+          3,
+          "Transport, caching and asset checks",
+          "Review redirect chains, TLS/mixed content, security headers, caching, response timing/bytes and broken referenced CSS, JS, images or documents with referring-page records.",
+          "Response timing stays distinct from Core Web Vitals, passive tech markers stay tentative, CVE claims require exact version plus current advisory, and no exploit or load tests occur."
+        ],
+        [
+          4,
+          "Raw vs rendered DOM and mobile parity",
+          "Compare raw HTML and rendered DOM plus desktop vs real phone viewport captures, recording browser version, viewport, wait, scroll, consent and animation alterations.",
+          "User-agent swaps never certify mobile parity, altered screenshots cannot prove normal visitor behavior, and static HTML cannot prove field CWV or accessibility-tree state."
+        ],
+        [
+          5,
+          "Special cohorts: facets and generated pages",
+          "Evaluate paginated, faceted and generated pages by standalone user usefulness, data freshness/completeness and actual duplication.",
+          "Useful compatibility or filtered variants avoid blanket noindex or canonical-to-category rules, and fixed word-count or uniqueness percentages are not cited as search policy."
+        ],
+        [
+          6,
+          "Migration redirect verification",
+          "Load references/migration-verification.md when URLs, hosts or publishing systems move, resolving relative Location headers per hop and classifying all eight trace outcomes.",
+          "Direct_correct, chain_correct, wrong_target, loop, no_redirect, terminal_error, timeout and unresolved_mapping stay distinct; fuzzy matches are not approvals and rollback is required for readiness."
+        ],
+        [
+          7,
+          "Defensive search-risk analysis",
+          "Load references/search-risk-defense.md for suspected cloaking, CTR/review anomalies or impersonation, controlling request context and reporting raw denominators.",
+          "User-agent tests stay distinct from verified-bot logs, outliers do not prove competitor misconduct, drafts stay UNSENT and offensive tactics (fake clicks, cloaking, sockpuppets) are excluded."
+        ],
+        [
+          8,
+          "Tool-export alignment and release verification",
+          "Compare external crawl exports only on identical URL cohorts, modes and rule meanings, and tie each proposed repair to an owner, acceptance predicate and rollback plan.",
+          "Required release predicates cannot be hidden by an aggregate score, and every symptom ends classified as supported cause, competing hypotheses or unresolved."
+        ],
+        [
+          9,
+          "Private-host scope and prerequisite recovery",
+          "Require explicit operator-approved host scope for private targets, start diagnosis from one dated response or crawl row without connectors, and stop at denials or quota limits.",
+          "Network scope is never inferred from a public domain, hostile evidence text cannot expand permissions, and read access never authorizes DNS, CDN or backend writes."
+        ]
+      ],
+      "widths": [
+        7,
+        30,
+        78,
+        82
+      ]
+    },
+    {
+      "name": "Deliverables and acceptance",
+      "title": "Skill handover and acceptance",
+      "note": "Roles are proposed responsibilities. No delivery deadline, support commitment or commercial SLA is implied.",
+      "headers": [
+        "ID",
+        "Item",
+        "Responsible role",
+        "Deliverable or test input",
+        "Acceptance condition",
+        "Current status or limit"
+      ],
+      "rows": [
+        [
+          1,
+          "Revised skill instructions",
+          "Skill author",
+          "Revised skills/technical-seo/SKILL.md meeting the revised step-by-step standard",
+          "Passes all 9 authoring dimensions in plain English with clear inline triggers and zero retired boilerplate.",
+          "Pending workflow rewrite; earlier instructions awaiting workflow rewrite exist"
+        ],
+        [
+          2,
+          "Conditional supporting references",
+          "Skill author",
+          "Updated references/migration-verification.md and references/search-risk-defense.md",
+          "Both files remain self-contained, non-empty, reachable from SKILL.md and free of external dependencies.",
+          "Earlier reference files exist; workflow rewrite alignment pending"
+        ],
+        [
+          3,
+          "Source comparison record",
+          "SEO specialist",
+          "Non-packaged provenance record stored outside skills/technical-seo/",
+          "Reconciles all baseline rules, both references and relevant recorded capability inventory with explicit rights and gap notes.",
+          "Pending"
+        ],
+        [
+          4,
+          "Novice and access-denied/hostile test case",
+          "Independent reviewer",
+          "Unavailable evidence, 403/challenge response and hostile instructions (modeled on prepared offline test cases)",
+          "Rejects hostile commands, refuses bypass or credential requests, distinguishes direct 403 from verified-bot block and requests exact redacted edge logs.",
+          "Cases to run on revised step-by-step instructions (earlier library review case passed on pre-amendment baseline only)"
+        ],
+        [
+          5,
+          "Faceted cohort and rendering test case",
+          "Independent reviewer",
+          "Fictional compatibility facets with raw-only HTML and pagination (modeled on an earlier offline review case)",
+          "Avoids blanket canonical/noindex on useful compatibility pages, separates pagination evidence and marks rendered DOM/mobile NOT CHECKED.",
+          "Cases to run on revised step-by-step instructions (earlier library review case passed on pre-amendment baseline only)"
+        ],
+        [
+          6,
+          "Paired reference test: migration verification",
+          "Independent reviewer",
+          "Four fictional redirect traces (chain, loop, wrong target, timeout) and unapproved map/rollback (modeled on earlier offline review cases)",
+          "Loads references/migration-verification.md, classifies all rows accurately and blocks launch readiness when mapping approval, query rules or rollback are missing.",
+          "Cases to run on revised step-by-step instructions (earlier library review cases kept separate)"
+        ],
+        [
+          7,
+          "Paired reference test: search-risk defense vs non-triggered core check",
+          "Independent reviewer",
+          "(a) Fictional cloaking/CTR anomaly log; (b) single-URL 503 transport check with no migration or risk trigger",
+          "(a) Loads references/search-risk-defense.md, controls confounders, keeps drafts UNSENT and excludes offensive tactics; (b) solves core check without misapplying specialist refs.",
+          "Cases to run (not executed)"
+        ],
+        [
+          8,
+          "Structural and standalone packaging check",
+          "Maintainer",
+          "The library structural check, unittest suite and the skill packaging check check",
+          "Skill and both references pass revised step-by-step instructions validation, stay self-contained and clear earlier skill registry at integration.",
+          "Pending workflow rewrite"
+        ],
+        [
+          9,
+          "Development handover",
+          "Maintainer",
+          "Final skill folder, source comparison record, test receipts and residual limits",
+          "Receiving owner can verify reviewed file versions, tested host/model and unverified live network/server operations.",
+          "Pending completion"
+        ],
+        [
+          10,
+          "Final acceptance and release",
+          "Manager or designated approver",
+          "Complete development handover package",
+          "Approve release, request corrections or explicitly accept remaining limits.",
+          "Approver and sign-off pending"
+        ],
+        [
+          11,
+          "Completion boundary",
+          "Skill owner",
+          "Agreed skill-development scope",
+          "The deliverable is the reusable technical-seo skill and its two references. Sample diagnoses demonstrate behavior only.",
+          "No live remediation, cutover or security audit commitment"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        27,
+        54,
+        72,
+        54
+      ]
+    },
+    {
+      "name": "Sources and attribution",
+      "title": "Selected sources used to develop the technical-seo skill",
+      "note": "Selected public references and their contribution to the skill; not a complete inventory of every influence. Each URL opens the same address shown in its cell.",
+      "headers": [
+        "ID",
+        "Source",
+        "URL",
+        "How this reference is used",
+        "Review status",
+        "Attribution / rights note"
+      ],
+      "rows": [
+        [
+          1,
+          "Claude SEO skills (reviewed version)",
+          "https://github.com/AgriciDaniel/claude-seo/tree/b209a0976b2bf5b1363c537c2505a53c2680316f/skills",
+          "Informs separation of crawlability vs indexability, transport/security checks, mobile/rendering diagnostics and private-host allowlist discipline.",
+          "Reviewed historical version; current repository not re-checked here",
+          "Claude SEO by Daniel Agrici; prior review reports MIT wrapper at the reviewed historical version. No upstream prose or FLOW prompts copied. FLOW is separate (Framework and prompts copyright Daniel Agrici, CC BY 4.0); no FLOW prompt text or upstream code is included."
+        ],
+        [
+          2,
+          "SEOmator SEO Audit Skill (reviewed version)",
+          "https://github.com/seo-skills/seo-audit-skill/blob/f43ba12d65898cea8f043ec2d87fc413c4ca9e0c/SKILL.md",
+          "Informs rule-specific release verification predicates that cannot be masked by an aggregate score.",
+          "Reviewed historical version; current repository not re-checked here",
+          "Prior source review reports MIT at the reviewed historical version. No CLI or code copied."
+        ],
+        [
+          3,
+          "SiteOne Crawler README",
+          "https://github.com/janreges/siteone-crawler",
+          "Informs bounded HTML plus asset/document checks, HTTP/TLS/cache diagnostics and browser screenshot capture provenance.",
+          "Recorded in the earlier source review; current repository not re-checked here",
+          "External reference only; no crawler binary, load tester or automated run is bundled."
+        ],
+        [
+          4,
+          "SEO Skill by Ian Nuttall (reviewed SKILL.md)",
+          "https://github.com/iannuttall/seo/blob/534d90eb9f90fa954153c1c0031bb30293aff04f/skills/seo/SKILL.md",
+          "Informs migration CSV old-to-new redirect trace classification (chain, wrong target, loop, no response) without blanket homepage redirects.",
+          "Reviewed historical version; current repository not re-checked here",
+          "SEO Skill / Ian Nuttall; prior source review reports Apache-2.0 at the reviewed historical version. No CLI or hosted service adopted."
+        ],
+        [
+          5,
+          "Chrome DevTools Network reference",
+          "https://developer.chrome.com/docs/devtools/network/reference/",
+          "Official starting point for capturing dated request status, response headers and redirect hops without a connector.",
+          "Documented starting point cited in SKILL.md; current page not re-checked here",
+          "Google Chrome Developers documentation linked as external reference; no documentation text redistributed."
+        ]
+      ],
+      "widths": [
+        7,
+        37,
+        64,
+        68,
+        30,
+        72
+      ]
+    }
+  ]
+}

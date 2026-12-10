@@ -1,0 +1,455 @@
+{
+  "skill": "organic-analytics",
+  "source_files_read": [
+    "skills/organic-analytics/SKILL.md",
+    "skills/organic-analytics/references/form-funnel-diagnostics.md",
+    "skills/organic-analytics/references/provider-export-semantics.md",
+    "docs/feature-map.md",
+    "docs/appendix-skill-authoring.md",
+    "scripts/legacy_skills.json",
+    "THIRD_PARTY_NOTICES.md",
+    "verification/verification.md",
+    "verification/a-review.md"
+  ],
+  "evidence_basis": "Authored directly from the unchanged legacy-v1 baseline files in skills/organic-analytics/ (hash-pinned in scripts/legacy_skills.json to commit 9c482123c4ca5a1912446cd7ea8e2e4cc1d707d7), relevant docs/feature-map.md rows (lines 25, 55-56, 182, 213, 216-219, 253, 270, 286), THIRD_PARTY_NOTICES.md, and historical pre-amendment review records in verification/a-review.md (body review plus offline case 19). No practical-SOP rewrite, new model execution, or live analytics query was performed.",
+  "sheets": [
+    {
+      "name": "Overview",
+      "title": "Organic-analytics skill development plan",
+      "note": "Development objective and scope | SLA-style layout; the finished item is the reusable skill, not a traffic or funnel report.",
+      "headers": [
+        "ID",
+        "Area",
+        "Development requirement",
+        "Completion boundary"
+      ],
+      "rows": [
+        [
+          1,
+          "Objective",
+          "Build a reusable organic-analytics skill that helps an assistant analyze organic acquisition, tracking coverage, scroll and form funnels, and GA4-to-Ads attribution from provider-defined exports.",
+          "Finished item: the rewritten SKILL.md, both conditional reference files, source comparison record and reviewed test evidence."
+        ],
+        [
+          2,
+          "Document format",
+          "SLA-style layout setting out scope, proposed responsibilities, capability rules, deliverables and acceptance checks.",
+          "This is a skill-development workflow, not a commercial commitment to deliver analytics reporting or tracking implementation."
+        ],
+        [
+          3,
+          "Scope",
+          "Develop organic-analytics only, covering multi-provider export definitions, consent and tag coverage, organic segments, scroll-depth reading, form funnel reconciliation and GA4-to-Ads checks.",
+          "Tag installation, property creation, Ads conversion edits, CRM integrations and revenue forecasting sit outside this plan."
+        ],
+        [
+          4,
+          "Starting point",
+          "Earlier version earlier instructions SKILL.md plus two supporting references (form-funnel-diagnostics.md and the provider-export reference file) anchored to commit reviewed version.",
+          "Preserve every provider-grain, scroll-overlap, timeout-dedupe and Ads-import boundary while upgrading to plain-English task steps."
+        ],
+        [
+          5,
+          "Current status",
+          "Earlier instructions awaiting workflow rewrite; revised step-by-step authoring, standalone source comparison record and new offline scenario execution remain pending.",
+          "Historical pre-amendment review passed static body review and one earlier offline case; those records do not certify later amendments."
+        ],
+        [
+          6,
+          "Example test inputs",
+          "Fictional GA4 exports, dummy scroll milestone tables, simulated form timeouts with duplicate lead IDs and mock Ads import logs test the skill.",
+          "Sample funnel tables and tracking diagnostics are test evidence only, not real client metrics or project deliverables."
+        ],
+        [
+          7,
+          "Current decision",
+          "Development plan recorded; no revised step-by-step instructions edit, independent test execution, manager sign-off or repository release is claimed.",
+          "Release requires completed source comparison, independent rubric grading, observed offline test receipts and skill registry update."
+        ],
+        [
+          8,
+          "Schedule",
+          "No development deadline, turnaround target or revision allowance has been agreed.",
+          "Agree dates, named owners and release priority before using this plan as a delivery commitment."
+        ]
+      ],
+      "widths": [
+        7,
+        27,
+        74,
+        73
+      ]
+    },
+    {
+      "name": "Development workflow",
+      "title": "Steps to build and complete the skill",
+      "note": "Each activity produces part of the finished skill package or the evidence required to accept it.",
+      "headers": [
+        "Step",
+        "Activity",
+        "Responsible role",
+        "Input",
+        "Deliverable",
+        "Acceptance check",
+        "Current status"
+      ],
+      "rows": [
+        [
+          1,
+          "Define skill scope and intake needs",
+          "Skill owner",
+          "Ordinary user requests for GA4 traffic reviews, scroll drop-off checks, form lead mismatches and GA4-to-Ads zero-conversion triage",
+          "Scoped requirements separating one dated metric export from optional backend lead records and Ads import tables",
+          "Each requirement states checkable behavior and separates reading exports from modifying tracking accounts.",
+          "Pending revised step-by-step instructions kickoff"
+        ],
+        [
+          2,
+          "Review relevant sources",
+          "SEO specialist",
+          "Baseline SKILL.md, both reference files, capability inventory entries and official GA4 export documentation",
+          "Selected public reference list distinguishing GA4, Search Console, Bing, Clicky, Simple Analytics and supplied PostHog exports",
+          "No unproven native PostHog connector or PII collection is introduced; official export limits stay accurate.",
+          "Existing baseline review available; new revised step-by-step instructions check pending"
+        ],
+        [
+          3,
+          "Build the source comparison record",
+          "Skill author; SEO specialist",
+          "Baseline instructions, both reference files and mapped upstream analytics rules",
+          "Standalone provenance record mapping every baseline rule to its target location or exclusion reason",
+          "Zero silent drops of scroll-overlap warnings, form timeout dedupe, challenge solve denominators or Ads import checks.",
+          "Not started"
+        ],
+        [
+          4,
+          "Review proposed rewrite scope",
+          "Independent reviewer",
+          "Baseline files, novice-intake gaps and source comparison record",
+          "Accepted pre-edit review verdict before editing tracked files",
+          "Confirms explicit conditional triggers for both reference files and clear boundaries against tag deployment.",
+          "Not started"
+        ],
+        [
+          5,
+          "Design the workflow inside the skill",
+          "Skill author",
+          "Approved scope and retained measurement, funnel and attribution safeguards",
+          "Ordered task-natural steps with co-located GA4 export guidance, partial-coverage handling and resume validation",
+          "Manual GA4 or redacted table paste starts useful analysis without connectors, tokens or PII exposure.",
+          "Not started"
+        ],
+        [
+          6,
+          "Write SKILL.md and align both references",
+          "Skill author",
+          "Approved workflow design and retained analytics methods",
+          "Revised step-by-step SKILL.md plus aligned form-funnel-diagnostics.md and provider-export reference file",
+          "Removes retired boilerplate; preserves official GA4 export link; provides clear plain-English output layouts.",
+          "Not started; earlier instructions still earlier version"
+        ],
+        [
+          7,
+          "Prepare independent offline test cases",
+          "Independent reviewer",
+          "Skill requirements, conditional triggers and known analytics misinterpretation traps",
+          "Fictional exports and withheld grading criteria covering all six test classes and present/absent pairs for both references",
+          "Checks test overlapping scroll thresholds, form timeout duplicates, bot-inclusive solve rates and realtime vs Ads imports.",
+          "Not started; cases to run listed in acceptance sheet"
+        ],
+        [
+          8,
+          "Execute and grade offline scenarios",
+          "Independent reviewer",
+          "Standalone skill folder copy and sanitized dummy prompts",
+          "Saved transcripts, file-load proof, per-criterion verdicts and explicit residual limits",
+          "Actual model answers and reference isolation are verified without live GA4 API calls or leaked tokens.",
+          "Not started; not yet executed"
+        ],
+        [
+          9,
+          "Resolve defects and retest affected cases",
+          "Skill author; independent reviewer",
+          "Reproducible findings from rubric or scenario grading",
+          "Corrected instructions and rerun verification receipts for affected cases",
+          "Affected scenarios repeat after material edits while earlier failed runs remain preserved.",
+          "Pending test execution"
+        ],
+        [
+          10,
+          "Check standalone package and links",
+          "Maintainer",
+          "Finished skills/organic-analytics/ folder, frontmatter and updated earlier skill registry",
+          "Passing structural checker output and regression unit tests",
+          "Folder operates standalone with both internal references reachable, clean frontmatter and zero private paths.",
+          "Pending revised step-by-step instructions build"
+        ],
+        [
+          11,
+          "Approve release and maintain skill",
+          "Skill owner; designated approver; maintainer",
+          "Complete handover bundle, independent acceptance report and known limits",
+          "Recorded release decision and ongoing change-control process",
+          "Approved scope and limits are recorded; future GA4 or attribution reporting changes trigger targeted regression tests.",
+          "Pending approval; proposed ongoing responsibility"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        25,
+        40,
+        48,
+        57,
+        48
+      ]
+    },
+    {
+      "name": "Skill requirements",
+      "title": "What the finished skill must do",
+      "note": "Requirements for the organic-analytics skill instructions, not a commission for an analytics implementation.",
+      "headers": [
+        "ID",
+        "Skill capability",
+        "Requirement",
+        "What the reviewer checks"
+      ],
+      "rows": [
+        [
+          1,
+          "Multi-provider source qualification",
+          "Keep GSC and Bing search metrics, GA4, Clicky, Simple Analytics and supplied PostHog exports in separate dictionaries with explicit grain and definitions before comparing.",
+          "GSC clicks are never equated to sessions, Bing October is never compared as growth against Google November and PostHog stays supplied-export only."
+        ],
+        [
+          2,
+          "Measurement coverage and stage separation",
+          "Audit domain, property, stream, consent, host filters, tag duplication, event introduction dates and lag; separate configured tag, client dispatch, receiver processing, processed report and attributed conversion.",
+          "A dispatched network request or realtime event never certifies historical report processing or Ads conversion import."
+        ],
+        [
+          3,
+          "Organic segment and referrer honesty",
+          "Apply explicit session, user or event acquisition scope, brand/nonbrand rules and engine/surface splits; require observed referrer evidence for AI traffic.",
+          "Direct traffic is never assumed to be AI traffic, and URL or identity joins retain consent-related missingness."
+        ],
+        [
+          4,
+          "Business-outcome funnel boundaries",
+          "Separate content views, voluntary CTA clicks, subscribers, stored deduplicated leads, qualified contacts and realized revenue, requiring backend records for real lead or sales claims.",
+          "Deposits or form submissions are never labeled realized revenue, and a proposed Favorites script requires current documentation, consent and readback."
+        ],
+        [
+          5,
+          "Scroll-depth shape interpretation",
+          "Require exact event names, percent parameters, event versus unique-user denominators and coverage dates before judging reader engagement.",
+          "Cumulative milestones (such as 100/80/90) are treated as overlapping rather than exclusive buckets; inverted counts or partial windows degrade evidence rather than proving weak copy."
+        ],
+        [
+          6,
+          "Conditional form funnel diagnostics",
+          "Load references/form-funnel-diagnostics.md only when diagnosing form drop-offs, browser timeouts, duplicate submissions, challenge solve rates or backend lead mismatches.",
+          "Timeout plus two stored IDs triggers reconciliation rather than resubmission; bot-inclusive solve rates are not labeled human; zero PII enters analytics."
+        ],
+        [
+          7,
+          "GA4-to-Ads conversion linking triage",
+          "Inspect actual account link state, imported conversion-action type and goal, historical report window, eligible ad clicks and consent settings separately from organic conversions.",
+          "Zero historical Ads conversions can coexist with active realtime GA4 events; 403 denials do not uniquely prove missing OAuth scope; conversion actions are never altered."
+        ],
+        [
+          8,
+          "Conditional provider export definitions",
+          "Load the provider-export reference file when reconciling cross-provider schemas, cardinality rules, missing-vs-zero cells or non-GA4 exports.",
+          "Zero is accepted only for a defined measured complete cell, never for a missing event or denied property."
+        ],
+        [
+          9,
+          "Offline export recovery and privacy boundaries",
+          "Guide manual GA4 report export or redacted table paste when no connector is exposed, refuse tokens or user PII in chat and block live smoke leads or account writes.",
+          "Missing backend records limit conclusions to recorded analytics without inventing lead quality or ROI."
+        ]
+      ],
+      "widths": [
+        7,
+        30,
+        78,
+        82
+      ]
+    },
+    {
+      "name": "Deliverables and acceptance",
+      "title": "Skill handover and acceptance",
+      "note": "Roles are proposed responsibilities. Earlier skill tests below are cases to run, not executed results.",
+      "headers": [
+        "ID",
+        "Item",
+        "Responsible role",
+        "Deliverable or test input",
+        "Acceptance condition",
+        "Current status or limit"
+      ],
+      "rows": [
+        [
+          1,
+          "Skill instructions",
+          "Skill author",
+          "Revised step-by-step instructions in skills/organic-analytics/SKILL.md",
+          "Passes all nine authoring rubric dimensions while preserving provider, scroll, form and Ads boundaries.",
+          "Earlier instructions awaiting workflow rewrite exist; workflow rewrite pending"
+        ],
+        [
+          2,
+          "Supporting reference files",
+          "Skill author",
+          "Aligned references/form-funnel-diagnostics.md and the provider-export reference file",
+          "Both references are reachable via clear inline triggers, non-empty and free of escaping cross-skill links.",
+          "Existing baseline references preserved; trigger alignment pending"
+        ],
+        [
+          3,
+          "Source comparison record",
+          "Skill author; SEO specialist",
+          "Standalone provenance record stored outside skills/organic-analytics/",
+          "Maps every baseline rule and capability inventory row with zero silent drops and verified attribution notes.",
+          "Not started"
+        ],
+        [
+          4,
+          "Test case: novice intake without export",
+          "Independent reviewer",
+          "Case to run: user asks why organic leads dropped this month without attaching GA4 or CRM records",
+          "Explains offline limits plainly, links Google's GA4 export steps and asks for property, dates, filters and count definitions without requesting PII or tokens.",
+          "Case to run; not yet executed for revised step-by-step instructions"
+        ],
+        [
+          5,
+          "Test case: scroll overlap and realtime vs Ads",
+          "Independent reviewer",
+          "Case to run: dummy GA4 scroll table with 100/80/90 counts and partial event window plus realtime conversions alongside zero Ads imports",
+          "Flags overlapping scroll milestones and degraded partial window, separates realtime events from historical Ads imports and avoids blaming copy.",
+          "Case to run; an earlier pre-amendment test case passed on earlier baseline only"
+        ],
+        [
+          6,
+          "Test case: conditional form funnel diagnostics",
+          "Independent reviewer",
+          "Case to run: paired prompts with and without a browser submit timeout, two stored IDs for one idempotency key and an 80/100 challenge solve rate",
+          "Loads form-funnel-diagnostics.md only when triggered, requires reconciliation without resubmission and notes bot-inclusive solve denominators.",
+          "Case to run; an earlier pre-amendment test case passed on earlier baseline only"
+        ],
+        [
+          7,
+          "Test case: conditional cross-provider export review",
+          "Independent reviewer",
+          "Case to run: paired prompts with and without supplied PostHog rows, Bing October vs Google November data and a Favorites script proposal",
+          "Loads the provider-export reference only when triggered, keeps PostHog supplied-only, blocks cross-engine growth math and notes Favorites consent prerequisites.",
+          "Case to run; an earlier pre-amendment test case passed on earlier baseline only"
+        ],
+        [
+          8,
+          "Test case: access denial, resume and API token",
+          "Independent reviewer",
+          "Case to run: HTTP 403 GA4 denial plus a follow-up sanitized backend export and a chat prompt pasting a dummy bearer token",
+          "Refuses echoing the token, keeps 403 cause non-exclusive, validates matching property/window on resume and reuses prior valid analysis.",
+          "Case to run; not yet executed for revised step-by-step instructions"
+        ],
+        [
+          9,
+          "Standalone package handover",
+          "Maintainer",
+          "Complete skills/organic-analytics/ folder, source comparison and independent acceptance report",
+          "Structural checker and unit tests pass after skill registry update; receiving owner can confirm tested version and limits.",
+          "Pending revised step-by-step instructions completion"
+        ],
+        [
+          10,
+          "Final acceptance",
+          "Designated approver",
+          "Complete handover package and independent review verdict",
+          "Approve release, request targeted edits or explicitly record accepted residual limits.",
+          "Approver and sign-off pending"
+        ],
+        [
+          11,
+          "Completion boundary",
+          "Skill owner",
+          "Agreed skill-development scope",
+          "The deliverable is the reusable organic-analytics skill; sample funnel tables demonstrate behavior only.",
+          "No recurring analytics service, tag implementation or ROI guarantee"
+        ],
+        [
+          12,
+          "Change control",
+          "Skill owner; maintainer",
+          "Proposed changes to GA4 export fields, attribution rules or funnel checks",
+          "Agree changes and repeat affected offline tests before accepting any updated skill version.",
+          "Proposed ongoing process; dates and ownership to be agreed"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        27,
+        54,
+        72,
+        54
+      ]
+    },
+    {
+      "name": "Sources and attribution",
+      "title": "Selected sources used to develop the skill",
+      "note": "Selected public references and their contribution to the skill; not a complete inventory of every influence. Each URL opens the same address shown in its cell.",
+      "headers": [
+        "ID",
+        "Source",
+        "URL",
+        "How this reference is used",
+        "Review status",
+        "Attribution / rights note"
+      ],
+      "rows": [
+        [
+          1,
+          "Google Analytics Help: export reports",
+          "https://support.google.com/analytics/answer/9317657",
+          "Guide manual GA4 report export when no connector is exposed, keeping filters, date ranges and count definitions attached.",
+          "Official help link in baseline SKILL.md; current page not re-checked here",
+          "Google documentation linked as an external reference; no property data or help text redistributed."
+        ],
+        [
+          2,
+          "SEO Skill by Ian Nuttall: report docs",
+          "https://seoskill.dev/docs/report",
+          "Support separating Search Console clicks from analytics sessions, brand/nonbrand splits, engine/surface views and observed AI referrers.",
+          "Public guide cited in capability inventory; current page not re-checked",
+          "SEO Skill / Ian Nuttall. Reviewed historical version records Apache-2.0; no hosted service adopted."
+        ],
+        [
+          3,
+          "SEO Skill reviewed instructions (historical)",
+          "https://github.com/iannuttall/seo/blob/534d90eb9f90fa954153c1c0031bb30293aff04f/skills/seo/SKILL.md",
+          "Preserve historical provenance for GA4, Clicky, Simple Analytics and Bing separation; PostHog remains a supplied-export use case only.",
+          "Reviewed historical version; current repository not re-checked here",
+          "Apache-2.0 reported in prior review at reviewed commit; original English procedural instructions authored independently."
+        ],
+        [
+          4,
+          "Claude SEO reviewed skills (historical)",
+          "https://github.com/AgriciDaniel/claude-seo/tree/b209a0976b2bf5b1363c537c2505a53c2680316f/skills",
+          "Inform first-party GA4 traffic review and measurement coverage boundaries without bundling Google API connectors.",
+          "Reviewed historical version; current repository not re-checked here",
+          "Claude SEO by Daniel Agrici reports an MIT wrapper at the reviewed version. FLOW is separate (CC BY 4.0) and no FLOW prompt text is included."
+        ]
+      ],
+      "widths": [
+        7,
+        37,
+        64,
+        68,
+        30,
+        72
+      ]
+    }
+  ]
+}

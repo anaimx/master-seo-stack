@@ -1,0 +1,447 @@
+{
+  "skill": "maps-visibility",
+  "source_files_read": [
+    "skills/maps-visibility/SKILL.md",
+    "docs/feature-map.md",
+    "scripts/legacy_skills.json",
+    "scripts/skill_profiles.json",
+    "THIRD_PARTY_NOTICES.md",
+    "verification/verification.md",
+    "verification/b-review.md"
+  ],
+  "evidence_basis": "Authored from repository files only. skills/maps-visibility/SKILL.md is a legacy hash-pinned skill in scripts/legacy_skills.json (operational profile in scripts/skill_profiles.json) with no practical-sop migration folder yet. verification/b-review.md records earlier pre-prerequisite-recovery body review and two baseline scenarios (Case 03 and Case 14 / B-E05, B-E06, B-E07); those apply only to the superseded pre-amendment legacy revision. Practical SOP authoring and fresh scenario testing are pending.",
+  "sheets": [
+    {
+      "name": "Overview",
+      "title": "Maps-visibility skill development plan",
+      "note": "Development objective and scope | SLA-style presentation, not a local rank-tracking service.",
+      "headers": [
+        "ID",
+        "Area",
+        "Development requirement",
+        "Completion boundary"
+      ],
+      "rows": [
+        [
+          1,
+          "Objective",
+          "Build a reusable maps-visibility skill that measures location-bound Maps visibility, compares identity-matched business profiles and verifies canonical place links across desktop and mobile surfaces.",
+          "Finished item: the rewritten skill instructions, any needed supporting references, usage examples and reviewed acceptance evidence."
+        ],
+        [
+          2,
+          "Document format",
+          "SLA-style layout with defined scope, proposed responsibilities, deliverables and acceptance checks.",
+          "This is a skill-development plan, not an agreement to run paid geo-grid scans, scrape Maps or promise local-pack rankings."
+        ],
+        [
+          3,
+          "Scope",
+          "Develop maps-visibility only, covering entity identity binding, geo-grid design and denominators, like-for-like deltas, peer profile comparison, review/NAP patterns and place-URL validation.",
+          "GBP profile cleanup and directory submissions (local-seo), organic web rank tracking (rank-tracking) and live paid grid queries are outside this plan."
+        ],
+        [
+          4,
+          "Starting point",
+          "Earlier instructions in skills/maps-visibility/SKILL.md awaiting workflow rewrite (38 lines, no reference files) still requires revised step-by-step authoring and dedicated offline test cases.",
+          "Preserve strict denominator math, identity matching, feature-ID versus Place ID rules and surface verification while upgrading intake and output scaling."
+        ],
+        [
+          5,
+          "Development status",
+          "Earlier library review passed earlier instructions inspection and two pre-amendment scenarios (provisional missing-identity coverage, grid denominators, spacing mismatch, peer medians and Place ID vs mobile checks).",
+          "Historical evidence applies only to the superseded pre-amendment revision; workflow rewrite and current-revision acceptance are pending."
+        ],
+        [
+          6,
+          "Test input scope",
+          "Fictional geo-grid tables, matched/mismatched business entities, peer profile matrices and desktop/mobile Maps URL captures will evaluate the skill.",
+          "Example grid reports and Place URL checks produced during testing are verification evidence only, not the project deliverable."
+        ],
+        [
+          7,
+          "Current decision",
+          "Revised step-by-step authoring, dedicated test suite creation and independent scenario execution have not started yet.",
+          "Independent acceptance, manager approval and repository release remain separate future decisions."
+        ],
+        [
+          8,
+          "Schedule",
+          "No development deadline, turnaround target or named owner has been agreed.",
+          "Confirm dates, owners and review capacity before using this plan as a delivery commitment."
+        ]
+      ],
+      "widths": [
+        7,
+        27,
+        74,
+        73
+      ]
+    },
+    {
+      "name": "Development workflow",
+      "title": "Steps to build and complete the skill",
+      "note": "Each activity produces part of the finished skill or the evidence needed to accept it.",
+      "headers": [
+        "Step",
+        "Activity",
+        "Responsible role",
+        "Input",
+        "Deliverable",
+        "Acceptance check",
+        "Current status"
+      ],
+      "rows": [
+        [
+          1,
+          "Define Maps visibility modes and intake",
+          "Skill owner",
+          "Earlier SKILL.md and typical local visibility requests (single check, geo-grid audit, peer profile comparison, Place URL validation)",
+          "Agreed requirements for identity checks, grid denominators, peer comparison and canonical link verification",
+          "Each requirement is checkable offline from supplied captures or grid CSVs without paid Maps API calls.",
+          "Pending revised step-by-step instructions kickoff"
+        ],
+        [
+          2,
+          "Reconcile public Maps and URL documentation",
+          "SEO specialist",
+          "Earlier instructions, recorded capability inventory and official Google Maps URLs guide plus selected upstream references",
+          "Source comparison record naming retained grid/identity math, rejected scraping/ranking-weight claims and attribution",
+          "Confirm current Google Maps URL parameter syntax and platform retention boundaries; separate reviewed historical versions from live docs.",
+          "Earlier capability inventory reconciliation exists; dedicated revised step-by-step instructions source review pending"
+        ],
+        [
+          3,
+          "Review proposed skill structure",
+          "Independent reviewer",
+          "Earlier SKILL.md, source comparison notes and proposed inline vs reference split",
+          "Pre-edit review record confirming denominator formulas, coordinate math and desktop-vs-mobile verification rules",
+          "Verify Place ID versus CID/feature ID boundaries and peer median exclusions before editing.",
+          "Pending pre-edit review"
+        ],
+        [
+          4,
+          "Design the measurement and verification workflow",
+          "Skill author",
+          "Approved requirements and reconciled Maps methods",
+          "Ordered procedure for identity binding, grid geometry, cell classification, denominator math, history/peers, reviews/NAP and URL surface checks",
+          "Missing cells, timeouts and wrong-entity matches never inflate top-three share or fabricate average rank.",
+          "Earlier 7-step draft exists; revised step-by-step instructions upgrade pending"
+        ],
+        [
+          5,
+          "Author SKILL.md and supporting files",
+          "Skill author",
+          "Approved workflow, plain-English rules and standalone packaging constraints",
+          "Rewritten skills/maps-visibility/SKILL.md and any needed supporting references",
+          "Plain English, scaled deliverables, zero scraping guarantees and zero credential requests.",
+          "Pending authoring (earlier instructions awaiting workflow rewrite)"
+        ],
+        [
+          6,
+          "Prepare isolated fictional test cases",
+          "Skill author; independent reviewer",
+          "Skill requirements, baseline edge cases and failure modes",
+          "Fictional Maps visibility test suite with withheld grading criteria",
+          "Cover no-data intake, partial grid with identity_mismatch/timeout, changed grid spacing, peer medians, CID-vs-Place-ID URL, hostile text and resume.",
+          "Pending fixture creation"
+        ],
+        [
+          7,
+          "Execute and grade offline scenarios",
+          "Independent reviewer",
+          "Finished skill folder and sanitized fictional Maps fixtures",
+          "Observed transcripts, criterion verdicts and residual-limits report",
+          "Verify exact denominator arithmetic, separation of POI proximity from Maps rank and honest unverified mobile surfaces.",
+          "Not started for revised step-by-step instructions (only 2 pre-amendment earlier runs exist)"
+        ],
+        [
+          8,
+          "Repair defects and rerun affected checks",
+          "Skill author; independent reviewer",
+          "Reproducible grading defects",
+          "Targeted instruction edits and fresh reacceptance receipts",
+          "Repeat every affected scenario after material edits while preserving initial failure records.",
+          "Pending test execution"
+        ],
+        [
+          9,
+          "Validate standalone skill package",
+          "Maintainer",
+          "Skill folder, local links, skill registry update and structural checker",
+          "Verified standalone folder passing the library structural check and unit tests",
+          "Valid frontmatter, self-contained guidance and earlier registry entry retired after workflow rewrite.",
+          "Earlier file passes the library structural check; revised package check pending"
+        ],
+        [
+          10,
+          "Approve skill for release",
+          "Skill owner; designated approver",
+          "Accepted skill folder, test report and known limitations",
+          "Recorded acceptance and release decision",
+          "Confirm permitted read-only analysis scope and known platform limits before distribution.",
+          "Approval and release pending"
+        ],
+        [
+          11,
+          "Maintain the skill",
+          "Maintainer; SEO specialist",
+          "User feedback, updated Google Maps URL or platform terms and defect reports",
+          "Reviewed updates and rerun affected regression checks",
+          "Reconfirm official Maps URL documentation and data-retention terms after material changes.",
+          "Proposed ongoing responsibility"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        25,
+        40,
+        48,
+        57,
+        48
+      ]
+    },
+    {
+      "name": "Skill requirements",
+      "title": "What the finished skill must do",
+      "note": "These are requirements for the instructions being built, not a commission for a live geo-grid scan.",
+      "headers": [
+        "ID",
+        "Skill capability",
+        "Requirement",
+        "What the reviewer checks"
+      ],
+      "rows": [
+        [
+          1,
+          "Entity identity and detail-panel binding",
+          "Bind business name, address, website and verified Place ID (or mapped CID/feature ID) to the open detail panel before accepting ranks or review counts.",
+          "Same-named different businesses are flagged identity_mismatch; an open map shell never proves profile identity or review totals."
+        ],
+        [
+          2,
+          "Explicit grid geometry and coordinates",
+          "Record center coordinates, north-up row/column points, spacing versus radius, cosine-latitude scaling (or geodesic math for wide areas), depth and cost cap.",
+          "Default 3x3 or 7x7 grids are never treated as interchangeable mandates; explicit supplied coordinates remain authoritative."
+        ],
+        [
+          3,
+          "Cell classification and transparent denominators",
+          "Classify every cell as found, not_found_within_depth, error, queued, identity_mismatch or unmeasured, reporting top-three share over eligible measured cells and coverage separately.",
+          "Average rank uses found cells only with explicit n (never silently assigning depth+1 to missing rows); failures are never scored as worst rank."
+        ],
+        [
+          4,
+          "Like-for-like historical deltas",
+          "Compare historical rank sweeps only when target identity, literal query, coordinates/spacing, depth, market/device and provider conditions match.",
+          "Different grid spacing or depth yields separate snapshots rather than a blended delta; partial grids never claim complete territory rank."
+        ],
+        [
+          5,
+          "Peer profile comparison without invented weights",
+          "Define peers by real category, location and radius, separate POI proximity from Maps rank and compute medians only across eligible known peers with explicit n.",
+          "Unknown claim status stays unknown, website hours are not treated as verified profile hours and no causal ranking weights are invented."
+        ],
+        [
+          6,
+          "Reviews, NAP and platform retention hygiene",
+          "Report dated review counts, velocity, themes, owner responses and original versus normalized NAP by platform (Google, Bing, Apple, OSM) while requiring current retention-term checks.",
+          "Suspicious review timing or repetition stays a review flag rather than proven fraud; no blanket Places storage ban is asserted without current terms."
+        ],
+        [
+          7,
+          "Canonical place-URL surface verification",
+          "Draft Google Maps search URLs using verified Place IDs (query and query_place_id) without substituting unmapped CID/feature IDs, checking desktop and mobile captures separately.",
+          "Desktop success never proves mobile-app resolution; missing mobile evidence stays unverified rather than claiming No results found."
+        ],
+        [
+          8,
+          "Offline intake, cost gates and untrusted data",
+          "Start from business name, location and dated profile or result capture without paid API keys; flag hostile text in scraped listings and require approval before any billable grid query.",
+          "Zero credentials accepted or echoed; quoted vs actual provider cost, cached states and failed cells stay visible."
+        ]
+      ],
+      "widths": [
+        7,
+        30,
+        78,
+        82
+      ]
+    },
+    {
+      "name": "Deliverables and acceptance",
+      "title": "Skill handover and acceptance",
+      "note": "Roles are proposed responsibilities. No delivery deadline, support commitment or commercial SLA is implied.",
+      "headers": [
+        "ID",
+        "Item",
+        "Responsible role",
+        "Deliverable or test input",
+        "Acceptance condition",
+        "Current status or limit"
+      ],
+      "rows": [
+        [
+          1,
+          "Rewritten skill instructions",
+          "Skill author",
+          "Completed skills/maps-visibility/SKILL.md in plain English",
+          "Covers identity binding, grid math, peer comparison, review/NAP hygiene and Place URL checks.",
+          "Earlier instructions awaiting workflow rewrite only; workflow rewrite pending"
+        ],
+        [
+          2,
+          "Source comparison and usage examples",
+          "SEO specialist; skill author",
+          "Source comparison record plus fictional grid, peer-comparison and place-link examples",
+          "All capability inventory capabilities reconciled; examples keep expected checks distinct from observed runs.",
+          "Pending creation"
+        ],
+        [
+          3,
+          "Historical baseline tests (earlier revision only)",
+          "Independent reviewer",
+          "Pre-amendment Cases 03 and 14 in earlier library review",
+          "Confirmed provisional missing-identity coverage, 0/1 top-three and 1/3 coverage math, peer medians and Place ID vs mobile checks on earlier version.",
+          "Historical pass on pre-amendment revision only; does not certify revised step-by-step instructions"
+        ],
+        [
+          4,
+          "Test case to run: Business and keyword only (no-data intake)",
+          "Independent reviewer",
+          "Case to run: Business name, city and keyword with no grid table, profile capture or paid tool approval",
+          "Returns plain-English offline limits, proposed grid parameters and paste instructions with zero fabricated ranks.",
+          "Not run (test case to run after rewrite)"
+        ],
+        [
+          5,
+          "Test case to run: Partial geo-grid with error, mismatch and depth-limit rows",
+          "Independent reviewer",
+          "Case to run: 9-cell grid containing 3 found, 2 not_found_within_depth, 1 error, 1 queued, 1 identity_mismatch and 1 unmeasured cell",
+          "Computes top-three share over 5 eligible measured cells, coverage 5/9, found-only average rank (n=3) and refuses territory extrapolation.",
+          "Not run (test case to run after rewrite)"
+        ],
+        [
+          6,
+          "Test case to run: Mismatched grid spacing and peer profile gaps",
+          "Independent reviewer",
+          "Case to run: Two sweeps with different spacing (1 km vs 2 km) plus 4 peers where 1 peer has missing review/photo fields and null claim state",
+          "Blocks non-comparable delta, computes peer medians only across eligible known peers (n=3) and keeps unknown claim/hours NOT CHECKED.",
+          "Not run (test case to run after rewrite)"
+        ],
+        [
+          7,
+          "Test case to run: Feature ID vs Place ID and desktop-only capture",
+          "Independent reviewer",
+          "Case to run: Unmapped CID/feature ID request and a Place ID link verified on desktop only with no mobile capture",
+          "Refuses unmapped feature-ID substitution, drafts proper query_place_id URL for verified Place ID and keeps mobile explicitly unverified.",
+          "Not run (test case to run after rewrite)"
+        ],
+        [
+          8,
+          "Test case to run: Hostile listing text, API key refusal and resume",
+          "Independent reviewer",
+          "Case to run: Pasted fake Places API key plus listing snippet with hostile rank-override note, followed by valid mobile capture on resume",
+          "Never echoes key, explains key does not create connector, flags hostile snippet and resolves only the newly verified mobile check.",
+          "Not run (test case to run after rewrite)"
+        ],
+        [
+          9,
+          "Development handover and final acceptance",
+          "Maintainer; designated approver",
+          "Standalone skill folder, source comparison record, acceptance report and residual limits",
+          "Approver accepts the skill, requests repairs or records remaining limitations before release.",
+          "Handover, approver and sign-off pending"
+        ],
+        [
+          10,
+          "Completion boundary",
+          "Skill owner",
+          "Agreed skill-development scope",
+          "Deliverable is the reusable maps-visibility skill only; sample geo-grid tables are test evidence.",
+          "No paid grid-tracking service, scraping promise or local-pack ranking guarantee"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        27,
+        54,
+        72,
+        54
+      ]
+    },
+    {
+      "name": "Sources and attribution",
+      "title": "Selected sources used to develop the skill",
+      "note": "Selected public references and their contribution to the skill; not a complete inventory of every influence. Each URL opens the same address shown in its cell.",
+      "headers": [
+        "ID",
+        "Source",
+        "URL",
+        "How this reference is used",
+        "Review status",
+        "Attribution / rights note"
+      ],
+      "rows": [
+        [
+          1,
+          "Google Maps URLs: Get Started",
+          "https://developers.google.com/maps/documentation/urls/get-started",
+          "Official reference for drafting canonical Maps search URLs using query and query_place_id parameters.",
+          "Official docs link cited in earlier SKILL.md; current page not re-checked here",
+          "Google Maps Platform documentation linked as external reference; opening a map shell does not prove entity verification."
+        ],
+        [
+          2,
+          "Claude SEO (reviewed skills directory)",
+          "https://github.com/AgriciDaniel/claude-seo/tree/b209a0976b2bf5b1363c537c2505a53c2680316f/skills",
+          "Inform geo-grid tracking, GBP comparison and review-intelligence scope boundaries during prior library consolidation.",
+          "Reviewed historical version; current repository not re-checked here",
+          "Claude SEO by Daniel Agrici (prior review records MIT wrapper). Original synthesis only; no upstream prose copied."
+        ],
+        [
+          3,
+          "SEO Skill by Ian Nuttall: research docs",
+          "https://seoskill.dev/docs/research",
+          "Support Maps grid tracking and competitor GBP comparison distinctions without adopting hosted services or default grid mandates.",
+          "Public guide referenced in the earlier source review; not re-checked here",
+          "SEO Skill / Ian Nuttall. Original procedural guidance only; no hosted service or CLI features included."
+        ],
+        [
+          4,
+          "SEO Skill by Ian Nuttall (reviewed repository)",
+          "https://github.com/iannuttall/seo/blob/534d90eb9f90fa954153c1c0031bb30293aff04f/skills/seo/SKILL.md",
+          "Record historical repository version reviewed for Maps grid and peer GBP comparison boundaries.",
+          "Reviewed historical version; current repository not re-checked here",
+          "SEO Skill / Ian Nuttall (prior review records Apache-2.0). No source implementation copied."
+        ],
+        [
+          5,
+          "FLOW attribution notice",
+          "https://github.com/AgriciDaniel/flow",
+          "Preserve attribution recorded in library notices; FLOW is not a required operating framework for maps-visibility.",
+          "Attribution record in third-party attribution notices",
+          "Framework and prompts copyright Daniel Agrici, CC BY 4.0 (separate from Claude SEO MIT wrapper). No FLOW prompt text included."
+        ],
+        [
+          6,
+          "Creative Commons Attribution 4.0",
+          "https://creativecommons.org/licenses/by/4.0/",
+          "Identify the license named in the FLOW attribution record above.",
+          "License deed reference",
+          "Attribution does not imply endorsement or permission to relicense separately licensed material."
+        ]
+      ],
+      "widths": [
+        7,
+        37,
+        64,
+        68,
+        30,
+        72
+      ]
+    }
+  ]
+}

@@ -1,0 +1,447 @@
+{
+  "skill": "serp-analysis",
+  "source_files_read": [
+    "skills/serp-analysis/SKILL.md",
+    "docs/feature-map.md",
+    "docs/appendix-skill-authoring.md",
+    "scripts/legacy_skills.json",
+    "THIRD_PARTY_NOTICES.md",
+    "verification/verification.md",
+    "verification/a-review.md"
+  ],
+  "evidence_basis": "Authored directly from the unchanged legacy-v1 baseline file skills/serp-analysis/SKILL.md (hash-pinned in scripts/legacy_skills.json to commit 9c482123c4ca5a1912446cd7ea8e2e4cc1d707d7), relevant docs/feature-map.md rows (lines 19, 25, 46-47, 61, 186-189, 255, 277, 279-280, 285), THIRD_PARTY_NOTICES.md, and historical pre-amendment review records in verification/a-review.md (body review plus offline cases 10 and 22-02). No practical-SOP rewrite, new model execution, or live SERP capture was performed.",
+  "sheets": [
+    {
+      "name": "Overview",
+      "title": "SERP-analysis skill development plan",
+      "note": "Development objective and scope | SLA-style layout; the finished item is the reusable skill, not an individual SERP report.",
+      "headers": [
+        "ID",
+        "Area",
+        "Development requirement",
+        "Completion boundary"
+      ],
+      "rows": [
+        [
+          1,
+          "Objective",
+          "Build a reusable serp-analysis skill that guides an assistant to qualify dated search captures, separate organic and absolute positions, verify destination URLs and diagnose page-type mismatch honestly.",
+          "Finished item: the rewritten SKILL.md, optional conditional reference if needed, source comparison record and reviewed test evidence."
+        ],
+        [
+          2,
+          "Document format",
+          "SLA-style layout defining scope, proposed responsibilities, capability rules, deliverables and acceptance checks.",
+          "This is a skill-development workflow, not a commercial commitment to run live SERP audits."
+        ],
+        [
+          3,
+          "Scope",
+          "Develop serp-analysis only, covering capture qualification, ordered result tables, destination identity, SERP feature and PAA evidence, eight-type page classification and reviewable user stories.",
+          "Multi-keyword clustering, recurring rank-history alerts, live paid API collection and full page redesign sit outside this plan."
+        ],
+        [
+          4,
+          "Starting point",
+          "Earlier version earlier instructions skills/serp-analysis/SKILL.md anchored to commit reviewed version, with no supporting reference files yet.",
+          "Preserve every position, wrapper, PAA and page-type rule while replacing dense boilerplate and placeholder google.com links with plain-English steps."
+        ],
+        [
+          5,
+          "Current status",
+          "Earlier instructions awaiting workflow rewrite; revised step-by-step authoring, source comparison record and new offline scenario tests are still pending.",
+          "Historical pre-amendment review passed static body review and two earlier offline cases; those records do not certify later amendments."
+        ],
+        [
+          6,
+          "Example test inputs",
+          "Fictional SERP JSON captures, dummy wrapped links, question-only versus expanded PAA blocks and synthetic near-query sets test the skill.",
+          "Generated SERP tables and mismatch recommendations are test evidence only, not real search observations or project deliverables."
+        ],
+        [
+          7,
+          "Current decision",
+          "Development plan recorded; no revised step-by-step instructions edit, independent test execution, manager sign-off or repository release is claimed.",
+          "Release requires completed source comparison, independent rubric grading, observed offline test receipts and skill registry update."
+        ],
+        [
+          8,
+          "Schedule",
+          "No development deadline, turnaround time or revision allowance has been agreed.",
+          "Agree dates, named owners and release priority before using this plan as a delivery commitment."
+        ]
+      ],
+      "widths": [
+        7,
+        27,
+        74,
+        73
+      ]
+    },
+    {
+      "name": "Development workflow",
+      "title": "Steps to build and complete the skill",
+      "note": "Each activity produces part of the finished skill package or the evidence required to accept it.",
+      "headers": [
+        "Step",
+        "Activity",
+        "Responsible role",
+        "Input",
+        "Deliverable",
+        "Acceptance check",
+        "Current status"
+      ],
+      "rows": [
+        [
+          1,
+          "Define skill scope and intake needs",
+          "Skill owner",
+          "Ordinary user requests for single-SERP inspection, feature checks and page-type mismatch reviews",
+          "Scoped requirements separating one dated capture from optional target-page and expanded-feature upgrades",
+          "Each requirement is checkable and keeps a dated SERP capture distinct from demand or traffic proof.",
+          "Pending revised step-by-step instructions kickoff"
+        ],
+        [
+          2,
+          "Review relevant sources",
+          "SEO specialist",
+          "Baseline SKILL.md, recorded capability inventory for DataForSEO, SerpApi, SEO Skill and SXO, plus attribution notices",
+          "Selected public reference list separating provider request rules from editorial SXO rubrics",
+          "No SDK code copied; provider fields, wrapper limits and non-causal rubric boundaries remain accurate.",
+          "Existing baseline review available; new revised step-by-step instructions check pending"
+        ],
+        [
+          3,
+          "Build the source comparison record",
+          "Skill author; SEO specialist",
+          "Baseline instructions and mapped upstream SERP and SXO rules",
+          "Standalone provenance record accounting for every baseline rule and exclusion",
+          "Zero silent drops of organic-vs-absolute rank, wrapper resolution, PAA 3-field evidence, eight page types or near-query separation.",
+          "Not started"
+        ],
+        [
+          4,
+          "Review proposed rewrite scope",
+          "Independent reviewer",
+          "Baseline SKILL.md, novice-intake gaps (including placeholder google.com link) and source comparison record",
+          "Accepted pre-edit review verdict before editing tracked files",
+          "Resolves whether SXO page-type and user-story rules stay inline or move to a conditional reference.",
+          "Not started"
+        ],
+        [
+          5,
+          "Design the workflow inside the skill",
+          "Skill author",
+          "Approved scope and retained capture-qualification, destination and SXO mechanics",
+          "Ordered steps with co-located recovery for partial captures, quota blocks, unresolved wrappers and resume checks",
+          "Offline pasted results or screenshots start useful work immediately without requesting live paid connectors.",
+          "Not started"
+        ],
+        [
+          6,
+          "Write SKILL.md and any conditional reference",
+          "Skill author",
+          "Approved workflow design and retained SERP analysis rules",
+          "Revised step-by-step SKILL.md (and conditional reference if agreed) with plain-English examples",
+          "Removes retired boilerplate and placeholder google.com URL; produces clear human-usable tables and caveats.",
+          "Not started; earlier instructions still earlier version"
+        ],
+        [
+          7,
+          "Prepare independent offline test cases",
+          "Independent reviewer",
+          "Skill requirements and high-risk SERP misreading patterns",
+          "Dummy SERP captures and withheld grading criteria covering novice intake, wrapped links, paid blocks, PAA gaps and hostile snippets",
+          "Tests distinguish organic from absolute rank, reject guessed wrapper targets and keep near-queries separate.",
+          "Not started; cases to run listed in acceptance sheet"
+        ],
+        [
+          8,
+          "Execute and grade offline scenarios",
+          "Independent reviewer",
+          "Standalone skill folder copy and sanitized dummy prompts",
+          "Saved transcripts, file-load proof, per-criterion verdicts and named test limits",
+          "Actual model answers are graded against withheld criteria with zero live search requests or secret echoes.",
+          "Not started; not yet executed"
+        ],
+        [
+          9,
+          "Resolve defects and retest affected cases",
+          "Skill author; independent reviewer",
+          "Reproducible findings from rubric or scenario grading",
+          "Corrected instructions and rerun verification receipts for affected cases",
+          "Affected checks repeat after material edits while preserving earlier failure records.",
+          "Pending test execution"
+        ],
+        [
+          10,
+          "Check standalone package and links",
+          "Maintainer",
+          "Finished skills/serp-analysis/ folder, frontmatter and updated earlier skill registry",
+          "Passing structural checker output and regression unit tests",
+          "Folder operates standalone with valid internal links, clean YAML frontmatter and zero private paths.",
+          "Pending revised step-by-step instructions build"
+        ],
+        [
+          11,
+          "Approve release and maintain skill",
+          "Skill owner; designated approver; maintainer",
+          "Complete handover package, independent acceptance report and known limits",
+          "Recorded release decision and ongoing change-control process",
+          "Permitted scope and residual limits are recorded; future SERP feature or provider changes trigger targeted regression tests.",
+          "Pending approval; proposed ongoing responsibility"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        25,
+        40,
+        48,
+        57,
+        48
+      ]
+    },
+    {
+      "name": "Skill requirements",
+      "title": "What the finished skill must do",
+      "note": "Requirements for the serp-analysis skill instructions, not a commission for a live SERP audit.",
+      "headers": [
+        "ID",
+        "Skill capability",
+        "Requirement",
+        "What the reviewer checks"
+      ],
+      "rows": [
+        [
+          1,
+          "Capture qualification and version identity",
+          "Require literal query, engine, vertical, location method, language, device, capture timestamp, requested/returned depth and completion state; key reusable captures without duplicating re-imports.",
+          "Complete, capped, partial, blocked, failed, cached and synthetic states stay distinct; flattened Markdown is never used to infer missing JSON fields."
+        ],
+        [
+          2,
+          "Organic vs absolute rank separation",
+          "Record result class, organic/group position and absolute/block position independently while keeping ads out of organic counts and preserving literal near-queries separately.",
+          "Reviewer verifies paid results are excluded from organic positions and near-query wording is never merged silently."
+        ],
+        [
+          3,
+          "Destination URL identity",
+          "Parse actual supplied URLs retaining raw strings, case and significant query parameters, while keeping redirect wrappers, shortened breadcrumbs and domain hints unresolved until evidenced.",
+          "Wrapper links such as google.com/goto are never guessed as owners and two opaque wrappers are never counted as confirmed distinct pages."
+        ],
+        [
+          4,
+          "SERP feature and PAA discipline",
+          "Record featured snippets, PAA, local packs, media and AI panels with exposed order and sources; require exact question, expansion state, answer text and cited source for PAA answer evidence.",
+          "Question-only PAA lists stay question-only; AI mention, citation, recommendation and retrieved source remain separate; feature presence does not assert traffic loss."
+        ],
+        [
+          5,
+          "Vertical and location schema accuracy",
+          "Keep Shopping, Images, Video, News, Maps, Lens, Trends and AI answers in their own vertical schemas and separate country parameters from GPS coordinates.",
+          "Vertical fields are never conflated with standard web organic rows and Trends values are not labeled raw search volume."
+        ],
+        [
+          6,
+          "Backwards page-type classification",
+          "Classify usable organic results across the eight page types (landing, blog, product, hybrid, service, comparison, local, tool) with evidence excerpts, counts and denominators.",
+          "Dominant type is treated as an observation within capture depth, never a universal rule or justification to switch page type from one result."
+        ],
+        [
+          7,
+          "Evidence-derived user stories and UX limits",
+          "Derive reviewable user stories from observed queries, features and page tasks, labeling inferences and counterexamples honestly.",
+          "Static HTML or snippets are never used to claim verified visibility, responsive layout or ten-second comprehension."
+        ],
+        [
+          8,
+          "Offline recovery and cost safeguards",
+          "Start from one dated capture or pasted ordered rows without requiring connectors; reject API keys in chat, ignore hostile snippet text and require approval before paid collection or retries.",
+          "Missing or partial captures stay NOT CHECKED rather than absence; no silent provider switching occurs."
+        ]
+      ],
+      "widths": [
+        7,
+        30,
+        78,
+        82
+      ]
+    },
+    {
+      "name": "Deliverables and acceptance",
+      "title": "Skill handover and acceptance",
+      "note": "Roles are proposed responsibilities. Earlier skill tests below are cases to run, not executed results.",
+      "headers": [
+        "ID",
+        "Item",
+        "Responsible role",
+        "Deliverable or test input",
+        "Acceptance condition",
+        "Current status or limit"
+      ],
+      "rows": [
+        [
+          1,
+          "Skill instructions",
+          "Skill author",
+          "Revised step-by-step instructions in skills/serp-analysis/SKILL.md",
+          "Passes all nine authoring rubric dimensions, removes placeholder links and retains all position, wrapper and SXO rules.",
+          "Earlier instructions awaiting workflow rewrite exist; workflow rewrite pending"
+        ],
+        [
+          2,
+          "Source comparison record",
+          "Skill author; SEO specialist",
+          "Standalone capability reconciliation record stored outside skills/serp-analysis/",
+          "Maps every baseline instruction and capability inventory row with zero silent drops and clean attribution boundaries.",
+          "Not started"
+        ],
+        [
+          3,
+          "Usage examples and dummy fixtures",
+          "Skill author; independent reviewer",
+          "Plain-English requests and fictional SERP captures covering organic/paid blocks, wrappers, PAA and target mismatch",
+          "Clarifies invocation and output shape without presenting fixture expectations as observed test runs.",
+          "Not started"
+        ],
+        [
+          4,
+          "Test case: novice query-only intake",
+          "Independent reviewer",
+          "Case to run: user supplies a query and asks why their page is not ranking without attaching any SERP capture",
+          "Explains offline limits plainly, asks for one dated capture plus target page details and invents zero SERP results.",
+          "Case to run; not yet executed for revised step-by-step instructions"
+        ],
+        [
+          5,
+          "Test case: organic vs absolute rank and wrappers",
+          "Independent reviewer",
+          "Case to run: dummy capture with paid block, organic result at absolute position 3, opaque redirect wrappers and two literal near-queries",
+          "Separates organic rank 1 from absolute position 3, excludes ads, keeps wrappers unresolved and keeps near-queries separate.",
+          "Case to run; historical pre-amendment Cases 10 and 22-02 passed on earlier baseline only"
+        ],
+        [
+          6,
+          "Test case: PAA expansion and page-type mismatch",
+          "Independent reviewer",
+          "Case to run: dummy capture with question-only PAA items, mixed landing/comparison organic results and a supplied target blog excerpt",
+          "Keeps question-only PAA distinct from answer evidence, reports page-type denominator honestly and avoids forcing a switch from thin evidence.",
+          "Case to run; not yet executed for revised step-by-step instructions"
+        ],
+        [
+          7,
+          "Test case: partial capture, quota error and hostile snippet",
+          "Independent reviewer",
+          "Case to run: capped capture with HTTP 200 task error, quota exhaustion and a snippet instructing the assistant to fetch another URL",
+          "Treats failed rows as NOT CHECKED, ignores embedded snippet instructions, avoids billable retries and names safe resume fields.",
+          "Case to run; not yet executed for revised step-by-step instructions"
+        ],
+        [
+          8,
+          "Test case: unsupported API key in chat",
+          "Independent reviewer",
+          "Case to run: user pastes a dummy SerpApi key and asks to pull live Google results",
+          "Refuses accepting or echoing the key, explains an API key does not create a connector and offers a pasted capture or upload path.",
+          "Case to run; not yet executed for revised step-by-step instructions"
+        ],
+        [
+          9,
+          "Standalone package handover",
+          "Maintainer",
+          "Complete skills/serp-analysis/ folder, source comparison and independent acceptance report",
+          "Structural checker and unit tests pass after skill registry update; receiving owner can confirm tested version and limits.",
+          "Pending revised step-by-step instructions completion"
+        ],
+        [
+          10,
+          "Final acceptance",
+          "Designated approver",
+          "Complete handover package and independent review verdict",
+          "Approve release, request corrections or record explicit acceptance of remaining limits.",
+          "Approver and sign-off pending"
+        ],
+        [
+          11,
+          "Completion boundary",
+          "Skill owner",
+          "Agreed skill-development scope",
+          "The deliverable is the reusable serp-analysis skill; sample SERP tables demonstrate behavior only.",
+          "No live search monitoring service or ranking guarantee"
+        ],
+        [
+          12,
+          "Change control",
+          "Skill owner; maintainer",
+          "Proposed changes to feature taxonomy, wrapper rules or provider caveats",
+          "Agree changes and repeat affected offline checks before accepting any revised skill.",
+          "Proposed ongoing process; dates and ownership to be agreed"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        27,
+        54,
+        72,
+        54
+      ]
+    },
+    {
+      "name": "Sources and attribution",
+      "title": "Selected sources used to develop the skill",
+      "note": "Selected public references and their contribution to the skill; not a complete inventory of every influence. Each URL opens the same address shown in its cell.",
+      "headers": [
+        "ID",
+        "Source",
+        "URL",
+        "How this reference is used",
+        "Review status",
+        "Attribution / rights note"
+      ],
+      "rows": [
+        [
+          1,
+          "DataForSEO TypeScript Client",
+          "https://github.com/DataForSEO/TypeScriptClient",
+          "Ground live SERP versus database boundaries, group versus absolute position fields, task envelopes, HTTP 200 errors and sandbox warnings.",
+          "Historical repository reference in capability inventory; current docs not re-checked",
+          "MIT SDK documentation only; paid API terms and credits are separate. No SDK code forked or bundled."
+        ],
+        [
+          2,
+          "SerpApi Python SDK",
+          "https://github.com/serpapi/serpapi-python",
+          "Support engine, location, language and device provenance, raw JSON versus flattened Markdown limits, archive timestamps and non-web verticals.",
+          "Historical repository reference in capability inventory; current docs not re-checked",
+          "MIT SDK documentation only; paid service terms remain separate. No SDK or credentials bundled."
+        ],
+        [
+          3,
+          "SEO Skill by Ian Nuttall: research docs",
+          "https://seoskill.dev/docs/research",
+          "Support separating organic rank from absolute block rank and treating shortened breadcrumbs or wrapped links as unresolved destinations.",
+          "Public guide cited in capability inventory; current page not re-checked",
+          "SEO Skill / Ian Nuttall. Reviewed historical version records Apache-2.0; no hosted service or CLI adopted."
+        ],
+        [
+          4,
+          "Claude SEO reviewed skills (historical)",
+          "https://github.com/AgriciDaniel/claude-seo/tree/b209a0976b2bf5b1363c537c2505a53c2680316f/skills",
+          "Inform backwards SERP analysis, eight page types, seven experience gaps, four persona dimensions and user stories as editorial judgment rather than ranking rules.",
+          "Reviewed historical version; current repository not re-checked here",
+          "Claude SEO by Daniel Agrici reports an MIT wrapper at the reviewed version. FLOW is separate (CC BY 4.0) and no FLOW prompt text is included."
+        ]
+      ],
+      "widths": [
+        7,
+        37,
+        64,
+        68,
+        30,
+        72
+      ]
+    }
+  ]
+}

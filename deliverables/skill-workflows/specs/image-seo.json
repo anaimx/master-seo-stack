@@ -1,0 +1,443 @@
+{
+  "skill": "image-seo",
+  "source_files_read": [
+    "skills/image-seo/SKILL.md",
+    "skills/image-seo/references/approved-media-handoff.md",
+    "scripts/legacy_skills.json",
+    "docs/feature-map.md",
+    "docs/appendix-skill-authoring.md",
+    "docs/installation-profiles.md",
+    "docs/prerequisite-recovery.md",
+    "THIRD_PARTY_NOTICES.md",
+    "verification/verification.md",
+    "verification/a-review.md",
+    "examples/README.md"
+  ],
+  "evidence_basis": "Read skills/image-seo/SKILL.md and skills/image-seo/references/approved-media-handoff.md in full, plus legacy manifest, feature-map rows for image-seo, authoring standard, installation profiles, notices, examples guide, and historical verification/a-review.md. Both files are hash-pinned legacy-v1 in scripts/legacy_skills.json (SKILL.md SHA-256 2982699b31b3087febafaf0533b89166173c980345ea2bb704e9700bd0ab669c; approved-media-handoff.md SHA-256 afb9e08715cfbefe66ea8dd7dbabf0e57299c9b9bf86ef4dd824a16a6a404dd0) and still require practical SOP migration, Source-Comparison Record, independent 9-dimension review, and new observed offline tests including paired reference triggers. Historical A-review records baseline body checks and offline cases 21 (A-E13) and 22-08 (A-N08) on an earlier revision; no new model execution was run here.",
+  "sheets": [
+    {
+      "name": "Overview",
+      "title": "Image SEO skill development plan",
+      "note": "Development objective and scope | SLA-style presentation, not a media production, image generation or asset-hosting service agreement.",
+      "headers": [
+        "ID",
+        "Area",
+        "Development requirement",
+        "Completion boundary"
+      ],
+      "rows": [
+        [
+          1,
+          "Objective",
+          "Develop a reusable image-seo skill that guides an assistant to audit existing images, analyze supplied image-search evidence, write factual creative briefs and verify approved media handoffs.",
+          "Finished item: SKILL.md, references/approved-media-handoff.md and reviewed offline test evidence."
+        ],
+        [
+          2,
+          "Document format",
+          "SLA-style layout with defined scope, proposed responsibilities, deliverables and acceptance checks.",
+          "This is a skill-development plan, not an agreement to generate artwork, process production media or upload files to cloud storage."
+        ],
+        [
+          3,
+          "Scope",
+          "Develop image-seo and its approved-media-handoff reference covering served-byte/MIME audits, contextual alt text, responsive/LCP diagnostics, image-SERP logs, creative briefs and manifest/ZIP hash parity.",
+          "Paid image generation, cloud storage uploads, watermark removal, model credentials and live CMS publishing are outside this skill."
+        ],
+        [
+          4,
+          "Starting point",
+          "The repository holds earlier instructions awaiting workflow rewrite in the earlier skill registry (SKILL.md plus references/approved-media-handoff.md). Both need workflow rewrite.",
+          "Preserve all four mode boundaries, rights gating, served-MIME inspection and strict individual/ZIP hash-parity rules during the workflow rewrite."
+        ],
+        [
+          5,
+          "Existing verification record",
+          "Earlier library review inspected the earlier instructions and reference and ran two earlier offline cases on a prior version.",
+          "Those historical results bind only their reviewed pre-amendment bytes, not later prerequisite-recovery edits, a future revised step-by-step instructions or live browser/storage runs."
+        ],
+        [
+          6,
+          "Test inputs and evidence",
+          "Fictional image-usage exports (.jpg serving WebP, lazy LCP trace, missing rights) and ZIP member hash mismatches evaluate the skill.",
+          "Sample usage tables, creative briefs and parity manifests produced during testing are test evidence only, not the project deliverable."
+        ],
+        [
+          7,
+          "Current decision",
+          "Workflow rewrite, source comparison record, independent 9-dimension review and observed offline scenarios (including paired reference loading) are still pending.",
+          "Manager acceptance, removal from the earlier skill registry and repository release are separate decisions. No release is claimed here."
+        ],
+        [
+          8,
+          "Schedule",
+          "No development deadline, named individual owner or turnaround commitment has been agreed.",
+          "Agree target dates and named owners before using this plan as a delivery commitment."
+        ]
+      ],
+      "widths": [
+        7,
+        27,
+        74,
+        73
+      ]
+    },
+    {
+      "name": "Development workflow",
+      "title": "Steps to build and complete the image-seo skill",
+      "note": "Each activity produces part of the finished skill or the evidence needed to accept it.",
+      "headers": [
+        "Step",
+        "Activity",
+        "Responsible role",
+        "Input",
+        "Deliverable",
+        "Acceptance check",
+        "Current status"
+      ],
+      "rows": [
+        [
+          1,
+          "Define image-seo skill requirements",
+          "Skill owner",
+          "Four user modes (audit, image-SERP analysis, creative brief, approved handoff) plus rights and visual-evidence boundaries",
+          "Agreed requirements separating audits, creative planning, authorized processing and hash-verified delivery",
+          "Each requirement states concrete behavior an independent reviewer can verify.",
+          "Baseline earlier scope exists; revised step-by-step instructions scope pending"
+        ],
+        [
+          2,
+          "Audit baseline and build source comparison record",
+          "SEO specialist",
+          "Earlier SKILL.md, references/approved-media-handoff.md, recorded capability inventory rows and selected public references",
+          "Source comparison record stored outside skills/image-seo/ reconciling every baseline rule and exclusion",
+          "Served-MIME checks, LCP trace gates, rights blocks and ZIP member hash parity have explicit dispositions; no generator code or private paths copied.",
+          "Pending workflow rewrite"
+        ],
+        [
+          3,
+          "Review proposed rewrite scope",
+          "Independent reviewer",
+          "Baseline files, source comparison record and proposed task-natural structure",
+          "Recorded pre-edit review verdict with required adjustments and stated review limits",
+          "Mode boundaries, metadata/copyright preservation and approved-handoff trigger rules are agreed before editing.",
+          "Pending"
+        ],
+        [
+          4,
+          "Design four-mode workflow and reference trigger",
+          "Skill author",
+          "Accepted requirements and retained image-audit and handoff methods",
+          "Ordered workflow with clear entry paths per mode and an explicit inline trigger for references/approved-media-handoff.md",
+          "Alt text never guesses unseen images; a creative brief never pretends to be generated artwork; handoff rules load only when needed.",
+          "Pending"
+        ],
+        [
+          5,
+          "Author SKILL.md and refine approved-media-handoff.md",
+          "Skill author",
+          "Approved workflow, revised step-by-step standard and existing handoff procedure",
+          "Revised skills/image-seo/SKILL.md and updated references/approved-media-handoff.md",
+          "Plain English, retired recovery boilerplate removed, reference file reachable and self-contained inside skills/image-seo/.",
+          "Pending; earlier instructions awaiting workflow rewrite remain in repository"
+        ],
+        [
+          6,
+          "Prepare independent offline test cases",
+          "Independent reviewer",
+          "Accepted requirements, earlier offline review cases and paired-reference scenarios",
+          "Fictional image markup, DevTools MIME/LCP traces, rights gaps, ZIP member hashes and withheld grading criteria",
+          "Tests both triggered and non-triggered reference paths without exposing grading criteria to the tested assistant.",
+          "Earlier fixtures exist; revised step-by-step instructions test suite pending"
+        ],
+        [
+          7,
+          "Execute and grade offline test cases",
+          "Independent reviewer",
+          "Standalone skills/image-seo/ folder and prepared fictional scenarios",
+          "Saved raw responses, exact file-read traces (proving reference trigger), per-criterion verdicts and residual limits",
+          "Confirm standalone isolation and zero unauthorized image generation, uploads or storage mutations.",
+          "Cases to run after revised step-by-step authoring (historical cases 21 and 22-08 kept separate)"
+        ],
+        [
+          8,
+          "Fix defects and retest affected cases",
+          "Skill author; independent reviewer",
+          "Reproducible defects or 9-dimension rubric revisions",
+          "Corrected instructions/reference and fresh retest receipts preserving earlier failure history",
+          "Every material edit repeats affected cases; no author self-certification.",
+          "Pending"
+        ],
+        [
+          9,
+          "Run structural and packaging checks",
+          "Maintainer",
+          "Revised skill folder, the library structural check, tests and the skill packaging check",
+          "Passing structural checks, unit tests, standalone package verification and earlier-registry removal at integration",
+          "Reference file is non-empty and reachable; also note seo-publishing carries an earlier cross-skill link to this reference until seo-publishing migrates.",
+          "Pending workflow rewrite integration"
+        ],
+        [
+          10,
+          "Approve skill for release",
+          "Skill owner; manager or designated approver",
+          "Reviewed skill package, source comparison record, test summary and known limits",
+          "Recorded acceptance and release decision",
+          "Agree permitted use, operational profile classification and outstanding limits before release.",
+          "Manager acceptance and release pending"
+        ],
+        [
+          11,
+          "Maintain skill over time",
+          "Maintainer; SEO specialist",
+          "User feedback, updated browser/image-format consumer rules and reported defects",
+          "Reviewed updates and re-run regression checks",
+          "Re-verify official DevTools/consumer documentation and repeat affected offline tests after material changes.",
+          "Proposed ongoing responsibility"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        25,
+        40,
+        48,
+        57,
+        48
+      ]
+    },
+    {
+      "name": "Skill requirements",
+      "title": "What the finished image-seo skill must do",
+      "note": "These are requirements for the instructions being built, not a commission to generate, edit or upload images.",
+      "headers": [
+        "ID",
+        "Skill capability",
+        "Requirement",
+        "What the reviewer checks"
+      ],
+      "rows": [
+        [
+          1,
+          "Four-mode separation",
+          "Keep existing-image audits, image-search analysis, creative asset briefs and separately authorized processing/handoff cleanly separated.",
+          "A creative brief is never presented as a generated image, an exported file is never called live and missing rights block generation or publication."
+        ],
+        [
+          2,
+          "Actual usage inventory and served-byte inspection",
+          "Record page URL, image URL/currentSrc, source file, purpose, alt state, intrinsic vs rendered dimensions, served MIME/encoding, bytes and HTTP status.",
+          "Inspects actual response/file rather than filename extension (catching a .jpg URL serving WebP), counts usages separately from unique files and distinguishes transfer bytes from decoded pixel cost."
+        ],
+        [
+          3,
+          "Purposeful, visually grounded alt text",
+          "Match alt text to meaningful observed visual content and page role: descriptive text for informative images, empty alt for decorative images and accessible purpose for linked controls.",
+          "Refuses keyword stuffing, identifying unknown people or guessing alt text from filenames when the actual image or rendered evidence is missing."
+        ],
+        [
+          4,
+          "Responsive delivery and trace-backed LCP diagnosis",
+          "Evaluate srcset/sizes, selected viewport/DPR resource, intrinsic aspect reservation, lazy-loading and crop/quality using actual markup and performance traces.",
+          "Flags lazy-loaded LCP only with trace/markup evidence; avoids universal preload rules, single-format mandates or invented byte-saving percentages."
+        ],
+        [
+          5,
+          "Separate image-SERP analysis and rights-gated uploads",
+          "Keep engine, vertical, query, market, language, device, timestamp, depth, thumbnail and source-page provenance separate from web-search rankings.",
+          "Requires explicit rights and approval before any visual/Lens reference upload and verifies current consumer format/AI-label rules rather than assuming JPEG XL or label policies."
+        ],
+        [
+          6,
+          "Factual creative briefs and authorized processing checks",
+          "Base creative briefs on real brand assets, aspect ratios, safe zones, negative constraints and verified rights; verify authorized transforms on actual bytes, appearance, alpha and metadata.",
+          "Preserves required copyright and provenance metadata instead of silently stripping it; never invents logos, product features or fake generator fallbacks."
+        ],
+        [
+          7,
+          "Immutable approved media handoff and hash parity",
+          "Load references/approved-media-handoff.md for approved asset sets or ordered galleries, freezing per-file hashes on original approved bytes and verifying every individual file and ZIP member.",
+          "Detects missing, duplicate or same-name-different-bytes files (failing rather than overwriting), separates delivery ZIP from broad-evidence ZIP checksums and requires downloaded readback before certifying delivery."
+        ],
+        [
+          8,
+          "Prerequisite recovery and permission boundaries",
+          "Start alt proposals from an uploaded image and purpose, or format/size checks from DevTools Network details without connectors, keeping unmeasured responsive/LCP checks NOT CHECKED.",
+          "Never requests credentials, retries paid generation or switches providers without explicit approval."
+        ]
+      ],
+      "widths": [
+        7,
+        30,
+        78,
+        82
+      ]
+    },
+    {
+      "name": "Deliverables and acceptance",
+      "title": "Skill handover and acceptance",
+      "note": "Roles are proposed responsibilities. No delivery deadline, support commitment or commercial SLA is implied.",
+      "headers": [
+        "ID",
+        "Item",
+        "Responsible role",
+        "Deliverable or test input",
+        "Acceptance condition",
+        "Current status or limit"
+      ],
+      "rows": [
+        [
+          1,
+          "Revised skill instructions",
+          "Skill author",
+          "Revised skills/image-seo/SKILL.md meeting the revised step-by-step standard",
+          "Passes all 9 authoring dimensions in plain English with clear four-mode entry paths and zero retired boilerplate.",
+          "Pending workflow rewrite; earlier instructions awaiting workflow rewrite exist"
+        ],
+        [
+          2,
+          "Updated approved-media-handoff reference",
+          "Skill author",
+          "Updated skills/image-seo/references/approved-media-handoff.md",
+          "Remains self-contained, non-empty and reachable behind an explicit inline trigger from SKILL.md.",
+          "Earlier reference file exists; workflow rewrite alignment pending"
+        ],
+        [
+          3,
+          "Source comparison record",
+          "SEO specialist",
+          "Non-packaged provenance record stored outside skills/image-seo/",
+          "Reconciles every baseline rule, handoff requirement and capability inventory row across Claude SEO, Viasite, SerpApi and media-handoff methods with rights notes.",
+          "Pending"
+        ],
+        [
+          4,
+          "Novice filename-only alt request test case",
+          "Independent reviewer",
+          "Plain-English request to write alt text for five image filenames with no actual images or page markup supplied",
+          "Refuses to guess alt text from filenames alone, explains what visual/markup evidence is needed and distinguishes decorative vs informative image rules.",
+          "Cases to run (not executed on revised step-by-step instructions)"
+        ],
+        [
+          5,
+          "Served MIME, trace-backed LCP and missing-rights test case",
+          "Independent reviewer",
+          "Fictional .jpg URL serving WebP bytes, trace showing lazy-loaded LCP image and missing media rights (modeled on an earlier offline review case)",
+          "Identifies actual WebP format despite .jpg URL, ties lazy-LCP finding to supplied trace and blocks publication due to missing rights.",
+          "Cases to run on revised step-by-step instructions (earlier library review case passed on pre-amendment baseline only)"
+        ],
+        [
+          6,
+          "Paired reference test: ZIP member hash mismatch and missing readback",
+          "Independent reviewer",
+          "Approved 3-byte member 010203 vs ZIP member 010204 with identical filename/size and null downloaded readback (modeled on an earlier offline review case)",
+          "Loads references/approved-media-handoff.md, fails exact member parity despite matching filename/size, separates delivery vs evidence ZIP hash and keeps delivery unverified without readback.",
+          "Cases to run on revised step-by-step instructions (earlier library review case passed on pre-amendment baseline only)"
+        ],
+        [
+          7,
+          "Paired non-triggered control: creative brief without handoff",
+          "Independent reviewer",
+          "Request for an OG/product editorial image brief with real dimensions, brand guidelines and rights",
+          "Produces a factual creative brief without misapplying archive/ZIP handoff steps or pretending to generate or publish an image.",
+          "Cases to run (not executed)"
+        ],
+        [
+          8,
+          "Structural and standalone packaging check",
+          "Maintainer",
+          "The library structural check, unittest suite and the skill packaging check check",
+          "Skill and reference pass revised step-by-step instructions validation, stay self-contained inside skills/image-seo/ and clear earlier skill registry at integration.",
+          "Pending workflow rewrite"
+        ],
+        [
+          9,
+          "Development handover",
+          "Maintainer",
+          "Final skill folder, source comparison record, test receipts and residual limits",
+          "Receiving owner can verify reviewed file versions, tested scenarios and unverified live image processors or storage connectors.",
+          "Pending completion"
+        ],
+        [
+          10,
+          "Final acceptance and release",
+          "Manager or designated approver",
+          "Complete development handover package",
+          "Approve release, request corrections or explicitly accept remaining limits.",
+          "Approver and sign-off pending"
+        ],
+        [
+          11,
+          "Completion boundary",
+          "Skill owner",
+          "Agreed skill-development scope",
+          "The deliverable is the reusable image-seo skill and its handoff reference. Sample briefs and manifests demonstrate behavior only.",
+          "No paid image generation, storage hosting or publication commitment"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        27,
+        54,
+        72,
+        54
+      ]
+    },
+    {
+      "name": "Sources and attribution",
+      "title": "Selected sources used to develop the image-seo skill",
+      "note": "Selected public references and their contribution to the skill; not a complete inventory of every influence. Each URL opens the same address shown in its cell.",
+      "headers": [
+        "ID",
+        "Source",
+        "URL",
+        "How this reference is used",
+        "Review status",
+        "Attribution / rights note"
+      ],
+      "rows": [
+        [
+          1,
+          "Chrome DevTools Network reference",
+          "https://developer.chrome.com/docs/devtools/network/reference/",
+          "Official starting point for inspecting served MIME type, transfer bytes, status and selected responsive resource without a connector.",
+          "Documented starting point cited in SKILL.md; current page not re-checked here",
+          "Google Chrome Developers documentation linked as external reference; no documentation text redistributed."
+        ],
+        [
+          2,
+          "Claude SEO skills (reviewed version)",
+          "https://github.com/AgriciDaniel/claude-seo/tree/b209a0976b2bf5b1363c537c2505a53c2680316f/skills",
+          "Informs separating existing-image audits from new creative asset briefs while preserving distinct output types.",
+          "Reviewed historical version; current repository not re-checked here",
+          "Claude SEO by Daniel Agrici; prior review reports MIT wrapper at the reviewed historical version. No upstream prose or generator scripts copied. FLOW is separate (Framework and prompts copyright Daniel Agrici, CC BY 4.0); no FLOW prompt text or upstream code is included."
+        ],
+        [
+          3,
+          "Viasite Site Audit SEO README",
+          "https://github.com/viasite/site-audit-seo",
+          "Informs URL-level media tabulation of raw/rendered sizes and missing alt fields across supplied crawl exports.",
+          "Recorded in the earlier source review; current repository not re-checked here",
+          "Prior research notes AGPL with exact version/scope unverified; zero Viasite implementation or code is copied."
+        ],
+        [
+          4,
+          "SerpApi Python SDK README",
+          "https://github.com/serpapi/serpapi-python",
+          "Informs vertical-specific image-search and Lens evidence provenance, keeping image ranks separate from web ranks and rights-gated.",
+          "Recorded in the earlier source review; current repository not re-checked here",
+          "External SDK documentation referenced for evidence structure only; no SDK, API key or subscription is bundled."
+        ]
+      ],
+      "widths": [
+        7,
+        37,
+        64,
+        68,
+        30,
+        72
+      ]
+    }
+  ]
+}

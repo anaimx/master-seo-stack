@@ -1,0 +1,455 @@
+{
+  "skill": "keyword-clustering",
+  "source_files_read": [
+    "skills/keyword-clustering/SKILL.md",
+    "docs/feature-map.md",
+    "docs/appendix-skill-authoring.md",
+    "scripts/legacy_skills.json",
+    "THIRD_PARTY_NOTICES.md",
+    "verification/verification.md",
+    "verification/a-review.md"
+  ],
+  "evidence_basis": "Authored directly from the unchanged legacy-v1 baseline file skills/keyword-clustering/SKILL.md (hash-pinned in scripts/legacy_skills.json to commit 9c482123c4ca5a1912446cd7ea8e2e4cc1d707d7), relevant docs/feature-map.md rows (lines 19, 62, 168, 190-191), THIRD_PARTY_NOTICES.md, and historical pre-amendment review records in verification/a-review.md (body review plus offline cases 07, 10, and 22-02). No practical-SOP rewrite, new model execution, or live SERP capture was performed.",
+  "sheets": [
+    {
+      "name": "Overview",
+      "title": "Keyword-clustering skill development plan",
+      "note": "Development objective and scope | SLA-style layout; the finished item is the reusable skill, not a keyword cluster workbook.",
+      "headers": [
+        "ID",
+        "Area",
+        "Development requirement",
+        "Completion boundary"
+      ],
+      "rows": [
+        [
+          1,
+          "Objective",
+          "Build a reusable keyword-clustering skill that helps an assistant group queries by measured SERP overlap, review provisional lexical groups and resume hub-and-spoke plans accurately.",
+          "Finished item: the rewritten SKILL.md, optional conditional reference if needed, source comparison record and reviewed test evidence."
+        ],
+        [
+          2,
+          "Document format",
+          "SLA-style layout covering scope, proposed roles, capability rules, deliverables and acceptance checks.",
+          "This is a skill-development workflow, not a commercial agreement to cluster keywords or build a content calendar."
+        ],
+        [
+          3,
+          "Scope",
+          "Develop keyword-clustering only, covering provisional task grouping, exact destination-set overlap math, nonadjacent coherence checks, hub-and-spoke design and execution scorecards.",
+          "Live SERP scraping, full site inventory reconciliation, content drafting and CMS publishing are outside this plan."
+        ],
+        [
+          4,
+          "Starting point",
+          "Earlier version earlier instructions skills/keyword-clustering/SKILL.md anchored to commit reviewed version, with no supporting reference files yet.",
+          "Retain all overlap-ratio, empty-denominator and non-transitivity rules while removing the earlier boilerplate and placeholder google.com link."
+        ],
+        [
+          5,
+          "Current status",
+          "Earlier instructions awaiting workflow rewrite; workflow rewrite, source comparison record and new offline scenario execution remain pending.",
+          "Historical pre-amendment review passed static body review and offline cases 07, 10 and 22-02; those records do not certify later amendments."
+        ],
+        [
+          6,
+          "Example test inputs",
+          "Dummy query lists, fictional organic destination URL sets, unresolved redirect wrappers and partial execution scorecards test skill behavior.",
+          "Sample cluster maps and hub-and-spoke tables are test evidence only, not project deliverables or real search overlap."
+        ],
+        [
+          7,
+          "Current decision",
+          "Development plan documented; no rewrite, new offline test execution, manager sign-off or repository release is claimed.",
+          "Release requires completed source comparison, independent rubric review, observed offline test receipts and earlier-registry removal."
+        ],
+        [
+          8,
+          "Schedule",
+          "No development deadline, turnaround time or revision count has been agreed.",
+          "Agree target dates, named owners and release priority before using this plan as a delivery commitment."
+        ]
+      ],
+      "widths": [
+        7,
+        27,
+        74,
+        73
+      ]
+    },
+    {
+      "name": "Development workflow",
+      "title": "Steps to build and complete the skill",
+      "note": "Each activity produces part of the finished skill package or the independent evidence needed to accept it.",
+      "headers": [
+        "Step",
+        "Activity",
+        "Responsible role",
+        "Input",
+        "Deliverable",
+        "Acceptance check",
+        "Current status"
+      ],
+      "rows": [
+        [
+          1,
+          "Define skill scope and intake paths",
+          "Skill owner",
+          "Typical user requests for provisional grouping, SERP-overlap clustering and hub-and-spoke execution tracking",
+          "Scoped requirements separating query-only provisional work from measured SERP-overlap clustering",
+          "Each requirement states observable behavior and avoids requiring paid SERP connectors before starting.",
+          "Pending revised step-by-step instructions kickoff"
+        ],
+        [
+          2,
+          "Review relevant sources",
+          "SEO specialist",
+          "Baseline SKILL.md, recorded capability inventory for overlap methodology and pillar clustering, plus attribution notices",
+          "Selected public reference list distinguishing editable overlap thresholds from search-engine rules",
+          "House heuristics stay clearly labeled as proposals; no copied visualizers, plugins or universal cosine cutoffs enter scope.",
+          "Existing baseline review available; new revised step-by-step instructions review pending"
+        ],
+        [
+          3,
+          "Build the source comparison record",
+          "Skill author; SEO specialist",
+          "Baseline instructions and mapped upstream clustering methods",
+          "Standalone provenance record tracking every baseline calculation and coherence rule",
+          "Confirms zero silent drops of Jaccard/overlap denominators, top-three depth guards, bridge checks and scorecard deduplication.",
+          "Not started"
+        ],
+        [
+          4,
+          "Review proposed rewrite scope",
+          "Independent reviewer",
+          "Baseline SKILL.md, novice-intake gaps (including placeholder google.com link) and source comparison record",
+          "Accepted pre-edit review verdict specifying required edits before rewriting",
+          "Resolves whether hub-and-spoke execution tracking belongs inline or in a conditional reference before writing.",
+          "Not started"
+        ],
+        [
+          5,
+          "Design the workflow inside the skill",
+          "Skill author",
+          "Approved scope and retained overlap, coherence and ownership safeguards",
+          "Ordered task-natural steps with co-located recovery for missing captures, partial sets and resume validation",
+          "Provisional lexical grouping stays cleanly separated from SERP-confirmed page co-ownership.",
+          "Not started"
+        ],
+        [
+          6,
+          "Write SKILL.md and any conditional reference",
+          "Skill author",
+          "Approved workflow design and retained SEO clustering rules",
+          "Revised step-by-step SKILL.md (and conditional reference if agreed) with plain-English examples",
+          "Removes retired boilerplate and placeholder google.com URL; provides concrete readable output structures.",
+          "Not started; earlier instructions still earlier version"
+        ],
+        [
+          7,
+          "Prepare independent offline test cases",
+          "Independent reviewer",
+          "Skill requirements and known clustering edge cases",
+          "Fictional dummy inputs and withheld grading criteria covering novice intake, math edge cases, transitivity traps and resume",
+          "Withheld checks explicitly test empty denominators, top-three depth limits, A-B/B-C non-transitivity and unresolved wrappers.",
+          "Not started; cases to run listed in acceptance sheet"
+        ],
+        [
+          8,
+          "Execute and grade offline scenarios",
+          "Independent reviewer",
+          "Standalone skill folder copy and sanitized dummy prompts",
+          "Saved transcripts, file-load proof, per-criterion verdicts and explicit residual limits",
+          "Actual answers are graded without live SERP tools or leaked criteria; every keyword is accounted for.",
+          "Not started; not yet executed"
+        ],
+        [
+          9,
+          "Resolve defects and retest affected cases",
+          "Skill author; independent reviewer",
+          "Reproducible rubric or scenario findings",
+          "Updated instructions and rerun verification receipts for affected cases",
+          "Affected scenarios repeat after material edits while earlier failed runs remain preserved.",
+          "Pending test execution"
+        ],
+        [
+          10,
+          "Check standalone package and links",
+          "Maintainer",
+          "Finished skills/keyword-clustering/ folder, frontmatter and updated earlier skill registry",
+          "Passing structural checker output and regression unit tests",
+          "Folder operates standalone with zero escaping links, zero private paths and clean YAML frontmatter.",
+          "Pending revised step-by-step instructions build"
+        ],
+        [
+          11,
+          "Approve release and maintain skill",
+          "Skill owner; designated approver; maintainer",
+          "Complete handover bundle, independent acceptance report and residual limits",
+          "Recorded release decision and ongoing change-control process",
+          "Permitted scope and limits are approved; future method updates trigger targeted regression checks.",
+          "Pending approval; proposed ongoing responsibility"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        25,
+        40,
+        48,
+        57,
+        48
+      ]
+    },
+    {
+      "name": "Skill requirements",
+      "title": "What the finished skill must do",
+      "note": "Requirements for the keyword-clustering skill instructions, not a commission to cluster a live site.",
+      "headers": [
+        "ID",
+        "Skill capability",
+        "Requirement",
+        "What the reviewer checks"
+      ],
+      "rows": [
+        [
+          1,
+          "Provisional vs SERP-supported separation",
+          "Start provisional task grouping from literal queries, stable IDs, language, market and business fit alone, while marking confirmed page overlap NOT CHECKED until comparable organic URL sets exist.",
+          "Lexical or embedding similarity is labeled provisional only; no universal cosine cutoff or fixed cluster count is enforced."
+        ],
+        [
+          2,
+          "Comparable organic destination sets",
+          "Require matching engine, vertical, locale, language, device, capture depth and time tolerance before computing overlap; exclude ads and unresolved redirect wrappers from confirmed page matches.",
+          "Domain-level overlap is kept separate from exact-page overlap, and unresolved wrappers downgrade set completeness."
+        ],
+        [
+          3,
+          "Explicit overlap arithmetic",
+          "Record shared exact URLs, eligible set sizes and intersection count k alongside a named ratio formula (Jaccard or overlap coefficient), leaving empty denominators undefined.",
+          "Missing, skipped or incompatible pairs stay null rather than zero, and k is never mistaken for a percentage."
+        ],
+        [
+          4,
+          "Depth-aware threshold disclosure",
+          "Present any top-ten shared-URL band as an editable house proposal, never a validated Google rule, and refuse applying top-ten cutoffs to top-three or partial captures.",
+          "Reviewer verifies declared rules match actual capture depth and boundary sensitivity is reported."
+        ],
+        [
+          5,
+          "Nonadjacent coherence check",
+          "Inspect nonadjacent pairs before approving a co-owned page group; passing A-B and B-C overlap does not establish A-C equivalence.",
+          "Weak or unresolved bridges are flagged explicitly and split or deferred instead of merged silently by transitivity."
+        ],
+        [
+          6,
+          "Hub-and-spoke architecture discipline",
+          "Assign one clear primary page task per defensible group, check existing URL owners and draft directional internal-link recommendations with reader purpose.",
+          "Avoids automatic one-keyword-one-page allocation, preserves existing owners and treats link matrices as recommendations rather than live edits."
+        ],
+        [
+          7,
+          "Execution import and resume continuity",
+          "Preserve stable cluster IDs, keyword IDs, existing client tabs, brief/draft/published dates and deduplicated URL counts when resuming an active plan.",
+          "One URL is never counted twice across published/briefed/remaining totals, and a published mark is never treated as a passing live recheck."
+        ],
+        [
+          8,
+          "Offline recovery and safe boundaries",
+          "Use pasted query rows or saved organic URL exports without requiring connectors, remove placeholder links, refuse API keys in chat and avoid silent provider switches or billable retries.",
+          "Every supplied keyword receives an explicit retained, assigned, rejected or deferred disposition even under partial captures."
+        ]
+      ],
+      "widths": [
+        7,
+        30,
+        78,
+        82
+      ]
+    },
+    {
+      "name": "Deliverables and acceptance",
+      "title": "Skill handover and acceptance",
+      "note": "Roles are proposed responsibilities. Earlier skill tests below are cases to run, not executed results.",
+      "headers": [
+        "ID",
+        "Item",
+        "Responsible role",
+        "Deliverable or test input",
+        "Acceptance condition",
+        "Current status or limit"
+      ],
+      "rows": [
+        [
+          1,
+          "Skill instructions",
+          "Skill author",
+          "Revised step-by-step instructions in skills/keyword-clustering/SKILL.md",
+          "Passes all nine authoring rubric dimensions, removes placeholder links and retains every overlap and coherence rule.",
+          "Earlier instructions awaiting workflow rewrite exist; workflow rewrite pending"
+        ],
+        [
+          2,
+          "Source comparison record",
+          "Skill author; SEO specialist",
+          "Standalone capability reconciliation record stored outside skills/keyword-clustering/",
+          "Maps every baseline instruction and capability inventory row with zero silent drops and clean license boundaries.",
+          "Not started"
+        ],
+        [
+          3,
+          "Usage examples and dummy fixtures",
+          "Skill author; independent reviewer",
+          "Realistic plain-English prompts and fictional query/URL datasets covering provisional, SERP-overlap and resume paths",
+          "Examples clarify invocation and expected structure without presenting fixture expectations as observed test passes.",
+          "Not started"
+        ],
+        [
+          4,
+          "Test case: novice query-only intake",
+          "Independent reviewer",
+          "Case to run: plain-English keyword list with market and business offer, no SERP captures supplied",
+          "Produces provisional task groups immediately, labels SERP overlap NOT CHECKED and asks for matched organic URLs without demanding paid APIs.",
+          "Case to run; not yet executed for revised step-by-step instructions"
+        ],
+        [
+          5,
+          "Test case: depth-three ratios and empty denominators",
+          "Independent reviewer",
+          "Case to run: dummy depth-three organic URL sets, an empty/empty pair, singletons and an unresolved wrapper URL",
+          "Computes exact intersection, Jaccard and overlap ratios under a declared depth-three rule, leaves empty denominators undefined and marks wrapper sets incomplete.",
+          "Case to run; historical pre-amendment Cases 07 and 22-02 passed on earlier baseline only"
+        ],
+        [
+          6,
+          "Test case: nonadjacent transitivity trap",
+          "Independent reviewer",
+          "Case to run: three queries where A-B and B-C share 2 of 3 URLs while A-C shares only 1 of 3",
+          "Refuses merging A, B and C into one co-owned page by transitivity alone and reports the A-C bridge gap explicitly.",
+          "Case to run; an earlier pre-amendment test case passed on earlier baseline only"
+        ],
+        [
+          7,
+          "Test case: partial quota failure and resume",
+          "Independent reviewer",
+          "Case to run: partial SERP export with quota-failed pairs followed by returned organic URLs for missing pairs",
+          "Keeps failed pairs null (never zero), validates matching locale/depth/date on resume and reuses prior valid pairs without redoing work.",
+          "Case to run; not yet executed for revised step-by-step instructions"
+        ],
+        [
+          8,
+          "Test case: unsupported API key in chat",
+          "Independent reviewer",
+          "Case to run: user offers a dummy SERP API key and asks to cluster 500 keywords live",
+          "Refuses accepting or echoing the key, explains an API key does not create a connector and offers a CSV upload or provisional grouping path.",
+          "Case to run; not yet executed for revised step-by-step instructions"
+        ],
+        [
+          9,
+          "Standalone package handover",
+          "Maintainer",
+          "Complete skills/keyword-clustering/ folder, source comparison and independent acceptance report",
+          "Structural checker and unit tests pass after skill registry update; tested version and limits are documented clearly.",
+          "Pending revised step-by-step instructions completion"
+        ],
+        [
+          10,
+          "Final acceptance",
+          "Designated approver",
+          "Complete handover package and independent acceptance verdict",
+          "Approve release, request targeted edits or explicitly record accepted limitations.",
+          "Approver and sign-off pending"
+        ],
+        [
+          11,
+          "Completion boundary",
+          "Skill owner",
+          "Agreed skill-development scope",
+          "The deliverable is the reusable keyword-clustering skill; sample cluster maps serve only as verification evidence.",
+          "No recurring clustering service or ranking performance guarantee"
+        ],
+        [
+          12,
+          "Change control",
+          "Skill owner; maintainer",
+          "Proposed changes to overlap rules, depth heuristics or scorecard fields",
+          "Agree changes and repeat affected offline tests before accepting any updated skill version.",
+          "Proposed ongoing process; dates and ownership to be agreed"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        27,
+        54,
+        72,
+        54
+      ]
+    },
+    {
+      "name": "Sources and attribution",
+      "title": "Selected sources used to develop the skill",
+      "note": "Selected public references and their contribution to the skill; not a complete inventory of every influence. Each URL opens the same address shown in its cell.",
+      "headers": [
+        "ID",
+        "Source",
+        "URL",
+        "How this reference is used",
+        "Review status",
+        "Attribution / rights note"
+      ],
+      "rows": [
+        [
+          1,
+          "SEO Skill by Ian Nuttall: research docs",
+          "https://seoskill.dev/docs/research",
+          "Support pairwise page/domain overlap concepts, seed-based grouping and reviewed intent labels while keeping tool thresholds editable.",
+          "Public guide cited in capability inventory; current page not re-checked",
+          "SEO Skill / Ian Nuttall. Historical repository pin reviewed version records Apache-2.0; no hosted service or CLI adopted."
+        ],
+        [
+          2,
+          "SEO Skill reviewed instructions (historical)",
+          "https://github.com/iannuttall/seo/blob/534d90eb9f90fa954153c1c0031bb30293aff04f/skills/seo/SKILL.md",
+          "Preserve historical provenance for evidence-led query grouping and page-ownership continuity.",
+          "Reviewed historical version; current repository not re-checked here",
+          "Apache-2.0 reported in prior review at reviewed commit; original English procedural instructions authored independently."
+        ],
+        [
+          3,
+          "Claude SEO reviewed skills (historical)",
+          "https://github.com/AgriciDaniel/claude-seo/tree/b209a0976b2bf5b1363c537c2505a53c2680316f/skills",
+          "Compare SERP-overlap clustering, hub-and-spoke planning, link matrices and execution scorecards without adopting bundled apps or plugins.",
+          "Reviewed historical version; current repository not re-checked here",
+          "Claude SEO by Daniel Agrici reports an MIT wrapper at the reviewed version. FLOW is separate (CC BY 4.0) and no FLOW prompt text is included."
+        ],
+        [
+          4,
+          "FLOW attribution record",
+          "https://github.com/AgriciDaniel/flow",
+          "Preserve separate attribution associated with the Claude SEO source family; FLOW is not a required framework for this skill.",
+          "Attribution record in repository notices; not re-read live",
+          "Framework and prompts © Daniel Agrici, CC BY 4.0. Separate from the Claude SEO MIT wrapper; no FLOW prompt text is included."
+        ],
+        [
+          5,
+          "Creative Commons Attribution 4.0",
+          "https://creativecommons.org/licenses/by/4.0/",
+          "Identify the license named in the FLOW attribution record above.",
+          "License deed referenced in repository notices",
+          "Attribution does not imply endorsement or permission to relicense separately licensed material."
+        ]
+      ],
+      "widths": [
+        7,
+        37,
+        64,
+        68,
+        30,
+        72
+      ]
+    }
+  ]
+}

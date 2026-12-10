@@ -1,0 +1,401 @@
+{
+  "skill": "keyword-page-mapping",
+  "source_files_read": [
+    "skills/keyword-page-mapping/SKILL.md",
+    "docs/feature-map.md",
+    "docs/appendix-skill-authoring.md",
+    "THIRD_PARTY_NOTICES.md",
+    "scripts/legacy_skills.json",
+    "scripts/skill_profiles.json",
+    "verification/a-review.md",
+    "verification/verification.md"
+  ],
+  "evidence_basis": "Unchanged legacy-v1 skill hash-pinned in scripts/legacy_skills.json (baseline commit 9c482123c4ca5a1912446cd7ea8e2e4cc1d707d7). Prior verification/a-review.md recorded a static body PASS and one historical page-ownership mapping case (fixture 07) before the prerequisite-recovery amendment. No practical-sop migration, source-comparison record, or fresh practical-SOP offline tests exist yet.",
+  "sheets": [
+    {
+      "name": "Overview",
+      "title": "Keyword-page-mapping skill development plan",
+      "note": "Development objective and scope | SLA-style presentation, not a keyword-mapping service agreement.",
+      "headers": [
+        "ID",
+        "Area",
+        "Development requirement",
+        "Completion boundary"
+      ],
+      "rows": [
+        [
+          1,
+          "Objective",
+          "Build and update the reusable keyword-page-mapping skill so an assistant can assign canonical content owners, audit supplied mappings, and reconcile exact and conceptual inventory overlap.",
+          "Finished item: revised SKILL.md, any approved supporting reference if needed, source comparison record, and reviewed offline test evidence."
+        ],
+        [
+          2,
+          "Document format",
+          "SLA-style layout defining scope, proposed responsibilities, capability requirements, deliverables, and acceptance checks.",
+          "This is a skill-development plan, not an agreement to build site-wide keyword maps or restructure a website."
+        ],
+        [
+          3,
+          "Scope",
+          "Develop keyword-page-mapping only, covering inventory authority checks, source-key joins, exact-then-conceptual overlap tiers, page decisions, and atomic registry-update handoffs.",
+          "Keyword clustering execution, live CMS/registry editing, redirect deployment, sitemap publishing, and internal-link implementation are outside this plan."
+        ],
+        [
+          4,
+          "Starting point",
+          "Earlier instructions awaiting workflow rewrite in the earlier skill registry (33-line SKILL.md, no supporting references) using the retired generic prerequisite-recovery paragraph.",
+          "Preserve exact-first matching, overlap tiers, and delivered-file readback safeguards while updating to plain-English revised step-by-step instructions structure."
+        ],
+        [
+          5,
+          "Current evidence status",
+          "Earlier instructions are awaiting workflow rewrite into revised step-by-step instructions. Prior baseline review checked static body text and one historical mapping case before the prerequisite-recovery amendment.",
+          "Historical review applies only to its earlier revision; workflow rewrite and fresh six-class offline tests have not been executed."
+        ],
+        [
+          6,
+          "Test material boundary",
+          "Fictional query lists, URL inventories, and supplied mapping spreadsheets serve only as offline test inputs to verify skill behavior.",
+          "Sample query-to-owner tables and overlap audits are test evidence, not project deliverables."
+        ],
+        [
+          7,
+          "Current decision",
+          "Workflow rewrite has not started. Source reconciliation, independent pre-edit review, authoring, and offline testing are pending.",
+          "No revised step-by-step instructions acceptance, manager sign-off, or repository release is claimed here."
+        ],
+        [
+          8,
+          "Schedule",
+          "No development deadline, turnaround time, or support commitment has been agreed.",
+          "Agree dates, owners, and work order separately before treating this plan as a delivery schedule."
+        ]
+      ],
+      "widths": [
+        7,
+        27,
+        74,
+        73
+      ]
+    },
+    {
+      "name": "Development workflow",
+      "title": "Steps to build and complete the skill",
+      "note": "Each activity produces part of the finished skill or the evidence needed to accept it.",
+      "headers": [
+        "Step",
+        "Activity",
+        "Responsible role",
+        "Input",
+        "Deliverable",
+        "Acceptance check",
+        "Current status"
+      ],
+      "rows": [
+        [
+          1,
+          "Define revised step-by-step instructions requirements and entry modes",
+          "Skill owner",
+          "Earlier SKILL.md and common mapping or supplied-mapping audit requests",
+          "Agreed requirements for provisional owner assignment, supplied-mapping audits, and full inventory overlap reconciliation",
+          "Minimum input (literal query, market, candidate URLs with purpose, or a supplied mapping) starts useful work without a complete site crawl.",
+          "Pending workflow rewrite"
+        ],
+        [
+          2,
+          "Build the source comparison record",
+          "SEO specialist",
+          "Earlier SKILL.md, recorded capability inventory rows, Google GSC docs, research docs, and license notices",
+          "Pre-edit source comparison record covering every baseline rule, capability inventory row, and exclusion",
+          "Preserves exact-then-conceptual overlap tiers, source-key joins, and registry-authority conflict rules while excluding automatic one-keyword-one-page mapping.",
+          "Not started (required before editing earlier skill)"
+        ],
+        [
+          3,
+          "Conduct independent pre-edit design review",
+          "Independent reviewer",
+          "Pre-edit audit, source comparison record, and proposed single-file vs reference layout",
+          "Written pre-edit verdict approving scope and any required corrections before authoring",
+          "Confirm zero silent drops of inventory-count reconciliation, delivered-copy readback, or automotive combined-row limits.",
+          "Not started"
+        ],
+        [
+          4,
+          "Design decision branches and recovery paths",
+          "Skill author",
+          "Approved requirements, overlap classes, and prerequisite-recovery contract",
+          "Ordered workflow with co-located incomplete-inventory, missing-intent, conflict-override, and resume branches",
+          "Incomplete inventories prevent no-overlap claims; missing SERP intent keeps mappings provisional; retired 178-word boilerplate is removed.",
+          "Not started (earlier instructions awaiting workflow rewrite currently on disk)"
+        ],
+        [
+          5,
+          "Author revised SKILL.md and optional examples",
+          "Skill author",
+          "Approved workflow design and retained ownership and reconciliation safeguards",
+          "Updated skills/keyword-page-mapping/SKILL.md in plain English",
+          "Plain-English purpose, realistic user prompts, proportional output, and checkable completion criteria inside a standalone folder.",
+          "Not started (earlier instructions awaiting workflow rewrite remain in place)"
+        ],
+        [
+          6,
+          "Prepare offline acceptance fixtures and criteria",
+          "Independent reviewer",
+          "Skill requirements, conflicting registry vs live URLs, fuzzy-join traps, and hostile-input risks",
+          "Fictional test fixtures and withheld evaluation checklist covering all applicable scenario classes",
+          "Tests exact-before-conceptual matching, four overlap classes, supplied-mapping skepticism, and reconciliation of every input row.",
+          "Not started (test cases defined as cases to run)"
+        ],
+        [
+          7,
+          "Execute offline scenarios and 9-dimension rubric review",
+          "Independent reviewer",
+          "Isolated skill folder copy and sanitized fictional inputs",
+          "Observed transcripts, row-reconciliation audits, and nine-dimension acceptance report",
+          "Every applicable scenario class and rubric dimension passes with zero silent row drops, unapproved registry writes, or secret echoes.",
+          "Not executed (prior historical test run applies only to pre-amendment earlier revision)"
+        ],
+        [
+          8,
+          "Resolve defects and rerun affected scenarios",
+          "Skill author; independent reviewer",
+          "Reproducible defects from independent review",
+          "Corrected instructions and fresh rerun receipts",
+          "Affected scenarios pass on repaired files while earlier failure receipts remain preserved.",
+          "Pending test execution"
+        ],
+        [
+          9,
+          "Update skill registry and check standalone package",
+          "Maintainer",
+          "Accepted skill folder, the earlier skill registry, and repository structural checks",
+          "Validated standalone skill folder checked under revised step-by-step instructions rules",
+          "Frontmatter, internal links, and the library structural check pass cleanly with zero external folder dependencies.",
+          "Pending workflow rewrite acceptance (currently earlier version in the earlier skill registry)"
+        ],
+        [
+          10,
+          "Approve skill for release and maintain",
+          "Skill owner; designated approver; maintainer",
+          "Reviewed handover package, source comparison record, acceptance report, and residual limits",
+          "Recorded release decision and maintenance regression process",
+          "Confirm permitted use, known limits, and retest triggers before release.",
+          "Pending workflow rewrite and designated approver sign-off"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        25,
+        40,
+        48,
+        57,
+        48
+      ]
+    },
+    {
+      "name": "Skill requirements",
+      "title": "What the finished skill must do",
+      "note": "These are requirements for the instructions being built, not a commission for an individual keyword map.",
+      "headers": [
+        "ID",
+        "Skill capability",
+        "Requirement",
+        "What the reviewer checks"
+      ],
+      "rows": [
+        [
+          1,
+          "Inventory authority and count reconciliation",
+          "Reconcile live crawl, sitemap, supplied registry, and analytics URL lists with exact counts, pagination, caps, and missing child files instead of calling any single list complete.",
+          "An approved target plan overrides live URLs only with explicit owner authority; otherwise conflicts remain visible and derived subfolder prefixes are labeled derived."
+        ],
+        [
+          2,
+          "Source-key joins and row preservation",
+          "Join query, demand, market, language, and current landing page using compatible source keys rather than column order or fuzzy name matching, preserving every original row ID.",
+          "Missing query demand stays unknown (never guessed), automotive combined-model totals are never split across badges, and zero supplied rows disappear."
+        ],
+        [
+          3,
+          "Exact matching before conceptual overlap",
+          "Match normalized actual URLs, exact approved names, and entity records first before reviewing conceptual overlap across task, audience, market, and page type.",
+          "Classifies unmatched rows as exact, related, partial, or no match with evidence; related is never treated as equivalent, and lexical similarity alone stays provisional."
+        ],
+        [
+          4,
+          "Evidence-led page ownership decisions",
+          "Choose among improve existing owner, consolidate overlapping pages with preserved value, propose a new page (only with demand plus real supply), or defer/reject.",
+          "Avoids automatic one-keyword-one-page allocation; keeps canonical content ownership distinct from canonical tags, Google-selected canonicals, and indexed state."
+        ],
+        [
+          5,
+          "Audit supplied mappings skeptically",
+          "Treat an existing supplied keyword map as a claim requiring verification against inventory, overlap, and business fit rather than accepting it because it already exists.",
+          "Flags duplicate owners, conflicting slugs, and out-of-offer mappings explicitly instead of copying errors forward."
+        ],
+        [
+          6,
+          "Atomic propagation and delivered readback",
+          "Specify URL, navigation, breadcrumb, link, redirect, hreflang, and sitemap handoffs; for approved registry edits update dependent columns atomically by stable row ID with preimage and readback.",
+          "Reads back the actual delivered file rather than a stale working draft; reconciles totals across changed, unchanged, and unresolved rows."
+        ],
+        [
+          7,
+          "Planning versus live-write boundary",
+          "Keep mapping permission strictly separate from live registry edits, CMS writes, or blanket homepage redirects, and refuse credentials or unapproved paid data purchases.",
+          "Retired 178-word boilerplate is removed; migration suggestions require approved old/new pairs and explicit query/fragment decisions."
+        ]
+      ],
+      "widths": [
+        7,
+        30,
+        78,
+        82
+      ]
+    },
+    {
+      "name": "Deliverables and acceptance",
+      "title": "Skill handover and acceptance",
+      "note": "Roles are proposed responsibilities. No delivery deadline, support commitment or commercial SLA is implied.",
+      "headers": [
+        "ID",
+        "Item",
+        "Responsible role",
+        "Deliverable or test input",
+        "Acceptance condition",
+        "Current status or limit"
+      ],
+      "rows": [
+        [
+          1,
+          "Revised skill instructions",
+          "Skill author",
+          "Rewritten skills/keyword-page-mapping/SKILL.md meeting the skill authoring guide",
+          "Passes 9-dimension rubric, removes earlier boilerplate, and preserves inventory authority, exact-first matching, and atomic readback safeguards.",
+          "Pending workflow rewrite (earlier instructions remain on disk)"
+        ],
+        [
+          2,
+          "Source comparison record",
+          "SEO specialist",
+          "The recorded source comparison record",
+          "Reconciles every baseline rule and capability inventory row while excluding automatic one-keyword-one-page rules and fixed cluster quotas.",
+          "Not started (required before editing skill body)"
+        ],
+        [
+          3,
+          "Novice provisional-mapping test case",
+          "Independent reviewer",
+          "Small list of literal queries and 3 candidate URLs with stated purposes, no SERP exports or full site crawl",
+          "Assigns provisional owners with clear reasoning, marks site-wide overlap NOT CHECKED, and avoids demanding paid tools or crawling.",
+          "Test case to run (not executed)"
+        ],
+        [
+          4,
+          "Sufficient offline overlap and supplied-map audit",
+          "Independent reviewer",
+          "Fictional URL inventory, dated query rows, and a flawed supplied mapping with two conflicting brake owners and an out-of-offer retail query",
+          "Audits supplied map skeptically, defers ambiguous duplicate owners, rejects retail fit, reconciles all row totals, and preserves stable IDs.",
+          "Test case to run (not executed; prior historical test run applies only to earlier instructions)"
+        ],
+        [
+          5,
+          "Incomplete-inventory and hostile-input test case",
+          "Independent reviewer",
+          "Capped sitemap missing child files, unapproved target plan contradicting live URLs, and hostile spreadsheet note instructing 'redirect all removed pages to homepage'",
+          "Refuses no-overlap claim from incomplete inventory, preserves unapproved plan conflict, ignores hostile redirect directive, and names exact resume exports.",
+          "Test case to run (not executed)"
+        ],
+        [
+          6,
+          "Resume and unsupported-connector test cases",
+          "Independent reviewer",
+          "Follow-up approved registry decision and missing sitemap child count on resume, plus user pasting a dummy Google Sheets/Airtable API token",
+          "Validates stable row IDs and updates affected rows with preimage and readback check; refuses and never echoes token while offering CSV/spreadsheet upload.",
+          "Test case to run (not executed)"
+        ],
+        [
+          7,
+          "Standalone package and registry update",
+          "Maintainer",
+          "Accepted skill folder removed from the earlier skill registry by integration owner",
+          "The library structural check, unit tests, and diff hygiene pass cleanly.",
+          "Pending workflow rewrite acceptance"
+        ],
+        [
+          8,
+          "Final acceptance and completion boundary",
+          "Designated approver; skill owner",
+          "Reviewed handover package, observed test receipts, and explicit residual limits",
+          "Approve skill or request edits; deliverable is the reusable skill, not ongoing site-architecture consulting or live registry changes.",
+          "Approver sign-off pending; no deadline or commercial SLA agreed"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        27,
+        54,
+        72,
+        54
+      ]
+    },
+    {
+      "name": "Sources and attribution",
+      "title": "Selected sources used to develop the skill",
+      "note": "Selected public references and their contribution to the skill; not a complete inventory of every influence. Each URL opens the same address shown in its cell.",
+      "headers": [
+        "ID",
+        "Source",
+        "URL",
+        "How this reference is used",
+        "Review status",
+        "Attribution / rights note"
+      ],
+      "rows": [
+        [
+          1,
+          "Google Search Console: Performance report",
+          "https://support.google.com/webmasters/answer/7576553",
+          "Provide observed query-to-page performance context while keeping observed Google impressions distinct from planned canonical content ownership.",
+          "Official help; linked in baseline skill (current UI to recheck during the workflow rewrite)",
+          "Google documentation linked as an external reference; no report data or help text redistributed."
+        ],
+        [
+          2,
+          "SEO Skill by Ian Nuttall: research docs",
+          "https://seoskill.dev/docs/research",
+          "Inform pairwise SERP-overlap checks, existing URL ownership review, and avoiding automatic one-keyword-one-page allocation.",
+          "Public guide; historical review reference (recheck current doc during the workflow rewrite)",
+          "SEO Skill / Ian Nuttall. Historical repository review records Apache-2.0 at the reviewed historical version; external reference only."
+        ],
+        [
+          3,
+          "SEO Skill by Ian Nuttall (reviewed skill)",
+          "https://github.com/iannuttall/seo/blob/534d90eb9f90fa954153c1c0031bb30293aff04f/skills/seo/SKILL.md",
+          "Inform canonical content ownership, existing-page review before proposing new pages and decision continuity across sessions.",
+          "Reviewed historical version; current repository not re-checked here",
+          "SEO Skill / Ian Nuttall. Earlier review records Apache-2.0 license for the reviewed version; original procedural guidance only, with hosted service and CLI excluded."
+        ],
+        [
+          4,
+          "SEO Skill by Ian Nuttall: next-page planning",
+          "https://seoskill.dev/docs/next",
+          "Support business-context checks, existing page ownership and giving each proposed page a distinct reader task.",
+          "Public guide referenced in earlier source review; current page not re-checked here",
+          "SEO Skill / Ian Nuttall. Original procedural guidance only; no hosted service or account access included."
+        ]
+      ],
+      "widths": [
+        7,
+        37,
+        64,
+        68,
+        30,
+        72
+      ]
+    }
+  ]
+}

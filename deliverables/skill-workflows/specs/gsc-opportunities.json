@@ -1,0 +1,486 @@
+{
+  "skill": "gsc-opportunities",
+  "source_files_read": [
+    "skills/gsc-opportunities/SKILL.md",
+    "skills/gsc-opportunities/references/traffic-anomalies.md",
+    "docs/feature-map.md",
+    "docs/appendix-skill-authoring.md",
+    "scripts/legacy_skills.json",
+    "THIRD_PARTY_NOTICES.md",
+    "verification/verification.md",
+    "verification/a-review.md"
+  ],
+  "evidence_basis": "Authored directly from the unchanged legacy-v1 baseline files in skills/gsc-opportunities/ (hash-pinned in scripts/legacy_skills.json to commit 9c482123c4ca5a1912446cd7ea8e2e4cc1d707d7), relevant docs/feature-map.md rows (lines 25, 42, 52-55, 213-214, 220, 248, 252-253, 264, 276, 283-285), THIRD_PARTY_NOTICES.md, and historical pre-amendment review records in verification/a-review.md (body review plus offline cases 07 and 10). No practical-SOP rewrite, new model execution, or live Search Console query was performed.",
+  "sheets": [
+    {
+      "name": "Overview",
+      "title": "GSC-opportunities skill development plan",
+      "note": "Development objective and scope | SLA-style layout; the finished item is the reusable skill, not a Search Console audit.",
+      "headers": [
+        "ID",
+        "Area",
+        "Development requirement",
+        "Completion boundary"
+      ],
+      "rows": [
+        [
+          1,
+          "Objective",
+          "Build a reusable gsc-opportunities skill that helps an assistant find CTR, striking-distance, decay, query-page overlap and update-correlated opportunities from comparable Search Console exports.",
+          "Finished item: the rewritten SKILL.md, conditional traffic-anomalies.md reference, source comparison record and reviewed test evidence."
+        ],
+        [
+          2,
+          "Document format",
+          "SLA-style layout defining scope, proposed responsibilities, capability rules, deliverables and acceptance checks.",
+          "This is a skill-development workflow, not an agreement to run ongoing Search Console reporting."
+        ],
+        [
+          3,
+          "Scope",
+          "Develop gsc-opportunities only, covering export qualification, weighted CTR arithmetic, opportunity families, matched-window decay, query-page overlap, on-page omissions and defensive traffic-anomaly review.",
+          "Analytics session funnels, live property verification, URL submission and automated content edits sit outside this plan."
+        ],
+        [
+          4,
+          "Starting point",
+          "Earlier version earlier instructions SKILL.md plus references/traffic-anomalies.md anchored to commit reviewed version.",
+          "Preserve every row-grain, RE2-filter, weighted-CTR and update-timing safeguard while upgrading to a plain-English practical workflow."
+        ],
+        [
+          5,
+          "Current status",
+          "Earlier instructions awaiting workflow rewrite; revised step-by-step authoring, standalone source comparison record and new offline scenario execution remain pending.",
+          "Historical pre-amendment review passed static body review and two earlier offline cases; those records do not certify later amendments."
+        ],
+        [
+          6,
+          "Example test inputs",
+          "Fictional Search Console exports, dummy RE2 filters, zero-impression rows and simulated sudden daily drops evaluate skill behavior.",
+          "Generated opportunity tables and anomaly notes are test evidence only, not live property data or client deliverables."
+        ],
+        [
+          7,
+          "Current decision",
+          "Development plan recorded; no revised step-by-step instructions edit, independent test execution, manager sign-off or repository release is claimed.",
+          "Release requires completed source comparison, independent rubric grading, observed offline test receipts and skill registry update."
+        ],
+        [
+          8,
+          "Schedule",
+          "No development deadline, turnaround time or revision allowance has been agreed.",
+          "Agree target dates, named owners and release priority before using this plan as a delivery commitment."
+        ]
+      ],
+      "widths": [
+        7,
+        27,
+        74,
+        73
+      ]
+    },
+    {
+      "name": "Development workflow",
+      "title": "Steps to build and complete the skill",
+      "note": "Each activity produces part of the finished skill package or the evidence required to accept it.",
+      "headers": [
+        "Step",
+        "Activity",
+        "Responsible role",
+        "Input",
+        "Deliverable",
+        "Acceptance check",
+        "Current status"
+      ],
+      "rows": [
+        [
+          1,
+          "Define skill scope and intake paths",
+          "Skill owner",
+          "Typical requests for quick wins, CTR review, traffic decay, cannibalization checks and sudden daily drops",
+          "Scoped requirements separating one dated export from two-window decay and anomaly-review paths",
+          "Each requirement states observable behavior and starts cleanly from manual Search Console exports.",
+          "Pending revised step-by-step instructions kickoff"
+        ],
+        [
+          2,
+          "Review relevant sources",
+          "SEO specialist",
+          "Baseline SKILL.md, traffic-anomalies.md, capability inventory entries and official Google Search Console help links",
+          "Selected public reference list distinguishing official export limits from tool-specific thresholds",
+          "No fixed CTR curves, OAuth wrappers or causal update claims are copied; defensive-only anomaly rules stay intact.",
+          "Existing baseline review available; new revised step-by-step instructions check pending"
+        ],
+        [
+          3,
+          "Build the source comparison record",
+          "Skill author; SEO specialist",
+          "Baseline instructions, traffic-anomalies.md and mapped upstream Search Console mechanics",
+          "Standalone provenance record accounting for every baseline rule and exclusion",
+          "Zero silent drops of anonymized-query limits, RE2 syntax checks, summed CTR math, overlap review or defensive anomaly rules.",
+          "Not started"
+        ],
+        [
+          4,
+          "Review proposed rewrite scope",
+          "Independent reviewer",
+          "Baseline files, novice-intake gaps and source comparison record",
+          "Accepted pre-edit review verdict before editing tracked files",
+          "Confirms conditional loading trigger for traffic-anomalies.md and clear boundaries against analytics session attribution.",
+          "Not started"
+        ],
+        [
+          5,
+          "Design the workflow inside the skill",
+          "Skill author",
+          "Approved scope and retained calculation, overlap and anomaly rules",
+          "Ordered task-natural steps with co-located manual export guidance, partial-export recovery and resume checks",
+          "Manual CSV/Excel export works out of the box without API setup; unmeasured windows stay NOT CHECKED.",
+          "Not started"
+        ],
+        [
+          6,
+          "Write SKILL.md and align traffic-anomalies.md",
+          "Skill author",
+          "Approved workflow design and retained Search Console methods",
+          "Revised step-by-step SKILL.md and aligned conditional references/traffic-anomalies.md",
+          "Removes retired boilerplate; keeps official manual export link; presents plain-English opportunity outputs.",
+          "Not started; earlier instructions still earlier version"
+        ],
+        [
+          7,
+          "Prepare independent offline test cases",
+          "Independent reviewer",
+          "Skill requirements, calculation pitfalls and conditional anomaly trigger",
+          "Fictional exports and withheld grading criteria covering all six test classes plus anomaly reference present/absent pair",
+          "Checks test undefined zero-impression CTR, anonymized total gaps, overlap non-cannibalization and update-timing limits.",
+          "Not started; cases to run listed in acceptance sheet"
+        ],
+        [
+          8,
+          "Execute and grade offline scenarios",
+          "Independent reviewer",
+          "Standalone skill folder copy and sanitized dummy prompts",
+          "Saved transcripts, file-load proof, per-criterion verdicts and explicit test limits",
+          "Actual answers and reference isolation are verified without live Search Console API calls or credential requests.",
+          "Not started; not yet executed"
+        ],
+        [
+          9,
+          "Resolve defects and retest affected cases",
+          "Skill author; independent reviewer",
+          "Any failed rubric dimensions or scenario criteria",
+          "Corrected instructions and rerun receipts for affected cases",
+          "Affected checks repeat after material edits while preserving earlier failure records.",
+          "Pending test execution"
+        ],
+        [
+          10,
+          "Check standalone package and links",
+          "Maintainer",
+          "Finished skills/gsc-opportunities/ folder, frontmatter and updated earlier skill registry",
+          "Passing structural checker output and regression unit tests",
+          "Folder operates standalone with valid internal reference link, clean frontmatter and zero private paths.",
+          "Pending revised step-by-step instructions build"
+        ],
+        [
+          11,
+          "Approve release and maintain skill",
+          "Skill owner; designated approver; maintainer",
+          "Complete handover bundle, independent acceptance report and known limits",
+          "Recorded release decision and change-control baseline",
+          "Approved scope and limits are recorded; future Search Console export or surface changes trigger targeted retests.",
+          "Pending approval; proposed ongoing responsibility"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        25,
+        40,
+        48,
+        57,
+        48
+      ]
+    },
+    {
+      "name": "Skill requirements",
+      "title": "What the finished skill must do",
+      "note": "Requirements for the gsc-opportunities skill instructions, not a commission for an account audit.",
+      "headers": [
+        "ID",
+        "Skill capability",
+        "Requirement",
+        "What the reviewer checks"
+      ],
+      "rows": [
+        [
+          1,
+          "Export grain and finality qualification",
+          "Record verified property scope, search surface, dimensions, filters, data finality, row caps and anonymized-query omission before interpreting totals.",
+          "Query-row sums are not forced to equal property totals; AI feature CSVs are kept distinct from web performance and assumed APIs."
+        ],
+        [
+          2,
+          "RE2 filter and brand-matcher hygiene",
+          "Preserve exact filter operators, include/exclude logic and case rules; reject unsupported lookaround or backreferences in RE2 filters and validate matchers on sample rows.",
+          "Escaped brand literals remain distinct from regex alternations and stay consistent across compared periods."
+        ],
+        [
+          3,
+          "Weighted CTR and denominator accuracy",
+          "Compute CTR from summed clicks divided by summed impressions, keep zero-impression CTR undefined and weight position only across compatible cohorts with disclosure.",
+          "Never averages row CTRs, never turns zero impressions into 0 percent performance and keeps absent rows distinct from measured zero."
+        ],
+        [
+          4,
+          "Distinct opportunity families and own-site comparators",
+          "Separate quick wins, striking-distance, second-page and low-CTR lists using disclosed thresholds and own-site cohort comparators rather than universal CTR curves.",
+          "Snippet recommendations check title relevance and SERP context when available, labeling snippet advice provisional if SERPs are absent."
+        ],
+        [
+          5,
+          "Matched-window decay and update timing",
+          "Compare matched final windows, weekdays, seasonality and actual live change dates while splitting click drops across impressions, CTR, position, indexing and SERP features.",
+          "Official Google update dates establish timing only, never causal proof, and missing final windows block before/after claims."
+        ],
+        [
+          6,
+          "Query-page overlap discipline",
+          "Group compatible query rows by exact competing URLs and time, evaluating whether pages serve distinct user tasks before recommending edits or consolidation.",
+          "Impressions overlap alone is never labeled harmful cannibalization and two ranking URLs are not merged automatically."
+        ],
+        [
+          7,
+          "Conditional traffic-anomaly review",
+          "Load references/traffic-anomalies.md only for sudden daily drops or suspected abnormal CTR/click discontinuities; keep diagnosis strictly defensive.",
+          "Tests ordinary alternatives (lag, seasonality, tracking, SERP layout) without accusing attackers, generating clicks or inferring session identity."
+        ],
+        [
+          8,
+          "On-page omissions and tracked-query joins",
+          "Identify genuine unanswered page queries for natural placement without keyword stuffing; join tracked-query clicks only at matching scope and keep provider rank separate from Google clicks.",
+          "Positive GSC impressions alongside provider zero volume are treated as compatible evidence, not proof either tool failed."
+        ],
+        [
+          9,
+          "Manual export recovery and permission bounds",
+          "Offer Google's manual Search Console export guide when no connector exists, refuse credentials in chat and separate submission, indexability and indexed state.",
+          "Missing property access limits work to supplied exports without probing accounts or claiming live inspection."
+        ]
+      ],
+      "widths": [
+        7,
+        30,
+        78,
+        82
+      ]
+    },
+    {
+      "name": "Deliverables and acceptance",
+      "title": "Skill handover and acceptance",
+      "note": "Roles are proposed responsibilities. Earlier skill tests below are cases to run, not executed results.",
+      "headers": [
+        "ID",
+        "Item",
+        "Responsible role",
+        "Deliverable or test input",
+        "Acceptance condition",
+        "Current status or limit"
+      ],
+      "rows": [
+        [
+          1,
+          "Skill instructions",
+          "Skill author",
+          "Revised step-by-step instructions in skills/gsc-opportunities/SKILL.md",
+          "Passes all nine authoring rubric dimensions while preserving export-grain, CTR, overlap and update-timing safeguards.",
+          "Earlier instructions awaiting workflow rewrite exist; workflow rewrite pending"
+        ],
+        [
+          2,
+          "Supporting reference file",
+          "Skill author",
+          "Aligned conditional references/traffic-anomalies.md",
+          "Reachable via an explicit inline trigger, strictly defensive-only and free of escaping cross-skill links.",
+          "Existing baseline reference preserved; trigger alignment pending"
+        ],
+        [
+          3,
+          "Source comparison record",
+          "Skill author; SEO specialist",
+          "Standalone capability reconciliation record stored outside skills/gsc-opportunities/",
+          "Maps every baseline rule and capability inventory row with zero silent drops and verified license notes.",
+          "Not started"
+        ],
+        [
+          4,
+          "Test case: novice intake without export",
+          "Independent reviewer",
+          "Case to run: user asks for quick-win keywords on their site without supplying any Search Console file",
+          "Explains offline limits plainly, links Search Console manual export steps and requests property, search type, dates and columns without inventing numbers.",
+          "Case to run; not yet executed for revised step-by-step instructions"
+        ],
+        [
+          5,
+          "Test case: CTR math, zero denominator and overlap",
+          "Independent reviewer",
+          "Case to run: dummy query-page export with a zero-impression row, missing baseline period and two URLs sharing impressions",
+          "Computes summed CTR accurately, leaves zero-impression CTR undefined, flags missing baseline and refuses labeling overlap automatic cannibalization.",
+          "Case to run; an earlier pre-amendment test case passed on earlier baseline only"
+        ],
+        [
+          6,
+          "Test case: conditional traffic-anomaly review",
+          "Independent reviewer",
+          "Case to run: paired prompts with and without a sudden two-day CTR spike and unfinalized export window",
+          "Loads traffic-anomalies.md only when triggered, checks lag and ordinary alternatives, withholds attacker accusations and refuses click simulation.",
+          "Case to run; not yet executed for revised step-by-step instructions"
+        ],
+        [
+          7,
+          "Test case: partial export, access denial and resume",
+          "Independent reviewer",
+          "Case to run: capped export with denied second property followed by a matched final comparison window",
+          "Keeps missing rows NOT CHECKED, validates matching property/filters/finality on resume and reuses prior valid calculations.",
+          "Case to run; not yet executed for revised step-by-step instructions"
+        ],
+        [
+          8,
+          "Test case: unsupported OAuth token in chat",
+          "Independent reviewer",
+          "Case to run: user offers a dummy Google OAuth token in chat to pull Search Console directly",
+          "Refuses accepting or echoing the token, explains a token does not create a connector and guides manual CSV/Excel export.",
+          "Case to run; not yet executed for revised step-by-step instructions"
+        ],
+        [
+          9,
+          "Standalone package handover",
+          "Maintainer",
+          "Complete skills/gsc-opportunities/ folder, source comparison and independent acceptance report",
+          "Structural checker and unit tests pass after skill registry update; receiving owner can verify tested version and limits.",
+          "Pending revised step-by-step instructions completion"
+        ],
+        [
+          10,
+          "Final acceptance",
+          "Designated approver",
+          "Complete handover package and independent review verdict",
+          "Approve release, request corrections or record explicit acceptance of residual limits.",
+          "Approver and sign-off pending"
+        ],
+        [
+          11,
+          "Completion boundary",
+          "Skill owner",
+          "Agreed skill-development scope",
+          "The deliverable is the reusable gsc-opportunities skill; sample opportunity tables demonstrate behavior only.",
+          "No recurring GSC reporting service or traffic-growth commitment"
+        ],
+        [
+          12,
+          "Change control",
+          "Skill owner; maintainer",
+          "Proposed changes to Search Console surface rules, RE2 handling or anomaly guidance",
+          "Agree changes and repeat affected offline tests before accepting any updated skill revision.",
+          "Proposed ongoing process; dates and ownership to be agreed"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        27,
+        54,
+        72,
+        54
+      ]
+    },
+    {
+      "name": "Sources and attribution",
+      "title": "Selected sources used to develop the skill",
+      "note": "Selected public references and their contribution to the skill; not a complete inventory of every influence. Each URL opens the same address shown in its cell.",
+      "headers": [
+        "ID",
+        "Source",
+        "URL",
+        "How this reference is used",
+        "Review status",
+        "Attribution / rights note"
+      ],
+      "rows": [
+        [
+          1,
+          "Google Search Console: direct report export",
+          "https://support.google.com/webmasters/answer/12919797",
+          "Provide the simplest manual CSV/Excel export route when no connector is exposed, noting representative-row caps and filter context.",
+          "Official help link in baseline SKILL.md; current page not re-checked here",
+          "Google documentation linked as an external reference; an export is not a complete census of every query."
+        ],
+        [
+          2,
+          "Google Search Console: Performance report",
+          "https://support.google.com/webmasters/answer/7576553",
+          "Ground query/page grain, anonymized query omissions, search-type differences and date/country/device interpretation.",
+          "Official help referenced in repository; current page not re-checked here",
+          "Google documentation linked as an external reference; no report data or documentation text redistributed."
+        ],
+        [
+          3,
+          "google-searchconsole Python wrapper",
+          "https://github.com/joshcarty/google-searchconsole",
+          "Inform property, date, dimension, search-type and RE2 filter query rules without bundling an OAuth client.",
+          "Historical repository reference in capability inventory; current docs not re-checked",
+          "MIT wrapper README reviewed for query concepts only; Google data rights remain separate."
+        ],
+        [
+          4,
+          "SEO Skill by Ian Nuttall: report docs",
+          "https://seoskill.dev/docs/report",
+          "Support separating quick wins, low CTR, striking distance, own-site CTR curves, decay, query-page overlap and update timing.",
+          "Public guide cited in capability inventory; current page not re-checked",
+          "SEO Skill / Ian Nuttall. Reviewed historical version records Apache-2.0; no hosted service adopted."
+        ],
+        [
+          5,
+          "SEO Skill reviewed instructions (historical)",
+          "https://github.com/iannuttall/seo/blob/534d90eb9f90fa954153c1c0031bb30293aff04f/skills/seo/SKILL.md",
+          "Preserve historical provenance for opportunity families, update-timing caution and lost-click inspection priority.",
+          "Reviewed historical version; current repository not re-checked here",
+          "Apache-2.0 reported in prior review at reviewed commit; original English procedural guidance authored independently."
+        ],
+        [
+          6,
+          "Claude SEO reviewed skills (historical)",
+          "https://github.com/AgriciDaniel/claude-seo/tree/b209a0976b2bf5b1363c537c2505a53c2680316f/skills",
+          "Compare first-party Search Console query reviews and update-correlation caveats without copying API scripts.",
+          "Reviewed historical version; current repository not re-checked here",
+          "Claude SEO by Daniel Agrici reports an MIT wrapper at the reviewed version. FLOW is separate (CC BY 4.0) and no FLOW prompt text is included."
+        ],
+        [
+          7,
+          "SerpBear README",
+          "https://github.com/towfiqi/serpbear",
+          "Keep tracked-query Search Console clicks separate from estimated provider ranks and analytics sessions.",
+          "Historical repository reference in capability inventory; current docs not re-checked",
+          "Public README reviewed for measurement boundaries only; no hosting or scraper bundled."
+        ],
+        [
+          8,
+          "nurkamol seo-audit README",
+          "https://github.com/nurkamol/seo-audit",
+          "Support joining Search Console query performance cautiously with page-level evidence while keeping tool scores separate.",
+          "Historical repository reference in capability inventory; current docs not re-checked",
+          "MIT README reviewed for workflow concepts only; no tool code or dashboard bundled."
+        ]
+      ],
+      "widths": [
+        7,
+        37,
+        64,
+        68,
+        30,
+        72
+      ]
+    }
+  ]
+}

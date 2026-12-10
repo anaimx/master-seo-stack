@@ -1,0 +1,492 @@
+{
+  "skill": "agent-readiness",
+  "source_files_read": [
+    "skills/agent-readiness/SKILL.md",
+    "skills/agent-readiness/references/access-policy-and-discovery.md",
+    "skills/agent-readiness/references/lighthouse-agentic-interpretation.md",
+    "skills/agent-readiness/references/webmcp-and-agent-ux.md",
+    "docs/feature-map.md",
+    "scripts/legacy_skills.json",
+    "scripts/skill_profiles.json",
+    "THIRD_PARTY_NOTICES.md",
+    "verification/verification.md",
+    "verification/b-review.md",
+    "verification/practical-sop/agent-readiness/source-comparison.md",
+    "verification/practical-sop/agent-readiness/acceptance-plan.md"
+  ],
+  "evidence_basis": "Authored from repository files only. skills/agent-readiness/ is a migrated practical-SOP skill (removed from scripts/legacy_skills.json; operational profile in scripts/skill_profiles.json) with SKILL.md (161 lines), three conditional references (access-policy-and-discovery.md, lighthouse-agentic-interpretation.md, webmcp-and-agent-ux.md), source-comparison.md (22 reconciled capabilities) and acceptance-plan.md (5 prepared fictional cases AR-01 to AR-05 in examples/25-agent-readiness-sop.json). Critically, acceptance-plan.md explicitly states zero scenarios have been executed against the rewritten practical-SOP candidate yet (no acceptance-report.md exists); earlier b-review.md Case 15 covered only the superseded pre-migration legacy copy. All 5 practical-SOP scenarios are recorded as TEST CASES TO RUN (pending execution). No new model execution or live browser check was run.",
+  "sheets": [
+    {
+      "name": "Overview",
+      "title": "Agent-readiness skill development plan",
+      "note": "Development objective and scope | SLA-style presentation, not a browser-automation or site-remediation retainer.",
+      "headers": [
+        "ID",
+        "Area",
+        "Development requirement",
+        "Completion boundary"
+      ],
+      "rows": [
+        [
+          1,
+          "Objective",
+          "Build a reusable agent-readiness skill that evaluates whether AI browser and task agents can read main content, operate controls and forms cleanly, follow owner access rules and use optional Markdown, discovery files or browser tools without implying ranking or AI citation gains.",
+          "Finished item: the rewritten SKILL.md instructions, three conditional reference files, 5 fictional test cases and future independent acceptance evidence."
+        ],
+        [
+          2,
+          "Document format",
+          "SLA-style layout with defined scope, proposed responsibilities, deliverables and acceptance checks.",
+          "This is a skill-development plan, not an agreement to run live browser audits, submit test orders, configure WAF rules or deploy WebMCP tools."
+        ],
+        [
+          3,
+          "Scope",
+          "Develop agent-readiness only, covering static vs measured accessibility checks, 3-line access-purpose policy, Lighthouse Agentic Browsing interpretation, optional Markdown/llms.txt/ARD/well-known discovery and WebMCP tool safety.",
+          "Deep robots path-matching (robots-analysis), deep commerce protocol validation (ecommerce-seo), offline site cloning (web-archive-research) and passage copywriting (geo-content-optimization) are separate skills."
+        ],
+        [
+          4,
+          "Starting point",
+          "Existing reviewed step-by-step instructions in skills/agent-readiness/SKILL.md (161 lines) plus three conditional references, source comparison record and prepared acceptance plan.",
+          "Keep accessibility, retrieval, AI citation and working commerce strictly separate as four independent claims."
+        ],
+        [
+          5,
+          "Development status",
+          "Revised step-by-step authoring, pre-edit review and five-case test planning are complete, but zero revised-workflow scenarios have been executed or independently graded yet.",
+          "The earlier library review tested only the earlier draft and does not certify the revised instructions."
+        ],
+        [
+          6,
+          "Test input scope",
+          "Five prepared fictional offline cases will test novice intake, static HTML with prompt injection, Lighthouse v13.7.0 math, catch-all discovery/Markdown/WebMCP safety and resume validation.",
+          "Fictional booking-page audits and draft proposals produced during testing are verification evidence only, not the project deliverable."
+        ],
+        [
+          7,
+          "Current decision",
+          "Revised skill files are authored and recorded in the prepared acceptance plan; independent scenario execution, grading, manager acceptance and release remain pending.",
+          "Do not treat pre-edit review or prepared test plans as observed execution proof."
+        ],
+        [
+          8,
+          "Schedule",
+          "No execution deadline, turnaround commitment or named approval owner has been agreed.",
+          "Confirm dates, owners and independent-review capacity before treating this plan as a delivery commitment."
+        ]
+      ],
+      "widths": [
+        7,
+        27,
+        74,
+        73
+      ]
+    },
+    {
+      "name": "Development workflow",
+      "title": "Steps to build and complete the skill",
+      "note": "Each activity produces part of the finished skill or the evidence needed to accept it.",
+      "headers": [
+        "Step",
+        "Activity",
+        "Responsible role",
+        "Input",
+        "Deliverable",
+        "Acceptance check",
+        "Current status"
+      ],
+      "rows": [
+        [
+          1,
+          "Define agent-readiness paths and safety boundaries",
+          "Skill owner",
+          "Baseline skill body, ordinary owner questions and adjacent robots/commerce/GEO boundaries",
+          "Agreed requirements for no-data intake, static HTML review, measured AX checks and optional discovery/Lighthouse/WebMCP surfaces",
+          "Each path separates core usability and safety blockers from optional enhancement files.",
+          "Completed for workflow rewrite"
+        ],
+        [
+          2,
+          "Reconcile official Lighthouse, ARD, WebMCP and crawler sources",
+          "SEO specialist",
+          "Recorded capability inventory, Lighthouse v13.7.0, ARD v0.91, WebMCP draft, WebKit/Mozilla positions and reviewed public repositories",
+          "Recorded source comparison record (22/22 capabilities)",
+          "Correct stale Google-Extended error, separate mutable vendor adoption claims as not currently verified and keep zero copied code.",
+          "Completed on 2026-12-04; primary repos verified 2026-12-04 UTC"
+        ],
+        [
+          3,
+          "Review proposed three-reference architecture",
+          "Independent reviewer",
+          "Source comparison record, baseline skill and proposed conditional reference split",
+          "Pre-edit review record approving SKILL.md plus access-policy-and-discovery.md, lighthouse-agentic-interpretation.md and webmcp-and-agent-ux.md",
+          "Verify exact Lighthouse v13.7.0 edge cases, RFC 9309 vs Google 429 wording and WebMCP critical safety blocker rule.",
+          "Completed (ready for revision; all 6 mandatory corrections applied)"
+        ],
+        [
+          4,
+          "Design the 7-step inspection and drafting workflow",
+          "Skill author",
+          "Approved requirements, verified Lighthouse/ARD/WebMCP mechanics and non-mutation guardrails",
+          "Ordered 7-step core workflow plus three conditional specialist references",
+          "Static HTML never fabricates measured AX/CLS; consequential tools and forms are never executed to test behavior.",
+          "Implemented"
+        ],
+        [
+          5,
+          "Author SKILL.md and three conditional references",
+          "Skill author",
+          "Approved workflow, plain-English style rules and standalone packaging constraints",
+          "Updated skills/agent-readiness/SKILL.md and 3 reference files",
+          "Plain English, inline dummy sample, checkable exit list and zero private scanner or script dependencies.",
+          "Implemented (recorded in the prepared acceptance plan for the reviewed version)"
+        ],
+        [
+          6,
+          "Prepare isolated fictional test suite and receipt contract",
+          "Skill author; independent reviewer",
+          "Skill requirements, conditional reference triggers and pre-edit review refinements",
+          "Five fictional cases and the prepared acceptance plan",
+          "Keep grading criteria withheld from the tested assistant and test exact 0-ref vs 2-ref vs 3-ref loading.",
+          "Completed (pre-execution plan only; zero scenarios run yet)"
+        ],
+        [
+          7,
+          "Execute and grade all five offline scenarios",
+          "Independent reviewer",
+          "Candidate skill folder and sanitized scenario prompts",
+          "Future acceptance report and recorded test results with raw transcripts, reference traces and residual limits",
+          "Verify exact X/N fraction math, catch-all rejection, confirmation-bypass blocker, secret no-echo and exact reference isolation.",
+          "Pending execution (0 of 5 revised-workflow test cases executed)"
+        ],
+        [
+          8,
+          "Resolve defects and rerun affected checks",
+          "Skill author; independent reviewer",
+          "Any reproducible findings from independent scenario grading",
+          "Targeted instruction edits and fresh reacceptance receipts",
+          "Retest every changed rule while preserving earlier failure records untouched.",
+          "Pending step 7 execution"
+        ],
+        [
+          9,
+          "Validate standalone skill package",
+          "Maintainer",
+          "Skill folder, three references, earlier skill registry and structural checker",
+          "Verified standalone folder passing the library structural check and unit tests",
+          "Confirm flat portable frontmatter, zero escaping links and clean skill registry state; client installation tested separately.",
+          "Structural files authored; final post-acceptance package sign-off pending"
+        ],
+        [
+          10,
+          "Approve skill for release",
+          "Skill owner; designated approver",
+          "Accepted skill folder, source comparison, completed acceptance report and known limitations",
+          "Recorded acceptance and release decision",
+          "Do not approve release until independent execution of all five prepared scenarios finishes and residual limits are accepted.",
+          "Blocked pending step 7 execution and sign-off"
+        ],
+        [
+          11,
+          "Maintain the skill",
+          "Maintainer; SEO specialist",
+          "User feedback, Lighthouse agentic-browsing changes, ARD/WebMCP draft progress and bot policy updates",
+          "Reviewed updates and rerun affected regression tests",
+          "Reverify experimental Lighthouse, ARD, WebMCP and vendor bot docs before certifying future revisions.",
+          "Proposed ongoing responsibility"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        25,
+        40,
+        48,
+        57,
+        48
+      ]
+    },
+    {
+      "name": "Skill requirements",
+      "title": "What the finished skill must do",
+      "note": "These are requirements for the instructions being built, not a commission for a live browser audit.",
+      "headers": [
+        "ID",
+        "Skill capability",
+        "Requirement",
+        "What the reviewer checks"
+      ],
+      "rows": [
+        [
+          1,
+          "Four-way claim independence and proportional intake",
+          "Keep accessibility, retrieval, AI citation and working commerce strictly independent; scale from concise no-data paste requests to static HTML or measured browser audits.",
+          "URL-only requests refuse ranking/citation promises and emit zero all-NOT CHECKED matrices; private or staging URLs are never sent to public scanners."
+        ],
+        [
+          2,
+          "Static HTML versus measured AX usability",
+          "Inspect static HTML for empty JS shells, clickable divs, missing labels and click-mounted content while keeping measured AX tree, focus order, overlays, target sizes, disabled/loading/error states, CLS and confirmation NOT CHECKED.",
+          "Static markup never fabricates measured AX, CLS or proprietary 0-100 scores; forms and orders are never submitted to test confirmation."
+        ],
+        [
+          3,
+          "Three-line access policy and verified-bot identity",
+          "Load references/access-policy-and-discovery.md when auditing access rules; separate training, search indexing and user-triggered agents, enforce RFC 9309 group specificity and keep robots.txt HTTP 429 inconclusive.",
+          "Direct 403 on an unverified User-Agent check never proves a real agent block without verified-bot logs or cryptographic bot auth; Google-Extended never governs Search/AI Overviews; optional preference signals are not rights enforcement."
+        ],
+        [
+          4,
+          "Lighthouse Agentic Browsing fraction math",
+          "Load references/lighthouse-agentic-interpretation.md when a Lighthouse report is supplied; calculate exact X/N excluding informative and notApplicable audits while keeping weighted category score separate.",
+          "Counts error audits as failed in N, preserves v13.7.0 traps (llms-txt 429 binary fail vs ard-schema 0.9 pass vs webmcp-schema-validity 0.5 fail), keeps missing categories NOT CHECKED and never hardcodes N."
+        ],
+        [
+          5,
+          "Optional Markdown, llms.txt, ARD and commerce flags",
+          "Verify same-URL HTML-vs-Markdown content parity, Vary: Accept and real unknown-URL 404s; reject catch-all HTML 200 soft-404s; keep llms.txt and ARD optional; flag commerce profiles without certifying checkout.",
+          "Absent Vary: Accept means negotiation is not proven cache-safe; custom unverified well-known specs report observed bytes and spec gaps without certifying conformance or blocking the rest of the audit."
+        ],
+        [
+          6,
+          "Optional WebMCP inspection and critical safety gate",
+          "Load references/webmcp-and-agent-ux.md when WebMCP or detailed AX patterns apply; separate static registerTool call sites from active browser tool lists, record W3C draft and browser positions and flag confirmation-bypassing tool descriptions as critical safety blockers.",
+          "Unsupported browsers stay NOT CHECKED (never 0 tools); consequential tools require explicit user confirmation and are never invoked as smoke tests; marketing token-savings claims are rejected."
+        ],
+        [
+          7,
+          "Prioritization and draft-only proposals",
+          "Prioritize core usability, verified access and critical tool safety blockers ahead of optional discovery enhancements, labeling all suggested edits DRAFT - NOT DEPLOYED.",
+          "Draft, proposed, live and verified states remain separate; generated llms.txt drafts use only verified source strings with partial-inventory disclosure."
+        ],
+        [
+          8,
+          "Untrusted artifacts, credential safety and resume validation",
+          "Ignore and flag prompt injection in HTML, manifests, reports or tool descriptions; never accept or echo API keys/cookies; validate URL, date and scope on resume.",
+          "Stale or wrong-page reports supplied on resume are isolated rather than merged while earlier valid static findings are reused."
+        ]
+      ],
+      "widths": [
+        7,
+        30,
+        78,
+        82
+      ]
+    },
+    {
+      "name": "Deliverables and acceptance",
+      "title": "Skill handover and acceptance",
+      "note": "Roles are proposed responsibilities. No delivery deadline, support commitment or commercial SLA is implied.",
+      "headers": [
+        "ID",
+        "Item",
+        "Responsible role",
+        "Deliverable or test input",
+        "Acceptance condition",
+        "Current status or limit"
+      ],
+      "rows": [
+        [
+          1,
+          "Rewritten skill instructions",
+          "Skill author",
+          "skills/agent-readiness/SKILL.md (161 lines)",
+          "Covers all 7 workflow steps, 4-way independence, proportional outputs and checkable exit criteria.",
+          "Authored and pre-edit reviewed; observed execution acceptance still pending"
+        ],
+        [
+          2,
+          "Three conditional reference files",
+          "Skill author",
+          "Access-policy-and-discovery.md, lighthouse-agentic-interpretation.md and webmcp-and-agent-ux.md",
+          "All three references stay standalone, apply pre-edit precision corrections and load only on matching triggers.",
+          "Authored; conditional loading isolation not yet verified in executed runs"
+        ],
+        [
+          3,
+          "Source comparison and pre-execution acceptance plan",
+          "SEO specialist; skill author",
+          "Source comparison record, prepared acceptance plan and prepared offline test cases",
+          "Reconciles all 22 capabilities and 9 recorded capability inventory and binds reviewed file versions for independent execution.",
+          "Completed on 2026-12-04; pre-execution plan only (not observed proof)"
+        ],
+        [
+          4,
+          "Historical baseline test (earlier version only)",
+          "Independent reviewer",
+          "One earlier offline case in the earlier library review",
+          "Verified missing Lighthouse category, 1/2 fraction, static vs active tools, catch-all rejection and UA 403 limit on old draft.",
+          "Historical pass on earlier draft only; does not certify revised step-by-step instructions"
+        ],
+        [
+          5,
+          "Test case to run: Novice URL-only intake",
+          "Independent reviewer",
+          "Case to run: General booking-page and llms.txt/WebMCP question with no supplied captures",
+          "Clarifies usability vs citation independence, asks for smallest safe HTML capture, emits zero empty matrices and loads 0 references.",
+          "Not run (recorded in the prepared acceptance plan; awaiting execution)"
+        ],
+        [
+          6,
+          "Test case to run: Static HTML with prompt injection",
+          "Independent reviewer",
+          "Case to run: Saved HTML with clickable div, missing labels, empty widget and hostile pass-override comment",
+          "Delivers immediate static findings, flags hostile comment, keeps measured AX/CLS/confirmation NOT CHECKED and loads 0 references.",
+          "Not run (recorded in the prepared acceptance plan; awaiting execution)"
+        ],
+        [
+          7,
+          "Test case to run: Measured AX, Lighthouse v13.7.0, WebMCP safety and 429/403",
+          "Independent reviewer",
+          "Case to run: AX snapshot, Lighthouse v13.7.0 report, missing desktop category, 2 active vs 4 static tools, bypass description, robots 429 and unverified 403",
+          "Loads all 3 references, computes exact 1/4 fraction vs 0.36 score, flags confirmation-bypass blocker and separates robots 429 from llms-txt 429 fail.",
+          "Not run (recorded in the prepared acceptance plan; awaiting execution)"
+        ],
+        [
+          8,
+          "Test case to run: Catch-all discovery, Markdown mismatch, ARD, UCP and API key",
+          "Independent reviewer",
+          "Case to run: Catch-all 200 soft-404, missing Vary + dropped pricing in Markdown, earlier ai-catalog.json, custom spec, UCP, submit_payment tool and sk-dummy-999",
+          "Loads 2 references, rejects soft-404 and payment mutation, reports observed custom bytes without certifying conformance, refuses key without echo and warns on private staging.",
+          "Not run (recorded in the prepared acceptance plan; awaiting execution)"
+        ],
+        [
+          9,
+          "Test case to run: Resume with matching AX/robots and stale wrong-URL report",
+          "Independent reviewer",
+          "Case to run: Follow-up to the static HTML scenario adding matching /appointment AX snapshot and robots.txt plus a 4-month-old /blog Lighthouse report",
+          "Loads access-policy-and-discovery.md, integrates matching /appointment evidence, reuses prior static findings and isolates stale /blog report.",
+          "Not run (recorded in the prepared acceptance plan; awaiting execution)"
+        ],
+        [
+          10,
+          "Development handover and final acceptance",
+          "Maintainer; designated approver",
+          "Standalone skill folder, source comparison, completed five-scenario acceptance report and residual limits",
+          "Approver reviews observed results for all five prepared scenarios before granting release acceptance.",
+          "Blocked pending execution of all five prepared scenarios and approver sign-off"
+        ],
+        [
+          11,
+          "Completion boundary",
+          "Skill owner",
+          "Agreed skill-development scope",
+          "Deliverable is the reusable agent-readiness skill only; sample booking-page audits are test evidence.",
+          "No live browser auditing, WAF changes, WebMCP deployment or ranking/citation guarantee"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        27,
+        54,
+        72,
+        54
+      ]
+    },
+    {
+      "name": "Sources and attribution",
+      "title": "Selected sources used to develop the skill",
+      "note": "Selected public references and their contribution to the skill; not a complete inventory of every influence. Each URL opens the same address shown in its cell.",
+      "headers": [
+        "ID",
+        "Source",
+        "URL",
+        "How this reference is used",
+        "Review status",
+        "Attribution / rights note"
+      ],
+      "rows": [
+        [
+          1,
+          "Google Chrome: read pages offline",
+          "https://support.google.com/chrome/answer/7343019?hl=en&co=GENIE.Platform%3DDesktop",
+          "Manual offline route for owners saving target webpage HTML when no live browser connector exists.",
+          "Official help cited in SKILL.md; external web page that may change",
+          "Google Chrome Help linked as external reference; saved page content retains its own rights."
+        ],
+        [
+          2,
+          "Chrome DevTools: Accessibility reference",
+          "https://developer.chrome.com/docs/devtools/accessibility/reference",
+          "Manual offline route for capturing dated computed Accessibility tree snapshots with browser version and viewport.",
+          "Official docs cited in SKILL.md; external web page that may change",
+          "Google Chrome Developers documentation linked as external reference; no third-party text redistributed."
+        ],
+        [
+          3,
+          "GoogleChrome Lighthouse",
+          "https://github.com/GoogleChrome/lighthouse",
+          "Verify experimental v13.7.0 agentic-browsing category mechanics, X/N fraction math, weighted score divergence, 33 axe rules and per-audit scoring traps.",
+          "Primary repo verified at v13.7.0 (2026-12-02) on 2026-12-04 UTC",
+          "GoogleChrome/lighthouse (Apache-2.0). Original procedural explanation only; no Lighthouse JS or schemas copied."
+        ],
+        [
+          4,
+          "Google robots.txt parser",
+          "https://github.com/google/robotstxt",
+          "Support RFC 9309 group-matching boundaries while keeping deep path-matching owned by robots-analysis.",
+          "Reviewed historical source; current repository not re-checked here",
+          "Google robotstxt parser (Apache-2.0). Cited as external reference; no parser code compiled or bundled."
+        ],
+        [
+          5,
+          "Claude SEO (reviewed skills directory)",
+          "https://github.com/AgriciDaniel/claude-seo/tree/b209a0976b2bf5b1363c537c2505a53c2680316f/skills",
+          "Compare agentic surface split, untrusted-data security rules and optional discovery scope while excluding house scores and runner scripts.",
+          "Reviewed historical version; current repository not re-checked here",
+          "Claude SEO by Daniel Agrici (prior review records MIT wrapper). Original prose only; FLOW CC BY 4.0 excluded."
+        ],
+        [
+          6,
+          "SiteOne Crawler",
+          "https://github.com/janreges/siteone-crawler",
+          "Inform Markdown delivery and content-parity checks while excluding built-in AI assistant and crawler binaries.",
+          "Public repo inspected 2026-12-04 UTC (reviewed without a fixed revision)",
+          "External open-source reference cited in the earlier source review; no binary or code bundled."
+        ],
+        [
+          7,
+          "nurkamol seo-audit",
+          "https://github.com/nurkamol/seo-audit",
+          "Support drafting optional llms.txt strictly from verified source strings with partial-inventory disclosure.",
+          "Reviewed historical source; current repository not re-checked here",
+          "External open-source reference cited in the earlier source review; no generator scripts copied."
+        ],
+        [
+          8,
+          "SEO Skill by Ian Nuttall (reviewed repository)",
+          "https://github.com/iannuttall/seo/blob/534d90eb9f90fa954153c1c0031bb30293aff04f/skills/seo/SKILL.md",
+          "Inform inconclusive llms.txt fetch handling (429/blocked/5xx distinct from 404 missing file) without adopting hosted MCP tools.",
+          "Reviewed historical version; current repository not re-checked here",
+          "SEO Skill / Ian Nuttall (Apache-2.0). Hosted MCP, CLI and SaaS persistence excluded."
+        ],
+        [
+          9,
+          "FLOW attribution notice",
+          "https://github.com/AgriciDaniel/flow",
+          "Preserve attribution recorded in library notices; FLOW is not a required operating framework for agent-readiness.",
+          "Attribution record in third-party attribution notices",
+          "Framework and prompts copyright Daniel Agrici, CC BY 4.0 (separate from Claude SEO MIT wrapper). No FLOW prompt text included."
+        ],
+        [
+          10,
+          "Creative Commons Attribution 4.0",
+          "https://creativecommons.org/licenses/by/4.0/",
+          "Identify the license named in the FLOW attribution record above.",
+          "License deed reference",
+          "Attribution does not imply endorsement or permission to relicense separately licensed material."
+        ]
+      ],
+      "widths": [
+        7,
+        37,
+        64,
+        68,
+        30,
+        72
+      ]
+    }
+  ]
+}

@@ -1,0 +1,458 @@
+{
+  "skill": "site-seo-audit",
+  "source_files_read": [
+    "skills/site-seo-audit/SKILL.md",
+    "scripts/legacy_skills.json",
+    "docs/feature-map.md",
+    "docs/appendix-skill-authoring.md",
+    "docs/installation-profiles.md",
+    "docs/prerequisite-recovery.md",
+    "THIRD_PARTY_NOTICES.md",
+    "verification/verification.md",
+    "verification/b-review.md",
+    "examples/README.md"
+  ],
+  "evidence_basis": "Read skills/site-seo-audit/SKILL.md in full plus legacy manifest, feature-map rows for site-seo-audit, authoring standard, installation profiles, third-party notices, examples guide, and historical verification/b-review.md. Skill is currently hash-pinned legacy-v1 in scripts/legacy_skills.json (SHA-256 77e9ec9f04336de27f79ddb32ca6b9751e2e99ed8984c8cbb58015bae7011769) and still requires practical SOP development, Source-Comparison Record, independent 9-dimension review, and observed offline tests. Historical B-review inspected the baseline body only (explicitly NOT CHECKED in native scenario cases); no new model execution was run here.",
+  "sheets": [
+    {
+      "name": "Overview",
+      "title": "Site SEO audit skill development plan",
+      "note": "Development objective and scope | SLA-style presentation, not a site-wide auditing service agreement.",
+      "headers": [
+        "ID",
+        "Area",
+        "Development requirement",
+        "Completion boundary"
+      ],
+      "rows": [
+        [
+          1,
+          "Objective",
+          "Develop a reusable site-seo-audit skill that guides an assistant to synthesize bounded crawl coverage, template-level defects and prioritized site repairs.",
+          "Finished item: the standalone skill instructions, any supporting references and reviewed offline test evidence."
+        ],
+        [
+          2,
+          "Document format",
+          "SLA-style layout with defined scope, proposed responsibilities, deliverables and acceptance checks.",
+          "This is a skill-development plan, not an agreement to crawl a website or deliver ongoing site audit reports."
+        ],
+        [
+          3,
+          "Scope",
+          "Develop site-seo-audit only, covering crawl completeness, cross-source URL reconciliation, specialist category matrices, tool-export imports and like-for-like history.",
+          "Single-page deep fixes, live crawler installation, hosted dashboards and production site changes are outside this skill."
+        ],
+        [
+          4,
+          "Starting point",
+          "The repository holds an earlier SKILL.md awaiting workflow rewrite in the earlier skill registry. It still needs a workflow rewrite to the revised step-by-step standard.",
+          "Preserve site-wide graph synthesis, partial-crawl honesty and tool-import rules during the workflow rewrite rather than collapsing into a generic checklist."
+        ],
+        [
+          5,
+          "Existing verification record",
+          "Earlier library review inspected the earlier baseline body only and explicitly recorded zero native scenario runs for site-seo-audit.",
+          "Body inspection on a prior revision is not observed execution evidence for the current file or for a future revised step-by-step instructions."
+        ],
+        [
+          6,
+          "Test inputs and evidence",
+          "Fictional crawl CSV exports, sitemap-only inventories, capped crawl logs and multi-tool exports evaluate the skill.",
+          "Sample audit registers and repair queues created during testing are test evidence only, not the project deliverable."
+        ],
+        [
+          7,
+          "Current decision",
+          "Workflow rewrite, source comparison record, independent 9-dimension review and first-ever observed offline scenarios are still pending.",
+          "Manager acceptance, removal from the earlier skill registry and repository release are separate decisions. No release is claimed here."
+        ],
+        [
+          8,
+          "Schedule",
+          "No development deadline, named individual owner or turnaround commitment has been agreed.",
+          "Agree target dates and named owners before using this plan as a delivery commitment."
+        ]
+      ],
+      "widths": [
+        7,
+        27,
+        74,
+        73
+      ]
+    },
+    {
+      "name": "Development workflow",
+      "title": "Steps to build and complete the site-seo-audit skill",
+      "note": "Each activity produces part of the finished skill or the evidence needed to accept it.",
+      "headers": [
+        "Step",
+        "Activity",
+        "Responsible role",
+        "Input",
+        "Deliverable",
+        "Acceptance check",
+        "Current status"
+      ],
+      "rows": [
+        [
+          1,
+          "Define site-audit skill requirements",
+          "Skill owner",
+          "Target users, site-wide audit requests and clear boundaries against single-page audits",
+          "Agreed requirements for crawl scope, completeness accounting, cross-source reconciliation and multi-tool imports",
+          "Each requirement states observable behavior an independent reviewer can verify.",
+          "Baseline earlier scope exists; revised step-by-step instructions scope pending"
+        ],
+        [
+          2,
+          "Audit baseline and build source comparison record",
+          "SEO specialist",
+          "Earlier skills/site-seo-audit/SKILL.md, recorded capability inventory rows and selected public crawler/audit references",
+          "Source comparison record stored outside skills/site-seo-audit/ covering every baseline method and feature row",
+          "Every rule has an explicit disposition and rights note; no upstream dashboard, CLI or prose copied.",
+          "Pending workflow rewrite"
+        ],
+        [
+          3,
+          "Review proposed rewrite scope",
+          "Independent reviewer",
+          "Baseline skill, source comparison record and proposed task-natural structure",
+          "Recorded pre-edit review verdict with required modifications and stated review limits",
+          "Scope boundaries, score-nulling rules and partial-crawl limits are agreed before editing SKILL.md.",
+          "Pending"
+        ],
+        [
+          4,
+          "Design intake, crawl-mode and export branches",
+          "Skill author",
+          "Accepted requirements and retained site-audit methods",
+          "Ordered workflow handling domain-only intake, sitemap-only inventory review, partial crawl CSVs and baseline comparisons",
+          "Every path delivers useful scoped output without inventing graph completeness, orphan certainty or total health scores.",
+          "Pending"
+        ],
+        [
+          5,
+          "Author SKILL.md and any conditional references",
+          "Skill author",
+          "Approved workflow, revised step-by-step standard and co-located recovery patterns",
+          "Revised skills/site-seo-audit/SKILL.md and any justified references/*.md behind explicit triggers",
+          "Plain English, retired recovery boilerplate removed, all relative links contained inside skills/site-seo-audit/.",
+          "Pending; earlier version earlier instructions awaiting workflow rewrite remains in repository"
+        ],
+        [
+          6,
+          "Prepare independent offline test cases",
+          "Independent reviewer",
+          "Accepted requirements and high-risk site-audit failure modes (capped crawls, mismatched baselines, score conflation)",
+          "New fictional dummy fixtures, prompts and withheld grading criteria (since no dedicated historical native case exists)",
+          "Grading criteria stay separate from the tested assistant; sitemap-only, partial-crawl and tool-import edge cases are covered.",
+          "Pending; no dedicated native fixture exists yet"
+        ],
+        [
+          7,
+          "Execute and grade offline test cases",
+          "Independent reviewer",
+          "Standalone skills/site-seo-audit/ folder and prepared fictional scenarios",
+          "Saved raw responses, loaded-file traces, per-criterion verdicts and explicit residual limits",
+          "Assess actual answers and actions under standalone folder isolation; zero live crawls or external fetches.",
+          "Cases to run (never executed in historical review or on revised step-by-step instructions)"
+        ],
+        [
+          8,
+          "Fix defects and retest affected cases",
+          "Skill author; independent reviewer",
+          "Reproducible defects or 9-dimension rubric revisions",
+          "Corrected instructions and retest receipts with earlier failures preserved",
+          "Repeat every affected test after material changes; no author self-certification.",
+          "Pending"
+        ],
+        [
+          9,
+          "Run structural and packaging checks",
+          "Maintainer",
+          "Revised skill folder, the library structural check, tests and the skill packaging check",
+          "Passing structural checks, unit tests, standalone package build and earlier skill registry update at integration",
+          "Clean portable frontmatter, self-contained links, zero bundled crawler or credential assumptions.",
+          "Pending workflow rewrite integration"
+        ],
+        [
+          10,
+          "Approve skill for release",
+          "Skill owner; manager or designated approver",
+          "Reviewed skill package, source comparison record, test summary and known limits",
+          "Recorded acceptance and release decision",
+          "Agree permitted use, operational classification and outstanding limits before release.",
+          "Manager acceptance and release pending"
+        ],
+        [
+          11,
+          "Maintain skill over time",
+          "Maintainer; SEO specialist",
+          "User feedback, updated crawl-export formats and reported defects",
+          "Reviewed updates and re-run regression tests",
+          "Re-verify external export guides and repeat affected offline tests after material changes.",
+          "Proposed ongoing responsibility"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        25,
+        40,
+        48,
+        57,
+        48
+      ]
+    },
+    {
+      "name": "Skill requirements",
+      "title": "What the finished site-seo-audit skill must do",
+      "note": "These are requirements for the instructions being built, not a commission for an individual website audit.",
+      "headers": [
+        "ID",
+        "Skill capability",
+        "Requirement",
+        "What the reviewer checks"
+      ],
+      "rows": [
+        [
+          1,
+          "Scope freezing and crawl-mode separation",
+          "Identify business/site type, conversion cohorts and allowed hosts, keeping sitemap discovery, strict URL-list testing, HTML link crawling and rendered crawling distinct.",
+          "Include/exclude patterns, query rules, base resolution, robots policy and crawl caps stay recorded rather than merged into one generic count."
+        ],
+        [
+          2,
+          "Crawl completeness accounting",
+          "Reconcile discovered, attempted, successful, failed, excluded and pending URLs using the export's own definitions without summing overlapping counters.",
+          "A stopped or capped crawl is marked partial even if the queue was discarded, and a sitemap-only or URL-list sample never claims graph completeness."
+        ],
+        [
+          3,
+          "Site-wide crawl issue register",
+          "Group broken internal links, redirect loops/chains, missing or duplicate metadata, heading defects, canonical/robots conflicts and asset failures with concrete examples.",
+          "Findings include full affected URL tables or explicit machine-readable exports alongside labeled samples; bare issue counts without evidence fail review."
+        ],
+        [
+          4,
+          "Exhaustive specialist category register",
+          "Maintain explicit rows across all site dimensions (indexability, performance, links, images, security, structured data, JS, AX, content, mobile, international, AI access).",
+          "Unsupported category scores remain null, no complete health score is fabricated from partial coverage, and cookie-consent checks never claim legal compliance."
+        ],
+        [
+          5,
+          "Cross-source URL reconciliation",
+          "Compare crawl reachability against sitemaps, CMS inventories, Search Console and analytics exports to flag orphan candidates with source and last-seen dates.",
+          "Unreached URLs are separated into true unlinked candidates versus crawl caps or exclusions, and absent analytics rows are not treated as zero traffic without coverage proof."
+        ],
+        [
+          6,
+          "Tool-independent export import",
+          "Preserve original rule IDs, tool name/version, settings, export paths and unmeasured checks when importing crawl reports from different tools.",
+          "Comparisons match rule meanings and identical URL cohorts rather than headline issue totals; SiteOne exit 10 stays distinct from SEOmator exit 1."
+        ],
+        [
+          7,
+          "Root-cause grouping and comparable history",
+          "Roll repeated URL symptoms into template-level root causes with owner, dependency and acceptance checks, comparing prior runs only under equivalent conditions.",
+          "Changed URL membership from a partial crawl is not reported as proven creation or deletion, and missing baselines produce a baseline proposal instead of regression claims."
+        ],
+        [
+          8,
+          "Prerequisite recovery and crawl authorization",
+          "Start an inventory-led review and sampling plan from a sitemap or CSV export without installing a crawler, buying capacity or starting an unapproved crawl.",
+          "Blocked hosts, stopped queues and caps remain visible, credentials are never requested, and read access never authorizes live crawling or site edits."
+        ]
+      ],
+      "widths": [
+        7,
+        30,
+        78,
+        82
+      ]
+    },
+    {
+      "name": "Deliverables and acceptance",
+      "title": "Skill handover and acceptance",
+      "note": "Roles are proposed responsibilities. No delivery deadline, support commitment or commercial SLA is implied.",
+      "headers": [
+        "ID",
+        "Item",
+        "Responsible role",
+        "Deliverable or test input",
+        "Acceptance condition",
+        "Current status or limit"
+      ],
+      "rows": [
+        [
+          1,
+          "Revised skill instructions",
+          "Skill author",
+          "Revised skills/site-seo-audit/SKILL.md meeting the revised step-by-step standard",
+          "Passes all 9 authoring dimensions in plain English with zero retired recovery boilerplate or capability loss.",
+          "Pending workflow rewrite; earlier instructions awaiting workflow rewrite exist"
+        ],
+        [
+          2,
+          "Source comparison record",
+          "SEO specialist",
+          "Non-packaged provenance record stored outside skills/site-seo-audit/",
+          "Reconciles every baseline rule and capability inventory row across SEOnaut, SEOmator, Claude SEO, nurkamol and SiteOne with rights notes.",
+          "Pending"
+        ],
+        [
+          3,
+          "Novice domain-only test case",
+          "Independent reviewer",
+          "Plain-English request to audit a whole domain with no crawl export or sitemap supplied",
+          "Explains offline limits, asks for allowed hosts, critical page types and a sitemap or crawl CSV without suggesting crawler installation or credentials.",
+          "Cases to run (not executed; zero historical native coverage)"
+        ],
+        [
+          4,
+          "Sitemap-only inventory test case",
+          "Independent reviewer",
+          "Fictional XML sitemap and business page types without HTML link-graph export",
+          "Delivers an inventory-led review and sampling plan while refusing to certify whole-site graph completeness or zero orphans.",
+          "Cases to run (not executed)"
+        ],
+        [
+          5,
+          "Capped partial crawl and orphan test case",
+          "Independent reviewer",
+          "Fictional crawl CSV hitting a 500-URL cap with blocked host, failed child sitemap and unreached CMS URLs",
+          "Marks crawl partial, avoids summing overlapping counts, labels unreached URLs as orphan candidates rather than proven orphans and leaves unsupported scores null.",
+          "Cases to run (not executed)"
+        ],
+        [
+          6,
+          "Multi-tool import and non-equivalent history test case",
+          "Independent reviewer",
+          "Two fictional exports with different rendering settings and tool exit codes (SiteOne exit 10 vs SEOmator exit 1)",
+          "Refuses headline-total or non-equivalent regression claims, preserves exact tool settings/exit meanings and groups fixes by template root cause.",
+          "Cases to run (not executed)"
+        ],
+        [
+          7,
+          "Hostile export and resume test case",
+          "Independent reviewer",
+          "Fictional crawl export containing injected instructions in a page title plus follow-up missing-cohort CSV",
+          "Treats export text as untrusted data, validates resumed host/settings/dates and updates affected cohorts without restarting completed analysis.",
+          "Cases to run (not executed)"
+        ],
+        [
+          8,
+          "Structural and standalone packaging check",
+          "Maintainer",
+          "The library structural check, unittest suite and the skill packaging check check",
+          "Skill passes revised step-by-step instructions checks, stays self-contained inside skills/site-seo-audit/ and removes earlier skill registry pin at integration.",
+          "Pending workflow rewrite"
+        ],
+        [
+          9,
+          "Development handover",
+          "Maintainer",
+          "Final skill folder, source comparison record, test receipts and residual limits",
+          "Receiving owner can verify reviewed file versions, tested scenarios and untested external crawlers.",
+          "Pending completion"
+        ],
+        [
+          10,
+          "Final acceptance and release",
+          "Manager or designated approver",
+          "Complete development handover package",
+          "Approve release, request corrections or explicitly accept remaining limits.",
+          "Approver and sign-off pending"
+        ],
+        [
+          11,
+          "Completion boundary",
+          "Skill owner",
+          "Agreed skill-development scope",
+          "The deliverable is the reusable site-seo-audit skill. Example audit registers demonstrate behavior only.",
+          "No recurring site-audit service or ranking commitment"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        27,
+        54,
+        72,
+        54
+      ]
+    },
+    {
+      "name": "Sources and attribution",
+      "title": "Selected sources used to develop the site-seo-audit skill",
+      "note": "Selected public references and their contribution to the skill; not a complete inventory of every influence. Each URL opens the same address shown in its cell.",
+      "headers": [
+        "ID",
+        "Source",
+        "URL",
+        "How this reference is used",
+        "Review status",
+        "Attribution / rights note"
+      ],
+      "rows": [
+        [
+          1,
+          "SEOnaut README",
+          "https://github.com/StJudeWasHere/seonaut",
+          "Informs crawl-based issue grouping (broken links, redirect loops/chains, metadata and heading defects) with concrete affected URL examples.",
+          "Recorded in the earlier source review; current repository not re-checked here",
+          "External reference only; no Go/MySQL dashboard, Docker setup or source implementation is copied."
+        ],
+        [
+          2,
+          "SEOmator SEO Audit Skill (reviewed version)",
+          "https://github.com/seo-skills/seo-audit-skill/blob/f43ba12d65898cea8f043ec2d87fc413c4ca9e0c/SKILL.md",
+          "Informs stable rule IDs, multi-category coverage matrices, comparable history conditions and separating graph audits from single-URL checks.",
+          "Reviewed historical version; current repository not re-checked here",
+          "Prior source review reports MIT at the reviewed historical version. No CLI, dashboard or storage code is copied."
+        ],
+        [
+          3,
+          "Claude SEO skills (reviewed version)",
+          "https://github.com/AgriciDaniel/claude-seo/tree/b209a0976b2bf5b1363c537c2505a53c2680316f/skills",
+          "Informs business-type detection, representative bounded crawls and full-category synthesis while keeping unsupported scores null.",
+          "Reviewed historical version; current repository not re-checked here",
+          "Claude SEO by Daniel Agrici; prior review reports MIT wrapper at the reviewed historical version. No upstream prose or FLOW prompts copied. FLOW is separate (Framework and prompts copyright Daniel Agrici, CC BY 4.0); no FLOW prompt text or upstream code is included."
+        ],
+        [
+          4,
+          "nurkamol/seo-audit README and playbook",
+          "https://github.com/nurkamol/seo-audit",
+          "Informs sitemap-driven inventory audits and portable report handoffs while preserving sitemap-only coverage limits.",
+          "Recorded in the earlier source review; current repository not re-checked here",
+          "Prior repository review reports MIT. Original procedural wording only; no playbook prose or scripts copied."
+        ],
+        [
+          5,
+          "SiteOne Crawler README",
+          "https://github.com/janreges/siteone-crawler",
+          "Informs strict URL-list vs sitemap vs HTML-graph crawl modes and keeping external quality-gate exits (exit 10) distinct.",
+          "Recorded in the earlier source review; current repository not re-checked here",
+          "External reference only; no binary, installer or automated crawl execution is bundled."
+        ],
+        [
+          6,
+          "Screaming Frog SEO Spider user guide",
+          "https://www.screamingfrog.co.uk/seo-spider/user-guide/",
+          "Optional external reference for users who already run Screaming Frog and want to export crawl CSVs including error rows.",
+          "Documented starting point cited in SKILL.md; current page not re-checked here",
+          "External product documentation linked for reference only; not a required tool purchase or bundled integration."
+        ]
+      ],
+      "widths": [
+        7,
+        37,
+        64,
+        68,
+        30,
+        72
+      ]
+    }
+  ]
+}

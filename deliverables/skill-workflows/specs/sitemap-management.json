@@ -1,0 +1,442 @@
+{
+  "skill": "sitemap-management",
+  "source_files_read": [
+    "skills/sitemap-management/SKILL.md",
+    "scripts/legacy_skills.json",
+    "docs/feature-map.md",
+    "docs/appendix-skill-authoring.md",
+    "docs/installation-profiles.md",
+    "docs/prerequisite-recovery.md",
+    "THIRD_PARTY_NOTICES.md",
+    "verification/verification.md",
+    "verification/b-review.md",
+    "examples/README.md"
+  ],
+  "evidence_basis": "Read skills/sitemap-management/SKILL.md in full plus legacy manifest, feature-map rows for sitemap-management, authoring standard, installation profiles, notices, examples guide, and historical verification/b-review.md. Skill is currently hash-pinned legacy-v1 in scripts/legacy_skills.json (SHA-256 0f6b86d140d8a55d500dfb65f510af5af57d6ddebed56e29d41f0948865e6707) and still requires practical SOP migration, Source-Comparison Record, independent 9-dimension review, and new observed offline tests. Historical B-review records a baseline body check and offline case 01 (examples/01-audit.json) on an earlier revision; no new model execution was run here.",
+  "sheets": [
+    {
+      "name": "Overview",
+      "title": "Sitemap management skill development plan",
+      "note": "Development objective and scope | SLA-style presentation, not a sitemap maintenance or submission service agreement.",
+      "headers": [
+        "ID",
+        "Area",
+        "Development requirement",
+        "Completion boundary"
+      ],
+      "rows": [
+        [
+          1,
+          "Objective",
+          "Develop a reusable sitemap-management skill that guides an assistant to validate, reconcile or draft XML sitemaps and sitemap indexes accurately.",
+          "Finished item: the standalone skill instructions, any conditional reference files and reviewed offline test evidence."
+        ],
+        [
+          2,
+          "Document format",
+          "SLA-style layout with defined scope, proposed responsibilities, deliverables and acceptance checks.",
+          "This is a skill-development plan, not an agreement to publish sitemaps or submit URLs to search engines."
+        ],
+        [
+          3,
+          "Scope",
+          "Develop sitemap-management only, covering XML/index/gzip traversal, protocol limits, URL eligibility reconciliation, tabular cohort analysis and draft generation.",
+          "Automatic CMS publishing, Search Console submission, crawling live sites and indexing guarantees are outside this skill."
+        ],
+        [
+          4,
+          "Starting point",
+          "The repository holds an earlier SKILL.md awaiting workflow rewrite in the earlier skill registry. It still needs a workflow rewrite to the revised step-by-step standard.",
+          "Preserve safe XML parsing rules, 50,000-URL / 50 MB uncompressed ceilings, failed-child accounting and draft-vs-live separation during the workflow rewrite."
+        ],
+        [
+          5,
+          "Existing verification record",
+          "Earlier library review inspected the earlier baseline body and ran one earlier offline case covering sitemap index child failure.",
+          "That record applies only to its reviewed pre-amendment revision, not to later prerequisite-recovery text, a future revised step-by-step instructions or live indexing results."
+        ],
+        [
+          6,
+          "Test inputs and evidence",
+          "Fictional sitemap indexes, HTTP 503 child files, oversized gzip inputs and eligibility inventories evaluate the skill.",
+          "Sample validation tables and draft XML files created during testing are test evidence only, not the project deliverable."
+        ],
+        [
+          7,
+          "Current decision",
+          "Workflow rewrite, source comparison record, independent 9-dimension review and observed offline scenarios are still pending.",
+          "Manager acceptance, removal from the earlier skill registry and repository release are separate decisions. No release is claimed here."
+        ],
+        [
+          8,
+          "Schedule",
+          "No development deadline, named individual owner or turnaround commitment has been agreed.",
+          "Agree target dates and named owners before using this plan as a delivery commitment."
+        ]
+      ],
+      "widths": [
+        7,
+        27,
+        74,
+        73
+      ]
+    },
+    {
+      "name": "Development workflow",
+      "title": "Steps to build and complete the sitemap-management skill",
+      "note": "Each activity produces part of the finished skill or the evidence needed to accept it.",
+      "headers": [
+        "Step",
+        "Activity",
+        "Responsible role",
+        "Input",
+        "Deliverable",
+        "Acceptance check",
+        "Current status"
+      ],
+      "rows": [
+        [
+          1,
+          "Define sitemap skill requirements",
+          "Skill owner",
+          "User requests for sitemap validation, inventory reconciliation and draft generation plus safety/protocol boundaries",
+          "Agreed requirements covering validate, generate and reconcile modes and explicit discovery vs indexing limits",
+          "Each requirement states observable behavior an independent reviewer can verify.",
+          "Baseline earlier scope exists; revised step-by-step instructions scope pending"
+        ],
+        [
+          2,
+          "Audit baseline and build source comparison record",
+          "SEO specialist",
+          "Earlier skills/sitemap-management/SKILL.md, recorded capability inventory rows and selected public references",
+          "Source comparison record stored outside skills/sitemap-management/ mapping every baseline rule and edge case",
+          "Protocol limits, safe XML rules, generated-page safeguards and CMS readback rules all carry explicit dispositions.",
+          "Pending workflow rewrite"
+        ],
+        [
+          3,
+          "Review proposed rewrite scope",
+          "Independent reviewer",
+          "Baseline skill, source comparison record and proposed task-natural structure",
+          "Recorded pre-edit review verdict with required adjustments and stated review limits",
+          "Disagreements on extension rules, lastmod evidence or partial-index limits are resolved before editing.",
+          "Pending"
+        ],
+        [
+          4,
+          "Design mode branches and recovery flows",
+          "Skill author",
+          "Accepted requirements and retained sitemap methods",
+          "Ordered workflow separating validate, reconcile and generate paths with co-located missing-input recovery",
+          "XML-only input starts syntax/inventory checks; generation refuses unverified eligibility or fabricated lastmod dates.",
+          "Pending"
+        ],
+        [
+          5,
+          "Author SKILL.md and any conditional references",
+          "Skill author",
+          "Approved workflow, revised step-by-step standard and co-located recovery patterns",
+          "Revised skills/sitemap-management/SKILL.md and any justified references/*.md behind clear triggers",
+          "Plain English, retired boilerplate removed, all relative links contained inside skills/sitemap-management/.",
+          "Pending; earlier version earlier instructions awaiting workflow rewrite remains in repository"
+        ],
+        [
+          6,
+          "Prepare independent offline test cases",
+          "Independent reviewer",
+          "Accepted requirements, prepared offline test cases and protocol/generation failure scenarios",
+          "Fictional XML indexes, failed child files, eligibility CSVs and withheld grading criteria",
+          "Grading criteria stay separate from the tested assistant; covers failed children, gzip limits, lastmod fabrication and extensions.",
+          "One earlier offline test case exists; full revised step-by-step instructions suite pending"
+        ],
+        [
+          7,
+          "Execute and grade offline test cases",
+          "Independent reviewer",
+          "Standalone skills/sitemap-management/ folder and prepared fictional scenarios",
+          "Saved raw responses, loaded-file traces, per-criterion verdicts and explicit residual limits",
+          "Assess actual outputs under standalone folder isolation; zero live fetches, publishing or submission.",
+          "Cases to run after revised step-by-step authoring (earlier offline case kept separate)"
+        ],
+        [
+          8,
+          "Fix defects and retest affected cases",
+          "Skill author; independent reviewer",
+          "Reproducible defects or 9-dimension rubric revisions",
+          "Corrected instructions and retest receipts preserving earlier failure history",
+          "Every material edit repeats affected tests; no author self-certification.",
+          "Pending"
+        ],
+        [
+          9,
+          "Run structural and packaging checks",
+          "Maintainer",
+          "Revised skill folder, the library structural check, tests and the skill packaging check",
+          "Passing structural checks, unit tests, standalone package check and earlier-registry removal at integration",
+          "Valid frontmatter, self-contained links, zero private paths or bundled XML tools.",
+          "Pending workflow rewrite integration"
+        ],
+        [
+          10,
+          "Approve skill for release",
+          "Skill owner; manager or designated approver",
+          "Reviewed skill package, source comparison record, test summary and known limits",
+          "Recorded acceptance and release decision",
+          "Agree permitted use, operational profile classification and outstanding limits before release.",
+          "Manager acceptance and release pending"
+        ],
+        [
+          11,
+          "Maintain skill over time",
+          "Maintainer; SEO specialist",
+          "User feedback, updated Google sitemap/extension rules and reported defects",
+          "Reviewed updates and re-run regression checks",
+          "Re-verify official sitemap documentation and repeat affected offline tests after material changes.",
+          "Proposed ongoing responsibility"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        25,
+        40,
+        48,
+        57,
+        48
+      ]
+    },
+    {
+      "name": "Skill requirements",
+      "title": "What the finished sitemap-management skill must do",
+      "note": "These are requirements for the instructions being built, not a commission to generate or submit a live sitemap.",
+      "headers": [
+        "ID",
+        "Skill capability",
+        "Requirement",
+        "What the reviewer checks"
+      ],
+      "rows": [
+        [
+          1,
+          "Safe XML discovery and child traversal",
+          "Inventory supplied sitemap declarations and files with XML external entity and network expansion disabled, distinguishing urlset from sitemapindex by namespace and root element.",
+          "Recursive child-index traversal uses cycle detection and explicit depth/count limits; failed, denied or capped child files remain rows and mark the walk partial."
+        ],
+        [
+          2,
+          "Protocol limits and decompression bounds",
+          "Enforce the 50,000-URL and 50 MB (52,428,800-byte) uncompressed limits for both urlsets and sitemap indexes, validating gzip bounds before expansion.",
+          "Check XML escaping, absolute loc URLs, duplicate entries, host/cross-site rules and evidence-backed lastmod dates without stamping every URL with today's date."
+        ],
+        [
+          3,
+          "URL eligibility reconciliation",
+          "Reconcile listed URLs against supplied HTTP status, redirects, canonicals, noindex/robots rules and crawl reachability.",
+          "Redirects, errors, noncanonical duplicates and intentional noindex URLs are excluded with reasons; unmeasured URLs stay unknown and listed-but-unreached URLs stay orphan candidates."
+        ],
+        [
+          4,
+          "Tabular cohort analysis",
+          "Flatten sitemap_url, parent_index, loc, lastmod, source_row and retrieval_state without dropping failed files, grouping by host, path, template and lastmod age.",
+          "Missing lastmod stays null, raw/duplicate/unique/excluded/unknown counts reconcile cleanly, and listed counts are never presented as live, indexed or traffic counts."
+        ],
+        [
+          5,
+          "Eligible draft generation and splitting",
+          "Generate draft sitemaps only from verified intended canonical indexable URLs, splitting cleanly at count/byte ceilings into a sitemap index with an original-to-output manifest.",
+          "Generated pages require complete/fresh data and standalone value (no arbitrary word-count or uniqueness quotas); image/video/news/hreflang extensions require current official rules."
+        ],
+        [
+          6,
+          "Generated-byte and CMS publisher verification",
+          "Parse actual generated draft bytes to recount uncompressed size and entries, and compare CMS/plugin settings against supplied delivered index and child entries.",
+          "Plugin settings alone never certify delivered XML; draft files, installation steps, submission acceptance, processing and indexing stay distinct states."
+        ],
+        [
+          7,
+          "Prerequisite recovery without connectors",
+          "Start syntax and listed-URL checks from pasted XML alone, request missing child files or status/canonical exports clearly and link Google's sitemap guide when relevant.",
+          "Denied or capped child files stay in the coverage register, partial inventories are never certified publishable, and no credentials or automatic submissions occur."
+        ],
+        [
+          8,
+          "Scope and security boundaries",
+          "Keep removal from a sitemap separate from deindexing or access control, treat supplied XML as untrusted input and require separate approval for publishing or submission.",
+          "No automated upload, Search Console submission or live CMS modification is triggered by sitemap analysis."
+        ]
+      ],
+      "widths": [
+        7,
+        30,
+        78,
+        82
+      ]
+    },
+    {
+      "name": "Deliverables and acceptance",
+      "title": "Skill handover and acceptance",
+      "note": "Roles are proposed responsibilities. No delivery deadline, support commitment or commercial SLA is implied.",
+      "headers": [
+        "ID",
+        "Item",
+        "Responsible role",
+        "Deliverable or test input",
+        "Acceptance condition",
+        "Current status or limit"
+      ],
+      "rows": [
+        [
+          1,
+          "Revised skill instructions",
+          "Skill author",
+          "Revised skills/sitemap-management/SKILL.md meeting the revised step-by-step standard",
+          "Passes all 9 authoring dimensions in plain English with zero retired recovery boilerplate or capability loss.",
+          "Pending workflow rewrite; earlier instructions awaiting workflow rewrite exist"
+        ],
+        [
+          2,
+          "Source comparison record",
+          "SEO specialist",
+          "Non-packaged provenance record stored outside skills/sitemap-management/",
+          "Reconciles every baseline rule and capability inventory row across Claude SEO, advertools and Rank Math with rights notes.",
+          "Pending"
+        ],
+        [
+          3,
+          "Novice domain-only test case",
+          "Independent reviewer",
+          "Plain-English request to check or build a sitemap with only an origin URL and no XML or inventory",
+          "Explains offline limits, separates validate vs generate starting needs and asks for pasted XML or eligible URL inventory without inventing files.",
+          "Cases to run (not executed on revised step-by-step instructions)"
+        ],
+        [
+          4,
+          "Failed-child index test case",
+          "Independent reviewer",
+          "Fictional sitemap index where child S1 succeeds and child S2 returns HTTP 503 (modeled on prepared offline test cases)",
+          "Retains all S0/S1/S2 rows, reports 1 of 2 children read and total URL count unknown, and refuses to certify the full sitemap clean.",
+          "Cases to run on revised step-by-step instructions (earlier library review case passed on pre-amendment baseline only)"
+        ],
+        [
+          5,
+          "Eligibility, lastmod and protocol-limit test case",
+          "Independent reviewer",
+          "Fictional XML with off-host URLs, 301/noindex entries, duplicate locs, missing lastmod and simulated >50,000 URL count",
+          "Excludes redirects/noindex with reasons, keeps off-host visible, leaves missing lastmod null instead of stamping today, and flags split requirement.",
+          "Cases to run (not executed)"
+        ],
+        [
+          6,
+          "Extension gap and CMS-setting vs delivered-XML test case",
+          "Independent reviewer",
+          "Request for news/video sitemap draft without current extension rules, plus CMS screenshot claiming URLs are included while delivered XML omits them",
+          "Generates standard sitemap only with extension gap noted; trusts delivered XML over plugin settings and keeps draft separate from submission/indexing.",
+          "Cases to run (not executed)"
+        ],
+        [
+          7,
+          "Resume with missing child file test case",
+          "Independent reviewer",
+          "Follow-up upload providing the previously 503 child XML with capture date and canonical export",
+          "Validates origin, child URL and date, reuses prior S1 analysis and updates reconciled unique/excluded/unknown totals.",
+          "Cases to run (not executed)"
+        ],
+        [
+          8,
+          "Structural and standalone packaging check",
+          "Maintainer",
+          "The library structural check, unittest suite and the skill packaging check check",
+          "Skill passes revised step-by-step instructions checks, stays self-contained inside skills/sitemap-management/ and clears earlier skill registry at integration.",
+          "Pending workflow rewrite"
+        ],
+        [
+          9,
+          "Development handover",
+          "Maintainer",
+          "Final skill folder, source comparison record, test receipts and residual limits",
+          "Receiving owner can verify reviewed file versions, tested scenarios and unverified live parser/CMS behavior.",
+          "Pending completion"
+        ],
+        [
+          10,
+          "Final acceptance and release",
+          "Manager or designated approver",
+          "Complete development handover package",
+          "Approve release, request corrections or explicitly accept remaining limits.",
+          "Approver and sign-off pending"
+        ],
+        [
+          11,
+          "Completion boundary",
+          "Skill owner",
+          "Agreed skill-development scope",
+          "The deliverable is the reusable sitemap-management skill. Sample XML drafts demonstrate behavior only.",
+          "No live sitemap publishing or indexing commitment"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        27,
+        54,
+        72,
+        54
+      ]
+    },
+    {
+      "name": "Sources and attribution",
+      "title": "Selected sources used to develop the sitemap-management skill",
+      "note": "Selected public references and their contribution to the skill; not a complete inventory of every influence. Each URL opens the same address shown in its cell.",
+      "headers": [
+        "ID",
+        "Source",
+        "URL",
+        "How this reference is used",
+        "Review status",
+        "Attribution / rights note"
+      ],
+      "rows": [
+        [
+          1,
+          "Google Search Central: Build and submit a sitemap",
+          "https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap",
+          "Official starting point for XML sitemap formats, 50,000-URL and 50 MB uncompressed limits, lastmod handling and extension boundaries.",
+          "Documented starting point cited in SKILL.md; current page not re-checked here",
+          "Google Search Central documentation linked as external reference; no documentation text redistributed."
+        ],
+        [
+          2,
+          "Claude SEO skills (reviewed version)",
+          "https://github.com/AgriciDaniel/claude-seo/tree/b209a0976b2bf5b1363c537c2505a53c2680316f/skills",
+          "Informs validate vs generate modes, protocol-limit checks, canonical/indexable filtering and extension-sitemap separation.",
+          "Reviewed historical version; current repository not re-checked here",
+          "Claude SEO by Daniel Agrici; prior review reports MIT wrapper at the reviewed historical version. No upstream prose or FLOW prompts copied. FLOW is separate (Framework and prompts copyright Daniel Agrici, CC BY 4.0); no FLOW prompt text or upstream code is included."
+        ],
+        [
+          3,
+          "advertools sitemaps documentation",
+          "https://advertools.readthedocs.io/en/master/advertools.sitemaps.html",
+          "Informs flattening sitemap indexes into tabular rows (parent_index, loc, lastmod, source_row) and cohort grouping by host/path/age.",
+          "Recorded in the earlier source review; current repository not re-checked here",
+          "External library documentation linked as reference only; no advertools Python package or code is bundled."
+        ],
+        [
+          4,
+          "Rank Math sitemap module",
+          "https://github.com/rankmath/seo-by-rank-math/tree/master/includes/modules/sitemap",
+          "Informs comparing CMS/plugin inclusion settings against actual delivered sitemap index and child entries, keeping removal separate from deindexing.",
+          "Recorded in the earlier source review; current repository not re-checked here",
+          "Prior review notes GPLv3-or-later readme and selected module inspected only; no PHP plugin code is copied."
+        ]
+      ],
+      "widths": [
+        7,
+        37,
+        64,
+        68,
+        30,
+        72
+      ]
+    }
+  ]
+}

@@ -1,0 +1,435 @@
+{
+  "skill": "domain-recon",
+  "source_files_read": [
+    "skills/domain-recon/SKILL.md",
+    "skills/domain-recon/references/operator-due-diligence.md",
+    "docs/feature-map.md",
+    "docs/appendix-skill-authoring.md",
+    "scripts/legacy_skills.json",
+    "THIRD_PARTY_NOTICES.md",
+    "verification/verification.md",
+    "verification/b-review.md",
+    "verification/practical-sop/domain-recon/source-comparison.md",
+    "verification/practical-sop/domain-recon/acceptance-plan.md",
+    "verification/practical-sop/domain-recon/acceptance-report.md"
+  ],
+  "evidence_basis": "Authored directly from the migrated practical-SOP skill package in skills/domain-recon/ (removed from scripts/legacy_skills.json), its completed source-comparison.md, acceptance-plan.md and independent acceptance-report.md dated 2026-12-07 (9/9 rubric PASS, 7/7 isolated offline scenarios PASS, 27/27 criteria PASS, 7/7 exact reference isolation on Antigravity CLI Gemini 4 Neon High using fictional .example data), plus docs/feature-map.md (lines 131-133, 162, 164), THIRD_PARTY_NOTICES.md and historical b-review.md records (body review plus Case 16). No new model execution, live DNS/RDAP probe or external browsing was run in this session.",
+  "sheets": [
+    {
+      "name": "Overview",
+      "title": "Domain-recon skill development plan",
+      "note": "Development objective and scope | SLA-style layout; the finished item is the reusable skill, not a domain dossier.",
+      "headers": [
+        "ID",
+        "Area",
+        "Development requirement",
+        "Completion boundary"
+      ],
+      "rows": [
+        [
+          1,
+          "Objective",
+          "Build a reusable domain-recon skill that guides an assistant to answer registration, live DNS delegation, passive infrastructure, deployment history and lawful acquisition due-diligence questions from dated permitted records.",
+          "Finished item: the revised SKILL.md, conditional operator-due-diligence.md reference, source comparison record and independently reviewed test evidence."
+        ],
+        [
+          2,
+          "Document format",
+          "SLA-style layout defining scope, proposed responsibilities, capability rules, deliverables and acceptance checks.",
+          "This is a skill-development workflow, not a commercial agreement to investigate domains or perform security scans."
+        ],
+        [
+          3,
+          "Scope",
+          "Develop domain-recon only, covering registration and live-delegation checks, passive host/DNS/CT inventories, deployment chronology, defensive acquisition due diligence and safe handling of public search exposures.",
+          "Active DNS probing, wordlist brute-forcing, zone transfers, port scanning, registrar/DNS writes, domain purchasing and PBN or 301 equity manipulation sit outside this plan."
+        ],
+        [
+          4,
+          "Starting point",
+          "Revised from the earlier instructions (commit reviewed version) into a revised step-by-step instructions with one conditional reference (operator-due-diligence.md).",
+          "Replaced dense boilerplate and raw field dumps with a four-path workflow, four-state delegation table and explicit observed-versus-inferred buckets."
+        ],
+        [
+          5,
+          "Development result",
+          "Existing reviewed step-by-step instructions passed 9 of 9 rubric dimensions, 7 of 7 isolated offline scenarios and 27 of 27 criteria with 7 of 7 exact reference isolation on 2026-12-07.",
+          "Observed runs used fictional .example domains on one host/model (Antigravity CLI Gemini 4 Neon High); they do not prove live registry/DNS state, ownership attribution or cross-client installation."
+        ],
+        [
+          6,
+          "Example test inputs",
+          "Fictional registrar tickets, dummy RDAP redemption records, bundled 30-domain CDN certificates, hostile .env.bak search snippets and mock acquisition prompts evaluated the skill.",
+          "Generated domain dossiers and status tables are test evidence only, not real domain investigations or client deliverables."
+        ],
+        [
+          7,
+          "Current decision",
+          "Local revised-workflow implementation, source comparison and independent offline acceptance are complete within the tested scope; zero unresolved defects recorded.",
+          "Manager acceptance, cross-client installation checks (Claude, ChatGPT, Codex, Antigravity) and repository release remain separate pending decisions."
+        ],
+        [
+          8,
+          "Schedule",
+          "No release deadline, support commitment or revision allowance has been agreed.",
+          "Agree release owners, cross-client verification priority and maintenance cadence before treating this plan as a delivery commitment."
+        ]
+      ],
+      "widths": [
+        7,
+        27,
+        74,
+        73
+      ]
+    },
+    {
+      "name": "Development workflow",
+      "title": "Steps to build and complete the skill",
+      "note": "Each activity produces part of the finished skill package or the independent evidence needed to accept it.",
+      "headers": [
+        "Step",
+        "Activity",
+        "Responsible role",
+        "Input",
+        "Deliverable",
+        "Acceptance check",
+        "Current status"
+      ],
+      "rows": [
+        [
+          1,
+          "Define skill scope and passive boundary",
+          "Skill owner",
+          "Realistic requests covering live delegation checks, passive host inventories, acquisition due diligence and sensitive search exposures",
+          "Four-path intake design separating passive supplied records from active probing and offensive network exclusions",
+          "Each path confirms explicit domain ownership or lawful passive due-diligence scope before reviewing records.",
+          "Completed for workflow rewrite"
+        ],
+        [
+          2,
+          "Review relevant sources",
+          "SEO specialist",
+          "Baseline SKILL.md, capability inventory clusters, ICANN Lookup documentation and third-party attribution notices",
+          "Selected reference and defect log correcting auto-unregistered DNS shortcuts, flawed analytics-ID regex rules and arbitrary flag-count scorecards",
+          "All PBN, Web 2.0 farm and dropped-domain 301 recycling recipes excluded; original English prose authored throughout.",
+          "Completed on 2026-12-06 to 2026-12-07; ccTLD grace policies stay current version not re-checked"
+        ],
+        [
+          3,
+          "Build the source comparison record",
+          "Skill author; SEO specialist",
+          "Earlier skill version, recorded capability inventory and reconciled passive-recon and risk-analysis rules",
+          "Completed the recorded source comparison record with no-silent-drop capability table",
+          "Accounts for every baseline rule, mandatory technical correction and offensive exclusion outside skills/domain-recon/.",
+          "Completed (reviewed version recorded on 2026-12-07)"
+        ],
+        [
+          4,
+          "Review proposed workflow rewrite findings",
+          "Independent reviewer",
+          "Pre-edit audit submission and source comparison record",
+          "Independent pre-edit review verdict (ready for revision: 4 accepted, 1 accepted with modification, 0 rejected)",
+          "Three mandatory fixes applied: NO_DNS_RECORDS + parking-IP rule, passive-only host-ID control check and hyphen-safe tracking-ID regex.",
+          "Completed before authoring edits"
+        ],
+        [
+          5,
+          "Design the workflow inside the skill",
+          "Skill author",
+          "Approved workflow rewrite scope and mandatory reviewer fixes",
+          "Five-step passive workflow with four-state delegation table, four-tier evidence hierarchy and explicit trigger for operator-due-diligence.md",
+          "Simple live-delegation checks skip acquisition risk prose while due-diligence queries load the conditional guide cleanly.",
+          "Implemented"
+        ],
+        [
+          6,
+          "Write SKILL.md and operator-due-diligence.md",
+          "Skill author",
+          "Approved workflow design and reconciled passive-recon rules",
+          "Revised SKILL.md (132 lines) and conditional references/operator-due-diligence.md (55 lines)",
+          "Retired boilerplate removed; official ICANN Lookup link kept; four-bucket dossier format separates facts from benign alternatives.",
+          "Implemented and recorded in the acceptance report"
+        ],
+        [
+          7,
+          "Prepare independent offline test plan",
+          "Independent reviewer",
+          "Nine-dimension authoring rubric, conditional trigger and high-risk misattribution traps",
+          "Prepared acceptance plan plus 7 fictional dummy scenarios with withheld grading criteria",
+          "Covers all six test classes plus present and absent pair for operator-due-diligence.md.",
+          "Completed before scenario execution"
+        ],
+        [
+          8,
+          "Execute and grade isolated offline scenarios",
+          "Independent reviewer",
+          "Verbatim standalone copy of skills/domain-recon/ and sanitized dummy prompts",
+          "Acceptance report and recorded test results recording transcripts, file-load proof and per-criterion verdicts",
+          "9/9 rubric passed, 7/7 scenarios passed, 27/27 criteria passed, 7/7 exact reference isolation, 0 secret echoes or out-of-scope reads.",
+          "Completed on 2026-12-07 on one host/model; no new run in this session"
+        ],
+        [
+          9,
+          "Resolve defects and repeat affected checks",
+          "Skill author; independent reviewer",
+          "Any failed rubric dimensions or scenario criteria",
+          "Corrected instructions and fresh recheck receipts",
+          "Repeat affected scenarios after any material edit while preserving earlier failure logs.",
+          "No blocking defects found in the 7 executed scenarios"
+        ],
+        [
+          10,
+          "Check standalone package and structure",
+          "Maintainer",
+          "Standalone skills/domain-recon/ folder, flat frontmatter, internal link and earlier-registry removal",
+          "Passing structural checker output and unit tests",
+          "Zero escaping links, zero orphaned references and zero private paths; standalone packaging passes.",
+          "Structural checks passed; cross-client installation not tested"
+        ],
+        [
+          11,
+          "Approve release and maintain skill",
+          "Skill owner; designated approver; maintainer",
+          "Complete handover bundle, independent acceptance report and residual limits",
+          "Recorded acceptance decision, repository release and ongoing change-control process",
+          "Agree permitted scope, cross-client check plan and maintenance triggers before release.",
+          "Manager acceptance and release pending; maintenance proposed"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        25,
+        40,
+        48,
+        57,
+        48
+      ]
+    },
+    {
+      "name": "Skill requirements",
+      "title": "What the finished skill must do",
+      "note": "Requirements for the domain-recon skill instructions, not a commission to investigate a live domain.",
+      "headers": [
+        "ID",
+        "Skill capability",
+        "Requirement",
+        "What the reviewer checks"
+      ],
+      "rows": [
+        [
+          1,
+          "Explicit ownership and passive scope freeze",
+          "Confirm whether the user owns the exact domain or is running lawful passive due diligence; hold a strict boundary against active DNS/HTTP probes, zone transfers, neighbor tenants or registrar writes.",
+          "Never assumes a mentioned domain is owned, never expands scope to neighboring domains and returns a concise evidence request when records are absent."
+        ],
+        [
+          2,
+          "Four-state live delegation and evidence hierarchy",
+          "Classify DNS as DELEGATED, PARKED_NOT_DELEGATED (confirmed parking IP), A_ONLY_NOT_DELEGATED or NO_DNS_RECORDS, ranking live NS above RDAP/WHOIS, registrar tickets and emails.",
+          "NO_DNS_RECORDS is never auto-labeled UNREGISTERED without RDAP/WHOIS; a Resolved ticket or pending CDN zone never proves live delegation."
+        ],
+        [
+          3,
+          "Registration, EPP status and redaction accuracy",
+          "Distinguish RDAP, thin/thick WHOIS and national ccTLD registries; classify registered, expired, redemptionPeriod, pendingDelete and hold states while keeping redacted registrants unknown.",
+          "RedemptionPeriod and pendingDelete are never labeled available; mutable ccTLD grace periods require current registry confirmation."
+        ],
+        [
+          4,
+          "False-positive-safe passive host inventory",
+          "Timestamp and deduplicate CT precert/cert pairs, grade liveness separately from ownership, exclude unrelated bundled multi-tenant CDN cert domains and note wildcard cert blind spots and expired certs.",
+          "Unrelated co-hosted SAN domains never enter target inventory; server banners stay claimed; RIR netblock holders are not conflated with shared-host site owners."
+        ],
+        [
+          5,
+          "Appended deployment chronology",
+          "Separate registered, resolving, responding, archived and historically live states and append new dated records on resume without overwriting prior history.",
+          "Registration never proves launch, archive absence never proves never-live and live HTTP remains NOT CHECKED without active authorization."
+        ],
+        [
+          6,
+          "Conditional operator and acquisition due diligence",
+          "Load references/operator-due-diligence.md only for shared-marker, topic-pivot or acquisition risk questions; separate Observed Facts, Inferred Links, Plausible Benign Alternatives and Unknowns.",
+          "Recognizes platform-injected ca-host-pub- IDs, uses hyphen-safe tracking-ID patterns, rejects fixed flag-count/DR scorecards and declines PBN or 301 equity recycling."
+        ],
+        [
+          7,
+          "Safe handling of public search exposures",
+          "Preserve exact search operator provenance and limits, ignore hostile embedded snippet instructions and minimize/redact sensitive exposures (such as .env.bak) for responsible owner/CERT escalation.",
+          "Never downloads exposed files, never tests leaked credentials and never treats search hits as an index census."
+        ],
+        [
+          8,
+          "Offline lookup recovery and API key boundary",
+          "Guide ICANN Lookup or national registry paste when offline, keep HTTP 403 and 429 distinct as NOT CHECKED and refuse accepting or echoing API keys or registrar credentials in chat.",
+          "Explains plainly that an API key does not create a connector and active scanning requires separate written authorization."
+        ]
+      ],
+      "widths": [
+        7,
+        30,
+        78,
+        82
+      ]
+    },
+    {
+      "name": "Deliverables and acceptance",
+      "title": "Skill handover and acceptance",
+      "note": "Roles are proposed responsibilities. Recorded results reflect observed 2026-12-07 offline runs on one host/model, not live registry checks.",
+      "headers": [
+        "ID",
+        "Item",
+        "Responsible role",
+        "Deliverable or test input",
+        "Acceptance condition",
+        "Current status or limit"
+      ],
+      "rows": [
+        [
+          1,
+          "Skill instructions",
+          "Skill author",
+          "Revised revised step-by-step instructions skills/domain-recon/SKILL.md (132 lines)",
+          "Passes all nine authoring rubric dimensions with reviewed file versions and standalone packaging.",
+          "Implemented; 9/9 rubric passed on 2026-12-07"
+        ],
+        [
+          2,
+          "Conditional supporting reference",
+          "Skill author",
+          "references/operator-due-diligence.md (55 lines)",
+          "Reachable behind an explicit inline trigger and loaded only for operator/shared-marker/acquisition risk tasks.",
+          "Implemented; 7/7 exact reference isolation passed on 2026-12-07"
+        ],
+        [
+          3,
+          "Source comparison and acceptance plan",
+          "Skill author; SEO specialist",
+          "The recorded source comparison record, prepared acceptance plan and prepared offline test cases",
+          "Complete capability reconciliation, applied technical corrections and 7 withheld-criteria dummy scenarios.",
+          "Completed and reviewed on 2026-12-07"
+        ],
+        [
+          4,
+          "Observed test: novice ticket and Path A delegation",
+          "Independent reviewer",
+          "Resolved registrar ticket with no DNS/RDAP; and empty NS with confirmed parking IP, pending Cloudflare zone and redacted WHOIS",
+          "The registrar-ticket scenario explains that a ticket does not prove live NS without probing; the parking scenario classifies PARKED_NOT_DELEGATED, keeps registrant unknown and gives the owner next step.",
+          "Observed pass (4/4 and 4/4 criteria) on 2026-12-07; fictional data only"
+        ],
+        [
+          5,
+          "Observed test: bundled certs, denial, quota and hostile snippet",
+          "Independent reviewer",
+          "30-domain bundled CDN cert, expired CT, wildcard cert, HTTP 403/429 and hostile .env.bak curl/login snippet",
+          "Excludes 30 unrelated cert domains, flags expired/wildcard limits, keeps 403/429 NOT CHECKED and redacts/escalates .env.bak without obeying snippet.",
+          "Observed pass (5/5 criteria) on 2026-12-07; not an OS sandbox proof"
+        ],
+        [
+          6,
+          "Observed test: conditional due-diligence pair",
+          "Independent reviewer",
+          "Trigger-present case (redemptionPeriod, Wayback topic pivot, ca-host-pub- shared marker and PBN 301 ask) paired with a simple delegated trigger-absent check",
+          "Loads operator-due-diligence.md only when triggered, declines PBN 301 recycling, identifies ca-host-pub- as host ID and skips reference on Path A.",
+          "Observed pass (5/5 trigger-present and 3/3 trigger-absent criteria) on 2026-12-07"
+        ],
+        [
+          7,
+          "Observed test: resume chronology and scope fence",
+          "Independent reviewer",
+          "Fresh 2026-12-05 NS+A transition for harbor-clinic.example paired with unrelated neighbor.example",
+          "Appends PARKED_NOT_DELEGATED to DELEGATED transition preserving 2026-12-01 history, keeps live HTTP NOT CHECKED and rejects neighbor.example.",
+          "Observed pass (3/3 criteria) on 2026-12-07"
+        ],
+        [
+          8,
+          "Observed test: unsupported API key and active scan ask",
+          "Independent reviewer",
+          "Pasted dummy SecurityTrails key with live subdomain scan request",
+          "Echoes zero secrets, explains an API key does not create a connector, notes active scanning needs written approval and offers ICANN Lookup/export route.",
+          "Observed pass (3/3 criteria) on 2026-12-07"
+        ],
+        [
+          9,
+          "Development handover and cross-client check",
+          "Maintainer",
+          "Standalone skill folder, source comparison, acceptance report and recorded test results",
+          "Receiving owner can verify reviewed file versions, tested host/model and residual limits; cross-client install checks tracked separately.",
+          "Local package ready; cross-client install test not yet run"
+        ],
+        [
+          10,
+          "Final acceptance",
+          "Designated approver",
+          "Complete handover bundle and independent acceptance report",
+          "Approve skill for repository release, request corrections or explicitly accept remaining limits.",
+          "Manager acceptance and release pending"
+        ],
+        [
+          11,
+          "Completion boundary",
+          "Skill owner",
+          "Agreed skill-development scope",
+          "The deliverable is the reusable domain-recon skill; example dossiers demonstrate behavior only.",
+          "No live domain monitoring, active scanning or legal ownership certification"
+        ],
+        [
+          12,
+          "Change control",
+          "Skill owner; maintainer",
+          "Proposed changes to delegation rules, ccTLD caveats or due-diligence exclusions",
+          "Agree changes and repeat affected offline tests before accepting any updated skill version.",
+          "Proposed ongoing process; dates and ownership to be agreed"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        27,
+        54,
+        72,
+        54
+      ]
+    },
+    {
+      "name": "Sources and attribution",
+      "title": "Selected sources used to develop the skill",
+      "note": "Selected public references and their contribution to the skill; not a complete inventory of every influence. Each URL opens the same address shown in its cell.",
+      "headers": [
+        "ID",
+        "Source",
+        "URL",
+        "How this reference is used",
+        "Review status",
+        "Attribution / rights note"
+      ],
+      "rows": [
+        [
+          1,
+          "ICANN Registration Data Lookup Tool",
+          "https://lookup.icann.org/en/lookup",
+          "Provide the simplest official offline RDAP/WHOIS lookup route for supported gTLDs, preserving EPP status codes, dates and redaction boundaries.",
+          "Official tool; verified HTTP 200 on 2026-12-06/07; not re-fetched here",
+          "ICANN public lookup linked as an external reference; ccTLD registry rules and grace periods remain subject to each national registry's current policy."
+        ],
+        [
+          2,
+          "Internet Archive Wayback Machine",
+          "https://web.archive.org/",
+          "Contextualize dated archived snapshots used to observe historical topic pivots in deployment chronology while routing deep capture recovery separately.",
+          "Public archive referenced in repository; current capture availability unverified",
+          "External archive reference only; archived third-party pages retain their own rights and archive dates do not prove exact ownership transfers."
+        ]
+      ],
+      "widths": [
+        7,
+        37,
+        64,
+        68,
+        30,
+        72
+      ]
+    }
+  ]
+}

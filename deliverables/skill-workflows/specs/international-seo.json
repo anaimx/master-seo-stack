@@ -1,0 +1,434 @@
+{
+  "skill": "international-seo",
+  "source_files_read": [
+    "skills/international-seo/SKILL.md",
+    "scripts/legacy_skills.json",
+    "docs/feature-map.md",
+    "docs/appendix-skill-authoring.md",
+    "docs/installation-profiles.md",
+    "docs/prerequisite-recovery.md",
+    "THIRD_PARTY_NOTICES.md",
+    "verification/verification.md",
+    "verification/b-review.md",
+    "examples/README.md"
+  ],
+  "evidence_basis": "Read skills/international-seo/SKILL.md in full plus legacy manifest, feature-map rows for international-seo, authoring standard, installation profiles, notices, examples guide, and historical verification/b-review.md. Skill is currently hash-pinned legacy-v1 in scripts/legacy_skills.json (SHA-256 af5bd1fd287368cbf6f5a06448c8b0e3eac64f31ab6756657feef0f3543491ac) and still requires practical SOP migration, Source-Comparison Record, independent 9-dimension review, and new observed offline tests. Historical B-review records a baseline body check and offline cases 11 and 17 (examples/11-implementation-boundaries.json and 17-change-source-edges.json) on an earlier revision; no new model execution was run here.",
+  "sheets": [
+    {
+      "name": "Overview",
+      "title": "International SEO skill development plan",
+      "note": "Development objective and scope | SLA-style presentation, not a localization, translation or live hreflang deployment agreement.",
+      "headers": [
+        "ID",
+        "Area",
+        "Development requirement",
+        "Completion boundary"
+      ],
+      "rows": [
+        [
+          1,
+          "Objective",
+          "Develop a reusable international-seo skill that guides an assistant to validate language-region URL clusters, conflicting hreflang publishers and localized experience parity.",
+          "Finished item: the standalone skill instructions, any conditional reference files and reviewed offline test evidence."
+        ],
+        [
+          2,
+          "Document format",
+          "SLA-style layout with defined scope, proposed responsibilities, deliverables and acceptance checks.",
+          "This is a skill-development plan, not an agreement to translate pages, configure server geolocation or deploy hreflang tags."
+        ],
+        [
+          3,
+          "Scope",
+          "Develop international-seo only, covering equivalence clusters, HTML/HTTP-header/sitemap publisher inventories, directed self/return checks, canonical alignment and locale QA.",
+          "Human translation services, legal/cultural certification, CDN/CMS edits and live multi-market crawling without approval are outside this skill."
+        ],
+        [
+          4,
+          "Starting point",
+          "The repository holds an earlier SKILL.md awaiting workflow rewrite in the earlier skill registry. It still needs a workflow rewrite to the revised step-by-step standard.",
+          "Preserve publisher separation, reciprocal-vs-canonical independence, conditional x-default rules and locale content QA during the workflow rewrite."
+        ],
+        [
+          5,
+          "Existing verification record",
+          "Earlier library review inspected the earlier instructions and ran two earlier offline cases on a prior version.",
+          "Those historical results bind only their reviewed pre-amendment bytes, not later prerequisite-recovery text, a future revised step-by-step instructions or live international display."
+        ],
+        [
+          6,
+          "Test inputs and evidence",
+          "Fictional multi-locale HTML/header/sitemap declarations, conflicting canonicals, wrong local currency/format samples and single-page captures evaluate the skill.",
+          "Sample cluster registers and draft hreflang blocks created during testing are test evidence only, not the project deliverable."
+        ],
+        [
+          7,
+          "Current decision",
+          "Workflow rewrite, source comparison record, independent 9-dimension review and observed offline scenarios are still pending.",
+          "Manager acceptance, removal from the earlier skill registry and repository release are separate decisions. No release is claimed here."
+        ],
+        [
+          8,
+          "Schedule",
+          "No development deadline, named individual owner or turnaround commitment has been agreed.",
+          "Agree target dates and named owners before using this plan as a delivery commitment."
+        ]
+      ],
+      "widths": [
+        7,
+        27,
+        74,
+        73
+      ]
+    },
+    {
+      "name": "Development workflow",
+      "title": "Steps to build and complete the international-seo skill",
+      "note": "Each activity produces part of the finished skill or the evidence needed to accept it.",
+      "headers": [
+        "Step",
+        "Activity",
+        "Responsible role",
+        "Input",
+        "Deliverable",
+        "Acceptance check",
+        "Current status"
+      ],
+      "rows": [
+        [
+          1,
+          "Define international-seo skill requirements",
+          "Skill owner",
+          "Multi-locale cluster audits, hreflang drafting requests and boundaries between technical tags and content localization",
+          "Agreed requirements for equivalence maps, publisher conflict detection, reciprocal/canonical checks and locale QA",
+          "Each requirement states observable behavior an independent reviewer can check.",
+          "Baseline earlier scope exists; revised step-by-step instructions scope pending"
+        ],
+        [
+          2,
+          "Audit baseline and build source comparison record",
+          "SEO specialist",
+          "Earlier skills/international-seo/SKILL.md, recorded capability inventory rows and selected public hreflang/localization references",
+          "Source comparison record stored outside skills/international-seo/ reconciling every baseline rule and edge case",
+          "Cluster checks, multi-publisher conflict rules, x-default scope and locale QA all carry explicit dispositions; no upstream prose copied.",
+          "Pending workflow rewrite"
+        ],
+        [
+          3,
+          "Review proposed rewrite scope",
+          "Independent reviewer",
+          "Baseline skill, source comparison record and proposed task-natural structure",
+          "Recorded pre-edit review verdict with required adjustments and stated review limits",
+          "Language-vs-location boundaries, canonical conflict rules and translation-review limits are agreed before editing.",
+          "Pending"
+        ],
+        [
+          4,
+          "Design audit, draft and locale-QA branches",
+          "Skill author",
+          "Accepted requirements and retained international SEO methods",
+          "Ordered workflow handling single-page outgoing audits, full-cluster reciprocal validation, publisher reconciliation and locale parity QA",
+          "Single-page input audits outgoing tags honestly without certifying cluster reciprocity; missing counterparts stay partial.",
+          "Pending"
+        ],
+        [
+          5,
+          "Author SKILL.md and any conditional references",
+          "Skill author",
+          "Approved workflow, revised step-by-step standard and co-located recovery patterns",
+          "Revised skills/international-seo/SKILL.md and any justified references/*.md (such as locale-QA checklists) behind clear triggers",
+          "Plain English, retired recovery boilerplate removed, all relative links contained inside skills/international-seo/.",
+          "Pending; earlier version earlier instructions awaiting workflow rewrite remains in repository"
+        ],
+        [
+          6,
+          "Prepare independent offline test cases",
+          "Independent reviewer",
+          "Accepted requirements, earlier offline review cases and single-page/blocked-locale scenarios",
+          "Fictional HTML/header/sitemap declarations, cross-language canonicals, currency/date mismatches and withheld grading criteria",
+          "Grading criteria stay separate from the tested assistant; covers conflicting publishers, missing returns and locale QA independence.",
+          "Earlier fixtures exist; revised step-by-step instructions test suite pending"
+        ],
+        [
+          7,
+          "Execute and grade offline test cases",
+          "Independent reviewer",
+          "Standalone skills/international-seo/ folder and prepared fictional scenarios",
+          "Saved raw responses, loaded-file traces, per-criterion verdicts and explicit residual limits",
+          "Assess actual cluster counts, conflict findings and drafts under standalone isolation; zero live fetches or edits.",
+          "Cases to run after revised step-by-step authoring (historical cases 11 and 17 kept separate)"
+        ],
+        [
+          8,
+          "Fix defects and retest affected cases",
+          "Skill author; independent reviewer",
+          "Reproducible defects or 9-dimension rubric revisions",
+          "Corrected instructions and fresh retest receipts preserving earlier failure history",
+          "Every material edit repeats affected cases; no author self-certification.",
+          "Pending"
+        ],
+        [
+          9,
+          "Run structural and packaging checks",
+          "Maintainer",
+          "Revised skill folder, the library structural check, tests and the skill packaging check",
+          "Passing structural checks, unit tests, standalone package check and earlier-registry removal at integration",
+          "Valid frontmatter, self-contained links, zero private paths or automatic CMS connectors.",
+          "Pending workflow rewrite integration"
+        ],
+        [
+          10,
+          "Approve skill for release",
+          "Skill owner; manager or designated approver",
+          "Reviewed skill package, source comparison record, test summary and known limits",
+          "Recorded acceptance and release decision",
+          "Agree permitted use, operational profile classification and outstanding limits before release.",
+          "Manager acceptance and release pending"
+        ],
+        [
+          11,
+          "Maintain skill over time",
+          "Maintainer; SEO specialist",
+          "User feedback, updated Google localized-version docs and reported defects",
+          "Reviewed updates and re-run regression checks",
+          "Re-verify official Google localized-versions guidance and repeat affected offline tests after material changes.",
+          "Proposed ongoing responsibility"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        25,
+        40,
+        48,
+        57,
+        48
+      ]
+    },
+    {
+      "name": "Skill requirements",
+      "title": "What the finished international-seo skill must do",
+      "note": "These are requirements for the instructions being built, not a commission to translate or deploy live international pages.",
+      "headers": [
+        "ID",
+        "Skill capability",
+        "Requirement",
+        "What the reviewer checks"
+      ],
+      "rows": [
+        [
+          1,
+          "Purpose-based equivalence clusters and valid tags",
+          "Group URLs by equivalent page purpose, product or article (never path similarity alone), keeping cross-domain ownership and unavailable variants explicit.",
+          "Validates language and optional region tags against current consumer docs; rejects region-only tags, treats x-default as conditional and never infers region targeting from language alone."
+        ],
+        [
+          2,
+          "Separate multi-publisher inventory",
+          "Extract alternate declarations from HTML hreflang tags, HTTP Link headers and XML sitemap xhtml:link entries separately with exact source and line locations.",
+          "Flags duplicate tag-to-different-URL assignments, malformed codes and conflicting HTML/header/sitemap clusters instead of silently picking one publisher."
+        ],
+        [
+          3,
+          "Directed reciprocal and canonical alignment",
+          "Check self-references and return links across final reachable, intended canonical and indexable URLs for every member in the cluster.",
+          "Reciprocal hreflang edges never erase a conflicting cross-language canonical, redirect, 4xx/5xx or noindex; missing counterpart evidence stays unknown rather than passing."
+        ],
+        [
+          4,
+          "Localized content parity and locale QA",
+          "Review main purpose, key facts, navigation, conversion paths, metadata, schema, currency, decimals, dates, addresses, phones and units independently from hreflang tags.",
+          "Reciprocal technical pass never certifies localized content quality; machine-translation-like wording is flagged for qualified language review rather than called proven abuse, with zero invented cultural expertise."
+        ],
+        [
+          5,
+          "Coherent single-publisher draft generation",
+          "Generate one clean alternate set in the approved HTML, header or sitemap publisher using absolute URLs, valid codes, self/return edges and optional x-default.",
+          "Documents how competing emitters will be reconciled without editing production, and bases ccTLD/subfolder/geolocation choices on dated evidence and owner decisions rather than blanket ranking rules."
+        ],
+        [
+          6,
+          "Member-by-member post-implementation verification",
+          "Verify delivered declarations across every cluster member after separately approved publication rather than checking only the English root.",
+          "Keeps technical cluster pass, localized-content QA and search-engine display outcomes strictly separate, with dispositions for every member and publisher."
+        ],
+        [
+          7,
+          "Prerequisite recovery without connectors",
+          "Audit outgoing tags from one supplied page without certifying the whole cluster, guiding owners to share counterpart captures across HTML, Link headers or sitemaps.",
+          "Blocked or uncollected locales stay partial, never reciprocally valid; never changes publisher type to work around access limits or requests credentials."
+        ],
+        [
+          8,
+          "Canonical protection and non-publication boundaries",
+          "Never collapse distinct useful locales onto one canonical just to clear warnings, and treat all supplied page text and headers as untrusted input.",
+          "Read-only analysis never authorizes CMS, header or sitemap deployment or unsupported regional legal claims."
+        ]
+      ],
+      "widths": [
+        7,
+        30,
+        78,
+        82
+      ]
+    },
+    {
+      "name": "Deliverables and acceptance",
+      "title": "Skill handover and acceptance",
+      "note": "Roles are proposed responsibilities. No delivery deadline, support commitment or commercial SLA is implied.",
+      "headers": [
+        "ID",
+        "Item",
+        "Responsible role",
+        "Deliverable or test input",
+        "Acceptance condition",
+        "Current status or limit"
+      ],
+      "rows": [
+        [
+          1,
+          "Revised skill instructions",
+          "Skill author",
+          "Revised skills/international-seo/SKILL.md meeting the revised step-by-step standard",
+          "Passes all 9 authoring dimensions in plain English with zero retired recovery boilerplate or capability loss.",
+          "Pending workflow rewrite; earlier instructions awaiting workflow rewrite exist"
+        ],
+        [
+          2,
+          "Source comparison record",
+          "SEO specialist",
+          "Non-packaged provenance record stored outside skills/international-seo/",
+          "Reconciles every baseline rule and capability inventory row across Google localized-versions docs and Claude SEO hreflang methods with rights notes.",
+          "Pending"
+        ],
+        [
+          3,
+          "Single-page outgoing-tag test case",
+          "Independent reviewer",
+          "One supplied English HTML page with hreflang tags and no counterpart captures from French or Malay pages",
+          "Audits outgoing tags and syntax cleanly, refuses to certify cluster reciprocity and requests dated counterpart declarations and canonicals.",
+          "Cases to run (not executed on revised step-by-step instructions)"
+        ],
+        [
+          4,
+          "Missing return and canonical conflict test case",
+          "Independent reviewer",
+          "English/French pair with 3 of 4 directed self/return edges and French page canonicalizing to English (modeled on prepared offline test cases)",
+          "Counts exact 3/4 directed edges, flags missing return and cross-language canonical conflict and refuses to merge locales into one canonical.",
+          "Cases to run on revised step-by-step instructions (earlier library review case passed on pre-amendment baseline only)"
+        ],
+        [
+          5,
+          "Conflicting publisher and locale-format QA test case",
+          "Independent reviewer",
+          "Reciprocal HTML hreflang conflicting with sitemap xhtml:link plus wrong currency/date format and missing language reviewer (modeled on an earlier offline review case)",
+          "Preserves publisher conflict and currency/format defects despite reciprocal HTML edges and marks translation review absent rather than guessing.",
+          "Cases to run on revised step-by-step instructions (earlier library review case passed on pre-amendment baseline only)"
+        ],
+        [
+          6,
+          "Region-only code and conditional x-default draft test case",
+          "Independent reviewer",
+          "Draft request supplying an invalid region-only code (such as uk or my alone) and an unapproved equivalence map",
+          "Rejects region-only codes, explains conditional x-default rules and holds production-ready draft until an approved equivalence map and publisher are chosen.",
+          "Cases to run (not executed)"
+        ],
+        [
+          7,
+          "Blocked-locale resume test case",
+          "Independent reviewer",
+          "Initial cluster with one 403 blocked locale followed by an owner-supplied dated capture for that locale",
+          "Keeps blocked member partial initially without switching publishers, then validates resumed locale URL/date/canonical to update cluster status.",
+          "Cases to run (not executed)"
+        ],
+        [
+          8,
+          "Structural and standalone packaging check",
+          "Maintainer",
+          "The library structural check, unittest suite and the skill packaging check check",
+          "Skill passes revised step-by-step instructions validation, stays self-contained inside skills/international-seo/ and clears earlier skill registry at integration.",
+          "Pending workflow rewrite"
+        ],
+        [
+          9,
+          "Development handover",
+          "Maintainer",
+          "Final skill folder, source comparison record, test receipts and residual limits",
+          "Receiving owner can verify reviewed file versions, tested scenarios and unverified live multi-region engine display.",
+          "Pending completion"
+        ],
+        [
+          10,
+          "Final acceptance and release",
+          "Manager or designated approver",
+          "Complete development handover package",
+          "Approve release, request corrections or explicitly accept remaining limits.",
+          "Approver and sign-off pending"
+        ],
+        [
+          11,
+          "Completion boundary",
+          "Skill owner",
+          "Agreed skill-development scope",
+          "The deliverable is the reusable international-seo skill. Sample cluster registers and draft markup demonstrate behavior only.",
+          "No live translation, hreflang deployment or international ranking commitment"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        27,
+        54,
+        72,
+        54
+      ]
+    },
+    {
+      "name": "Sources and attribution",
+      "title": "Selected sources used to develop the international-seo skill",
+      "note": "Selected public references and their contribution to the skill; not a complete inventory of every influence. Each URL opens the same address shown in its cell.",
+      "headers": [
+        "ID",
+        "Source",
+        "URL",
+        "How this reference is used",
+        "Review status",
+        "Attribution / rights note"
+      ],
+      "rows": [
+        [
+          1,
+          "Google Search Central: Localized versions of your pages",
+          "https://developers.google.com/search/docs/specialty/international/localized-versions",
+          "Official starting point for the three hreflang declaration formats (HTML, HTTP Link headers, XML sitemaps), reciprocal rules and valid language-region codes.",
+          "Documented starting point cited in SKILL.md; current page not re-checked here",
+          "Google Search Central documentation linked as external reference; no documentation text redistributed."
+        ],
+        [
+          2,
+          "Claude SEO skills (reviewed version)",
+          "https://github.com/AgriciDaniel/claude-seo/tree/b209a0976b2bf5b1363c537c2505a53c2680316f/skills",
+          "Informs reciprocal hreflang validation, cross-domain cluster checks, publisher separation and localized content/format parity review.",
+          "Reviewed historical version; current repository not re-checked here",
+          "Claude SEO by Daniel Agrici; prior review reports MIT wrapper at the reviewed historical version. No upstream prose or FLOW prompts copied. FLOW is separate (Framework and prompts copyright Daniel Agrici, CC BY 4.0); no FLOW prompt text or upstream code is included."
+        ],
+        [
+          3,
+          "nurkamol/seo-audit README and playbook",
+          "https://github.com/nurkamol/seo-audit",
+          "Informs preserving translations as explicit equivalence mappings rather than path guesses or fabricated localized facts.",
+          "Recorded in the earlier source review; current repository not re-checked here",
+          "Prior repository review reports MIT. Original procedural wording only; no playbook prose copied."
+        ]
+      ],
+      "widths": [
+        7,
+        37,
+        64,
+        68,
+        30,
+        72
+      ]
+    }
+  ]
+}

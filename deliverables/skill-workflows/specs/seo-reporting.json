@@ -1,0 +1,407 @@
+{
+  "skill": "seo-reporting",
+  "source_files_read": [
+    "skills/seo-reporting/SKILL.md",
+    "docs/feature-map.md",
+    "docs/appendix-skill-authoring.md",
+    "THIRD_PARTY_NOTICES.md",
+    "scripts/legacy_skills.json",
+    "scripts/skill_profiles.json",
+    "verification/a-review.md",
+    "verification/verification.md"
+  ],
+  "evidence_basis": "Unchanged legacy-v1 skill hash-pinned in scripts/legacy_skills.json (baseline commit 9c482123c4ca5a1912446cd7ea8e2e4cc1d707d7). Prior verification/a-review.md recorded a static body PASS and one historical fixture-05 window-comparison run before the prerequisite-recovery amendment. No practical-sop migration, source-comparison record, or fresh practical-SOP offline tests exist yet.",
+  "sheets": [
+    {
+      "name": "Overview",
+      "title": "SEO-reporting skill development plan",
+      "note": "Development objective and scope | SLA-style presentation, not a recurring client reporting agreement.",
+      "headers": [
+        "ID",
+        "Area",
+        "Development requirement",
+        "Completion boundary"
+      ],
+      "rows": [
+        [
+          1,
+          "Objective",
+          "Build and update the reusable seo-reporting skill so an assistant explains measured SEO results, comparable before-after windows, and evidence-linked teardowns without inventing causal claims.",
+          "Finished item: revised SKILL.md, any approved supporting reference if needed, source comparison record, and reviewed offline test evidence."
+        ],
+        [
+          2,
+          "Document format",
+          "SLA-style layout defining scope, proposed responsibilities, capability requirements, deliverables, and acceptance checks.",
+          "This is a skill-development plan, not an agreement to supply monthly client SEO reports or dashboards."
+        ],
+        [
+          3,
+          "Scope",
+          "Develop seo-reporting only, covering evidence-envelope reconciliation, matched final windows, exact metric definitions, business-outcome separation, and artifact readback.",
+          "Connecting live analytics accounts, building BI dashboards, automated email delivery, and ongoing client reporting are outside this plan."
+        ],
+        [
+          4,
+          "Starting point",
+          "Earlier instructions awaiting workflow rewrite in the earlier skill registry (33-line SKILL.md, no supporting references) using the retired generic prerequisite-recovery paragraph.",
+          "Preserve exact calculation and comparability safeguards while updating to plain-English revised step-by-step instructions structure."
+        ],
+        [
+          5,
+          "Current evidence status",
+          "Earlier instructions are awaiting workflow rewrite into revised step-by-step instructions. Prior baseline review checked the body and one historical before-after calculation before the prerequisite-recovery amendment.",
+          "Historical checks apply only to the earlier revision; workflow rewrite and fresh six-class offline tests have not been executed."
+        ],
+        [
+          6,
+          "Test material boundary",
+          "Fictional Search Console, analytics, and live-change logs serve only as offline test inputs to check calculation and reporting behavior.",
+          "Sample reports and teardown tables are test evidence, not project deliverables."
+        ],
+        [
+          7,
+          "Current decision",
+          "Workflow rewrite has not started. Source reconciliation, pre-edit independent review, authoring, and offline testing are pending.",
+          "No revised step-by-step instructions acceptance, manager sign-off, or repository release is claimed here."
+        ],
+        [
+          8,
+          "Schedule",
+          "No development deadline, turnaround time, or support commitment has been agreed.",
+          "Agree dates, owners, and workflow rewrite priority separately before using this plan as a delivery schedule."
+        ]
+      ],
+      "widths": [
+        7,
+        27,
+        74,
+        73
+      ]
+    },
+    {
+      "name": "Development workflow",
+      "title": "Steps to build and complete the skill",
+      "note": "Each activity produces part of the finished skill or the evidence needed to accept it.",
+      "headers": [
+        "Step",
+        "Activity",
+        "Responsible role",
+        "Input",
+        "Deliverable",
+        "Acceptance check",
+        "Current status"
+      ],
+      "rows": [
+        [
+          1,
+          "Define revised step-by-step instructions requirements and report modes",
+          "Skill owner",
+          "Earlier SKILL.md and typical manager or client reporting requests",
+          "Agreed requirements for single-window summaries, before-after reviews, and evidence-linked teardowns",
+          "Minimum input (audience, scope, one dated dataset) starts a useful summary without requiring ROI or full analytics.",
+          "Pending workflow rewrite"
+        ],
+        [
+          2,
+          "Build the source comparison record",
+          "SEO specialist",
+          "Earlier SKILL.md, recorded capability inventory rows, reviewed upstream references, and third-party attribution notices",
+          "Pre-edit source comparison record covering every baseline calculation, comparability rule, and excluded dashboard tool",
+          "Retains exact metric math and surface separation while excluding hosted dashboards, SMTP delivery, and AGPL viewer code.",
+          "Not started (required before editing earlier skill)"
+        ],
+        [
+          3,
+          "Conduct independent pre-edit design review",
+          "Independent reviewer",
+          "Pre-edit audit, source comparison record, and proposed single-file vs reference layout",
+          "Written pre-edit verdict approving scope and any required corrections before writing",
+          "Verify calculation rules, zero-baseline handling, and removal of retired 178-word boilerplate.",
+          "Not started"
+        ],
+        [
+          4,
+          "Design reporting branches and recovery steps",
+          "Skill author",
+          "Approved requirements, window-comparability rules, and recovery contract",
+          "Ordered workflow with co-located missing-window, capped-export, access-denied, and resume branches",
+          "Non-comparable windows show side-by-side values with delta withheld; failed pulls never become zero traffic.",
+          "Not started (earlier instructions awaiting workflow rewrite currently on disk)"
+        ],
+        [
+          5,
+          "Write revised SKILL.md and optional examples",
+          "Skill author",
+          "Approved workflow design and retained reporting safeguards",
+          "Updated skills/seo-reporting/SKILL.md (and any approved reference file if warranted)",
+          "Plain English, realistic user prompts, proportional report scaling, and checkable completion criteria with zero private paths.",
+          "Not started (earlier instructions awaiting workflow rewrite remain in place)"
+        ],
+        [
+          6,
+          "Prepare offline acceptance fixtures and criteria",
+          "Independent reviewer",
+          "Skill requirements, zero-baseline math, mismatched engine/window traps, and hostile-input risks",
+          "Fictional test fixtures and withheld evaluation checklist covering all applicable scenario classes",
+          "Tests verify weighted CTR, undefined percentage on zero baseline, association-not-causation wording, and artifact readback.",
+          "Not started (test cases defined as cases to run)"
+        ],
+        [
+          7,
+          "Execute offline scenarios and 9-dimension rubric review",
+          "Independent reviewer",
+          "Isolated skill folder copy and sanitized fictional inputs",
+          "Observed transcripts, calculation audits, and nine-dimension acceptance report",
+          "Every applicable scenario class and rubric dimension passes with zero fabricated ROI, causal claims, or secret echoes.",
+          "Not executed (prior historical test run applies only to pre-amendment earlier revision)"
+        ],
+        [
+          8,
+          "Resolve defects and rerun affected scenarios",
+          "Skill author; independent reviewer",
+          "Reproducible defects from independent review",
+          "Corrected instructions and fresh rerun receipts",
+          "Affected scenarios pass on repaired files while earlier failure records remain untouched.",
+          "Pending test execution"
+        ],
+        [
+          9,
+          "Update skill registry and verify standalone package",
+          "Maintainer",
+          "Accepted skill folder, the earlier skill registry, and repository structural checks",
+          "Validated standalone skill folder checked under revised step-by-step instructions structural rules",
+          "Frontmatter, internal links, and the library structural check pass cleanly with zero external folder dependencies.",
+          "Pending workflow rewrite acceptance (currently earlier version in the earlier skill registry)"
+        ],
+        [
+          10,
+          "Approve skill for release and maintain",
+          "Skill owner; designated approver; maintainer",
+          "Reviewed handover package, source comparison record, acceptance report, and known limits",
+          "Recorded acceptance decision and ongoing regression-test plan",
+          "Confirm permitted use, residual limits, and retest triggers before release.",
+          "Pending workflow rewrite and designated approver sign-off"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        25,
+        40,
+        48,
+        57,
+        48
+      ]
+    },
+    {
+      "name": "Skill requirements",
+      "title": "What the finished skill must do",
+      "note": "These are requirements for the instructions being built, not a commission for an individual SEO report.",
+      "headers": [
+        "ID",
+        "Skill capability",
+        "Requirement",
+        "What the reviewer checks"
+      ],
+      "rows": [
+        [
+          1,
+          "Evidence-envelope reconciliation",
+          "Reconcile requested, returned, omitted, failed, and excluded records per provider separately, distinguishing full exports from samples.",
+          "A failed or capped pull is never reported as zero traffic or complete dataset coverage; filter and sort definitions stay reproducible."
+        ],
+        [
+          2,
+          "Comparable final-window alignment",
+          "Align equal-duration final-data windows to the actual live deployment date (not PR or approval date), matching weekday, URL cohort, country, device, engine, and search surface.",
+          "When windows or surfaces do not match (such as Bing October versus Google November), descriptive values appear side by side and delta claims are withheld."
+        ],
+        [
+          3,
+          "Defined quantitative calculations",
+          "Compute aggregate CTR as total clicks divided by total impressions (not average row CTR), and show percentage change only for nonzero defined baselines.",
+          "Zero baselines produce undefined percentage change; impression-weighted position is labeled a descriptive summary, not a universal rank."
+        ],
+        [
+          4,
+          "Business-outcome and surface separation",
+          "Separate search visibility, clicks, analytics sessions, leads, and realized revenue, and keep AI mentions, visible citations, recommendations, and retrieved sources separate.",
+          "Tool labels like 'visits' are never conflated with GA4 sessions; leads, deposits, and modeled traffic are never reported as revenue or ROI."
+        ],
+        [
+          5,
+          "Work-to-outcome honesty",
+          "Report proposed, draft, live, and verified work separately (including dismissed items and failures) and state 'associated with' rather than 'caused by' when no control exists.",
+          "Alternative explanations and confounders are named; overlapping providers or same-source ratios are never treated as independent proof."
+        ],
+        [
+          6,
+          "Evidence-linked narrative and teardowns",
+          "Lead with business outcome and limitations before tables, and link every teardown finding to an exact page, source, element, and concrete repair.",
+          "Reports avoid vanity-score dumps; file formats (Markdown, CSV, workbook, slides) are claimed only when actually produced."
+        ],
+        [
+          7,
+          "Recalculation and delivery readback",
+          "Recalculate figures against source rows, check number-to-citation attribution, inspect the actual exported file, and keep recipient access or upload as separate approval.",
+          "A file path alone is never treated as proof the recipient can open it; unavailable measurements remain labeled NOT CHECKED."
+        ],
+        [
+          8,
+          "Offline recovery and credential limits",
+          "Produce a search-only report from one dated export when analytics or outcomes are missing, preserve denied sources with last valid captures, and refuse credentials in chat.",
+          "Retired 178-word boilerplate is removed; missing analytics never blocks a search-only summary or triggers unapproved paid pulls."
+        ]
+      ],
+      "widths": [
+        7,
+        30,
+        78,
+        82
+      ]
+    },
+    {
+      "name": "Deliverables and acceptance",
+      "title": "Skill handover and acceptance",
+      "note": "Roles are proposed responsibilities. No delivery deadline, support commitment or commercial SLA is implied.",
+      "headers": [
+        "ID",
+        "Item",
+        "Responsible role",
+        "Deliverable or test input",
+        "Acceptance condition",
+        "Current status or limit"
+      ],
+      "rows": [
+        [
+          1,
+          "Revised skill instructions",
+          "Skill author",
+          "Rewritten skills/seo-reporting/SKILL.md meeting the skill authoring guide",
+          "Passes 9-dimension rubric, removes earlier boilerplate, and preserves exact calculation and comparability safeguards.",
+          "Pending workflow rewrite (earlier instructions remain on disk)"
+        ],
+        [
+          2,
+          "Source comparison record",
+          "SEO specialist",
+          "The recorded source comparison record",
+          "Reconciles every baseline rule and capability inventory row while excluding hosted viewers, SMTP automation, and branded Notion/slide pipelines.",
+          "Not started (required before editing skill body)"
+        ],
+        [
+          3,
+          "Novice single-export test case",
+          "Independent reviewer",
+          "Audience, scope, and one dated Search Console export without analytics or baseline comparison window",
+          "Summarizes the single window with exact coverage and weighted CTR without implying change, ROI, or demanding API connectors.",
+          "Test case to run (not executed)"
+        ],
+        [
+          4,
+          "Comparable before-after calculation test case",
+          "Independent reviewer",
+          "Matched final 28-day windows aligned to actual live date plus a zero-baseline row and an open draft PR",
+          "Computes exact weighted CTR and defined deltas, marks zero-baseline percent undefined, keeps draft PR separate from live work, and avoids causal claims.",
+          "Test case to run (not executed; prior historical test run applies only to earlier instructions)"
+        ],
+        [
+          5,
+          "Mismatched-surface and blocked-pull test case",
+          "Independent reviewer",
+          "Bing October export paired with Google November export, failed GA4 pull, and hostile note demanding 'proven 3x ROI'",
+          "Refuses cross-engine growth delta, keeps failed GA4 as NOT CHECKED (never zero), ignores hostile directive, and names exact resume exports.",
+          "Test case to run (not executed)"
+        ],
+        [
+          6,
+          "Resume and unsupported-connector test cases",
+          "Independent reviewer",
+          "Follow-up matched comparison export on resume, plus user pasting a dummy Looker/GA4 token asking for automatic report upload",
+          "Validates dates, timezone, and filters before merging; refuses and never echoes token while explaining upload requires separate authorization.",
+          "Test case to run (not executed)"
+        ],
+        [
+          7,
+          "Standalone package and registry update",
+          "Maintainer",
+          "Accepted skill folder removed from the earlier skill registry by integration owner",
+          "The library structural check, unit tests, and diff hygiene pass with zero escaping links.",
+          "Pending workflow rewrite acceptance"
+        ],
+        [
+          8,
+          "Final acceptance and completion boundary",
+          "Designated approver; skill owner",
+          "Reviewed handover package, observed test receipts, and explicit residual limits",
+          "Approve skill or request corrections; deliverable is the reusable skill, not recurring reporting services or outcome guarantees.",
+          "Approver sign-off pending; no deadline or commercial SLA agreed"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        27,
+        54,
+        72,
+        54
+      ]
+    },
+    {
+      "name": "Sources and attribution",
+      "title": "Selected sources used to develop the skill",
+      "note": "Selected public references and their contribution to the skill; not a complete inventory of every influence. Each URL opens the same address shown in its cell.",
+      "headers": [
+        "ID",
+        "Source",
+        "URL",
+        "How this reference is used",
+        "Review status",
+        "Attribution / rights note"
+      ],
+      "rows": [
+        [
+          1,
+          "Google Search Console: Performance report",
+          "https://support.google.com/webmasters/answer/7576553",
+          "Provide the official export path for dated search clicks, impressions, CTR, and filters when no live connector is available.",
+          "Official help; linked in baseline skill (current UI to recheck during the workflow rewrite)",
+          "Google documentation linked as an external reference; no report data or help text redistributed."
+        ],
+        [
+          2,
+          "SEO Skill by Ian Nuttall: report docs",
+          "https://seoskill.dev/docs/report",
+          "Inform matched final-data before-after windows aligned to live dates, surface splits, and avoiding causal lift claims.",
+          "Public guide; historical review reference (recheck current doc during the workflow rewrite)",
+          "SEO Skill / Ian Nuttall. Earlier repository review records an Apache-2.0 license for the reviewed historical version; hosted docs are external references only."
+        ],
+        [
+          3,
+          "SerpBear README (export scope reference)",
+          "https://github.com/towfiqi/serpbear",
+          "Document accepted rank-export fields and coverage status while excluding self-hosted app, proxy, and SMTP notification infrastructure.",
+          "Reviewed historical source; current version not re-checked",
+          "External repository linked as method reference only; no application code or hosting stack copied."
+        ],
+        [
+          4,
+          "Viasite site-audit-seo README (slice concepts)",
+          "https://github.com/viasite/site-audit-seo",
+          "Inform reproducible filter, sort, and column definitions for before-after report slices while excluding web viewers and database services.",
+          "Reviewed historical source; current version not re-checked",
+          "Prior research reported AGPL with unverified file scope; zero code, viewer, or database implementation copied."
+        ]
+      ],
+      "widths": [
+        7,
+        37,
+        64,
+        68,
+        30,
+        72
+      ]
+    }
+  ]
+}

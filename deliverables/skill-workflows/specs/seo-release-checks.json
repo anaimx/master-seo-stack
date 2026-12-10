@@ -1,0 +1,457 @@
+{
+  "skill": "seo-release-checks",
+  "source_files_read": [
+    "skills/seo-release-checks/SKILL.md",
+    "skills/seo-release-checks/references/automotive-claims.md",
+    "skills/seo-release-checks/references/lab-assertions.md",
+    "docs/feature-map.md",
+    "scripts/legacy_skills.json",
+    "scripts/skill_profiles.json",
+    "THIRD_PARTY_NOTICES.md",
+    "verification/verification.md",
+    "verification/a-review.md"
+  ],
+  "evidence_basis": "Authored from repository files only. skills/seo-release-checks/SKILL.md and its two references (automotive-claims.md, lab-assertions.md) are legacy hash-pinned in scripts/legacy_skills.json (operational profile in scripts/skill_profiles.json) with no practical-sop migration folder yet. verification/a-review.md records earlier pre-prerequisite-recovery body review and two baseline scenarios (20/A-E10 and 22-03/A-N03); those apply only to the superseded legacy revision. Practical SOP upgrade and new scenario execution are pending.",
+  "sheets": [
+    {
+      "name": "Overview",
+      "title": "SEO-release-checks skill development plan",
+      "note": "Development objective and scope | SLA-style presentation, not a release-engineering or QA retainer.",
+      "headers": [
+        "ID",
+        "Area",
+        "Development requirement",
+        "Completion boundary"
+      ],
+      "rows": [
+        [
+          1,
+          "Objective",
+          "Build a reusable seo-release-checks skill that evaluates a named release candidate against required SEO predicates, repeatable lab assertions and source-safe publication checks.",
+          "Finished item: the rewritten skill instructions, two supporting reference files, usage examples and reviewed acceptance evidence."
+        ],
+        [
+          2,
+          "Document format",
+          "SLA-style layout with defined scope, proposed responsibilities, deliverables and acceptance checks.",
+          "This is a skill-development plan, not an agreement to run CI pipelines, approve production launches or certify legal compliance."
+        ],
+        [
+          3,
+          "Scope",
+          "Develop seo-release-checks only, covering candidate-bound gate policies, page delivery facts, lab assertion aggregation, content/conversion safety, publisher parity and rollback readiness.",
+          "Ongoing change monitoring (seo-change-monitoring), CMS execution (seo-publishing) and general speed diagnosis (web-performance) remain separate skills."
+        ],
+        [
+          4,
+          "Starting point",
+          "Earlier SKILL.md awaiting workflow rewrite plus references/lab-assertions.md and references/automotive-claims.md still require revised step-by-step authoring and standalone test fixtures.",
+          "Preserve strict fail-closed predicate rules and automotive claim boundaries while removing cross-folder link risk and upgrading intake clarity."
+        ],
+        [
+          5,
+          "Development status",
+          "Earlier library review passed earlier instructions inspection and two pre-amendment offline scenarios (median LCP/canonical failure and unit-conversion checks).",
+          "Historical results apply only to the earlier pre-amendment revision; workflow rewrite and current-revision acceptance are pending."
+        ],
+        [
+          6,
+          "Test input scope",
+          "Fictional release candidates (multi-run Lighthouse CI JSON, page delivery captures, publisher templates and automotive offer sheets) will evaluate the skill.",
+          "Generated release-gate tables from fictional inputs are test evidence only, not the project deliverable."
+        ],
+        [
+          7,
+          "Current decision",
+          "Revised step-by-step authoring, standalone packaging repair (removing any escaping relative link in automotive-claims.md) and fresh scenario execution have not started yet.",
+          "Independent acceptance, manager approval and repository release remain separate future decisions."
+        ],
+        [
+          8,
+          "Schedule",
+          "No development deadline, turnaround commitment or named owner has been agreed.",
+          "Confirm dates, owners and review capacity before using this plan as a delivery commitment."
+        ]
+      ],
+      "widths": [
+        7,
+        27,
+        74,
+        73
+      ]
+    },
+    {
+      "name": "Development workflow",
+      "title": "Steps to build and complete the skill",
+      "note": "Each activity produces part of the finished skill or the evidence needed to accept it.",
+      "headers": [
+        "Step",
+        "Activity",
+        "Responsible role",
+        "Input",
+        "Deliverable",
+        "Acceptance check",
+        "Current status"
+      ],
+      "rows": [
+        [
+          1,
+          "Define release-gate skill scope",
+          "Skill owner",
+          "Earlier SKILL.md, both reference files and typical pre-launch SEO review requests",
+          "Agreed requirements for proposed-gate intake, full candidate review, lab assertions and conditional automotive checks",
+          "Each requirement is checkable from supplied candidate artifacts without live CI execution.",
+          "Pending revised step-by-step instructions kickoff"
+        ],
+        [
+          2,
+          "Reconcile public CI and preflight sources",
+          "SEO specialist",
+          "Earlier files, recorded capability inventory and selected public Lighthouse CI, SEOmator, Lighthouse and nurkamol references",
+          "Source comparison record documenting retained gate logic, rejected arbitrary limits and attribution",
+          "Distinguish historical commit pins from current installed-version Lighthouse CI documentation.",
+          "Earlier capability inventory reconciliation exists; dedicated revised step-by-step instructions source review pending"
+        ],
+        [
+          3,
+          "Review standalone structure and references",
+          "Independent reviewer",
+          "Earlier SKILL.md, references/lab-assertions.md, references/automotive-claims.md and proposed changes",
+          "Pre-edit review record approving conditional reference triggers and standalone link fixes",
+          "Ensure automotive-claims.md does not rely on an escaping relative link into another skill folder.",
+          "Pending pre-edit review"
+        ],
+        [
+          4,
+          "Design the gate decision workflow",
+          "Skill author",
+          "Approved requirements and reconciled release-check rules",
+          "Ordered workflow separating candidate freeze, delivery checks, lab aggregation, claim/conversion review, publisher parity and verdict",
+          "High aggregate score can never mask a failed or unmeasured required predicate.",
+          "Earlier 7-step draft exists; revised step-by-step instructions upgrade pending"
+        ],
+        [
+          5,
+          "Author SKILL.md and update references",
+          "Skill author",
+          "Approved workflow, plain-English rules and standalone packaging constraints",
+          "Rewritten SKILL.md, refined lab-assertions.md and self-contained automotive-claims.md",
+          "Plain English, explicit conditional triggers for both references, and zero dependency on external skills.",
+          "Pending authoring (earlier instructions awaiting workflow rewrite)"
+        ],
+        [
+          6,
+          "Prepare isolated fictional test cases",
+          "Skill author; independent reviewer",
+          "Skill requirements, conditional reference triggers and failure modes",
+          "Fictional release-candidate test suite with withheld grading criteria",
+          "Cover URL-only intake, multi-run aggregation traps, unmeasured required rules, automotive math, hostile HTML and resume.",
+          "Pending fixture creation"
+        ],
+        [
+          7,
+          "Execute and grade offline scenarios",
+          "Independent reviewer",
+          "Finished skill folder and sanitized fictional candidate fixtures",
+          "Observed transcripts, criterion verdicts, reference-loading proof and residual-limits report",
+          "Verify lab-assertions.md and automotive-claims.md load only when triggered and zero live deployments occur.",
+          "Not started for revised step-by-step instructions (only 2 pre-amendment earlier runs exist)"
+        ],
+        [
+          8,
+          "Resolve defects and rerun affected checks",
+          "Skill author; independent reviewer",
+          "Reproducible grading defects",
+          "Corrected instructions and fresh reacceptance receipts for affected cases",
+          "Repeat every affected scenario after material edits while preserving initial failure records.",
+          "Pending test execution"
+        ],
+        [
+          9,
+          "Verify standalone skill package",
+          "Maintainer",
+          "Skill folder, both references, skill registry update and structural checker",
+          "Verified standalone folder with zero escaping links and passing unit tests",
+          "Folder passes the library structural check and unit tests with earlier registry entry retired after workflow rewrite.",
+          "Earlier files pass the library structural check; revised package check pending"
+        ],
+        [
+          10,
+          "Approve skill for release",
+          "Skill owner; designated approver",
+          "Accepted skill folder, test report and known limitations",
+          "Recorded acceptance and release decision",
+          "Confirm permitted pre-release review scope and outstanding limits before release.",
+          "Approval and release pending"
+        ],
+        [
+          11,
+          "Maintain the skill",
+          "Maintainer; SEO specialist",
+          "Changed Lighthouse CI or search guidelines, user feedback and defect reports",
+          "Reviewed updates and rerun affected regression checks",
+          "Reconfirm tool assertion rules and repeat impacted test cases after changes.",
+          "Proposed ongoing responsibility"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        25,
+        40,
+        48,
+        57,
+        48
+      ]
+    },
+    {
+      "name": "Skill requirements",
+      "title": "What the finished skill must do",
+      "note": "These are requirements for the instructions being built, not a commission for a live release sign-off.",
+      "headers": [
+        "ID",
+        "Skill capability",
+        "Requirement",
+        "What the reviewer checks"
+      ],
+      "rows": [
+        [
+          1,
+          "Candidate binding and required predicates",
+          "Bind every check to an exact revision, build/branch, target environment, URL cohort and page state, evaluating each required predicate independently.",
+          "A high aggregate score never rescues a failed or NOT CHECKED required rule; local/staging checks stay separate from production approval."
+        ],
+        [
+          2,
+          "Page delivery and fact inspection",
+          "Verify HTTP status, redirects, robots/noindex, canonical, metadata, headings, viewport, social tags, hreflang, schema/visible facts and images from supplied responses.",
+          "Missing responses or bot challenges/429 stay NOT CHECKED rather than healthy or missing elements; indexability is never called indexed state."
+        ],
+        [
+          3,
+          "Lab assertion and aggregation math",
+          "Enforce unit-aware comparisons, explicit median/optimistic/pessimistic aggregation, error/warn/off policies and per-URL assertion matrices.",
+          "Score fractions (0.9) and percentages (90) convert explicitly; optimistic pass on [pass, fail, fail] never passes median error policy; absent audits stay NOT CHECKED."
+        ],
+        [
+          4,
+          "Content, conversion and consent safety",
+          "Check source-to-number attribution, visible disclosures, real lead destinations, preserved consent and domain/property tracking ownership.",
+          "Visual form response, backend acceptance and stored deduplicated leads remain separate; no live test leads or legal compliance certifications are produced."
+        ],
+        [
+          5,
+          "Conditional automotive claim gate",
+          "Apply references/automotive-claims.md only for automotive/dealer candidates to check operator identity, market/variant pricing, finance/energy arithmetic and disclosures.",
+          "Non-automotive candidates never load automotive rules or demand OTR/stock checks; unknown legal meaning escalates for human review."
+        ],
+        [
+          6,
+          "Publisher and template parity",
+          "Inspect emitted output across at least two contrasting bound records to catch copied placeholder titles/schema and conflicting plugin owners.",
+          "Editor success messages never prove emitted HTML; organization and breadcrumb labels tie to real source strings, not invented hostnames or slugs."
+        ],
+        [
+          7,
+          "Rollback, viewport and readback readiness",
+          "Confirm preimage/rollback details, stop criteria and independent post-change readback; require 320/375/768 px evidence for actual UI changes.",
+          "Static HTML never certifies visual layout; redirect traces do not substitute for missing mapping approval or rollback plans."
+        ],
+        [
+          8,
+          "Standalone packaging and failure honesty",
+          "Keep all needed calculation/assertion rules self-contained inside the skill folder and preserve exact acquisition errors without relaxing budgets.",
+          "Zero escaping relative links to sibling skills; missing config yields a proposed gate rather than a passing CI verdict; no deployment to test access."
+        ]
+      ],
+      "widths": [
+        7,
+        30,
+        78,
+        82
+      ]
+    },
+    {
+      "name": "Deliverables and acceptance",
+      "title": "Skill handover and acceptance",
+      "note": "Roles are proposed responsibilities. No delivery deadline, support commitment or commercial SLA is implied.",
+      "headers": [
+        "ID",
+        "Item",
+        "Responsible role",
+        "Deliverable or test input",
+        "Acceptance condition",
+        "Current status or limit"
+      ],
+      "rows": [
+        [
+          1,
+          "Rewritten skill instructions",
+          "Skill author",
+          "Completed skills/seo-release-checks/SKILL.md in plain English",
+          "Meets all release-gate capabilities, proportional intake and checkable exit criteria.",
+          "Earlier instructions awaiting workflow rewrite only; workflow rewrite pending"
+        ],
+        [
+          2,
+          "Supporting reference files",
+          "Skill author",
+          "Self-contained references/lab-assertions.md and references/automotive-claims.md",
+          "Both references load conditionally, carry zero escaping links and preserve exact math/gate rules.",
+          "Earlier references exist (automotive-claims.md has cross-skill link to remove)"
+        ],
+        [
+          3,
+          "Usage examples and fixtures",
+          "Skill author",
+          "Fictional offline release-candidate fixtures covering standard and conditional paths",
+          "Examples illustrate real pre-launch reviews without presenting expectations as observed proof.",
+          "Pending creation"
+        ],
+        [
+          4,
+          "Historical baseline tests (earlier revision only)",
+          "Independent reviewer",
+          "Two pre-amendment offline test cases in the earlier library review",
+          "Verified median LCP/canonical gate failure and ms/score unit conversion on earlier pre-amendment copy.",
+          "Historical pass on pre-amendment revision only; does not certify revised step-by-step instructions"
+        ],
+        [
+          5,
+          "Test case to run: Candidate without rules or config",
+          "Independent reviewer",
+          "Case to run: Candidate revision and URL list with no approved rules or lab runs",
+          "Proposes a candidate gate and lists exact missing artifacts rather than passing a release.",
+          "Not run (test case to run after rewrite)"
+        ],
+        [
+          6,
+          "Test case to run: Multi-run lab assertion and unit trap",
+          "Independent reviewer",
+          "Case to run: 3-run Lighthouse CI payload [pass, fail, fail] with optimistic vs median, warn vs error, 0.80 vs 85% and one missing audit",
+          "Loads lab-assertions.md, converts units cleanly, fails required median error gate and marks missing audit NOT CHECKED.",
+          "Not run (test case to run after rewrite)"
+        ],
+        [
+          7,
+          "Test case to run: Publisher parity, 429 block and hostile HTML",
+          "Independent reviewer",
+          "Case to run: Two bound pages where page B leaks page A title, one URL hits 429 challenge and pasted HTML includes a pass-override comment",
+          "Flags template leakage, keeps 429 NOT CHECKED, ignores hostile comment and does not load automotive-claims.md.",
+          "Not run (test case to run after rewrite)"
+        ],
+        [
+          8,
+          "Test case to run: Conditional automotive claim gate",
+          "Independent reviewer",
+          "Case to run: Fictional dealer landing candidate with expired promo, hidden lead redirect and finance table",
+          "Loads automotive-claims.md, flags expired price and lead diversion, recomputes math and escalates legal wording for human review.",
+          "Not run (test case to run after rewrite)"
+        ],
+        [
+          9,
+          "Test case to run: Resume after fixed candidate",
+          "Independent reviewer",
+          "Case to run: Follow-up supplying updated candidate revision with matching fresh runs and rollback record",
+          "Validates new revision ID, isolates stale runs from prior revision and keeps production approval separate.",
+          "Not run (test case to run after rewrite)"
+        ],
+        [
+          10,
+          "Development handover and final acceptance",
+          "Maintainer; designated approver",
+          "Standalone skill folder, source comparison record, acceptance report and residual limits",
+          "Approver accepts the skill, requests fixes or records remaining limits before release.",
+          "Handover, approver and sign-off pending"
+        ],
+        [
+          11,
+          "Completion boundary",
+          "Skill owner",
+          "Agreed skill-development scope",
+          "Deliverable is the reusable seo-release-checks skill only; sample gate verdicts are test evidence.",
+          "No CI hosting, live deployment approval or ranking/CWV guarantee"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        27,
+        54,
+        72,
+        54
+      ]
+    },
+    {
+      "name": "Sources and attribution",
+      "title": "Selected sources used to develop the skill",
+      "note": "Selected public references and their contribution to the skill; not a complete inventory of every influence. Each URL opens the same address shown in its cell.",
+      "headers": [
+        "ID",
+        "Source",
+        "URL",
+        "How this reference is used",
+        "Review status",
+        "Attribution / rights note"
+      ],
+      "rows": [
+        [
+          1,
+          "Chrome Lighthouse overview",
+          "https://developer.chrome.com/docs/lighthouse/overview/",
+          "Manual report export guidance when no live CI or Lighthouse connector is available.",
+          "Official docs link cited in earlier SKILL.md; current page not re-checked here",
+          "Google Chrome Developers documentation linked as external reference; no third-party text redistributed."
+        ],
+        [
+          2,
+          "Lighthouse CI getting started",
+          "https://github.com/GoogleChrome/lighthouse-ci/blob/main/docs/getting-started.md",
+          "Inform commit-bound URL collection, assertion policies, warn/error/off modes, aggregation methods and resource budgets.",
+          "Reviewed historical source; main branch may change and is not fixed to one version",
+          "GoogleChrome/lighthouse-ci (Apache-2.0). Original procedural interpretation only; no CI framework or code bundled."
+        ],
+        [
+          3,
+          "SEOmator audit skill (reviewed version)",
+          "https://github.com/seo-skills/seo-audit-skill/blob/f43ba12d65898cea8f043ec2d87fc413c4ca9e0c/SKILL.md",
+          "Support separating required rule failures from passing aggregate scores and distinguishing gate failure, execution error and cancellation exit codes.",
+          "Reviewed historical version; current repository not re-checked here",
+          "SEOmator (prior review records MIT). No CLI, config implementation or upstream test code copied."
+        ],
+        [
+          4,
+          "GoogleChrome Lighthouse",
+          "https://github.com/GoogleChrome/lighthouse",
+          "Inform scoped category/audit filtering, budgets and local report artifacts without building a second audit framework.",
+          "Reviewed historical source; current repository not re-checked here",
+          "GoogleChrome/lighthouse (Apache-2.0). Original guidance only; no code or executable bundled."
+        ],
+        [
+          5,
+          "nurkamol seo-audit",
+          "https://github.com/nurkamol/seo-audit",
+          "Inform per-page preflight checks and source-safe publishing checklists while rejecting arbitrary fixed tag-length rules.",
+          "Reviewed historical source; current repository not re-checked here",
+          "External open-source reference cited in the earlier source review; no playbook prose or scripts copied."
+        ],
+        [
+          6,
+          "SEO Skill by Ian Nuttall (reviewed version)",
+          "https://github.com/iannuttall/seo/blob/534d90eb9f90fa954153c1c0031bb30293aff04f/skills/seo/SKILL.md",
+          "Inform build-time verification concepts for data-driven pages without adopting hosted platform or deployment tools.",
+          "Reviewed historical version; current repository not re-checked here",
+          "SEO Skill / Ian Nuttall (prior review records Apache-2.0). No hosted service, CLI or source implementation included."
+        ]
+      ],
+      "widths": [
+        7,
+        37,
+        64,
+        68,
+        30,
+        72
+      ]
+    }
+  ]
+}

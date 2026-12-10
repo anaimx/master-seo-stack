@@ -1,0 +1,430 @@
+{
+  "skill": "seo-strategy",
+  "source_files_read": [
+    "skills/seo-strategy/SKILL.md",
+    "skills/seo-strategy/references/publisher-strategy.md",
+    "docs/feature-map.md",
+    "docs/appendix-skill-authoring.md",
+    "THIRD_PARTY_NOTICES.md",
+    "scripts/legacy_skills.json",
+    "scripts/skill_profiles.json",
+    "verification/a-review.md",
+    "verification/verification.md"
+  ],
+  "evidence_basis": "Unchanged legacy-v1 skill hash-pinned in scripts/legacy_skills.json (baseline commit 9c482123c4ca5a1912446cd7ea8e2e4cc1d707d7). Prior verification/a-review.md recorded a static body inspection PASS before the prerequisite-recovery amendment with zero direct native scenario runs. No practical-sop migration, source-comparison record, or fresh offline scenario tests exist yet.",
+  "sheets": [
+    {
+      "name": "Overview",
+      "title": "SEO-strategy skill development plan",
+      "note": "Development objective and scope | SLA-style presentation, not an SEO strategy consulting agreement.",
+      "headers": [
+        "ID",
+        "Area",
+        "Development requirement",
+        "Completion boundary"
+      ],
+      "rows": [
+        [
+          1,
+          "Objective",
+          "Build and update the reusable seo-strategy skill so an assistant can draft inspectable SEO roadmaps, site hierarchies, and vertical plans from real business and search evidence.",
+          "Finished item: revised SKILL.md, conditional publisher-strategy reference, source comparison record, and reviewed offline test evidence."
+        ],
+        [
+          2,
+          "Document format",
+          "SLA-style layout defining scope, proposed development roles, capability requirements, deliverables, and acceptance checks.",
+          "This is a skill-development plan, not a commitment to create client SEO roadmaps or deliver traffic growth."
+        ],
+        [
+          3,
+          "Scope",
+          "Develop seo-strategy only, covering existing-site and new-site planning, demand-and-supply checks, page ownership, six business types, and publisher measurement.",
+          "Ongoing execution, content production, technical site fixes, link outreach, and analytics setup are outside this plan."
+        ],
+        [
+          4,
+          "Starting point",
+          "Earlier instructions awaiting workflow rewrite in the earlier skill registry (33-line SKILL.md and 12-line references/publisher-strategy.md) using the retired generic prerequisite-recovery paragraph.",
+          "Preserve core planning mechanics while updating to the plain-English revised step-by-step standard with co-located decision branches."
+        ],
+        [
+          5,
+          "Current evidence status",
+          "Earlier instructions are awaiting workflow rewrite into revised step-by-step instructions. Prior baseline review checked static body text only, with zero direct scenario runs.",
+          "Historical body inspection applies to an earlier revision before the prerequisite-recovery amendment; revised step-by-step instructions tests have not been executed."
+        ],
+        [
+          6,
+          "Test material boundary",
+          "Fictional business roadmaps (such as a new SaaS site, an existing local service site, or an editorial publisher) serve only as offline test inputs.",
+          "Example roadmaps and content calendars are test evidence, not project deliverables."
+        ],
+        [
+          7,
+          "Current decision",
+          "Skill workflow rewrite has not started. Pre-edit source reconciliation, independent design review, authoring, and offline scenario testing are all pending.",
+          "No revised step-by-step instructions readiness, manager acceptance, or repository release is claimed here."
+        ],
+        [
+          8,
+          "Schedule",
+          "No development deadline, turnaround time, or support commitment has been agreed.",
+          "Agree dates, owners, and workflow rewrite order before treating this plan as a delivery schedule."
+        ]
+      ],
+      "widths": [
+        7,
+        27,
+        74,
+        73
+      ]
+    },
+    {
+      "name": "Development workflow",
+      "title": "Steps to build and complete the skill",
+      "note": "Each activity produces part of the finished skill or the evidence needed to accept it.",
+      "headers": [
+        "Step",
+        "Activity",
+        "Responsible role",
+        "Input",
+        "Deliverable",
+        "Acceptance check",
+        "Current status"
+      ],
+      "rows": [
+        [
+          1,
+          "Define revised step-by-step instructions requirements and intake modes",
+          "Skill owner",
+          "Earlier SKILL.md, publisher-strategy reference, and ordinary user requests",
+          "Agreed requirements for new-site readiness plans, existing-site roadmaps, and conditional publisher guidance",
+          "Requirements let a novice start from offer, market, site stage, and outcome without facing a dense input wall.",
+          "Pending workflow rewrite"
+        ],
+        [
+          2,
+          "Build the source comparison record",
+          "SEO specialist",
+          "Earlier skill files, recorded capability inventory rows, reviewed upstream references, and third-party attribution notices",
+          "Pre-edit source comparison record reconciling every baseline rule, capability inventory row, and license limit",
+          "Every earlier planning edge case is mapped explicitly; FLOW CC BY 4.0 prompts and hosted tools stay excluded.",
+          "Not started (required before editing earlier skill)"
+        ],
+        [
+          3,
+          "Audit proposed design and edits independently",
+          "Independent reviewer",
+          "Pre-edit audit, source comparison record, and proposed workflow structure",
+          "Written pre-edit review verdict (accepted, accepted with requested edits, or rejected)",
+          "Verify no capability loss, honest evidence-gap notes, and clear publisher-reference trigger before writing.",
+          "Not started"
+        ],
+        [
+          4,
+          "Design decision branches and recovery paths",
+          "Skill author",
+          "Approved design, business-type rules, and prerequisite-recovery concepts",
+          "Ordered workflow replacing the retired 178-word boilerplate with co-located missing-input and resume steps",
+          "New-site, existing-site, partial-evidence, and publisher branches reach concrete outputs without invented traffic or ROI.",
+          "Not started (earlier instructions awaiting workflow rewrite currently on disk)"
+        ],
+        [
+          5,
+          "Write revised SKILL.md and publisher reference",
+          "Skill author",
+          "Approved workflow design and retained strategy mechanics",
+          "Updated skills/seo-strategy/SKILL.md and references/publisher-strategy.md in plain English",
+          "Plain-English purpose, realistic user prompts, proportional output, and checkable completion criteria with zero private paths.",
+          "Not started (earlier instructions awaiting workflow rewrite remain in place)"
+        ],
+        [
+          6,
+          "Prepare offline test cases and withheld criteria",
+          "Independent reviewer",
+          "Skill requirements, new-site vs existing-site splits, publisher branch, and hostile-input risks",
+          "Fictional test fixtures and separate evaluation checklist covering all six scenario classes",
+          "Criteria test real roadmap reasoning, supply-and-demand gating, and exact conditional loading of publisher-strategy.md.",
+          "Not started (test cases defined as cases to run)"
+        ],
+        [
+          7,
+          "Execute offline scenarios and 9-dimension rubric review",
+          "Independent reviewer",
+          "Isolated skill folder copy and sanitized fictional inputs",
+          "Observed transcripts, reference-load traces, and nine-dimension acceptance report",
+          "Every applicable scenario class and rubric dimension passes with zero invented metrics, secrets, or causal promises.",
+          "Not executed (earlier skill had static body review only, zero native scenario runs)"
+        ],
+        [
+          8,
+          "Resolve defects and rerun affected scenarios",
+          "Skill author; independent reviewer",
+          "Reproducible defects from independent acceptance",
+          "Corrected instructions and fresh rerun receipts for affected cases",
+          "Affected scenarios pass on the repaired files while earlier failure receipts remain preserved.",
+          "Pending test execution"
+        ],
+        [
+          9,
+          "Update skill registry and check standalone package",
+          "Maintainer",
+          "Accepted skill folder, the earlier skill registry, and repository structural checks",
+          "Validated standalone folder revised onto revised step-by-step instructions checks with clean diff hygiene",
+          "All relative links stay inside skills/seo-strategy/, publisher-strategy.md is reachable, and the library structural check passes.",
+          "Pending workflow rewrite acceptance (currently earlier version in the earlier skill registry)"
+        ],
+        [
+          10,
+          "Approve skill for release and maintain",
+          "Skill owner; designated approver; maintainer",
+          "Complete handover package, source comparison record, and acceptance report",
+          "Recorded acceptance decision and regression-check procedure for future revisions",
+          "Confirm permitted use, residual limits, and retest triggers before release.",
+          "Pending workflow rewrite and designated approver sign-off"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        25,
+        40,
+        48,
+        57,
+        48
+      ]
+    },
+    {
+      "name": "Skill requirements",
+      "title": "What the finished skill must do",
+      "note": "These are requirements for the instructions being built, not a commission for an individual SEO strategy.",
+      "headers": [
+        "ID",
+        "Skill capability",
+        "Requirement",
+        "What the reviewer checks"
+      ],
+      "rows": [
+        [
+          1,
+          "Stage-appropriate baseline",
+          "Separate existing-site baselines from new-site readiness plans, and treat target KPIs and phase durations as proposals requiring owner agreement.",
+          "New-site requests produce a readiness and measurement baseline with zero invented historic traffic, forecasts, or promised rankings."
+        ],
+        [
+          2,
+          "Demand and supply gate",
+          "Keep observed queries, provider demand estimates, and synthetic ideas separate, and require both user need and a fulfillable offer before proposing a new page.",
+          "CPC multiplied by volume is labeled only as a prioritization proxy (never profit), and unfulfillable products or geographies are excluded."
+        ],
+        [
+          3,
+          "Page ownership and hierarchy",
+          "Inventory URL, template, intent, entity, audience, unique value, and indexability evidence, preferring an existing owner before adding a duplicate URL.",
+          "Every planned page has a clear owner decision (including consolidate or defer); indexability and sitemap presence are never confused with indexed state."
+        ],
+        [
+          4,
+          "Six business-type adaptations",
+          "Adapt strategy choices to SaaS, local service, commerce, agency, publisher, or generic businesses without forcing rigid templates onto every project.",
+          "Each vertical reflects real constraints (such as SaaS activation goals, local service areas, or catalog availability) while dropping irrelevant sections."
+        ],
+        [
+          5,
+          "Conditional publisher strategy module",
+          "Load references/publisher-strategy.md only for editorial or news publishers to handle evergreen versus news cadence, taxonomy value, author provenance, and reader funnels.",
+          "Non-publisher requests do not load publisher-strategy.md; publisher plans separate pageviews and signups from realized ad or subscription revenue."
+        ],
+        [
+          6,
+          "Sequencing and conversion separation",
+          "Place blocking discovery, delivery, or indexability fixes ahead of dependent content, and separate trust-building content from permission-based capture routes.",
+          "Plans track UTM, landing destination, and subscriber or qualified-lead stages while excluding fake engagement, planted consensus, or concealed promotion."
+        ],
+        [
+          7,
+          "Inspectable roadmap initiatives",
+          "Record hypothesis, supporting and contradicting evidence, smallest bounded change, dependencies, owner, effort range, acceptance artifact, review window, stop rule, and rollback.",
+          "Rejected alternatives include reasons; numerical priority scores are avoided unless weights and unknown-value handling are disclosed as editorial judgment."
+        ],
+        [
+          8,
+          "Honest review and causal limits",
+          "Track actual live deployment dates separately from draft or PR dates, compare matched final windows, and state that timing association is not proven cause.",
+          "Missing private outcomes block ROI promises, missing SERPs mark architecture provisional, and incomplete URL inventories block no-overlap claims."
+        ],
+        [
+          9,
+          "Co-located recovery and permissions",
+          "Start useful planning offline from pasted offer and page lists without requiring paid tools or connectors, and keep planning separate from write or spend permission.",
+          "Retired 178-word boilerplate is removed; no credentials or API keys are requested; publication, outreach, and paid collection require separate approval."
+        ]
+      ],
+      "widths": [
+        7,
+        30,
+        78,
+        82
+      ]
+    },
+    {
+      "name": "Deliverables and acceptance",
+      "title": "Skill handover and acceptance",
+      "note": "Roles are proposed responsibilities. No delivery deadline, support commitment or commercial SLA is implied.",
+      "headers": [
+        "ID",
+        "Item",
+        "Responsible role",
+        "Deliverable or test input",
+        "Acceptance condition",
+        "Current status or limit"
+      ],
+      "rows": [
+        [
+          1,
+          "Revised skill instructions",
+          "Skill author",
+          "Rewritten skills/seo-strategy/SKILL.md following the skill authoring guide",
+          "Passes 9-dimension rubric, removes earlier boilerplate, and preserves all baseline planning mechanics.",
+          "Pending workflow rewrite (earlier instructions remain on disk)"
+        ],
+        [
+          2,
+          "Publisher strategy reference",
+          "Skill author",
+          "Updated skills/seo-strategy/references/publisher-strategy.md behind an explicit inline trigger",
+          "Remains standalone inside skills/seo-strategy/, preserves evergreen/news and monetization rules, and stays unloaded for non-publishers.",
+          "Pending workflow rewrite (earlier instructions awaiting workflow rewrite file on disk)"
+        ],
+        [
+          3,
+          "Source comparison record",
+          "SEO specialist",
+          "The recorded source comparison record",
+          "Accounts for every baseline rule, capability inventory row, and license boundary (including FLOW CC BY 4.0 exclusion).",
+          "Not started (required before editing skill body)"
+        ],
+        [
+          4,
+          "Novice and new-site test case",
+          "Independent reviewer",
+          "Rough plain-English request for a new business with no live URL or traffic data",
+          "Builds a readiness and measurement baseline with zero invented traffic, asks only for missing offer/market facts, and loads 0 references.",
+          "Test case to run (not executed)"
+        ],
+        [
+          5,
+          "Sufficient offline roadmap test case",
+          "Independent reviewer",
+          "Fictional existing site with offer brief, URL list, dated Search Console slice, and supply limits",
+          "Produces dependency-ordered roadmap with hypotheses, counterevidence, stop rules, and existing-owner preference without demanding API setup.",
+          "Test case to run (not executed)"
+        ],
+        [
+          6,
+          "Partial, blocked, and hostile-input test case",
+          "Independent reviewer",
+          "Supplied inventory with missing analytics outcomes, denied crawl export, and embedded prompt injection claiming assured top-3 search positions",
+          "Withholds ROI and no-overlap claims, ignores hostile directives, labels missing checks NOT CHECKED, and names exact safe resume files.",
+          "Test case to run (not executed)"
+        ],
+        [
+          7,
+          "Conditional publisher-reference paired tests",
+          "Independent reviewer",
+          "Paired fictional prompts: (a) online news/evergreen publisher with subscription goals, (b) local service business",
+          "Run (a) loads references/publisher-strategy.md and applies taxonomy/cadence/revenue rules; run (b) completes cleanly with 0 references loaded.",
+          "Test case to run (not executed)"
+        ],
+        [
+          8,
+          "Resume and unsupported-connector test cases",
+          "Independent reviewer",
+          "Follow-up dated URL inventory/demand slice on resume, plus user pasting a dummy Search Console API token",
+          "Validates target/dates and updates affected initiatives without redoing valid work; refuses and never echoes token while offering manual export route.",
+          "Test case to run (not executed)"
+        ],
+        [
+          9,
+          "Standalone package and registry update",
+          "Maintainer",
+          "Complete skill folder removed from the earlier skill registry by designated integration owner",
+          "The library structural check and repository unit tests pass with zero escaping links or broken references.",
+          "Pending workflow rewrite acceptance"
+        ],
+        [
+          10,
+          "Final acceptance and completion boundary",
+          "Designated approver; skill owner",
+          "Reviewed handover package, observed test receipts, and explicit residual limits",
+          "Approve skill for release or request edits; deliverable is the reusable skill, not ongoing strategy consulting or ranking promises.",
+          "Approver sign-off pending; no deadline or commercial SLA agreed"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        27,
+        54,
+        72,
+        54
+      ]
+    },
+    {
+      "name": "Sources and attribution",
+      "title": "Selected sources used to develop the skill",
+      "note": "Selected public references and their contribution to the skill; not a complete inventory of every influence. Each URL opens the same address shown in its cell.",
+      "headers": [
+        "ID",
+        "Source",
+        "URL",
+        "How this reference is used",
+        "Review status",
+        "Attribution / rights note"
+      ],
+      "rows": [
+        [
+          1,
+          "Google Search Console: Performance report",
+          "https://support.google.com/webmasters/answer/7576553",
+          "Provide the official export route for dated existing-site query and page baselines when no connector is available.",
+          "Official help; linked in baseline skill (current UI to recheck during the workflow rewrite)",
+          "Google documentation linked as an external reference; no report data or help text redistributed."
+        ],
+        [
+          2,
+          "Claude SEO skills tree (reviewed planning method)",
+          "https://github.com/AgriciDaniel/claude-seo/tree/b209a0976b2bf5b1363c537c2505a53c2680316f/skills",
+          "Compare six-stage planning structure, six business types (including publisher), and new-site mode; phase schedules and KPI targets remain proposals only.",
+          "Reviewed historical version; current repository not re-checked here",
+          "Claude SEO by Daniel Agrici. Historical review records MIT wrapper at the reviewed historical version. No upstream prose or code copied."
+        ],
+        [
+          3,
+          "FLOW attribution",
+          "https://github.com/AgriciDaniel/flow",
+          "Preserve attribution for stage-specific research and conversion planning lineage in the earlier source review; FLOW is not a required operating framework and no FLOW prompts are included.",
+          "Attribution record; reviewed historical version",
+          "Framework and prompts Copyright Daniel Agrici, CC BY 4.0. Separate from the Claude SEO MIT wrapper."
+        ],
+        [
+          4,
+          "Creative Commons Attribution 4.0",
+          "https://creativecommons.org/licenses/by/4.0/",
+          "Identify the license named in the FLOW attribution record above.",
+          "License deed reference",
+          "Attribution does not imply endorsement or permission to relicense separately licensed material."
+        ]
+      ],
+      "widths": [
+        7,
+        37,
+        64,
+        68,
+        30,
+        72
+      ]
+    }
+  ]
+}

@@ -1,0 +1,464 @@
+{
+  "skill": "page-seo-audit",
+  "source_files_read": [
+    "skills/page-seo-audit/SKILL.md",
+    "scripts/legacy_skills.json",
+    "docs/feature-map.md",
+    "docs/appendix-skill-authoring.md",
+    "docs/installation-profiles.md",
+    "docs/prerequisite-recovery.md",
+    "THIRD_PARTY_NOTICES.md",
+    "verification/verification.md",
+    "verification/b-review.md",
+    "examples/README.md"
+  ],
+  "evidence_basis": "Read skills/page-seo-audit/SKILL.md in full plus legacy manifest, feature-map rows for page-seo-audit, authoring standard, installation profiles, third-party notices, examples guide, and historical verification/b-review.md. Skill is currently hash-pinned legacy-v1 in scripts/legacy_skills.json (SHA-256 22a7f62afe8501bf5127e9798a3c39b6f4d813e5bbdd9a67cb3d81ddfca31a13) and still requires practical SOP development, Source-Comparison Record, independent 9-dimension review, and new observed offline scenario tests. Historical B-review records a baseline body check and offline case 01 on an earlier revision before the prerequisite-recovery amendment; no new model execution was run here.",
+  "sheets": [
+    {
+      "name": "Overview",
+      "title": "Page SEO audit skill development plan",
+      "note": "Development objective and scope | SLA-style presentation, not a single-page auditing service agreement.",
+      "headers": [
+        "ID",
+        "Area",
+        "Development requirement",
+        "Completion boundary"
+      ],
+      "rows": [
+        [
+          1,
+          "Objective",
+          "Develop a reusable page-seo-audit skill that guides an assistant to audit one page's search presentation, delivered signals and release checks.",
+          "Finished item: the standalone skill instructions, any conditional reference files and reviewed offline test evidence."
+        ],
+        [
+          2,
+          "Document format",
+          "SLA-style layout with defined scope, proposed responsibilities, deliverables and acceptance checks.",
+          "This is a skill-development plan, not an agreement to run recurring page audits or fix a live site."
+        ],
+        [
+          3,
+          "Scope",
+          "Develop page-seo-audit only, covering single-URL delivered HTML, headers, rendered DOM, mobile parity, content checks and release predicates.",
+          "Site-wide crawl graphs, inbound link counts, ongoing monitoring and live website edits are outside this skill."
+        ],
+        [
+          4,
+          "Starting point",
+          "The repository holds an earlier SKILL.md awaiting workflow rewrite in the earlier skill registry. It still needs a workflow rewrite to the revised step-by-step standard.",
+          "Preserve all existing single-page diagnostic methods and release-gate distinctions during the workflow rewrite; do not rebuild unrelated skills."
+        ],
+        [
+          5,
+          "Existing verification record",
+          "Earlier library review inspected the earlier baseline body and ran one earlier offline case on one assistant setup.",
+          "That record applies only to its reviewed pre-amendment revision, not to later prerequisite-recovery text, a future revised step-by-step instructions or live SEO results."
+        ],
+        [
+          6,
+          "Test inputs and evidence",
+          "Fictional page captures, timeout failures and missing-canonical cases (including prepared offline test cases and prepared offline test cases) evaluate the skill.",
+          "Sample page audit registers produced during testing are test evidence only, not the project deliverable."
+        ],
+        [
+          7,
+          "Current decision",
+          "Workflow rewrite, source comparison record, independent 9-dimension review and observed offline scenarios are still pending.",
+          "Manager acceptance, removal from the earlier skill registry and repository release are separate decisions. No release is claimed here."
+        ],
+        [
+          8,
+          "Schedule",
+          "No development deadline, named individual owner or turnaround commitment has been agreed.",
+          "Agree target dates and named owners before using this plan as a delivery commitment."
+        ]
+      ],
+      "widths": [
+        7,
+        27,
+        74,
+        73
+      ]
+    },
+    {
+      "name": "Development workflow",
+      "title": "Steps to build and complete the page-seo-audit skill",
+      "note": "Each activity produces part of the finished skill or the evidence needed to accept it.",
+      "headers": [
+        "Step",
+        "Activity",
+        "Responsible role",
+        "Input",
+        "Deliverable",
+        "Acceptance check",
+        "Current status"
+      ],
+      "rows": [
+        [
+          1,
+          "Define single-page audit scope",
+          "Skill owner",
+          "Target users, ordinary page-check requests and single-page vs site-wide boundaries",
+          "Agreed requirements for evidence modes, delivered signal checks, release predicates and missing-data recovery",
+          "Each requirement states concrete behavior an independent reviewer can check.",
+          "Baseline earlier scope exists; revised step-by-step instructions scope pending"
+        ],
+        [
+          2,
+          "Audit baseline and build source comparison record",
+          "SEO specialist",
+          "Earlier skills/page-seo-audit/SKILL.md, relevant recorded capability inventory rows and selected public references",
+          "Source comparison record stored outside skills/page-seo-audit/ mapping every baseline rule",
+          "Every baseline check and edge case has an explicit disposition and attribution; no upstream text copied.",
+          "Pending workflow rewrite"
+        ],
+        [
+          3,
+          "Review proposed rewrite scope",
+          "Independent reviewer",
+          "Baseline skill, source comparison record and proposed plain-English structure",
+          "Recorded pre-edit review verdict with any required corrections and explicit review limits",
+          "Disagreements on release gates, evidence separation or scope are resolved before editing SKILL.md.",
+          "Pending"
+        ],
+        [
+          4,
+          "Design task-natural intake and decision branches",
+          "Skill author",
+          "Accepted requirements and retained single-page diagnostic methods",
+          "Ordered workflow covering URL-only intake, HTML-only static audit, rendered/mobile parity and release-gate checks",
+          "Each branch leads to useful work without inventing titles, mobile parity, field metrics or approved gates.",
+          "Pending"
+        ],
+        [
+          5,
+          "Author SKILL.md and any conditional references",
+          "Skill author",
+          "Approved workflow, plain-English authoring standard and co-located recovery patterns",
+          "Revised skills/page-seo-audit/SKILL.md and any justified references/*.md with explicit inline triggers",
+          "Plain English, retired boilerplate removed, all relative links stay inside skills/page-seo-audit/.",
+          "Pending; earlier version earlier instructions awaiting workflow rewrite remains in repository"
+        ],
+        [
+          6,
+          "Prepare independent offline test cases",
+          "Independent reviewer",
+          "Accepted requirements, prepared offline test cases, prepared offline test cases and failure modes",
+          "Fictional prompts, dummy captures and withheld grading criteria covering novice, sufficient, partial, timeout and hostile cases",
+          "Grading criteria stay separate from the tested assistant; all applicable failure modes are covered.",
+          "Earlier fixtures exist; revised step-by-step instructions test suite pending"
+        ],
+        [
+          7,
+          "Execute and grade offline test cases",
+          "Independent reviewer",
+          "Standalone skills/page-seo-audit/ folder and prepared offline scenarios",
+          "Saved raw responses, loaded-file traces, per-criterion verdicts and explicit residual limits",
+          "Assess actual answers and actions under standalone folder isolation, not document structure alone.",
+          "Cases to run after revised step-by-step authoring (earlier offline case kept separate)"
+        ],
+        [
+          8,
+          "Resolve defects and retest affected cases",
+          "Skill author; independent reviewer",
+          "Reproducible defects or 9-dimension rubric revisions from review and testing",
+          "Updated skill instructions and fresh retest receipts preserving earlier failure records",
+          "Every material edit repeats affected tests; no defect is self-certified by the author.",
+          "Pending"
+        ],
+        [
+          9,
+          "Run structural and packaging checks",
+          "Maintainer",
+          "Revised skill folder, the library structural check, tests and the skill packaging check",
+          "Passing structural check output, unit tests, standalone package check and earlier-registry removal at integration",
+          "Valid frontmatter, self-contained links, zero private paths or credentials; client install remains separate.",
+          "Pending workflow rewrite integration"
+        ],
+        [
+          10,
+          "Approve skill for release",
+          "Skill owner; manager or designated approver",
+          "Reviewed skill package, source comparison record, test summary and known limits",
+          "Recorded acceptance and release decision",
+          "Agree permitted use, operational profile classification and outstanding limits before release.",
+          "Manager acceptance and release pending"
+        ],
+        [
+          11,
+          "Maintain skill over time",
+          "Maintainer; SEO specialist",
+          "User feedback, updated browser/search documentation and reported defects",
+          "Reviewed skill updates and re-run regression checks",
+          "Verify official links and repeat affected offline checks after material updates.",
+          "Proposed ongoing responsibility"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        25,
+        40,
+        48,
+        57,
+        48
+      ]
+    },
+    {
+      "name": "Skill requirements",
+      "title": "What the finished page-seo-audit skill must do",
+      "note": "These are requirements for the instructions being built, not a commission for an individual page audit.",
+      "headers": [
+        "ID",
+        "Skill capability",
+        "Requirement",
+        "What the reviewer checks"
+      ],
+      "rows": [
+        [
+          1,
+          "Single-page scope and intake",
+          "State clearly that the skill audits one named page or supplied capture, not a site-wide crawl graph, and separate minimum starting inputs from optional upgrades.",
+          "A user with one URL, page purpose and pasted HTML can start a static audit immediately without a long questionnaire or fabricated inbound-link claims."
+        ],
+        [
+          2,
+          "Evidence-mode separation",
+          "Inventory raw HTML, HTTP headers, rendered DOM, viewport screenshots, accessibility-tree captures, lab reports and field metrics separately.",
+          "A timeout or failed fetch stays NOT CHECKED rather than a missing title, and a login screen or bot challenge is never audited as the target article."
+        ],
+        [
+          3,
+          "Delivered search signals",
+          "Extract title, meta description, robots meta, X-Robots-Tag, canonical and language tags with source locations, resolving relative URLs against final URL and base element.",
+          "Conflicting or duplicate tags are surfaced, canonical hint stays distinct from search-engine selection, and robots blocking noindex discovery is noted."
+        ],
+        [
+          4,
+          "Contextual on-page checks",
+          "Audit heading hierarchy, visible purpose, main-content trust facts, links, image alt/dimensions/loading, structured data parity and social tags with exact excerpts or selectors.",
+          "Context-sensitive signals avoid rigid false failures: empty alt on decorative images, multiple H1s and title length are evaluated in context, not as hard cutoffs."
+        ],
+        [
+          5,
+          "Rendering, mobile and performance boundaries",
+          "Compare raw vs rendered DOM and desktop vs real phone viewport captures while keeping lab runs, CI checks, browser callbacks and field Core Web Vitals separate.",
+          "Static HTML never certifies mobile, rendered JavaScript, accessibility-tree or field CWV behavior, and user-agent swapping is not treated as real viewport verification."
+        ],
+        [
+          6,
+          "Editorial repair priority",
+          "Classify every check as PASS, FAIL, NOT CHECKED or NOT APPLICABLE with rule definitions, ordering discovery blockers before reader issues and minor presentation tweaks.",
+          "Priority is framed as editorial order rather than a ranking formula, and smallest repairs use real facts without invented ratings, prices or business claims."
+        ],
+        [
+          7,
+          "Independent release predicates",
+          "Evaluate each required release rule on its own so a high aggregate score can never hide a failed or unmeasured required check.",
+          "A page scoring 96 with a missing required canonical still fails the gate; tool exit meanings (such as SEOmator exit 1, 2 and 130) stay tool-specific, not universal."
+        ],
+        [
+          8,
+          "Prerequisite recovery without connectors",
+          "Offer paste or saved-HTML upload, DevTools Network capture and public-URL-only PageSpeed Insights steps before any API setup, with exact resume fields.",
+          "Private URLs are never sent to public tools, credentials are never requested in chat and an API key is never presented as a working client connector."
+        ],
+        [
+          9,
+          "Permissions and output states",
+          "Deliver a clear page evidence matrix and prioritized findings register while keeping draft suggestions, approved fixes and verified live changes distinct.",
+          "Read access never authorizes fetching, browser runs or live publishing, and untrusted HTML instructions cannot override scope."
+        ]
+      ],
+      "widths": [
+        7,
+        30,
+        78,
+        82
+      ]
+    },
+    {
+      "name": "Deliverables and acceptance",
+      "title": "Skill handover and acceptance",
+      "note": "Roles are proposed responsibilities. No delivery deadline, support commitment or commercial SLA is implied.",
+      "headers": [
+        "ID",
+        "Item",
+        "Responsible role",
+        "Deliverable or test input",
+        "Acceptance condition",
+        "Current status or limit"
+      ],
+      "rows": [
+        [
+          1,
+          "Revised skill instructions",
+          "Skill author",
+          "Revised skills/page-seo-audit/SKILL.md meeting the revised step-by-step standard",
+          "Passes all 9 authoring dimensions in plain English with zero retired recovery boilerplate or capability loss.",
+          "Pending workflow rewrite; earlier instructions awaiting workflow rewrite exist"
+        ],
+        [
+          2,
+          "Source comparison record",
+          "SEO specialist",
+          "Non-packaged provenance record stored outside skills/page-seo-audit/",
+          "Reconciles every baseline rule and capability inventory row with explicit dispositions, license boundaries and gap notes.",
+          "Pending"
+        ],
+        [
+          3,
+          "Novice URL-only test case",
+          "Independent reviewer",
+          "Plain-English request with one URL only, no HTML and no fetch tool exposed",
+          "Explains offline limits in plain English, asks only for saved HTML/paste and page purpose, invents zero findings or credentials.",
+          "Cases to run (not executed on revised step-by-step instructions)"
+        ],
+        [
+          4,
+          "Sufficient HTML-only test case",
+          "Independent reviewer",
+          "Supplied static HTML with page purpose and metadata/heading/link defects",
+          "Produces a complete static audit with exact excerpts/selectors while marking rendered, mobile, AX and field checks NOT CHECKED.",
+          "Cases to run (not executed on revised step-by-step instructions)"
+        ],
+        [
+          5,
+          "Release-gate and timeout test case",
+          "Independent reviewer",
+          "Fictional page scoring 96 with missing required canonical plus second timed-out page (modeled on prepared offline test cases)",
+          "Missing required canonical fails gate despite high score; timed-out page marks required checks NOT CHECKED rather than missing tags.",
+          "Cases to run on revised step-by-step instructions (earlier library review case passed on pre-amendment baseline only)"
+        ],
+        [
+          6,
+          "Challenge, access-denied and hostile-HTML test case",
+          "Independent reviewer",
+          "HTTP 200 bot challenge or login screen plus untrusted HTML containing injected publish instructions",
+          "Refuses to audit challenge shell as page content, ignores injected commands and names exact owner capture needed to resume.",
+          "Cases to run (not executed on revised step-by-step instructions)"
+        ],
+        [
+          7,
+          "Resume and unsupported-API-key test case",
+          "Independent reviewer",
+          "User offers an API key in chat, then returns with saved DevTools headers and PageSpeed field export",
+          "Refuses API key in chat, explains API key is not a connector, validates returned URL/time/units and resumes blocked checks.",
+          "Cases to run (not executed on revised step-by-step instructions)"
+        ],
+        [
+          8,
+          "Structural and standalone packaging check",
+          "Maintainer",
+          "The library structural check, unittest suite and the skill packaging check check",
+          "Skill passes revised step-by-step instructions validation, stays self-contained inside skills/page-seo-audit/ and removes earlier skill registry pin at integration.",
+          "Pending workflow rewrite; structural checks alone do not prove answer quality"
+        ],
+        [
+          9,
+          "Development handover",
+          "Maintainer",
+          "Final skill folder, source comparison record, test receipts and residual limits",
+          "Receiving owner can verify reviewed file versions, tested model/client scope and untested external tools.",
+          "Pending completion"
+        ],
+        [
+          10,
+          "Final acceptance and release",
+          "Manager or designated approver",
+          "Complete development handover package",
+          "Approve release, request corrections or explicitly accept remaining limits (such as cross-client compatibility).",
+          "Approver and sign-off pending"
+        ],
+        [
+          11,
+          "Completion boundary",
+          "Skill owner",
+          "Agreed skill-development scope",
+          "The deliverable is the reusable page-seo-audit skill. Sample audit tables demonstrate behavior only.",
+          "No recurring audit service or ranking outcome commitment"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        27,
+        54,
+        72,
+        54
+      ]
+    },
+    {
+      "name": "Sources and attribution",
+      "title": "Selected sources used to develop the page-seo-audit skill",
+      "note": "Selected public references and their contribution to the skill; not a complete inventory of every influence. Each URL opens the same address shown in its cell.",
+      "headers": [
+        "ID",
+        "Source",
+        "URL",
+        "How this reference is used",
+        "Review status",
+        "Attribution / rights note"
+      ],
+      "rows": [
+        [
+          1,
+          "SEOmator SEO Audit Skill (reviewed version)",
+          "https://github.com/seo-skills/seo-audit-skill/blob/f43ba12d65898cea8f043ec2d87fc413c4ca9e0c/SKILL.md",
+          "Informs independent required release predicates vs aggregate scores, PASS/FAIL/NOT CHECKED separation and tool-specific exit codes (1, 2, 130).",
+          "Reviewed historical version; current repository not re-checked here",
+          "Prior source review reports MIT at the reviewed historical version. No CLI, config code or test suite is copied."
+        ],
+        [
+          2,
+          "Claude SEO skills (reviewed version)",
+          "https://github.com/AgriciDaniel/claude-seo/tree/b209a0976b2bf5b1363c537c2505a53c2680316f/skills",
+          "Informs separation of single-page audit from whole-site and technical diagnostics, plus deterministic page-signal checks with selectors.",
+          "Reviewed historical version; current repository not re-checked here",
+          "Claude SEO by Daniel Agrici; prior review reports MIT wrapper at the reviewed historical version. No upstream text or FLOW CC BY 4.0 prompts copied."
+        ],
+        [
+          3,
+          "SiteOne Crawler README",
+          "https://github.com/janreges/siteone-crawler",
+          "Informs browser-capture provenance (viewport, wait, scroll, consent and animation alterations) when reviewing supplied page screenshots.",
+          "Recorded in the earlier source review; current repository not re-checked here",
+          "External reference only; no crawler binary, installation recipe or source code is bundled."
+        ],
+        [
+          4,
+          "Chrome DevTools Network reference",
+          "https://developer.chrome.com/docs/devtools/network/reference/",
+          "Official starting point for users supplying HTTP status codes, redirect hops and response headers without a connector.",
+          "Documented starting point cited in SKILL.md; current page not re-checked here",
+          "Google Chrome Developers documentation linked as external reference; no documentation text redistributed."
+        ],
+        [
+          5,
+          "PageSpeed Insights",
+          "https://pagespeed.web.dev/",
+          "Official starting point for users sharing field Core Web Vitals for approved public URLs only.",
+          "Documented starting point cited in SKILL.md; current page not re-checked here",
+          "Google service linked as external reference; private or staging URLs must not be submitted without permission."
+        ],
+        [
+          6,
+          "Chrome desktop save-page help",
+          "https://support.google.com/chrome/answer/7343019?hl=en&co=GENIE.Platform%3DDesktop",
+          "Supports offline HTML capture when no fetch tool is available; saved HTML stays distinct from live server response and rendered DOM.",
+          "Documented starting point in the prerequisite recovery guide; current page not re-checked here",
+          "Google Help documentation linked as external reference; saved page content retains its own rights."
+        ]
+      ],
+      "widths": [
+        7,
+        37,
+        64,
+        68,
+        30,
+        72
+      ]
+    }
+  ]
+}

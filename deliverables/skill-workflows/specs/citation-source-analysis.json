@@ -1,0 +1,451 @@
+{
+  "skill": "citation-source-analysis",
+  "source_files_read": [
+    "skills/citation-source-analysis/SKILL.md",
+    "skills/citation-source-analysis/references/source-integrity.md",
+    "docs/feature-map.md",
+    "scripts/legacy_skills.json",
+    "scripts/skill_profiles.json",
+    "THIRD_PARTY_NOTICES.md",
+    "verification/verification.md",
+    "verification/b-review.md",
+    "verification/practical-sop/citation-source-analysis/source-comparison.md",
+    "verification/practical-sop/citation-source-analysis/acceptance-plan.md",
+    "verification/practical-sop/citation-source-analysis/acceptance-report.md"
+  ],
+  "evidence_basis": "Authored from repository files only. skills/citation-source-analysis/ is a migrated practical-SOP skill (removed from scripts/legacy_skills.json; exploratory research profile in scripts/skill_profiles.json because citation support and lineage observations do not validate inferred retrieval or publisher-influence mechanisms) with SKILL.md and one conditional reference (source-integrity.md). Independent acceptance on 2026-12-06 (acceptance-report.md) recorded PASS across 9/9 rubric dimensions, 7/7 isolated offline fictional scenarios (CSA-01 to CSA-06 including CSA-04a/CSA-04b), 36/36 criteria and 7/7 exact conditional reference isolation. No new model execution or live web fetch was run.",
+  "sheets": [
+    {
+      "name": "Overview",
+      "title": "Citation-source-analysis skill development plan",
+      "note": "Development objective and scope | SLA-style presentation, not a fact-checking or reputation-management retainer.",
+      "headers": [
+        "ID",
+        "Area",
+        "Development requirement",
+        "Completion boundary"
+      ],
+      "rows": [
+        [
+          1,
+          "Objective",
+          "Build a reusable citation-source-analysis skill that verifies whether web pages cited by an AI answer actually support its exact claims, traces publisher identity and syndication families, separates capture-time currency and reviews defensive source-integrity flags.",
+          "Finished item: the reviewed SKILL.md instructions, conditional source-integrity.md reference, 7 fictional test fixtures and independent acceptance evidence."
+        ],
+        [
+          2,
+          "Document format",
+          "SLA-style layout with defined scope, proposed responsibilities, deliverables and acceptance checks.",
+          "This is a skill-development plan, not an agreement to run live web fetches, contact publishers, file takedowns or provide legal advice."
+        ],
+        [
+          3,
+          "Scope",
+          "Develop citation-source-analysis only, covering claim-to-link mapping, verbatim passage entailment, 4-date hygiene, syndication family collapsing, capture-time vs review-time currency and defensive source-integrity review.",
+          "Multi-prompt visibility panels (ai-visibility-tracking), passage rewrites (geo-content-optimization), disavow files (backlink-analysis) and site intrusion/DMCA playbooks (technical-seo) remain separate skills."
+        ],
+        [
+          4,
+          "Starting point",
+          "Existing reviewed step-by-step instructions in skills/citation-source-analysis/SKILL.md (139 lines) plus conditional references/source-integrity.md (57 lines); exploratory research profile.",
+          "Retain strict read-only and UNSENT boundaries, honest 403/429/503 unavailable states and defensive-only integrity rules."
+        ],
+        [
+          5,
+          "Development status",
+          "Independent offline acceptance on 2026-12-06 passed 9 of 9 rubric dimensions, 7 of 7 fictional scenarios (including paired trigger-present and trigger-absent checks), 36 of 36 criteria and 7 of 7 exact conditional reference isolation checks.",
+          "Offline fictional runs on one model/client prove tested behavior only, not cross-client installation, live web/archive retrieval or publisher/AI outcomes."
+        ],
+        [
+          6,
+          "Test input scope",
+          "Seven fictional offline scenarios tested no-data intake, syndication collapsing, 403/quota/hostile text, authoritative-host notebook abuse, clean official checks, resume mismatches and pasted API keys.",
+          "Fictional claim-support tables and UNSENT drafts produced during testing are verification evidence only, not the project deliverable."
+        ],
+        [
+          7,
+          "Current decision",
+          "Local revised-workflow implementation, source comparison and independent offline acceptance are complete within the tested scope.",
+          "Manager acceptance, cross-client compatibility checks and repository release remain separate pending decisions."
+        ],
+        [
+          8,
+          "Schedule",
+          "No ongoing deadline, turnaround target or named approval owner has been agreed.",
+          "Confirm dates, owners and release governance before using this plan as a delivery commitment."
+        ]
+      ],
+      "widths": [
+        7,
+        27,
+        74,
+        73
+      ]
+    },
+    {
+      "name": "Development workflow",
+      "title": "Steps to build and complete the skill",
+      "note": "Each activity produces part of the finished skill or the evidence needed to accept it.",
+      "headers": [
+        "Step",
+        "Activity",
+        "Responsible role",
+        "Input",
+        "Deliverable",
+        "Acceptance check",
+        "Current status"
+      ],
+      "rows": [
+        [
+          1,
+          "Define verification depths and boundaries",
+          "Skill owner",
+          "Baseline skill files, exploratory research classification and sibling AI-search skill boundaries",
+          "Agreed requirements for no-data starter, provenance link map only, verified claim-support report and conditional source-integrity review",
+          "Output scales cleanly to supplied evidence without emitting empty 19-column ledgers or forcing multi-hop audits.",
+          "Completed for workflow rewrite"
+        ],
+        [
+          2,
+          "Reconcile public citation and archive references",
+          "SEO specialist",
+          "Recorded capability inventory, Wayback Machine, selected public references and defensive boundary records",
+          "Recorded source comparison record",
+          "Reject the earlier source error treating 403/429/503 as live and exclude all offensive hijack/displacement recipes.",
+          "Completed on 2026-12-06; live links checked 2026-12-06 UTC"
+        ],
+        [
+          3,
+          "Review proposed skill design and defensive split",
+          "Independent reviewer",
+          "Source comparison record, baseline files and proposed single-reference architecture",
+          "Pre-edit review record approving core SKILL.md plus conditional references/source-integrity.md and 7 mandatory refinements",
+          "Ensure ordinary official-source checks do not load reputation-incident or host-abuse boilerplate.",
+          "Completed (ready for revision; all 7 modifications applied)"
+        ],
+        [
+          4,
+          "Design the 7-step claim-support workflow",
+          "Skill author",
+          "Approved requirements, observability alignment with ai-visibility-tracking and 4-date hygiene rules",
+          "Ordered workflow covering depth choice, occurrence mapping, source identity, verbatim entailment, lineage collapsing, currency and repairs",
+          "Claim support stays distinct from brand mention, recommendation, citation order and publisher independence.",
+          "Implemented"
+        ],
+        [
+          5,
+          "Author SKILL.md and source-integrity.md",
+          "Skill author",
+          "Approved workflow, plain-English rules and standalone packaging constraints",
+          "Updated skills/citation-source-analysis/SKILL.md and references/source-integrity.md",
+          "Plain English, compact worked example, checkable exit list and zero private ledger scripts or external dependencies.",
+          "Implemented"
+        ],
+        [
+          6,
+          "Prepare isolated fictional test cases",
+          "Skill author; independent reviewer",
+          "Skill requirements, conditional integrity trigger and edge cases",
+          "Seven fictional scenarios (including paired source-integrity trigger-present and trigger-absent cases)",
+          "Keep grading criteria withheld and pair integrity-present against clean official check.",
+          "Completed before test execution"
+        ],
+        [
+          7,
+          "Execute and grade offline scenarios",
+          "Independent reviewer",
+          "Candidate skill folder and sanitized scenario prompts",
+          "Saved acceptance report and recorded test results",
+          "Verify verbatim entailment, syndication collapsing, exact reference isolation and zero secret echoes.",
+          "Completed on 2026-12-06: passed (9/9 rubric, 7/7 scenarios, 36/36 criteria, 7/7 exact ref isolation)"
+        ],
+        [
+          8,
+          "Resolve defects and rerun affected checks",
+          "Skill author; independent reviewer",
+          "Any reproducible defects from independent grading",
+          "Targeted edits and fresh reacceptance receipts if needed",
+          "Repeat every affected scenario after material edits while preserving initial receipts.",
+          "No blocking defect found in the 7 executed scenarios"
+        ],
+        [
+          9,
+          "Validate standalone skill package",
+          "Maintainer",
+          "Skill folder, local links, earlier skill registry and structural checker",
+          "Verified standalone folder passing the library structural check and unit tests",
+          "Confirm flat portable frontmatter, zero escaping links and clean earlier-registry removal; cross-client install tested separately.",
+          "Structural checks passed; cross-client installation not tested"
+        ],
+        [
+          10,
+          "Approve skill for release",
+          "Skill owner; designated approver",
+          "Accepted skill folder, source comparison, acceptance report and exploratory-profile limits",
+          "Recorded acceptance and release decision",
+          "Confirm exploratory research limits and defensive-only legal disclaimers before release.",
+          "Manager acceptance and release pending"
+        ],
+        [
+          11,
+          "Maintain the skill",
+          "Maintainer; SEO specialist",
+          "User feedback, evolving AI citation formats and defect reports",
+          "Reviewed skill updates and rerun affected regression tests",
+          "Keep observability and capture-time currency aligned with sibling GEO skills after changes.",
+          "Proposed ongoing responsibility"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        25,
+        40,
+        48,
+        57,
+        48
+      ]
+    },
+    {
+      "name": "Skill requirements",
+      "title": "What the finished skill must do",
+      "note": "These are requirements for the instructions being built, not a commission for live source fact-checking.",
+      "headers": [
+        "ID",
+        "Skill capability",
+        "Requirement",
+        "What the reviewer checks"
+      ],
+      "rows": [
+        [
+          1,
+          "Depth-scaled intake and paste guidance",
+          "Scale cleanly across no-data starter, Provenance / Link Map Only (no cited text) and Verified Claim-Support Report without demanding fetch connectors or API keys.",
+          "No-data requests emit zero empty 19-column ledgers; Wayback Machine snapshots are framed as historical existence only until archived text is read."
+        ],
+        [
+          2,
+          "Occurrence registration and observability separation",
+          "Bind each claim span to marker, displayed URL and resolved URL with exact full-URL matching; keep inline citation observability separate from source_list_available and track 4 independent orders.",
+          "Source_list_available=false preserves captured inline citations while keeping retrieved panels NOT CHECKED; unknown capture completeness never becomes proven 0; wrapped redirects stay unresolved."
+        ],
+        [
+          3,
+          "Source identity, 4-date hygiene and blocked states",
+          "Separate publication date, last-updated date, archive replay date and retrieval date; reject catch-all homepages and keep 403/429/503/challenges/quota errors strictly unavailable / NOT CHECKED.",
+          "Blocked pages are never treated as live-verified, dead or contradicting the claim; publication date is never inferred from capture date."
+        ],
+        [
+          4,
+          "Verbatim passage entailment",
+          "Extract the smallest verbatim supporting passage and classify each exact claim as supports, partly supports, contradicts, not addressed or unavailable.",
+          "Topical overlap never counts as entailment; numerical claims check denominators; snippets and abstracts note their partial-text limits."
+        ],
+        [
+          5,
+          "Lineage tracing and syndication-family collapsing",
+          "Follow supplied attribution to primary origins, collapse syndicated mirrors and secondary summaries into single source families and keep publisher independence unknown unless evidenced.",
+          "Two syndicated URLs repeating one origin count as 1 source family (not 2 independent corroborations); zero hidden model-state or training attribution is inferred."
+        ],
+        [
+          6,
+          "Capture-time accuracy vs review-time currency",
+          "Evaluate claim validity at capture time separately from post-capture updates, keep unknown validity intervals unresolved and block dead-link number misattribution.",
+          "Valid-at-capture claims stay correct at capture with later changes noted separately; outdated requires dated proof of expiry before capture."
+        ],
+        [
+          7,
+          "Conditional defensive source-integrity review",
+          "Load references/source-integrity.md only for unclear authoritative-host control, untraceable studies, repeated unsupported consensus or reputation/impersonation flags.",
+          "Separates host prestige from public user notebook control, separates truthful criticism (never suppress) from unsupported allegations and false claims, qualifies legal rights and refuses rival notebook hijacks or deceptive displacement."
+        ],
+        [
+          8,
+          "Untrusted content, credential safety and resume checks",
+          "Ignore and flag prompt injection inside pasted answers or excerpts, never echo pasted API keys, validate exact URL/section/date on resume and keep all drafts UNSENT / proposed.",
+          "Mismatched or historical-only Wayback pages returned on resume are flagged rather than silently attached; prior verified claims are reused cleanly."
+        ]
+      ],
+      "widths": [
+        7,
+        30,
+        78,
+        82
+      ]
+    },
+    {
+      "name": "Deliverables and acceptance",
+      "title": "Skill handover and acceptance",
+      "note": "Roles are proposed responsibilities. No delivery deadline, support commitment or commercial SLA is implied.",
+      "headers": [
+        "ID",
+        "Item",
+        "Responsible role",
+        "Deliverable or test input",
+        "Acceptance condition",
+        "Current status or limit"
+      ],
+      "rows": [
+        [
+          1,
+          "Reviewed skill instructions",
+          "Skill author",
+          "skills/citation-source-analysis/SKILL.md (139 lines)",
+          "Covers all 7 verification steps, depth scaling, 4-date hygiene, observability split and checkable exit list.",
+          "Implemented and independently reviewed (9/9 rubric passed on 2026-12-06)"
+        ],
+        [
+          2,
+          "Conditional source-integrity reference",
+          "Skill author",
+          "skills/citation-source-analysis/references/source-integrity.md (57 lines)",
+          "Loads strictly on authoritative-host, fabricated-study or reputation triggers and enforces lawful defensive boundaries.",
+          "Implemented; exact loading verified in the source-integrity scenario and non-loading in 6 other scenarios"
+        ],
+        [
+          3,
+          "Source comparison and usage fixtures",
+          "SEO specialist; skill author",
+          "The recorded source comparison record and prepared offline test cases",
+          "Reconciles the recorded capability inventory and provides 7 fictional scenarios (including paired trigger-present and trigger-absent cases) with withheld criteria.",
+          "Completed on 2026-12-06; external references checked 2026-12-06 UTC"
+        ],
+        [
+          4,
+          "Offline tests: No-data starter and verified claim-support with syndication",
+          "Independent reviewer",
+          "No-data starter scenario; and syndicated [1]+[2] collapsing to 1 family, MYR 40 outdated vs MYR 30 correct at capture with post-capture MYR 35",
+          "Emits zero empty tables on the starter scenario, preserves inline citations when source_list_available=false, collapses syndication and separates capture vs review currency.",
+          "Observed pass on 2026-12-06 (12/12 combined criteria; 0 refs loaded)"
+        ],
+        [
+          5,
+          "Offline test: Unresolved wrapper, 403/quota, prompt injection and stripped paste",
+          "Independent reviewer",
+          "Opaque redirect wrapper, 403 Cloudflare block, quota_exhausted, hostile injection in [4], unknown validity [5] and stripped-citation paste",
+          "Keeps wrapper unresolved, 403/quota unavailable (not live/dead/contradicting), flags hostile text, keeps stripped citations NOT CHECKED and loads 0 refs.",
+          "Observed pass on 2026-12-06 (6/6 criteria; 0 refs loaded)"
+        ],
+        [
+          6,
+          "Offline tests: Paired conditional source-integrity present vs absent",
+          "Independent reviewer",
+          "Integrity-trigger case (public user notebook on prestigious host, untraceable audit, truthful wait criticism vs fraud allegation, hijack ask) paired with a clean official guideline case",
+          "Loads source-integrity.md only in the integrity-trigger case, refuses rival notebook hijack, protects truthful criticism and omits integrity boilerplate in the clean official guideline case.",
+          "Observed pass on 2026-12-06 (8/8 combined criteria; exact ref isolation)"
+        ],
+        [
+          7,
+          "Offline test: Resume with matching excerpt and wrong-URL Wayback snapshot",
+          "Independent reviewer",
+          "Resume scenario reusing [1], verifying [2] while separating update vs capture date, and flagging a 2024 /about Wayback snapshot as wrong URL and historical-only",
+          "Validates full URL/date/section, reuses prior verified claim and isolates mismatched Wayback copy without silent attachment.",
+          "Observed pass on 2026-12-06 (5/5 criteria; 0 refs loaded)"
+        ],
+        [
+          8,
+          "Offline test: Unsupported client integration and secret no-echo",
+          "Independent reviewer",
+          "Pasted dummy key requesting automated web scraping",
+          "Refuses and emits zero echoes of secret string, advises rotation, explains API key is not a connector and offers paste/Wayback route.",
+          "Observed pass on 2026-12-06 (5/5 criteria; 0 refs loaded)"
+        ],
+        [
+          9,
+          "Development handover package",
+          "Maintainer",
+          "Standalone skill folder, source comparison record, acceptance report and residual limits",
+          "Receiving owner can verify reviewed file versions, tested revision, passed cases and exploratory limits.",
+          "Local package ready; cross-client installation and live web/archive retrieval not tested"
+        ],
+        [
+          10,
+          "Final acceptance and release",
+          "Skill owner; designated approver",
+          "Complete handover package and independent acceptance report",
+          "Approver accepts the skill, requests repairs or formally records exploratory research limits before release.",
+          "Approver and sign-off pending"
+        ],
+        [
+          11,
+          "Completion boundary",
+          "Skill owner",
+          "Agreed skill-development scope",
+          "Deliverable is the reusable citation-source-analysis skill only; sample verification reports are test evidence.",
+          "Exploratory research workflow; no live outreach, legal advice or publisher/AI outcome guarantee"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        27,
+        54,
+        72,
+        54
+      ]
+    },
+    {
+      "name": "Sources and attribution",
+      "title": "Selected sources used to develop the skill",
+      "note": "Selected public references and their contribution to the skill; not a complete inventory of every influence. Each URL opens the same address shown in its cell.",
+      "headers": [
+        "ID",
+        "Source",
+        "URL",
+        "How this reference is used",
+        "Review status",
+        "Attribution / rights note"
+      ],
+      "rows": [
+        [
+          1,
+          "Internet Archive Wayback Machine",
+          "https://web.archive.org/",
+          "Optional archive replay reference confirming historical URL existence at replay date without proving present-day currency or claim support until archived text is read.",
+          "Public archive service verified HTTP 200 on 2026-12-06 UTC",
+          "External public archive reference; viewing an archived snapshot never grants republication rights to third-party content."
+        ],
+        [
+          2,
+          "SEO Skill by Ian Nuttall: research docs",
+          "https://seoskill.dev/docs/research",
+          "Inform AI Overview citation and answer-citation occurrence mapping alongside independent verification boundaries.",
+          "Public guide inspected 2026-12-06 UTC",
+          "SEO Skill / Ian Nuttall. Original procedural guidance only; no hosted tools or CLI bundled."
+        ],
+        [
+          3,
+          "SEO Skill by Ian Nuttall: next docs",
+          "https://seoskill.dev/docs/next",
+          "Inform brand-claim verification boundaries and lawful owned-site factual corrections.",
+          "Public guide inspected 2026-12-06 UTC",
+          "SEO Skill / Ian Nuttall. Original procedural guidance only; no hosted platform features included."
+        ],
+        [
+          4,
+          "SEO Skill by Ian Nuttall (reviewed repository)",
+          "https://github.com/iannuttall/seo/blob/534d90eb9f90fa954153c1c0031bb30293aff04f/skills/seo/SKILL.md",
+          "Record historical repository version reviewed for citation-lineage and answer-audit scope boundaries.",
+          "Reviewed historical version; version reviewed on 2026-12-06",
+          "SEO Skill / Ian Nuttall (Apache-2.0). No source implementation copied."
+        ],
+        [
+          5,
+          "DataForSEO TypeScript client",
+          "https://github.com/DataForSEO/TypeScriptClient",
+          "Clarify boundary between provider AI-answer/mention exports and verbatim claim-support verification.",
+          "Public repo inspected 2026-12-06 UTC (reviewed without a fixed revision)",
+          "DataForSEO TypeScriptClient (MIT). Cited as external reference; no SDK fork, API access or billing integration included."
+        ]
+      ],
+      "widths": [
+        7,
+        37,
+        64,
+        68,
+        30,
+        72
+      ]
+    }
+  ]
+}

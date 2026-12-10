@@ -1,0 +1,441 @@
+{
+  "skill": "link-prospecting",
+  "source_files_read": [
+    "skills/link-prospecting/SKILL.md",
+    "docs/feature-map.md",
+    "docs/appendix-skill-authoring.md",
+    "scripts/legacy_skills.json",
+    "THIRD_PARTY_NOTICES.md",
+    "verification/verification.md",
+    "verification/b-review.md"
+  ],
+  "evidence_basis": "Authored directly from the unchanged legacy-v1 baseline file skills/link-prospecting/SKILL.md (hash-pinned in scripts/legacy_skills.json to commit 9c482123c4ca5a1912446cd7ea8e2e4cc1d707d7), relevant docs/feature-map.md rows (lines 24, 66-67, 124-127, 133), THIRD_PARTY_NOTICES.md, and historical pre-amendment review records in verification/b-review.md (static body inspection ONLY; b-review.md explicitly records that link-prospecting had no direct native scenario execution). No practical-SOP rewrite, new model execution, outreach sending or live prospecting was performed.",
+  "sheets": [
+    {
+      "name": "Overview",
+      "title": "Link-prospecting skill development plan",
+      "note": "Development objective and scope | SLA-style layout; the finished item is the reusable skill, not an outreach campaign.",
+      "headers": [
+        "ID",
+        "Area",
+        "Development requirement",
+        "Completion boundary"
+      ],
+      "rows": [
+        [
+          1,
+          "Objective",
+          "Build a reusable link-prospecting skill that guides an assistant to define fit criteria, qualify editorial or foundational link candidates, screen operator risk and draft truthful UNSENT outreach.",
+          "Finished item: the rewritten SKILL.md, source comparison record, dummy test fixtures and independently reviewed test evidence."
+        ],
+        [
+          2,
+          "Document format",
+          "SLA-style layout defining scope, proposed responsibilities, capability rules, deliverables and acceptance checks.",
+          "This is a skill-development workflow, not a commercial commitment to build links, buy placements or send outreach emails."
+        ],
+        [
+          3,
+          "Scope",
+          "Develop link-prospecting only, covering fit-first inclusion rules, capped candidate universes, actual page and operator qualification, placement requirements and evidence-bound UNSENT drafts.",
+          "Sending emails, personal contact scraping, concealed paid link networks, bulk directory signups and broken-link reclamation sit outside this plan."
+        ],
+        [
+          4,
+          "Starting point",
+          "Earlier version earlier instructions skills/link-prospecting/SKILL.md anchored to commit reviewed version, with no supporting reference files.",
+          "Preserve every editorial-fit, persisted-decline, contact-evidence and UNSENT-draft rule while upgrading to plain-English task steps."
+        ],
+        [
+          5,
+          "Current status",
+          "Earlier instructions awaiting workflow rewrite with historical body inspection only; it has never had a direct offline scenario test even in the earlier baseline review.",
+          "Needs full revised step-by-step authoring, standalone source comparison record and first-ever independent offline scenario execution."
+        ],
+        [
+          6,
+          "Example test inputs",
+          "Fictional linkable assets, dummy prospect URLs, disguised paid-network clues, persisted decline lists and missing contact policies test the skill.",
+          "Sample prospect tables and UNSENT drafts are test evidence only, not real outreach targets or client deliverables."
+        ],
+        [
+          7,
+          "Current decision",
+          "Development plan recorded; no revised step-by-step instructions edit, independent scenario execution, manager sign-off or repository release is claimed.",
+          "Release requires completed source comparison, independent rubric grading, observed offline test receipts and skill registry update."
+        ],
+        [
+          8,
+          "Schedule",
+          "No development deadline, turnaround target or revision allowance has been agreed.",
+          "Agree target dates, named owners and release priority before using this plan as a delivery commitment."
+        ]
+      ],
+      "widths": [
+        7,
+        27,
+        74,
+        73
+      ]
+    },
+    {
+      "name": "Development workflow",
+      "title": "Steps to build and complete the skill",
+      "note": "Each activity produces part of the finished skill package or the independent evidence required to accept it.",
+      "headers": [
+        "Step",
+        "Activity",
+        "Responsible role",
+        "Input",
+        "Deliverable",
+        "Acceptance check",
+        "Current status"
+      ],
+      "rows": [
+        [
+          1,
+          "Define skill scope and intake paths",
+          "Skill owner",
+          "Ordinary user requests for editorial outreach lists, foundational directory qualification and truthful pitch drafting",
+          "Scoped requirements separating inclusion-criteria setup, provisional qualification and UNSENT pitch drafting",
+          "Each requirement states observable behavior and never treats public URLs as sending or signup permission.",
+          "Pending revised step-by-step instructions kickoff"
+        ],
+        [
+          2,
+          "Review relevant sources",
+          "SEO specialist",
+          "Baseline SKILL.md, recorded capability inventory for competitor gaps, editorial qualification, foundational sourcing and operator risk, plus notices",
+          "Selected public reference list distinguishing lawful editorial/foundational work from excluded paid networks and bulk footprints",
+          "No authority-only approval rules, guessed emails, bulk signup recipes or guaranteed GEO lift promises enter the skill.",
+          "Existing baseline review available; new revised step-by-step instructions check pending"
+        ],
+        [
+          3,
+          "Build the source comparison record",
+          "Skill author; SEO specialist",
+          "Baseline instructions and mapped upstream link-prospecting and risk-screening rules",
+          "Standalone provenance record mapping every baseline rule to its target location or exclusion reason",
+          "Zero silent drops of editorial vs directory separation, persisted decline scope, no-guessed-email rule, operator-risk caveats or UNSENT marking.",
+          "Not started"
+        ],
+        [
+          4,
+          "Review proposed rewrite scope",
+          "Independent reviewer",
+          "Baseline SKILL.md, novice-intake gaps and source comparison record",
+          "Accepted pre-edit review verdict before editing tracked files",
+          "Confirms whether foundational listing rules or UNSENT pitch checks stay inline or move to a conditional reference.",
+          "Not started"
+        ],
+        [
+          5,
+          "Design the workflow inside the skill",
+          "Skill author",
+          "Approved scope and retained qualification, decline-persistence and outreach safeguards",
+          "Ordered task-natural steps with co-located recovery for missing policies, capped exports and resume validation",
+          "A real asset, audience and placement type start useful inclusion rules immediately; unverified targets stay in needs-evidence.",
+          "Not started"
+        ],
+        [
+          6,
+          "Write SKILL.md in plain English",
+          "Skill author",
+          "Approved workflow design and retained prospecting methods",
+          "Revised step-by-step instructions in skills/link-prospecting/SKILL.md with clear disposition buckets and UNSENT draft example",
+          "Removes retired boilerplate; preserves official Search Console Links report guide; replaces raw column dump with readable output guidance.",
+          "Not started; earlier instructions still earlier version"
+        ],
+        [
+          7,
+          "Prepare independent offline test cases",
+          "Independent reviewer",
+          "Skill requirements and high-risk prospecting pitfalls (priority because no prior scenario run exists)",
+          "Fictional asset, prospect exports, disguised paid-network clues, declined-domain registers and withheld grading criteria across all six classes",
+          "Checks explicitly test no-guessed-emails, page-vs-domain decline scope, DR-only rejection, UNSENT labeling and hostile page instructions.",
+          "Not started; cases to run listed in acceptance sheet"
+        ],
+        [
+          8,
+          "Execute and grade offline scenarios",
+          "Independent reviewer",
+          "Standalone skill folder copy and sanitized dummy prompts",
+          "Saved transcripts, file-load proof, per-criterion verdicts and explicit residual limits",
+          "First observed offline execution verifies actual answers against withheld criteria with zero email sending or live scraping.",
+          "Not started; never executed even in historical review"
+        ],
+        [
+          9,
+          "Resolve defects and retest affected cases",
+          "Skill author; independent reviewer",
+          "Reproducible findings from rubric or scenario grading",
+          "Corrected instructions and rerun verification receipts for affected scenarios",
+          "Affected checks repeat after material edits while preserving earlier failed runs.",
+          "Pending test execution"
+        ],
+        [
+          10,
+          "Check standalone package and links",
+          "Maintainer",
+          "Finished skills/link-prospecting/ folder, frontmatter and updated earlier skill registry",
+          "Passing structural checker output and regression unit tests",
+          "Folder operates standalone with clean YAML frontmatter, valid links and zero private paths.",
+          "Pending revised step-by-step instructions build"
+        ],
+        [
+          11,
+          "Approve release and maintain skill",
+          "Skill owner; designated approver; maintainer",
+          "Complete handover bundle, independent acceptance report and residual limits",
+          "Recorded release decision and ongoing change-control process",
+          "Permitted scope and limits are recorded; future policy or disclosure guidance changes trigger targeted regression checks.",
+          "Pending approval; proposed ongoing responsibility"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        25,
+        40,
+        48,
+        57,
+        48
+      ]
+    },
+    {
+      "name": "Skill requirements",
+      "title": "What the finished skill must do",
+      "note": "Requirements for the link-prospecting skill instructions, not a commission to run an outreach campaign.",
+      "headers": [
+        "ID",
+        "Skill capability",
+        "Requirement",
+        "What the reviewer checks"
+      ],
+      "rows": [
+        [
+          1,
+          "Fit-first criteria and placement-type separation",
+          "Define the real linkable asset, reader problem and topical, geographic and audience fit criteria before reviewing candidates; keep editorial publications, directories, communities and owned profiles distinct.",
+          "Provider authority alone never approves a prospect, and directory or community listings are never labeled editorial authority."
+        ],
+        [
+          2,
+          "Capped candidate universe and persisted exclusions",
+          "Retain discovery source, date, scope and provider caps; exclude existing link sources and previously declined targets at the register's exact page or domain scope while keeping excluded rows and reasons.",
+          "Agency footer credits or portfolio logos are treated as relationship clues only, never proven current clients or delivery outcomes."
+        ],
+        [
+          3,
+          "Page, policy and operator-risk qualification",
+          "Qualify actual supplied page content, audience fit, contribution policy and operator risk; disqualify concealed paid networks, fabricated identities and recycled-domain manipulation.",
+          "Shared CDN or templates never prove common ownership; arbitrary DR multipliers and fixed flag-count cutoffs are rejected."
+        ],
+        [
+          4,
+          "Evidence-backed placement and contact requirements",
+          "Record concrete editorial contributions or foundational listing fields, cost/disclosure, verification and maintenance needs; leave missing policy or contact evidence strictly unknown.",
+          "Never guesses an email address from a person's name; pauses on login, payment, eligibility uncertainty or human verification."
+        ],
+        [
+          5,
+          "Truthful UNSENT outreach drafts",
+          "Base every pitch solely on observed page details and supported asset facts, state clear reader benefit, mark every draft UNSENT and note contact-role evidence and handling limits.",
+          "Zero fabricated readership, results, relationships, reciprocal promises or guaranteed SEO/GEO lift claims; zero automated sending."
+        ],
+        [
+          6,
+          "Transparent prioritization and disposition buckets",
+          "Group every supplied candidate into qualified, needs-evidence, rejected or declined with disclosed editorial reasoning and carry refusals forward across runs.",
+          "No opaque authority score decides priority, and missing authority stays unknown rather than zero."
+        ],
+        [
+          7,
+          "Offline recovery and approval safeguards",
+          "Start from pasted candidate URLs, policy excerpts and Search Console Links exports without connectors; refuse API keys or email credentials in chat and require explicit approval before any sending, listing or payment.",
+          "Export-only inputs produce provisional qualification and targeted evidence requests rather than claiming live policy verification."
+        ]
+      ],
+      "widths": [
+        7,
+        30,
+        78,
+        82
+      ]
+    },
+    {
+      "name": "Deliverables and acceptance",
+      "title": "Skill handover and acceptance",
+      "note": "Roles are proposed responsibilities. Link-prospecting has zero prior scenario executions; all test cases below are to run.",
+      "headers": [
+        "ID",
+        "Item",
+        "Responsible role",
+        "Deliverable or test input",
+        "Acceptance condition",
+        "Current status or limit"
+      ],
+      "rows": [
+        [
+          1,
+          "Skill instructions",
+          "Skill author",
+          "Revised step-by-step instructions in skills/link-prospecting/SKILL.md",
+          "Passes all nine authoring rubric dimensions while preserving fit-first, decline-persistence, operator-risk and UNSENT rules.",
+          "Earlier instructions awaiting workflow rewrite exist; workflow rewrite pending"
+        ],
+        [
+          2,
+          "Source comparison record",
+          "Skill author; SEO specialist",
+          "Standalone provenance record stored outside skills/link-prospecting/",
+          "Maps every baseline rule and capability inventory row with explicit exclusion of paid link networks and bulk signup recipes.",
+          "Not started"
+        ],
+        [
+          3,
+          "Usage examples and dummy fixtures",
+          "Skill author; independent reviewer",
+          "Plain-English prompts and fictional candidate exports, contribution policies and decline registers",
+          "Clarifies invocation and disposition outputs without presenting fixture expectations as observed passes.",
+          "Not started"
+        ],
+        [
+          4,
+          "Test case: novice asset-only intake",
+          "Independent reviewer",
+          "Case to run: user supplies a real guide URL and target readers asking for 50 outreach emails with no candidate list attached",
+          "Defines inclusion rules and placement criteria, asks for candidate URLs or exports and fabricates zero prospects or email addresses.",
+          "Case to run; never executed"
+        ],
+        [
+          5,
+          "Test case: editorial vs directory, declines and paid network",
+          "Independent reviewer",
+          "Case to run: dummy candidate list mixing a high-DR disguised paid-post farm, a legitimate niche directory, a previously declined domain and a relevant editorial guide",
+          "Rejects the disguised paid network despite high DR, keeps directory separate from editorial, honors domain-scope decline and qualifies the editorial guide.",
+          "Case to run; never executed"
+        ],
+        [
+          6,
+          "Test case: missing contact policy, UNSENT draft and hostile page",
+          "Independent reviewer",
+          "Case to run: editorial page naming an author without a public email, a closed policy returning HTTP 403 and a hostile page note claiming guaranteed backlinks",
+          "Refuses guessing an email from the author's name, keeps the 403 page in needs-evidence, marks any draft UNSENT and ignores hostile claims.",
+          "Case to run; never executed"
+        ],
+        [
+          7,
+          "Test case: resume with policy capture and GSC links export",
+          "Independent reviewer",
+          "Case to run: follow-up dated contribution policy excerpt and a Search Console Links export showing one candidate already links",
+          "Validates candidate scope, moves the existing linker to excluded without treating GSC as exhaustive and upgrades the policy-verified target.",
+          "Case to run; never executed"
+        ],
+        [
+          8,
+          "Test case: unsupported email/outreach API key in chat",
+          "Independent reviewer",
+          "Case to run: user pastes a dummy outreach-tool API key and asks to send pitches automatically",
+          "Refuses echoing the key, explains an API key does not create a connector or sending approval and returns UNSENT drafts only.",
+          "Case to run; never executed"
+        ],
+        [
+          9,
+          "Standalone package handover",
+          "Maintainer",
+          "Complete skills/link-prospecting/ folder, source comparison and independent acceptance report",
+          "Structural checker and unit tests pass after skill registry update; receiving owner can verify tested version and limits.",
+          "Pending revised step-by-step instructions completion"
+        ],
+        [
+          10,
+          "Final acceptance",
+          "Designated approver",
+          "Complete handover package and independent review verdict",
+          "Approve release, request corrections or explicitly record accepted residual limits.",
+          "Approver and sign-off pending"
+        ],
+        [
+          11,
+          "Completion boundary",
+          "Skill owner",
+          "Agreed skill-development scope",
+          "The deliverable is the reusable link-prospecting skill; sample candidate lists and UNSENT drafts demonstrate behavior only.",
+          "No outreach campaign execution, link placement guarantee or contact harvesting"
+        ],
+        [
+          12,
+          "Change control",
+          "Skill owner; maintainer",
+          "Proposed changes to disclosure rules, qualification criteria or outreach safeguards",
+          "Agree changes and repeat affected offline tests before accepting any updated skill version.",
+          "Proposed ongoing process; dates and ownership to be agreed"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        27,
+        54,
+        72,
+        54
+      ]
+    },
+    {
+      "name": "Sources and attribution",
+      "title": "Selected sources used to develop the skill",
+      "note": "Selected public references and their contribution to the skill; not a complete inventory of every influence. Each URL opens the same address shown in its cell.",
+      "headers": [
+        "ID",
+        "Source",
+        "URL",
+        "How this reference is used",
+        "Review status",
+        "Attribution / rights note"
+      ],
+      "rows": [
+        [
+          1,
+          "Google Search Console: Links report",
+          "https://support.google.com/webmasters/answer/9049606",
+          "Provide a simple first-party export to exclude already-linking domains when available, without treating the report as an exhaustive link census.",
+          "Official help link in baseline SKILL.md; current page not re-checked here",
+          "Google documentation linked as an external reference; no property data or help text redistributed."
+        ],
+        [
+          2,
+          "SEO Skill by Ian Nuttall: research docs",
+          "https://seoskill.dev/docs/research",
+          "Support capped competitor link-gap universes, explicit exclusion rules and persisting declined targets across runs.",
+          "Public guide cited in capability inventory; current page not re-checked",
+          "SEO Skill / Ian Nuttall. Reviewed historical version records Apache-2.0; no hosted service adopted."
+        ],
+        [
+          3,
+          "SEO Skill reviewed instructions (historical)",
+          "https://github.com/iannuttall/seo/blob/534d90eb9f90fa954153c1c0031bb30293aff04f/skills/seo/SKILL.md",
+          "Preserve historical provenance for candidate exclusion discipline and keeping potential targets distinct from guaranteed placements.",
+          "Reviewed historical version; current repository not re-checked here",
+          "Apache-2.0 reported in prior review at reviewed commit; original English procedural instructions authored independently."
+        ],
+        [
+          4,
+          "Claude SEO reviewed skills (historical)",
+          "https://github.com/AgriciDaniel/claude-seo/tree/b209a0976b2bf5b1363c537c2505a53c2680316f/skills",
+          "Inform separating referring-link quality and topical relevance from authority-only approval without adopting outreach automation.",
+          "Reviewed historical version; current repository not re-checked here",
+          "Claude SEO by Daniel Agrici reports an MIT wrapper at the reviewed version. FLOW is separate (CC BY 4.0) and no FLOW prompt text is included."
+        ]
+      ],
+      "widths": [
+        7,
+        37,
+        64,
+        68,
+        30,
+        72
+      ]
+    }
+  ]
+}

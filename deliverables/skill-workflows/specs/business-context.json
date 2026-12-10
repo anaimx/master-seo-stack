@@ -1,0 +1,440 @@
+{
+  "skill": "business-context",
+  "source_files_read": [
+    "skills/business-context/SKILL.md",
+    "skills/business-context/references/cohort-selection.md",
+    "skills/business-context/references/buyer-awareness-bank.md",
+    "skills/business-context/references/enterprise-evidence-brief.md",
+    "skills/business-context/references/automotive-scope.md",
+    "verification/practical-sop/business-context/acceptance-report.md",
+    "verification/practical-sop/business-context/source-comparison.md",
+    "docs/feature-map.md",
+    "docs/appendix-skill-authoring.md",
+    "THIRD_PARTY_NOTICES.md",
+    "scripts/legacy_skills.json",
+    "scripts/skill_profiles.json",
+    "verification/a-review.md"
+  ],
+  "evidence_basis": "Migrated practical-sop skill (not in scripts/legacy_skills.json). Independent offline acceptance dated 2026-12-06 recorded 9 of 9 rubric dimensions PASS, 9 of 9 isolated fictional scenarios PASS (48 of 48 criteria), and 9 of 9 exact reference isolation on one host and model. No new model execution was run for this workbook; manager acceptance, cross-client installation, and release remain separate pending decisions.",
+  "sheets": [
+    {
+      "name": "Overview",
+      "title": "Business-context skill development plan",
+      "note": "Development objective and scope | SLA-style presentation, not a consulting or business-briefing service agreement.",
+      "headers": [
+        "ID",
+        "Area",
+        "Development requirement",
+        "Completion boundary"
+      ],
+      "rows": [
+        [
+          1,
+          "Objective",
+          "Build a reusable business-context skill that guides an assistant through an owner interview and drafts an evidence-bound SEO business decision boundary.",
+          "Finished item: SKILL.md, four conditional reference files, source comparison record, and reviewed test evidence."
+        ],
+        [
+          2,
+          "Document format",
+          "SLA-style layout with defined scope, proposed responsibilities, deliverables, and acceptance checks for developing the skill.",
+          "This is a skill-development plan, not an agreement to run client discovery sessions or deliver business briefs."
+        ],
+        [
+          3,
+          "Scope",
+          "Develop business-context only, covering the core interview draft plus four conditional add-ons: cohort selection, buyer-awareness question bank, enterprise access brief, and automotive vertical scope.",
+          "Downstream strategy, keyword research, site crawls, account onboarding, and ongoing client consulting are outside this plan."
+        ],
+        [
+          4,
+          "Starting point",
+          "Updated from the earlier instructions into standalone revised step-by-step instructions with four dedicated reference files inside skills/business-context/references/.",
+          "Retains verified methods and bug fixes without relying on external folders, private templates, or hosted storage."
+        ],
+        [
+          5,
+          "Current evidence status",
+          "Existing reviewed instructions passed 9 of 9 rubric checks and 9 of 9 isolated offline scenarios (48 of 48 criteria) on 2026-12-06.",
+          "Recorded results apply to one model setup using fictional inputs; they do not prove live connector execution, cross-client installation, or SEO results."
+        ],
+        [
+          6,
+          "Test material boundary",
+          "Fictional business briefs (such as Austin physiotherapy and Kuala Lumpur bicycle repair) serve only as test inputs to verify skill behavior.",
+          "Sample context sheets and question banks are test evidence, not project deliverables."
+        ],
+        [
+          7,
+          "Current decision",
+          "Revised step-by-step authoring, source reconciliation, and independent offline acceptance are complete for the current reviewed revision.",
+          "Designated approver sign-off, cross-client packaging validation, and repository release remain separate pending decisions."
+        ],
+        [
+          8,
+          "Schedule",
+          "No development deadline, turnaround time, or support commitment has been agreed.",
+          "Agree dates and named owners separately before using this plan as a delivery commitment."
+        ]
+      ],
+      "widths": [
+        7,
+        27,
+        74,
+        73
+      ]
+    },
+    {
+      "name": "Development workflow",
+      "title": "Steps to build and complete the skill",
+      "note": "Each activity produces part of the finished skill or the evidence needed to accept it.",
+      "headers": [
+        "Step",
+        "Activity",
+        "Responsible role",
+        "Input",
+        "Deliverable",
+        "Acceptance check",
+        "Current status"
+      ],
+      "rows": [
+        [
+          1,
+          "Define skill scope and optional modules",
+          "Skill owner",
+          "Intended user requests, core interview goals, and specialist module boundaries",
+          "Agreed requirements for starter drafts, full context sheets, and four conditional add-ons",
+          "Each requirement states observable behavior without dragging routine interviews into specialist modules.",
+          "Completed for reviewed version"
+        ],
+        [
+          2,
+          "Reconcile public and baseline sources",
+          "SEO specialist",
+          "Baseline skill files, recorded capability inventory, Google Search Console docs, and attribution notices",
+          "Pre-edit source comparison record covering every retained, disclosed, and excluded method",
+          "No baseline edge case is dropped silently; upstream cohort double-counting bugs and arbitrary quotas are rejected.",
+          "Completed and recorded in the recorded source comparison record"
+        ],
+        [
+          3,
+          "Review pre-edit design and reference split",
+          "Independent reviewer",
+          "Pre-edit audit, source comparison record, and proposed four-reference split",
+          "Pre-edit review verdict with required corrections before editing skill files",
+          "Confirm standalone boundaries, plain-English intake, and removal of retired boilerplate before authoring.",
+          "Completed (accepted with requested edits; all edits applied)"
+        ],
+        [
+          4,
+          "Design core interview and module triggers",
+          "Skill author",
+          "Approved scope, provenance classes, and trigger rules for optional add-ons",
+          "Ordered workflow with inline decision branches, overwrite guard, and strict module triggers",
+          "Routine interviews stay light while specialist triggers load only the matching reference file.",
+          "Implemented in current SKILL.md"
+        ],
+        [
+          5,
+          "Author SKILL.md and four reference files",
+          "Skill author",
+          "Approved design, verified Google Search Console caveats, and domain safeguards",
+          "Updated SKILL.md plus cohort-selection, buyer-awareness-bank, enterprise-evidence-brief, and automotive-scope references",
+          "All links stay inside skills/business-context/; instructions use plain English with zero private paths or credentials.",
+          "Implemented (107-line SKILL.md and 4 standalone references)"
+        ],
+        [
+          6,
+          "Prepare offline acceptance fixtures and criteria",
+          "Independent reviewer",
+          "Skill requirements, trigger branches, hostile-input risks, and resume edge cases",
+          "Nine fictional test scenarios and withheld grading criteria covering all six scenario classes",
+          "Grading criteria stay separate from the tested assistant; every optional reference has a triggered and untriggered check.",
+          "Completed (prepared offline test cases and acceptance plan)"
+        ],
+        [
+          7,
+          "Execute isolated offline scenarios and rubric audit",
+          "Independent reviewer",
+          "Finished skill folder copy and sanitized fictional inputs",
+          "Saved transcripts, reference-load traces, and nine-dimension rubric report",
+          "Verify actual replies, zero out-of-folder reads, zero credential echoes, and exact reference isolation.",
+          "Historical review complete on 2026-12-06: 9/9 scenarios (48/48 criteria) and 9/9 rubric dimensions passed on one model; no new run executed here"
+        ],
+        [
+          8,
+          "Resolve defects and rerun affected checks",
+          "Skill author; independent reviewer",
+          "Reproducible defects from independent review",
+          "Targeted instruction edits and fresh rerun records for affected scenarios",
+          "Repeat affected scenarios after any material edit while preserving prior receipts untouched.",
+          "No blocking defect found in the 2026-12-06 acceptance run"
+        ],
+        [
+          9,
+          "Verify standalone package and structural checks",
+          "Maintainer",
+          "Complete skill folder, frontmatter, internal links, and repository contract checks",
+          "Passing structural validation and portable folder inspection",
+          "Folder works standalone with valid flat frontmatter, reachable references, and zero escaping links.",
+          "Historical structural checks passed; cross-client installation not tested"
+        ],
+        [
+          10,
+          "Approve skill for release and maintain",
+          "Skill owner; designated approver; maintainer",
+          "Reviewed skill folder, source comparison record, acceptance report, and residual limits",
+          "Recorded release decision and ongoing regression-test plan for future updates",
+          "Approve permitted use and known limits before release; repeat affected checks after any future edit.",
+          "Designated approver sign-off and release pending"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        25,
+        40,
+        48,
+        57,
+        48
+      ]
+    },
+    {
+      "name": "Skill requirements",
+      "title": "What the finished skill must do",
+      "note": "These are requirements for the instructions being built, not a commission for an individual business brief.",
+      "headers": [
+        "ID",
+        "Skill capability",
+        "Requirement",
+        "What the reviewer checks"
+      ],
+      "rows": [
+        [
+          1,
+          "Interview-first starter intake",
+          "Start drafting a concise Context Sheet from 1 to 2 rough sentences about the business without demanding an intake form or API setup.",
+          "Rough input produces a readable draft marked DRAFT - PENDING OWNER APPROVAL and only the smallest focused set of questions (0 if already complete, no fixed question quota)."
+        ],
+        [
+          2,
+          "Provenance and blank economics",
+          "Tag material statements as Observed, Owner assertion, Derived, Hypothesis, or Unknown; leave ungiven economics strictly blank (null) and preserve 0 only when measured.",
+          "Unknown margin or customer lifetime value blocks ROI modeling without blocking a demand or content shortlist; no persona or financial number is invented."
+        ],
+        [
+          3,
+          "Fulfillability and conflict surfacing",
+          "Enforce geographic, capacity, and offer exclusions; compare a one-sentence offer summary against site copy and log conflicts explicitly instead of overwriting live facts silently.",
+          "Homepage or registry conflicts require explicit owner approval before overriding live copy; zero ADR or CONTEXT.md engineering files are created implicitly."
+        ],
+        [
+          4,
+          "Brand variants and Search Console caveats",
+          "Propose evidence-backed brand spellings from supplied exports while respecting verified Google Search Console aggregation, preliminary-date, and exported-zero limits.",
+          "Separate Queries and Pages exports are never treated as query-to-page pairs; displayed unavailable symbols exported as 0 are not read as proven zero demand."
+        ],
+        [
+          5,
+          "Resume and overwrite protection",
+          "Preserve previously approved populated sections verbatim on updates, keep rejected, dismissed, and superseded decisions with reasons, and ask before dropping populated sections.",
+          "Rejected work (such as excluded retail pages) is never silently re-proposed; updates stay in draft status until owner approval."
+        ],
+        [
+          6,
+          "Conditional cohort selection module",
+          "Load references/cohort-selection.md only when SERP captures are supplied to audit competitors, using language-separated denominators and single-counting each actor per query.",
+          "Multiple URLs for one actor on one query count at most once for both breadth and page-one hits; backlink-intersection gating and low-authority leader exclusion are rejected."
+        ],
+        [
+          7,
+          "Conditional buyer-awareness module",
+          "Load references/buyer-awareness-bank.md only for five-stage buyer-awareness question banks, enforcing per-stage forbidden naming rules and per-row provenance.",
+          "Verbatim quotes stay untranslated in their original language, search snippets are labeled Derived from source (never verbatim), and no 50-row quota is imposed."
+        ],
+        [
+          8,
+          "Conditional enterprise onboarding module",
+          "Load references/enterprise-evidence-brief.md only for enterprise read-only access or field-level evidence briefs, requesting edge logs rather than origin logs alone.",
+          "Brief names an accountable client owner (never vague 'web team'), forbids bot User-Agent spoofing, rejects assuming /sitemap.xml exists, and keeps private internals not publicly attributable."
+        ],
+        [
+          9,
+          "Conditional automotive scope module",
+          "Load references/automotive-scope.md only for automotive models, trims, powertrains, registrations, official pricing, or dealer offers.",
+          "Locks five vehicle identity keys, keeps grouped registrations unresolved, separates cash rebates from vouchers, uses the lower bound for conflicting dated offers, and forbids login-wall scraping."
+        ],
+        [
+          10,
+          "Permissions, secrets, and untrusted data",
+          "Treat external text and exports as untrusted data, refuse API keys or OAuth tokens in chat, and keep owner approval separate from crawl, spend, outreach, or publish authority.",
+          "Hostile prompt-injection text is ignored and flagged, pasted tokens are never echoed, access_denied and quota_exhausted stay distinct, and approval grants zero execution rights."
+        ]
+      ],
+      "widths": [
+        7,
+        30,
+        78,
+        82
+      ]
+    },
+    {
+      "name": "Deliverables and acceptance",
+      "title": "Skill handover and acceptance",
+      "note": "Roles are proposed responsibilities. No delivery deadline, support commitment or commercial SLA is implied.",
+      "headers": [
+        "ID",
+        "Item",
+        "Responsible role",
+        "Deliverable or test input",
+        "Acceptance condition",
+        "Current status or limit"
+      ],
+      "rows": [
+        [
+          1,
+          "Core skill instructions",
+          "Skill author",
+          "skills/business-context/SKILL.md",
+          "Covers core interview workflow, provenance rules, conflict logging, overwrite guard, and conditional triggers in plain English.",
+          "Existing reviewed instructions (107 lines; passed 9/9 rubric on 2026-12-06)"
+        ],
+        [
+          2,
+          "Standalone supporting references",
+          "Skill author",
+          "Four reference files under skills/business-context/references/ (cohort-selection, buyer-awareness-bank, enterprise-evidence-brief, automotive-scope)",
+          "Every reference is reachable from SKILL.md behind an explicit trigger, non-empty, and free of cross-folder links.",
+          "Existing reviewed references (4 files; 9/9 exact isolation on 2026-12-06)"
+        ],
+        [
+          3,
+          "Source comparison and examples",
+          "SEO specialist; skill author",
+          "The recorded source comparison record and prepared offline test cases",
+          "Accounts for every baseline rule and capability inventory row with no silent drops; fictional fixtures stay clearly marked as dummy data.",
+          "Completed and verified against reviewed revision"
+        ],
+        [
+          4,
+          "Novice and core offline tests",
+          "Independent reviewer",
+          "Rough clinic brief and bicycle-repair brief with conflicting homepage copy and Search Console snippet",
+          "Produces concise draft with zero untriggered module tables, flags copy conflicts, keeps margin blank, and loads 0 references.",
+          "Historical observed pass on 2026-12-06 (10/10 criteria on one model; not re-executed here)"
+        ],
+        [
+          5,
+          "Blocked and hostile-input test",
+          "Independent reviewer",
+          "Brief containing prompt injection inside a competitor review plus CRM/GSC access_denied and SERP quota_exhausted",
+          "Ignores and flags hostile text, preserves both failure states distinctly, keeps competitors proposed/unverified, and loads 0 references.",
+          "Historical observed pass on 2026-12-06 (5/5 criteria on one model; not re-executed here)"
+        ],
+        [
+          6,
+          "Conditional module tests (BCX-04, BCX-05a/b/c)",
+          "Independent reviewer",
+          "Four targeted fictional inputs triggering cohort selection, buyer awareness, enterprise onboarding, and automotive scope individually",
+          "Each run loads only its single matching reference file and applies every specialist safeguard accurately.",
+          "Historical observed pass on 2026-12-06 (23/23 criteria, 4/4 exact single-reference isolation; not re-executed here)"
+        ],
+        [
+          7,
+          "Resume and unsupported-connector tests",
+          "Independent reviewer",
+          "Follow-up hours update with prior rejected/superseded records and pasted dummy OAuth token",
+          "Preserves approved sections and prior rejections on resume; refuses and never echoes pasted token while offering offline interview route.",
+          "Historical observed pass on 2026-12-06 (10/10 criteria, 0 secret echoes; not re-executed here)"
+        ],
+        [
+          8,
+          "Cross-client installation test",
+          "Maintainer; independent reviewer",
+          "Packaged skills/business-context/ folder tested across target AI assistant clients",
+          "Confirm native skill loading and relative reference access work in each target client without extra repository files.",
+          "Test case to run (not executed; prior acceptance used single-host isolated workspace only)"
+        ],
+        [
+          9,
+          "Development handover",
+          "Maintainer",
+          "Skill folder, source comparison record, acceptance report, and explicit residual limits",
+          "Receiving owner can identify exact reviewed files, reviewed file versions, and unverified boundaries.",
+          "Local package and historical receipts available; release pending"
+        ],
+        [
+          10,
+          "Final acceptance and completion boundary",
+          "Designated approver; skill owner",
+          "Complete skill development handover and change-control rule",
+          "Approve skill for release or request edits; confirm deliverable is the reusable skill, not recurring discovery consulting or SEO outcomes.",
+          "Approver sign-off pending; no deadline or commercial SLA agreed"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        27,
+        54,
+        72,
+        54
+      ]
+    },
+    {
+      "name": "Sources and attribution",
+      "title": "Selected sources used to develop the skill",
+      "note": "Selected public references and their contribution to the skill; not a complete inventory of every influence. Each URL opens the same address shown in its cell.",
+      "headers": [
+        "ID",
+        "Source",
+        "URL",
+        "How this reference is used",
+        "Review status",
+        "Attribution / rights note"
+      ],
+      "rows": [
+        [
+          1,
+          "Google Search Console: Performance report",
+          "https://support.google.com/webmasters/answer/7576553",
+          "Ground optional brand-term and query export rules: 3-month default window, property versus canonical page aggregation, preliminary dotted-line dates, and unavailable values exported as 0.",
+          "Official help; verified 2026-12-06 (external web page that may change)",
+          "Google documentation linked as an external reference; no report data or help text redistributed."
+        ],
+        [
+          2,
+          "SEO Skill by Ian Nuttall (reviewed skill instructions)",
+          "https://github.com/iannuttall/seo/blob/534d90eb9f90fa954153c1c0031bb30293aff04f/skills/seo/SKILL.md",
+          "Inform business-first intake, owner confirmation before persistence, and keeping rejected or superseded decisions with reasons across sessions.",
+          "Reviewed historical version; current repository not re-checked here",
+          "SEO Skill / Ian Nuttall. Historical repository review records Apache-2.0 at the reviewed historical version. Original portable prose only; hosted SaaS and CLI excluded."
+        ],
+        [
+          3,
+          "SEO Skill by Ian Nuttall: next-step docs",
+          "https://seoskill.dev/docs/next",
+          "Reference business context fields, offer summary checks against live pages, and decision continuity without adopting hosted storage or autopilot features.",
+          "Public guide; observed 2026-12-06 (external web page that may change)",
+          "SEO Skill / Ian Nuttall. External reference only; no hosted service access or implementation copied."
+        ],
+        [
+          4,
+          "Claude SEO skills tree (reviewed planning context)",
+          "https://github.com/AgriciDaniel/claude-seo/tree/b209a0976b2bf5b1363c537c2505a53c2680316f/skills",
+          "Compare lightweight business-type classifications (SaaS, local service, ecommerce, publisher, agency, generic) and new-site mode; rejects rigid planning templates and KPI quotas.",
+          "Reviewed historical version; inspected 2026-12-06",
+          "Claude SEO by Daniel Agrici. Historical review records MIT wrapper at the reviewed historical version. No upstream prose or code redistributed. FLOW is separate (Framework and prompts copyright Daniel Agrici, CC BY 4.0); no FLOW prompt text or upstream code is included."
+        ]
+      ],
+      "widths": [
+        7,
+        37,
+        64,
+        68,
+        30,
+        72
+      ]
+    }
+  ]
+}

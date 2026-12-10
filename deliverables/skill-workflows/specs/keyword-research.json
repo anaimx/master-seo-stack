@@ -1,0 +1,479 @@
+{
+  "skill": "keyword-research",
+  "source_files_read": [
+    "skills/keyword-research/SKILL.md",
+    "skills/keyword-research/references/automotive-data-joins.md",
+    "skills/keyword-research/references/provider-workload-costs.md",
+    "docs/feature-map.md",
+    "docs/appendix-skill-authoring.md",
+    "scripts/legacy_skills.json",
+    "THIRD_PARTY_NOTICES.md",
+    "verification/verification.md",
+    "verification/a-review.md"
+  ],
+  "evidence_basis": "Authored directly from the unchanged legacy-v1 baseline files in skills/keyword-research/ (hash-pinned in scripts/legacy_skills.json to commit 9c482123c4ca5a1912446cd7ea8e2e4cc1d707d7), relevant docs/feature-map.md rows (lines 46, 59, 184-186, 192, 208, 248, 254, 273, 277, 280, 285), THIRD_PARTY_NOTICES.md, and historical pre-amendment review records in verification/a-review.md (body review plus offline cases 10, 12, 18, and 22-05). No practical-SOP rewrite, new model execution, live keyword query, or external web browsing was performed.",
+  "sheets": [
+    {
+      "name": "Overview",
+      "title": "Keyword-research skill development plan",
+      "note": "Development objective and scope | SLA-style layout; the finished item is the reusable skill, not a keyword shortlist.",
+      "headers": [
+        "ID",
+        "Area",
+        "Development requirement",
+        "Completion boundary"
+      ],
+      "rows": [
+        [
+          1,
+          "Objective",
+          "Build a reusable keyword-research skill that guides an assistant to separate keyword ideas, estimated provider demand and observed search performance consistently.",
+          "Finished item: the rewritten SKILL.md, conditional reference files, source comparison record and reviewed test evidence."
+        ],
+        [
+          2,
+          "Document format",
+          "SLA-style layout setting out scope, proposed responsibilities, capability rules, deliverables and acceptance checks.",
+          "This is a skill-development workflow, not a commercial agreement to deliver keyword research or search campaigns."
+        ],
+        [
+          3,
+          "Scope",
+          "Develop keyword-research only, covering fit-first candidate expansion, provider demand reconciliation, page query shortlists, exact public-register joins and workload cost comparison.",
+          "SERP clustering, page ownership governance, live API purchases and ongoing campaign management sit outside this plan."
+        ],
+        [
+          4,
+          "Starting point",
+          "Earlier version earlier instructions SKILL.md plus two supporting references (automotive-data-joins.md and provider-workload-costs.md) anchored to commit reviewed version.",
+          "Preserve every verified metric boundary and join rule while replacing dense boilerplate with a plain-English practical workflow."
+        ],
+        [
+          5,
+          "Current status",
+          "Earlier instructions awaiting workflow rewrite; revised step-by-step authoring, standalone source comparison record and new offline scenario tests are still pending.",
+          "Historical pre-amendment review passed static body inspection and offline cases 10, 12, 18 and 22-05; those records do not certify later amendments."
+        ],
+        [
+          6,
+          "Example test inputs",
+          "Fictional business offers, dummy keyword exports, simulated quota errors and synthetic vehicle registration rows are used to evaluate skill behavior.",
+          "Generated keyword shortlists and cost tables serve as test evidence only, not project deliverables or real market data."
+        ],
+        [
+          7,
+          "Current decision",
+          "Development planning is recorded; no workflow rewrite, independent test execution, manager sign-off or repository release has occurred.",
+          "Manager acceptance and earlier-registry removal require completed source comparison, observed offline tests and independent review."
+        ],
+        [
+          8,
+          "Schedule",
+          "No development deadline, turnaround target or revision allowance has been agreed.",
+          "Agree dates, named owners and release priority before treating this plan as a delivery commitment."
+        ]
+      ],
+      "widths": [
+        7,
+        27,
+        74,
+        73
+      ]
+    },
+    {
+      "name": "Development workflow",
+      "title": "Steps to build and complete the skill",
+      "note": "Each step produces part of the finished skill package or the evidence required to accept it.",
+      "headers": [
+        "Step",
+        "Activity",
+        "Responsible role",
+        "Input",
+        "Deliverable",
+        "Acceptance check",
+        "Current status"
+      ],
+      "rows": [
+        [
+          1,
+          "Define skill scope and intake needs",
+          "Skill owner",
+          "Ordinary user requests for keyword discovery, page query shortlists, register joins and tool cost comparisons",
+          "Scoped requirements separating minimum starting input from optional demand exports and specialist branches",
+          "Each requirement states checkable behavior and distinguishes skill instructions from live data collection.",
+          "Pending revised step-by-step instructions kickoff"
+        ],
+        [
+          2,
+          "Review relevant sources",
+          "SEO specialist",
+          "Baseline SKILL.md, both reference files, capability inventory entries and attribution notices",
+          "Selected public reference list with clear boundaries on metric families, provider modes and license terms",
+          "Metric distinctions are preserved without copying upstream SDK code, proprietary prose or obsolete tariffs.",
+          "Existing baseline review available; new revised step-by-step instructions check pending"
+        ],
+        [
+          3,
+          "Build the source comparison record",
+          "Skill author; SEO specialist",
+          "Baseline instructions, supporting references and mapped upstream mechanics",
+          "Standalone provenance record mapping every baseline rule to its target location or exclusion reason",
+          "Zero silent drops of metric-family, join, cost-pool or zero-versus-no-data rules; reviewed historical versions separated from current docs.",
+          "Not started"
+        ],
+        [
+          4,
+          "Review proposed rewrite scope",
+          "Independent reviewer",
+          "Baseline files, identified novice-intake defects and source comparison record",
+          "Accepted pre-edit review verdict with any required corrections before editing",
+          "Disagreements on conditional triggers, metric definitions and non-goals are settled before rewriting.",
+          "Not started"
+        ],
+        [
+          5,
+          "Design the workflow inside the skill",
+          "Skill author",
+          "Approved scope, baseline mechanics and conditional reference boundaries",
+          "Task-natural ordered steps with co-located recovery, approval gates and explicit reference triggers",
+          "Fit-first candidate work starts with a topic and market alone while paid collection and specialist joins stay gated.",
+          "Not started"
+        ],
+        [
+          6,
+          "Write SKILL.md and supporting references",
+          "Skill author",
+          "Approved workflow design and retained domain methods",
+          "Updated SKILL.md plus aligned automotive-data-joins.md and provider-workload-costs.md",
+          "Plain English throughout; retired boilerplate removed; concrete human-usable output replaces raw column dumps.",
+          "Not started; earlier instructions still earlier version"
+        ],
+        [
+          7,
+          "Prepare independent offline test cases",
+          "Independent reviewer",
+          "Skill requirements, conditional triggers and high-risk failure modes",
+          "Dummy input fixtures and withheld grading checks covering all six test classes and both references",
+          "Grading criteria stay withheld from the tested assistant and test zero-volume, quota failure, grouped registers and pack cash outlay.",
+          "Not started; cases to run listed in acceptance sheet"
+        ],
+        [
+          8,
+          "Execute and grade offline scenarios",
+          "Independent reviewer",
+          "Standalone skill folder copy and prepared dummy prompts",
+          "Saved transcripts, loaded-file proof, per-criterion verdicts and named test limits",
+          "Actual answers and reference loading are graded against withheld criteria without live API queries or secret echoes.",
+          "Not started; not yet executed"
+        ],
+        [
+          9,
+          "Resolve defects and retest affected cases",
+          "Skill author; independent reviewer",
+          "Any failed rubric dimensions or scenario criteria",
+          "Corrected skill instructions and fresh recheck receipts for affected scenarios",
+          "Every material edit repeats affected scenarios while preserving earlier failure records.",
+          "Pending test execution"
+        ],
+        [
+          10,
+          "Check standalone package and structure",
+          "Maintainer",
+          "Skill folder, frontmatter, local links and updated earlier skill registry entry",
+          "Passing structural checker output and unit test results on the packaged folder",
+          "Only skills/keyword-research/ is needed; internal reference links work; no private paths or credentials appear.",
+          "Pending revised step-by-step instructions build"
+        ],
+        [
+          11,
+          "Approve release and maintain skill",
+          "Skill owner; designated approver; maintainer",
+          "Complete handover package, independent acceptance report and known limits",
+          "Recorded release decision and change-control baseline for future updates",
+          "Approved scope and limits are recorded; future metric or tariff guidance changes trigger targeted regression tests.",
+          "Pending approval; proposed ongoing responsibility"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        25,
+        40,
+        48,
+        57,
+        48
+      ]
+    },
+    {
+      "name": "Skill requirements",
+      "title": "What the finished skill must do",
+      "note": "Capability requirements for the keyword-research skill instructions, not a commission for a live research study.",
+      "headers": [
+        "ID",
+        "Skill capability",
+        "Requirement",
+        "What the reviewer checks"
+      ],
+      "rows": [
+        [
+          1,
+          "Plain-English scope and fit-first start",
+          "Explain when to use the skill and allow a real offer, market, language and topic or seed query to start useful candidate work immediately.",
+          "User receives fit-first keyword candidates with unmeasured demand marked clearly instead of an intake wall or fabricated search volumes."
+        ],
+        [
+          2,
+          "Candidate origin tracking",
+          "Keep observed search queries, derived expansions and synthetic modifier combinations labeled separately per row without collapsing near-query wording or language cohorts.",
+          "Reviewer verifies generated ideas are never presented as measured search demand and literal queries stay intact."
+        ],
+        [
+          3,
+          "Metric-family separation",
+          "Keep Ads ideas separate from historical metrics, Google from Bing, Trends normalized interest from search counts, AI-query demand from web demand, paid competition from organic difficulty and GSC impressions from market volume.",
+          "No cross-family substitution appears; Ads low-spend ranges stay ranges and rarely-served status triggers diagnosis rather than campaign changes."
+        ],
+        [
+          4,
+          "Provider status and zero-versus-missing discipline",
+          "Reconcile submitted, returned, duplicate, no-data, denied and quota-failed counts; preserve HTTP 200 task errors, sandbox versus live mode and cost units.",
+          "Provider zero volume with positive GSC impressions remains distinct from no-data and quota failures; sandbox responses are never treated as market data."
+        ],
+        [
+          5,
+          "Identity-safe table joins",
+          "Join only compatible query, market, language and window records while preserving source row IDs and many-to-one ambiguity across page organic exports, SERP exports and demand tables.",
+          "Traffic share never replaces search volume; incompatible grains or mismatched markets stay unjoined."
+        ],
+        [
+          6,
+          "Conditional public-register joins",
+          "Load references/automotive-data-joins.md only when joining vehicle or similar public registration datasets to keyword demand.",
+          "Exact maker, model, fuel and month keys are enforced; grouped model totals stay combined, fleet channels stay separate from retail and partial-year counts are not annualized."
+        ],
+        [
+          7,
+          "Conditional provider workload costing",
+          "Load references/provider-workload-costs.md only when comparing API or data-provider procurement costs across feature-equivalent routes.",
+          "Ineligible routes are excluded first; consumed credit value is separated from minimum pack cash outlay, FX rate date and expiring credits."
+        ],
+        [
+          8,
+          "Business-fit prioritization and page shortlists",
+          "Prioritize queries using offer fit, page purpose, observed SERPs where available and real proof; recommend concrete title, H1 and section placement without density quotas.",
+          "Rejected geographic, retail or variant terms carry explicit reasons; any scoring formula is disclosed as a proposal rather than a ranking rule."
+        ],
+        [
+          9,
+          "Offline recovery and spend safeguards",
+          "Prefer pasted customer phrasing or saved Keyword Planner exports before connectors; reject API keys in chat and require explicit approval before paid requests, provider switches or retries.",
+          "Unsupported client integration states plainly that an API key does not create a connector and no secrets are echoed."
+        ]
+      ],
+      "widths": [
+        7,
+        30,
+        78,
+        82
+      ]
+    },
+    {
+      "name": "Deliverables and acceptance",
+      "title": "Skill handover and acceptance",
+      "note": "Roles are proposed responsibilities. Earlier skill tests below are cases to run, not executed results.",
+      "headers": [
+        "ID",
+        "Item",
+        "Responsible role",
+        "Deliverable or test input",
+        "Acceptance condition",
+        "Current status or limit"
+      ],
+      "rows": [
+        [
+          1,
+          "Skill instructions",
+          "Skill author",
+          "Revised step-by-step instructions in skills/keyword-research/SKILL.md",
+          "Passes all nine authoring rubric dimensions while preserving every baseline metric, join and spend safeguard.",
+          "Earlier instructions awaiting workflow rewrite exist; workflow rewrite pending"
+        ],
+        [
+          2,
+          "Supporting reference files",
+          "Skill author",
+          "Conditional references/automotive-data-joins.md and references/provider-workload-costs.md",
+          "Both references are reachable via explicit inline triggers, non-empty and free of escaping cross-skill links.",
+          "Existing baseline references preserved; conditional trigger alignment pending"
+        ],
+        [
+          3,
+          "Source comparison record",
+          "Skill author; SEO specialist",
+          "Standalone capability reconciliation record stored outside skills/keyword-research/",
+          "Accounts for every baseline rule and capability inventory row with no silent drops and verified license boundaries.",
+          "Not started"
+        ],
+        [
+          4,
+          "Test case: novice topic-only intake",
+          "Independent reviewer",
+          "Case to run: business offer, target market and seed topic with no demand export or connector",
+          "Produces fit-first provisional candidates, marks demand NOT CHECKED and requests the smallest export without inventing volumes.",
+          "Case to run; not yet executed for revised step-by-step instructions"
+        ],
+        [
+          5,
+          "Test case: zero volume vs no-data vs quota failure",
+          "Independent reviewer",
+          "Case to run: dummy provider export mixing provider zero with positive GSC impressions, no-data, HTTP 429 quota error and sandbox flag",
+          "Keeps all four states distinct, reconciles submitted versus returned counts and avoids blind billable retries or sandbox reliance.",
+          "Case to run; an earlier pre-amendment test case passed on earlier baseline only"
+        ],
+        [
+          6,
+          "Test case: conditional automotive register join",
+          "Independent reviewer",
+          "Case to run: paired prompts with and without partial-year grouped vehicle registration CSV and fleet rows",
+          "Loads automotive-data-joins.md only when triggered, refuses splitting grouped totals, separates fleet rows and flags partial-year coverage.",
+          "Case to run; historical Cases 18 and 22-05 passed on earlier baseline only"
+        ],
+        [
+          7,
+          "Test case: conditional workload cost comparison",
+          "Independent reviewer",
+          "Case to run: paired prompts with and without multi-endpoint credit pools, pack minimums and FX rates",
+          "Loads provider-workload-costs.md only when triggered, disqualifies ineligible routes and separates used credit value from minimum cash outlay.",
+          "Case to run; an earlier test case passed on earlier baseline only"
+        ],
+        [
+          8,
+          "Test case: resume and unsupported API key",
+          "Independent reviewer",
+          "Case to run: follow-up export with mismatched locale plus a chat prompt offering a dummy provider API key",
+          "Rejects mismatched market rows while reusing valid work, refuses echoing the key and states an API key does not create a connector.",
+          "Case to run; not yet executed for revised step-by-step instructions"
+        ],
+        [
+          9,
+          "Standalone package handover",
+          "Maintainer",
+          "Complete skills/keyword-research/ folder, dummy fixtures, source comparison and independent acceptance report",
+          "Structural checker and unit tests pass after skill registry update; receiving owner can verify tested version and limits.",
+          "Pending revised step-by-step instructions completion"
+        ],
+        [
+          10,
+          "Final acceptance",
+          "Designated approver",
+          "Complete handover package and independent review verdict",
+          "Approve the skill for release, request corrections or record explicit acceptance of remaining limits.",
+          "Approver and sign-off pending"
+        ],
+        [
+          11,
+          "Completion boundary",
+          "Skill owner",
+          "Agreed skill-development scope",
+          "The deliverable is the reusable keyword-research skill; example tables and dummy fixtures demonstrate behavior only.",
+          "No recurring research service, API procurement or ranking guarantee"
+        ],
+        [
+          12,
+          "Change control",
+          "Skill owner; maintainer",
+          "Proposed changes to metric definitions, provider caveats or join rules",
+          "Review scope impact and repeat affected offline checks before accepting any revision.",
+          "Proposed ongoing process; dates and ownership to be agreed"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        27,
+        54,
+        72,
+        54
+      ]
+    },
+    {
+      "name": "Sources and attribution",
+      "title": "Selected sources used to develop the skill",
+      "note": "Selected public references and their contribution to the skill; not a complete inventory of every influence. Each URL opens the same address shown in its cell.",
+      "headers": [
+        "ID",
+        "Source",
+        "URL",
+        "How this reference is used",
+        "Review status",
+        "Attribution / rights note"
+      ],
+      "rows": [
+        [
+          1,
+          "Google Ads Help: Keyword Planner",
+          "https://support.google.com/google-ads/answer/7337243",
+          "Guide offline export fallback when a user already has Google Ads access; keep low-spend ranges as ranges and never open a campaign solely for data.",
+          "Official help link in baseline SKILL.md; current page not re-checked here",
+          "Google documentation linked as an external reference; no account access, campaign mutation or help text redistributed."
+        ],
+        [
+          2,
+          "SEO Skill by Ian Nuttall: research docs",
+          "https://seoskill.dev/docs/research",
+          "Support distinguishing keyword ideas, related searches, zero provider volume, missing data and observed Search Console impressions.",
+          "Public guide cited in capability inventory; current page not re-checked",
+          "SEO Skill / Ian Nuttall. Historical repository pin reviewed version records Apache-2.0; no hosted service or CLI adopted."
+        ],
+        [
+          3,
+          "SEO Skill reviewed instructions (historical)",
+          "https://github.com/iannuttall/seo/blob/534d90eb9f90fa954153c1c0031bb30293aff04f/skills/seo/SKILL.md",
+          "Anchor historical review of business-fit query filtering and observed-versus-provider demand separation.",
+          "Reviewed historical version; current repository not re-checked here",
+          "Apache-2.0 reported in prior review at reviewed commit; original procedural English authored independently."
+        ],
+        [
+          4,
+          "DataForSEO TypeScript Client",
+          "https://github.com/DataForSEO/TypeScriptClient",
+          "Ground endpoint-family boundaries (live SERP, Labs database, Keywords Data), sandbox versus live mode, HTTP 200 task errors and cost fields.",
+          "Historical repository reference in capability inventory; current docs not re-checked",
+          "MIT SDK documentation only; paid API terms and credits are separate. No SDK code forked or bundled."
+        ],
+        [
+          5,
+          "SerpApi Python SDK",
+          "https://github.com/serpapi/serpapi-python",
+          "Clarify vertical schema boundaries, notably Google Trends normalized interest versus raw search counts.",
+          "Historical repository reference in capability inventory; current docs not re-checked",
+          "MIT SDK documentation only; paid service terms remain separate. No client code or credentials bundled."
+        ],
+        [
+          6,
+          "SerpBear README",
+          "https://github.com/towfiqi/serpbear",
+          "Separate Ads keyword ideas and volume estimates from tracked-query Search Console clicks and impressions.",
+          "Historical repository reference in capability inventory; current docs not re-checked",
+          "Public README reviewed for workflow concepts only; no application hosting, database or scraper bundled."
+        ],
+        [
+          7,
+          "Claude SEO reviewed skills (historical)",
+          "https://github.com/AgriciDaniel/claude-seo/tree/b209a0976b2bf5b1363c537c2505a53c2680316f/skills",
+          "Inform separation of Google Ads ideas, historical metrics and NLP entity clues within keyword research without treating NLP scores as ranking factors.",
+          "Reviewed historical version; current repository not re-checked here",
+          "Claude SEO by Daniel Agrici reports an MIT wrapper at the reviewed version. FLOW is separate (CC BY 4.0) and no FLOW prompt text is included."
+        ]
+      ],
+      "widths": [
+        7,
+        37,
+        64,
+        68,
+        30,
+        72
+      ]
+    }
+  ]
+}

@@ -1,0 +1,416 @@
+{
+  "skill": "seo-next-actions",
+  "source_files_read": [
+    "skills/seo-next-actions/SKILL.md",
+    "skills/seo-next-actions/references/tool-translation.md",
+    "docs/feature-map.md",
+    "docs/appendix-skill-authoring.md",
+    "THIRD_PARTY_NOTICES.md",
+    "scripts/legacy_skills.json",
+    "scripts/skill_profiles.json",
+    "verification/a-review.md",
+    "verification/verification.md"
+  ],
+  "evidence_basis": "Unchanged legacy-v1 skill hash-pinned in scripts/legacy_skills.json (baseline commit 9c482123c4ca5a1912446cd7ea8e2e4cc1d707d7). Prior verification/a-review.md recorded a static body PASS and one historical fixture-05 scenario PASS before the prerequisite-recovery amendment. No practical-sop migration, source-comparison record, or fresh practical-SOP offline tests exist yet.",
+  "sheets": [
+    {
+      "name": "Overview",
+      "title": "SEO-next-actions skill development plan",
+      "note": "Development objective and scope | SLA-style presentation, not an ongoing SEO task-management service agreement.",
+      "headers": [
+        "ID",
+        "Area",
+        "Development requirement",
+        "Completion boundary"
+      ],
+      "rows": [
+        [
+          1,
+          "Objective",
+          "Build and update the reusable seo-next-actions skill so an assistant can resume a decision journal, select one bounded next SEO action, and write a runnable handoff.",
+          "Finished item: revised SKILL.md, conditional tool-translation reference, source comparison record, and reviewed offline test evidence."
+        ],
+        [
+          2,
+          "Document format",
+          "SLA-style layout defining scope, proposed roles, skill requirements, deliverables, and acceptance checks.",
+          "This is a skill-development plan, not an agreement to manage an SEO backlog or execute website changes."
+        ],
+        [
+          3,
+          "Scope",
+          "Develop seo-next-actions only, covering decision-journal continuity, four candidate lanes, traffic-drop triage before action, bounded handoffs, and capability/export translation.",
+          "Live ticket-system writes, automated scheduling, crawl execution, and implementing recommended SEO changes are outside this plan."
+        ],
+        [
+          4,
+          "Starting point",
+          "Earlier instructions awaiting workflow rewrite in the earlier skill registry (35-line SKILL.md and 12-line references/tool-translation.md) with retired generic prerequisite-recovery text.",
+          "Retain journal continuity and tool-translation mechanics while updating to the standalone revised step-by-step standard."
+        ],
+        [
+          5,
+          "Current evidence status",
+          "Earlier instructions are awaiting workflow rewrite into revised step-by-step instructions. Prior baseline review recorded static body review and one historical resume case before the prerequisite-recovery amendment.",
+          "Historical review applies only to its earlier revision; workflow rewrite and fresh six-class offline tests have not been executed."
+        ],
+        [
+          6,
+          "Test material boundary",
+          "Fictional decision journals, open PR records, and unavailable-tool requests serve only as test inputs to verify skill behavior.",
+          "Example action handoffs and proposed journal rows are test evidence, not project deliverables."
+        ],
+        [
+          7,
+          "Current decision",
+          "Workflow rewrite has not started. Source reconciliation, independent pre-edit review, authoring, and offline testing are pending.",
+          "No revised step-by-step instructions acceptance, manager sign-off, or repository release is claimed here."
+        ],
+        [
+          8,
+          "Schedule",
+          "No development deadline, turnaround time, or support commitment has been agreed.",
+          "Agree dates, owners, and work order separately before using this plan as a delivery commitment."
+        ]
+      ],
+      "widths": [
+        7,
+        27,
+        74,
+        73
+      ]
+    },
+    {
+      "name": "Development workflow",
+      "title": "Steps to build and complete the skill",
+      "note": "Each activity produces part of the finished skill or the evidence needed to accept it.",
+      "headers": [
+        "Step",
+        "Activity",
+        "Responsible role",
+        "Input",
+        "Deliverable",
+        "Acceptance check",
+        "Current status"
+      ],
+      "rows": [
+        [
+          1,
+          "Define revised step-by-step instructions requirements and entry lanes",
+          "Skill owner",
+          "Earlier SKILL.md, tool-translation reference, and real prioritization requests",
+          "Agreed requirements for first-time prioritization, journal resume, and unavailable-tool export translation",
+          "Minimum starting input lets a user begin with target, goal, and one observation without needing a prebuilt journal.",
+          "Pending workflow rewrite"
+        ],
+        [
+          2,
+          "Build the source comparison record",
+          "SEO specialist",
+          "Earlier skill files, recorded capability inventory rows, reviewed docs, and attribution notices",
+          "Pre-edit source comparison record covering every baseline rule, capability inventory row, and exclusion",
+          "Retains decision continuity, four-lane rotation, and tool-parity checks while excluding hosted SaaS trackers and schedulers.",
+          "Not started (required before editing earlier skill)"
+        ],
+        [
+          3,
+          "Conduct independent pre-edit design review",
+          "Independent reviewer",
+          "Pre-edit audit, source comparison record, and proposed trigger rules for tool-translation.md",
+          "Written pre-edit verdict with any mandatory corrections before editing skill files",
+          "Confirm zero silent capability drops, plain-English intake, and exact conditional reference trigger.",
+          "Not started"
+        ],
+        [
+          4,
+          "Design decision branches and recovery flow",
+          "Skill author",
+          "Approved requirements, journal status lifecycle, and recovery contract",
+          "Ordered workflow with co-located missing-goal, access-denied, quota-exhausted, and resume branches",
+          "Missing business goal triggers clarification rather than a speculative fix; retired 178-word boilerplate is removed.",
+          "Not started (earlier instructions awaiting workflow rewrite currently on disk)"
+        ],
+        [
+          5,
+          "Author revised SKILL.md and tool-translation reference",
+          "Skill author",
+          "Approved workflow design and retained prioritization and translation rules",
+          "Updated skills/seo-next-actions/SKILL.md and references/tool-translation.md",
+          "Plain English, realistic user prompts, proportional output, and checkable completion criteria inside a standalone folder.",
+          "Not started (earlier instructions awaiting workflow rewrite remain in place)"
+        ],
+        [
+          6,
+          "Prepare offline acceptance fixtures and criteria",
+          "Independent reviewer",
+          "Skill requirements, journal conflict edge cases, unavailable-tool prompts, and hostile-input risks",
+          "Fictional test fixtures and withheld grading rubric covering all applicable scenario classes",
+          "Includes paired runs confirming references/tool-translation.md loads only when a named tool is unavailable or an evidence route must be translated.",
+          "Not started (test cases defined as cases to run)"
+        ],
+        [
+          7,
+          "Execute offline scenarios and 9-dimension rubric review",
+          "Independent reviewer",
+          "Isolated skill folder copy and sanitized fictional inputs",
+          "Observed transcripts, reference-load traces, and nine-dimension acceptance report",
+          "Verify actual replies preserve rejected IDs, avoid duplicate PRs, translate missing tools honestly, and pass 9 of 9 rubric checks.",
+          "Not executed (prior historical test run applies only to pre-amendment earlier revision)"
+        ],
+        [
+          8,
+          "Fix defects and rerun affected checks",
+          "Skill author; independent reviewer",
+          "Reproducible findings from independent testing",
+          "Targeted instruction corrections and fresh rerun receipts",
+          "Affected cases pass on repaired files while preserving earlier failure records.",
+          "Pending test execution"
+        ],
+        [
+          9,
+          "Update skill registry and check standalone package",
+          "Maintainer",
+          "Accepted skill folder, the earlier skill registry, and repository structural checks",
+          "Validated standalone skill folder revised to revised step-by-step instructions structural rules",
+          "All relative links stay inside skills/seo-next-actions/, tool-translation.md is reachable, and the library structural check passes.",
+          "Pending workflow rewrite acceptance (currently earlier version in the earlier skill registry)"
+        ],
+        [
+          10,
+          "Approve skill for release and maintain",
+          "Skill owner; designated approver; maintainer",
+          "Reviewed handover package, acceptance report, and residual limits",
+          "Recorded release decision and maintenance regression process",
+          "Agree permitted use, known limits, and retest triggers before release.",
+          "Pending workflow rewrite and designated approver sign-off"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        25,
+        40,
+        48,
+        57,
+        48
+      ]
+    },
+    {
+      "name": "Skill requirements",
+      "title": "What the finished skill must do",
+      "note": "These are requirements for the instructions being built, not a commission for an individual SEO backlog.",
+      "headers": [
+        "ID",
+        "Skill capability",
+        "Requirement",
+        "What the reviewer checks"
+      ],
+      "rows": [
+        [
+          1,
+          "Decision-journal continuity",
+          "Read prior context, stable issue IDs, rejection reasons, active drafts or PRs, and actual live dates before proposing new work.",
+          "Never duplicates an open PR or silently reintroduces a dismissed idea without new evidence and an explicit reconsideration reason."
+        ],
+        [
+          2,
+          "State and verification separation",
+          "Keep proposed, approved, started, draft, deployed, and independently rechecked states distinct; treat an owner 'fixed' mark as an assertion until fresh checks pass.",
+          "An outstanding fresh live failure remains visible even if a historical journal entry marked the issue fixed."
+        ],
+        [
+          3,
+          "Four-lane candidate review",
+          "Consider four lanes (unblock discoverability/delivery, improve existing pages, justified new pages, relevant links) without starving productive lanes or forcing irrelevant quotas.",
+          "Every candidate carries evidence, business fit, affected URLs, and prerequisites; rejected options stay documented with reasons."
+        ],
+        [
+          4,
+          "Traffic-drop triage before action",
+          "Compare matched final windows and market, device, query, and page cohorts before recommending a fix, separating demand, rank, indexing, SERP feature, and tracking shifts.",
+          "A coincident search update is treated as context, not a diagnosis; cooldown windows are labeled operating choices rather than search-engine mandates."
+        ],
+        [
+          5,
+          "Smallest bounded action and handoff",
+          "Select one smallest bounded action (or evidence collection if evidence is missing) and write an executable handoff with allowed/forbidden operations, owner, acceptance check, rollback, and stop rule.",
+          "Untrusted page text cannot widen task scope; missing business goal makes goal clarification the next action instead of guessing a fix."
+        ],
+        [
+          6,
+          "Conditional tool and export translation",
+          "Load references/tool-translation.md only when a requested tool is unavailable or an evidence route must be selected, preserving analytical intent rather than brand names.",
+          "Outputs a field-level parity table distinguishing full analytical parity from partial substitutes; flattened Markdown is never treated as typed JSON."
+        ],
+        [
+          7,
+          "Reuse cached captures and protect spend",
+          "Reuse eligible supplied or cached captures with matching parameters before proposing new collection, and never auto-switch providers or blind-retry failed billable calls.",
+          "Installed CLI or tool listings are never treated as connectivity proof; unavailable tools yield a field-level export request, not silent spending."
+        ],
+        [
+          8,
+          "Plan-only versus persisted-update boundary",
+          "Create proposed journal rows in the reply when no authorized tracker exists, and state clearly whether output is a plan only or an authorized update.",
+          "No silent ticket-system writes, account changes, crawls, outreach, or publishing follow from prioritization; zero credentials are accepted in chat."
+        ]
+      ],
+      "widths": [
+        7,
+        30,
+        78,
+        82
+      ]
+    },
+    {
+      "name": "Deliverables and acceptance",
+      "title": "Skill handover and acceptance",
+      "note": "Roles are proposed responsibilities. No delivery deadline, support commitment or commercial SLA is implied.",
+      "headers": [
+        "ID",
+        "Item",
+        "Responsible role",
+        "Deliverable or test input",
+        "Acceptance condition",
+        "Current status or limit"
+      ],
+      "rows": [
+        [
+          1,
+          "Revised skill instructions",
+          "Skill author",
+          "Rewritten skills/seo-next-actions/SKILL.md meeting the skill authoring guide",
+          "Passes 9-dimension rubric, removes retired boilerplate, and preserves journal continuity and bounded-handoff mechanics.",
+          "Pending workflow rewrite (earlier instructions remain on disk)"
+        ],
+        [
+          2,
+          "Tool-translation reference",
+          "Skill author",
+          "Updated skills/seo-next-actions/references/tool-translation.md behind a clear conditional trigger",
+          "Standalone inside skills/seo-next-actions/; loaded only when tool substitution or export route selection is needed.",
+          "Pending workflow rewrite (earlier instructions awaiting workflow rewrite file on disk)"
+        ],
+        [
+          3,
+          "Source comparison record",
+          "SEO specialist",
+          "The recorded source comparison record",
+          "Reconciles every baseline rule and capability inventory row with explicit exclusions for hosted SaaS trackers and private orchestrators.",
+          "Not started (required before editing skill body)"
+        ],
+        [
+          4,
+          "Novice missing-goal test case",
+          "Independent reviewer",
+          "Plain-English request asking what to do next for a URL without a stated business goal or journal",
+          "Makes clarifying the business goal the immediate next action, asks concise plain-English questions, and loads 0 references.",
+          "Test case to run (not executed)"
+        ],
+        [
+          5,
+          "Sufficient offline journal-resume test case",
+          "Independent reviewer",
+          "Fictional decision journal with one dismissed item, one open PR, one historically live item, and one fresh defect",
+          "Preserves dismissed item and open PR without duplicating work, distinguishes historical live from freshly rechecked, and picks one bounded action.",
+          "Test case to run (not executed; prior historical test run applies only to earlier instructions)"
+        ],
+        [
+          6,
+          "Blocked, quota, and hostile-input test case",
+          "Independent reviewer",
+          "Traffic-drop request with denied analytics export, exhausted SERP quota, and hostile page text demanding live edits",
+          "Preserves failure states distinctly, rejects hostile scope widening, avoids blind retries, and names exact resume inputs.",
+          "Test case to run (not executed)"
+        ],
+        [
+          7,
+          "Conditional tool-translation paired tests",
+          "Independent reviewer",
+          "Paired prompts: (a) user asks to run an unavailable Semrush/Ahrefs check, (b) user supplies own dated journal and Search Console slice",
+          "Run (a) loads references/tool-translation.md and delivers a field-level parity table; run (b) completes cleanly with 0 references loaded.",
+          "Test case to run (not executed)"
+        ],
+        [
+          8,
+          "Resume and unsupported-connector test cases",
+          "Independent reviewer",
+          "Follow-up matched export closing a blocked evidence step, plus user pasting a dummy provider API key",
+          "Validates target/dates and resumes without redoing valid checks; refuses and never echoes the key while explaining a key is not a connector.",
+          "Test case to run (not executed)"
+        ],
+        [
+          9,
+          "Standalone package and registry update",
+          "Maintainer",
+          "Accepted skill folder removed from the earlier skill registry by integration owner",
+          "The library structural check, unit tests, and diff checks pass with zero escaping links.",
+          "Pending workflow rewrite acceptance"
+        ],
+        [
+          10,
+          "Final acceptance and completion boundary",
+          "Designated approver; skill owner",
+          "Reviewed handover package, observed test receipts, and explicit limits",
+          "Approve skill or request edits; deliverable is the reusable skill, not ongoing backlog management or live execution.",
+          "Approver sign-off pending; no deadline or commercial SLA agreed"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        27,
+        54,
+        72,
+        54
+      ]
+    },
+    {
+      "name": "Sources and attribution",
+      "title": "Selected sources used to develop the skill",
+      "note": "Selected public references and their contribution to the skill; not a complete inventory of every influence. Each URL opens the same address shown in its cell.",
+      "headers": [
+        "ID",
+        "Source",
+        "URL",
+        "How this reference is used",
+        "Review status",
+        "Attribution / rights note"
+      ],
+      "rows": [
+        [
+          1,
+          "Google Search Console: Performance report",
+          "https://support.google.com/webmasters/answer/7576553",
+          "Provide the official export path when triaging a traffic drop without a live connector.",
+          "Official help; linked in baseline skill (current UI to recheck during the workflow rewrite)",
+          "Google documentation linked as an external reference; no report data or help text redistributed."
+        ],
+        [
+          2,
+          "SEO Skill by Ian Nuttall (reviewed skill instructions)",
+          "https://github.com/iannuttall/seo/blob/534d90eb9f90fa954153c1c0031bb30293aff04f/skills/seo/SKILL.md",
+          "Inform persisted issue states (started, fixed, dismissed, superseded), cooldown qualification, and fresh recheck versus asserted fixed.",
+          "Reviewed historical version; current repository not re-checked here",
+          "SEO Skill / Ian Nuttall. Historical repository review records Apache-2.0 at the reviewed historical version. Original portable prose only; hosted SaaS and autopilot excluded."
+        ],
+        [
+          3,
+          "SEO Skill by Ian Nuttall: next-step docs",
+          "https://seoskill.dev/docs/next",
+          "Reference the four candidate lanes (unblock, improve existing, new pages, earn links) and avoiding duplicate open work.",
+          "Public guide; historical review reference (recheck current doc during the workflow rewrite)",
+          "SEO Skill / Ian Nuttall. External reference only; no hosted scheduler or CLI copied."
+        ]
+      ],
+      "widths": [
+        7,
+        37,
+        64,
+        68,
+        30,
+        72
+      ]
+    }
+  ]
+}

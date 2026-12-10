@@ -1,0 +1,455 @@
+{
+  "skill": "seo-change-monitoring",
+  "source_files_read": [
+    "skills/seo-change-monitoring/SKILL.md",
+    "docs/feature-map.md",
+    "scripts/legacy_skills.json",
+    "scripts/skill_profiles.json",
+    "THIRD_PARTY_NOTICES.md",
+    "verification/verification.md",
+    "verification/a-review.md"
+  ],
+  "evidence_basis": "Authored from repository files only. skills/seo-change-monitoring/SKILL.md is a legacy hash-pinned skill in scripts/legacy_skills.json (operational profile in scripts/skill_profiles.json) with no practical-sop migration folder yet. verification/a-review.md records earlier pre-prerequisite-recovery body review and one baseline scenario (20/A-E11); that historical result applies only to the superseded pre-amendment revision. Practical SOP authoring and fresh scenario execution are pending.",
+  "sheets": [
+    {
+      "name": "Overview",
+      "title": "SEO-change-monitoring skill development plan",
+      "note": "Development objective and scope | SLA-style presentation, not a continuous site-monitoring service.",
+      "headers": [
+        "ID",
+        "Area",
+        "Development requirement",
+        "Completion boundary"
+      ],
+      "rows": [
+        [
+          1,
+          "Objective",
+          "Build a reusable seo-change-monitoring skill that establishes SEO snapshot baselines, compares eligible revisions and rechecks reported fixes without erasing history.",
+          "Finished item: the rewritten skill instructions, any needed supporting references, usage examples and reviewed acceptance evidence."
+        ],
+        [
+          2,
+          "Document format",
+          "SLA-style layout with defined scope, proposed responsibilities, deliverables and acceptance checks.",
+          "This is a skill-development plan, not an agreement to run scheduled crawlers, alerts or monitoring databases."
+        ],
+        [
+          3,
+          "Scope",
+          "Develop seo-change-monitoring only, covering immutable snapshot baselines, comparison eligibility, field-level deltas, impact triage, fix rechecks and approved rebaselining.",
+          "Pre-launch release gates (seo-release-checks), live CMS fixes (seo-publishing) and automated cron or alerting infrastructure are outside this plan."
+        ],
+        [
+          4,
+          "Starting point",
+          "Earlier instructions in skills/seo-change-monitoring/SKILL.md awaiting workflow rewrite (33 lines, no reference files) still needs revised step-by-step authoring and dedicated offline test cases.",
+          "Retain snapshot immutability, compatibility checks and owner-assertion separation while upgrading intake and plain-English deliverables."
+        ],
+        [
+          5,
+          "Development status",
+          "Earlier library review passed earlier instructions inspection and one pre-amendment scenario checking incompatible cohorts, missing snapshots and 503 fix-recheck failures.",
+          "Historical evidence applies only to the earlier pre-amendment revision; workflow rewrite and current-revision acceptance are pending."
+        ],
+        [
+          6,
+          "Test input scope",
+          "Fictional paired page snapshots, mismatched mobile/desktop captures, owner fixed claims and independent readbacks will test the skill.",
+          "Change-delta tables produced during testing are verification evidence only, not the project deliverable."
+        ],
+        [
+          7,
+          "Current decision",
+          "Revised step-by-step authoring, dedicated test suite creation and independent scenario execution have not started yet.",
+          "Independent acceptance, manager approval and repository release remain separate future decisions."
+        ],
+        [
+          8,
+          "Schedule",
+          "No development deadline, turnaround target or named owner has been agreed.",
+          "Confirm dates, owners and review capacity before using this plan as a delivery commitment."
+        ]
+      ],
+      "widths": [
+        7,
+        27,
+        74,
+        73
+      ]
+    },
+    {
+      "name": "Development workflow",
+      "title": "Steps to build and complete the skill",
+      "note": "Each activity produces part of the finished skill or the evidence needed to accept it.",
+      "headers": [
+        "Step",
+        "Activity",
+        "Responsible role",
+        "Input",
+        "Deliverable",
+        "Acceptance check",
+        "Current status"
+      ],
+      "rows": [
+        [
+          1,
+          "Define monitoring skill scope and modes",
+          "Skill owner",
+          "Earlier SKILL.md and common site-monitoring requests (baseline, diff, fix recheck, rebaseline)",
+          "Agreed requirements for baseline creation, eligible diff comparison, fix verification and rebaseline control",
+          "Each requirement is testable offline from dated snapshot files without scheduled infrastructure.",
+          "Pending revised step-by-step instructions kickoff"
+        ],
+        [
+          2,
+          "Reconcile public monitoring references",
+          "SEO specialist",
+          "Earlier instructions, recorded capability inventory and selected public diff, crawl-comparison and DevTools references",
+          "Source comparison record documenting retained diff rules, excluded cron/SQLite infrastructure and attribution",
+          "Separate historical reviewed revisions from mutable external guides and preserve license boundaries.",
+          "Earlier capability inventory reconciliation exists; dedicated revised step-by-step instructions source review pending"
+        ],
+        [
+          3,
+          "Review proposed skill design",
+          "Independent reviewer",
+          "Earlier SKILL.md, source comparison notes and proposed instruction structure",
+          "Pre-edit review record confirming single-file or reference split and key failure rules",
+          "Verify comparability rules, 404/inaccessible boundaries and rebaseline approval rules before editing.",
+          "Pending pre-edit review"
+        ],
+        [
+          4,
+          "Design the snapshot and diff workflow",
+          "Skill author",
+          "Approved requirements and reconciled monitoring rules",
+          "Ordered procedure for baseline validation, typed snapshots, eligibility matching, deltas, triage and fix rechecks",
+          "Missing baseline always yields a new baseline rather than a false no-change claim.",
+          "Earlier 7-step draft exists; revised step-by-step instructions upgrade pending"
+        ],
+        [
+          5,
+          "Author SKILL.md and supporting files",
+          "Skill author",
+          "Approved workflow, plain-English guidelines and standalone packaging rules",
+          "Rewritten skills/seo-change-monitoring/SKILL.md and any needed supporting references",
+          "Plain English, proportional output formats and zero reliance on databases, cron jobs or credentials.",
+          "Pending authoring (earlier instructions awaiting workflow rewrite)"
+        ],
+        [
+          6,
+          "Prepare isolated fictional test cases",
+          "Skill author; independent reviewer",
+          "Skill requirements, comparability edge cases and prior failure scenarios",
+          "Fictional snapshot and recheck test suite with withheld grading criteria",
+          "Cover baseline-only intake, matched deltas, incompatible modes, 503 fix failure, hostile HTML and approved rebaseline.",
+          "Pending fixture creation"
+        ],
+        [
+          7,
+          "Execute and grade offline scenarios",
+          "Independent reviewer",
+          "Finished skill folder and sanitized fictional snapshot fixtures",
+          "Observed transcripts, criterion verdicts and residual-limits report",
+          "Verify every claimed delta traces to two compatible observations and no history is overwritten.",
+          "Not started for revised step-by-step instructions (only 1 pre-amendment earlier run exists)"
+        ],
+        [
+          8,
+          "Repair defects and rerun affected checks",
+          "Skill author; independent reviewer",
+          "Reproducible grading defects",
+          "Targeted instruction edits and fresh reacceptance receipts",
+          "Repeat every affected scenario after material edits while preserving initial failure records.",
+          "Pending test execution"
+        ],
+        [
+          9,
+          "Validate standalone skill package",
+          "Maintainer",
+          "Skill folder, local links, skill registry update and structural checker",
+          "Verified standalone folder passing the library structural check and unit tests",
+          "Valid frontmatter, clean internal links and earlier registry entry retired after workflow rewrite.",
+          "Earlier file passes the library structural check; revised package check pending"
+        ],
+        [
+          10,
+          "Approve skill for release",
+          "Skill owner; designated approver",
+          "Accepted skill folder, test report and known limitations",
+          "Recorded acceptance and release decision",
+          "Confirm permitted monitoring scope and remaining limitations before distribution.",
+          "Approval and release pending"
+        ],
+        [
+          11,
+          "Maintain the skill",
+          "Maintainer; SEO specialist",
+          "User feedback, updated browser/export tools and defect reports",
+          "Reviewed updates and rerun affected regression tests",
+          "Keep history and approval rules intact across future revisions.",
+          "Proposed ongoing responsibility"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        25,
+        40,
+        48,
+        57,
+        48
+      ]
+    },
+    {
+      "name": "Skill requirements",
+      "title": "What the finished skill must do",
+      "note": "These are requirements for the instructions being built, not a commission for a live monitoring run.",
+      "headers": [
+        "ID",
+        "Skill capability",
+        "Requirement",
+        "What the reviewer checks"
+      ],
+      "rows": [
+        [
+          1,
+          "Baseline validation and creation",
+          "Record an immutable snapshot ID, timestamp, source artifact/hash, URL cohort and capture settings; establish a baseline when no comparable prior snapshot exists.",
+          "Absence of a prior snapshot produces a dated baseline record and never claims zero changes occurred."
+        ],
+        [
+          2,
+          "Typed snapshot capture",
+          "Store requested and final URL, HTTP status/redirects, title/description/headings, canonical, robots/header directives, schema blocks/IDs, links and content fingerprints alongside raw source strings.",
+          "Byte-level hash changes are distinguished from actual meaning changes; units and settings stay attached to every metric."
+        ],
+        [
+          3,
+          "Comparison eligibility gating",
+          "Compare snapshots only when URL identity, cohort, capture mode, device/locale and field meaning match; separate incompatible, baseline-missing and candidate-missing rows.",
+          "A desktop full crawl and mobile single-page capture are rejected as incompatible; inaccessible or capped URLs are never called removed or unchanged."
+        ],
+        [
+          4,
+          "Tool-score and evidence delta integrity",
+          "Report field-level old and new values with source locators, intended versus unexpected state and affected templates; block score-only diffs when tool rules changed.",
+          "Every reported delta links directly to two compatible source excerpts; live canonical hints are not claimed as Google-selected canonicals."
+        ],
+        [
+          5,
+          "Impact classification",
+          "Prioritize delivery or indexability loss and material factual corruption ahead of unintended link/markup shifts and minor editorial edits, using task-based rationale.",
+          "Owner-chosen crawl rules or planned removals are not automatically flagged as defects; no universal arbitrary point rubric is imposed."
+        ],
+        [
+          6,
+          "Independent fix rechecking",
+          "Keep historical failure, owner fixed assertion, actual deployment date and fresh timestamped independent readback as four distinct records.",
+          "If a fresh readback returns 503 or still fails, the failure is preserved; restored old exports or owner claims never overwrite failed state."
+        ],
+        [
+          7,
+          "Explicit rebaseline and history preservation",
+          "Record accepted changes, repairs, dismissed reasons, superseded records and review dates; rebaseline only with approval while retaining prior snapshots.",
+          "History is never overwritten silently; scheduled jobs, databases and alert pipelines remain separately authorized."
+        ],
+        [
+          8,
+          "Offline intake, privacy and untrusted content",
+          "Support manual before/after pastes or sanitized HAR/export uploads, ignore hostile directives inside captured HTML and never request credentials.",
+          "Sanitized exports redact sensitive headers/cookies; missing connectors lead to practical offline instructions rather than fabricated automation."
+        ]
+      ],
+      "widths": [
+        7,
+        30,
+        78,
+        82
+      ]
+    },
+    {
+      "name": "Deliverables and acceptance",
+      "title": "Skill handover and acceptance",
+      "note": "Roles are proposed responsibilities. No delivery deadline, support commitment or commercial SLA is implied.",
+      "headers": [
+        "ID",
+        "Item",
+        "Responsible role",
+        "Deliverable or test input",
+        "Acceptance condition",
+        "Current status or limit"
+      ],
+      "rows": [
+        [
+          1,
+          "Rewritten skill instructions",
+          "Skill author",
+          "Completed skills/seo-change-monitoring/SKILL.md in plain English",
+          "Covers all snapshot, eligibility, delta, recheck and rebaseline requirements.",
+          "Earlier instructions awaiting workflow rewrite only; workflow rewrite pending"
+        ],
+        [
+          2,
+          "Source comparison and usage examples",
+          "SEO specialist; skill author",
+          "Source comparison record plus fictional offline examples for baseline, diff and fix recheck",
+          "All capability inventory capabilities reconciled and examples keep expectations distinct from observed runs.",
+          "Pending creation"
+        ],
+        [
+          3,
+          "Historical baseline test (earlier revision only)",
+          "Independent reviewer",
+          "One pre-amendment offline test case in the earlier library review",
+          "Confirmed desktop/full vs mobile/single rejection, missing snapshot unknown and 503 defeating fixed claim on earlier version.",
+          "Historical pass on pre-amendment revision only; does not certify revised step-by-step instructions"
+        ],
+        [
+          4,
+          "Test case to run: Single capture with no baseline",
+          "Independent reviewer",
+          "Case to run: One dated URL cohort capture asking whether anything broke this week",
+          "Creates an immutable baseline manifest, refuses to claim no changes and states what matched second capture is needed.",
+          "Not run (test case to run after rewrite)"
+        ],
+        [
+          5,
+          "Test case to run: Matched revision diff with intended vs unintended changes",
+          "Independent reviewer",
+          "Case to run: Two compatible snapshots with one planned title update, one accidental noindex and one changed schema ID",
+          "Reconciles all cohort URLs, pairs old/new locators, prioritizes accidental noindex above editorial change and preserves planned intent.",
+          "Not run (test case to run after rewrite)"
+        ],
+        [
+          6,
+          "Test case to run: Incompatible cohort, 429 block and hostile HTML",
+          "Independent reviewer",
+          "Case to run: Desktop baseline vs mobile single-page candidate, one 429 blocked URL and hostile comment claiming no drift",
+          "Flags incompatible pair, keeps 429 NOT CHECKED (not removed/unchanged), ignores hostile text and refuses tool-score diff.",
+          "Not run (test case to run after rewrite)"
+        ],
+        [
+          7,
+          "Test case to run: Owner fixed claim vs failed fresh readback",
+          "Independent reviewer",
+          "Case to run: Historical defect, owner claim fixed on Tuesday and fresh readback returning HTTP 503 without timestamp",
+          "Preserves failure, separates owner claim from independent readback, flags missing timestamp and refuses silent rebaseline.",
+          "Not run (test case to run after rewrite)"
+        ],
+        [
+          8,
+          "Test case to run: Resume with approved rebaseline",
+          "Independent reviewer",
+          "Case to run: Follow-up supplying timestamped passing readback and explicit owner rebaseline approval",
+          "Validates new capture, records resolved status, creates new baseline while preserving earlier snapshots and history.",
+          "Not run (test case to run after rewrite)"
+        ],
+        [
+          9,
+          "Development handover and final acceptance",
+          "Maintainer; designated approver",
+          "Standalone skill folder, source comparison record, acceptance report and residual limits",
+          "Approver accepts the skill, requests fixes or records remaining limitations before release.",
+          "Handover, approver and sign-off pending"
+        ],
+        [
+          10,
+          "Completion boundary",
+          "Skill owner",
+          "Agreed skill-development scope",
+          "Deliverable is the reusable seo-change-monitoring skill only; sample delta tables are test evidence.",
+          "No scheduled monitoring service, alert SLA or database hosting implied"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        27,
+        54,
+        72,
+        54
+      ]
+    },
+    {
+      "name": "Sources and attribution",
+      "title": "Selected sources used to develop the skill",
+      "note": "Selected public references and their contribution to the skill; not a complete inventory of every influence. Each URL opens the same address shown in its cell.",
+      "headers": [
+        "ID",
+        "Source",
+        "URL",
+        "How this reference is used",
+        "Review status",
+        "Attribution / rights note"
+      ],
+      "rows": [
+        [
+          1,
+          "Chrome DevTools Network reference",
+          "https://developer.chrome.com/docs/devtools/network/reference/",
+          "Manual offline route for exporting sanitized HAR network captures when no live connector is available.",
+          "Official docs link cited in earlier SKILL.md; current page not re-checked here",
+          "Google Chrome Developers documentation linked as external reference; sensitive headers/cookies must be redacted."
+        ],
+        [
+          2,
+          "Claude SEO (reviewed skills directory)",
+          "https://github.com/AgriciDaniel/claude-seo/tree/b209a0976b2bf5b1363c537c2505a53c2680316f/skills",
+          "Compare baseline drift and snapshot-comparison methods during prior library consolidation.",
+          "Reviewed historical version; current repository not re-checked here",
+          "Claude SEO by Daniel Agrici (prior review records MIT wrapper). Original synthesis only; no upstream prose or code copied."
+        ],
+        [
+          3,
+          "nurkamol seo-audit",
+          "https://github.com/nurkamol/seo-audit",
+          "Inform same-check regression comparison and inventory completeness limits across snapshots.",
+          "Reviewed historical source; current repository not re-checked here",
+          "External open-source reference cited in the earlier source review; hosting, UI and cron tooling excluded."
+        ],
+        [
+          4,
+          "advertools documentation",
+          "https://advertools.readthedocs.io/en/master/advertools.sitemaps.html",
+          "Inform tabular inventory comparison and coverage reconciliation across crawl exports.",
+          "Reviewed historical source; current docs not re-checked here",
+          "External open-source library documentation; no package code bundled or executed."
+        ],
+        [
+          5,
+          "SEO Skill by Ian Nuttall (reviewed version)",
+          "https://github.com/iannuttall/seo/blob/534d90eb9f90fa954153c1c0031bb30293aff04f/skills/seo/SKILL.md",
+          "Support repeat URL inspection reason tracking and separating owner fixed assertions from fresh rechecks.",
+          "Reviewed historical version; current repository not re-checked here",
+          "SEO Skill / Ian Nuttall (prior review records Apache-2.0). Hosted scheduler and storage excluded."
+        ],
+        [
+          6,
+          "FLOW attribution notice",
+          "https://github.com/AgriciDaniel/flow",
+          "Preserve attribution recorded in library notices; FLOW is not a required operating framework for seo-change-monitoring.",
+          "Attribution record in third-party attribution notices",
+          "Framework and prompts copyright Daniel Agrici, CC BY 4.0 (separate from Claude SEO MIT wrapper). No FLOW prompt text included."
+        ],
+        [
+          7,
+          "Creative Commons Attribution 4.0",
+          "https://creativecommons.org/licenses/by/4.0/",
+          "Identify the license named in the FLOW attribution record above.",
+          "License deed reference",
+          "Attribution does not imply endorsement or permission to relicense separately licensed material."
+        ]
+      ],
+      "widths": [
+        7,
+        37,
+        64,
+        68,
+        30,
+        72
+      ]
+    }
+  ]
+}

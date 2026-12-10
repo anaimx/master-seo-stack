@@ -1,0 +1,439 @@
+{
+  "skill": "geo-query-research",
+  "source_files_read": [
+    "skills/geo-query-research/SKILL.md",
+    "docs/feature-map.md",
+    "scripts/legacy_skills.json",
+    "scripts/skill_profiles.json",
+    "THIRD_PARTY_NOTICES.md",
+    "verification/verification.md",
+    "verification/b-review.md"
+  ],
+  "evidence_basis": "Authored from repository files only. skills/geo-query-research/SKILL.md is a legacy hash-pinned skill in scripts/legacy_skills.json classified as exploratory research in scripts/skill_profiles.json (because synthetic questions and exposed query traces cannot reconstruct hidden engine fan-out or validate ranking rules), with no practical-sop migration folder yet. verification/b-review.md records earlier pre-prerequisite-recovery body inspection only, with zero direct scenario runs for geo-query-research. Practical SOP authoring and offline scenario testing are pending.",
+  "sheets": [
+    {
+      "name": "Overview",
+      "title": "GEO-query-research skill development plan",
+      "note": "Development objective and scope | SLA-style presentation, not a paid research or content-production retainer.",
+      "headers": [
+        "ID",
+        "Area",
+        "Development requirement",
+        "Completion boundary"
+      ],
+      "rows": [
+        [
+          1,
+          "Objective",
+          "Build a reusable geo-query-research skill that organizes genuine customer questions, labels synthetic query hypotheses clearly and analyzes only actually exposed AI search traces.",
+          "Finished item: the rewritten skill instructions, any needed supporting references, usage examples and reviewed acceptance evidence."
+        ],
+        [
+          2,
+          "Document format",
+          "SLA-style layout with defined scope, proposed responsibilities, deliverables and acceptance checks.",
+          "This is a skill-development plan, not an agreement to run paid SERP queries, model-inference panels or ongoing content production."
+        ],
+        [
+          3,
+          "Scope",
+          "Develop geo-query-research only, covering observed question intake, literal SERP/GSC preservation, labeled synthetic expansion, exposed trace reading, clustering by buyer need and smallest intervention sizing.",
+          "Multi-run visibility panels (ai-visibility-tracking), passage rewrites (geo-content-optimization) and citation entailment (citation-source-analysis) are separate skills."
+        ],
+        [
+          4,
+          "Starting point",
+          "Earlier instructions in skills/geo-query-research/SKILL.md awaiting workflow rewrite (37 lines, no reference files; classified exploratory research in the skill classification) still requires workflow rewrite.",
+          "Preserve strict observed-versus-synthetic lineage, non-reconstruction of hidden fan-out and anti-doorway consolidation while upgrading intake and scaled outputs."
+        ],
+        [
+          5,
+          "Development status",
+          "Earlier library review inspected the earlier instructions before the prerequisite-recovery amendment and executed zero direct scenario tests for geo-query-research.",
+          "Historical body inspection does not certify a rewritten skill, hidden engine fan-out behavior, live SERP demand or AI citation gains."
+        ],
+        [
+          6,
+          "Test input scope",
+          "Fictional question sets (GSC conversational queries, one genuinely exposed trace, cached repeat runs, synthetic ideas and wrapped SERP URLs) will evaluate the skill.",
+          "Example question clusters and intervention tables produced during testing are verification evidence only, not the project deliverable."
+        ],
+        [
+          7,
+          "Current decision",
+          "Revised step-by-step authoring, dedicated test suite creation and independent scenario execution have not started yet.",
+          "Independent acceptance, manager approval and repository release remain separate future decisions."
+        ],
+        [
+          8,
+          "Schedule",
+          "No development deadline, turnaround commitment or named owner has been agreed.",
+          "Confirm dates, owners and review capacity before using this plan as a delivery commitment."
+        ]
+      ],
+      "widths": [
+        7,
+        27,
+        74,
+        73
+      ]
+    },
+    {
+      "name": "Development workflow",
+      "title": "Steps to build and complete the skill",
+      "note": "Each activity produces part of the finished skill or the evidence needed to accept it.",
+      "headers": [
+        "Step",
+        "Activity",
+        "Responsible role",
+        "Input",
+        "Deliverable",
+        "Acceptance check",
+        "Current status"
+      ],
+      "rows": [
+        [
+          1,
+          "Define research paths and exploratory limits",
+          "Skill owner",
+          "Earlier SKILL.md, exploratory research classification and common AI-search question research requests",
+          "Agreed requirements for no-data starter ideas, observed question mapping, permitted synthetic expansion and exposed trace analysis",
+          "Every requirement keeps observed evidence, surface-reported traces and synthetic hypotheses cleanly separated.",
+          "Pending revised step-by-step instructions kickoff"
+        ],
+        [
+          2,
+          "Reconcile public query-research references",
+          "SEO specialist",
+          "Earlier instructions, recorded capability inventory and selected public Search Console, upstream research and SERP provider docs",
+          "Source comparison record naming retained lineage rules, rejected hidden-fan-out claims and attribution",
+          "Confirm current Google Search Console Performance report limits and distinguish reviewed historical versions from external docs that may change.",
+          "Earlier capability inventory reconciliation exists; dedicated revised step-by-step instructions source review pending"
+        ],
+        [
+          3,
+          "Review proposed skill architecture",
+          "Independent reviewer",
+          "Earlier SKILL.md, source comparison notes and proposed inline vs reference split",
+          "Pre-edit review record verifying exploratory boundaries, recurrence counting and no-page-per-subquery rules",
+          "Ensure GSC query shape is never treated as AI session proof and cached repeats never inflate recurrence n.",
+          "Pending pre-edit review"
+        ],
+        [
+          4,
+          "Design the question-research workflow",
+          "Skill author",
+          "Approved requirements and reconciled query-research rules",
+          "Ordered procedure covering genuine question intake, literal SERP preservation, synthetic labeling, trace analysis, clustering and intervention sizing",
+          "Without an exposed trace, the skill delivers question research rather than inventing hidden fan-out.",
+          "Earlier 6-step draft exists; revised step-by-step instructions upgrade pending"
+        ],
+        [
+          5,
+          "Author SKILL.md and supporting files",
+          "Skill author",
+          "Approved workflow, plain-English style rules and standalone packaging constraints",
+          "Rewritten skills/geo-query-research/SKILL.md and any needed supporting references",
+          "Plain English, scaled outputs replacing raw 17-field dumps, and zero hidden provider or model dependencies.",
+          "Pending authoring (earlier instructions awaiting workflow rewrite)"
+        ],
+        [
+          6,
+          "Prepare isolated fictional test cases",
+          "Skill author; independent reviewer",
+          "Skill requirements, earlier library review untested-mode notes and exploratory failure modes",
+          "Fictional query-research test suite with withheld grading criteria",
+          "Cover no-data ideas, GSC conversational query trap, exposed trace + cached duplicate, wrapped SERP URL, hostile prompt and resume.",
+          "Pending fixture creation"
+        ],
+        [
+          7,
+          "Execute and grade offline scenarios",
+          "Independent reviewer",
+          "Finished skill folder and sanitized fictional query-research fixtures",
+          "Observed transcripts, criterion verdicts and residual-limits report",
+          "Verify strict lineage labels, duplicate exclusion in recurrence n, no one-page-per-query plans and zero unapproved inference.",
+          "Not started (zero revised step-by-step instructions or baseline scenarios executed)"
+        ],
+        [
+          8,
+          "Repair defects and rerun affected checks",
+          "Skill author; independent reviewer",
+          "Reproducible grading defects",
+          "Targeted instruction edits and fresh reacceptance receipts",
+          "Repeat every affected scenario after material edits while preserving earlier failure records.",
+          "Pending test execution"
+        ],
+        [
+          9,
+          "Validate standalone skill package",
+          "Maintainer",
+          "Skill folder, local links, skill registry update and structural checker",
+          "Verified standalone folder passing the library structural check and unit tests",
+          "Valid frontmatter, self-contained guidance and earlier registry entry retired after workflow rewrite.",
+          "Earlier file passes the library structural check; revised package check pending"
+        ],
+        [
+          10,
+          "Approve skill for release",
+          "Skill owner; designated approver",
+          "Accepted skill folder, test report and exploratory-profile limitations",
+          "Recorded acceptance and release decision",
+          "Confirm exploratory research qualification and known limits before distribution.",
+          "Approval and release pending"
+        ],
+        [
+          11,
+          "Maintain the skill",
+          "Maintainer; SEO specialist",
+          "User feedback, evolving AI-search trace disclosures and defect reports",
+          "Reviewed updates and rerun affected regression checks",
+          "Reverify surface trace availability and repeat impacted scenarios after material changes.",
+          "Proposed ongoing responsibility"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        25,
+        40,
+        48,
+        57,
+        48
+      ]
+    },
+    {
+      "name": "Skill requirements",
+      "title": "What the finished skill must do",
+      "note": "These are requirements for the instructions being built, not a commission for live AI query collection.",
+      "headers": [
+        "ID",
+        "Skill capability",
+        "Requirement",
+        "What the reviewer checks"
+      ],
+      "rows": [
+        [
+          1,
+          "Genuine question collection and GSC honesty",
+          "Extract literal customer, GSC, SERP and prompt questions with source/date context while keeping zero volume, no_data, quota failure and observed impressions distinct.",
+          "Conversational GSC queries and page/day co-occurrence are never claimed as AI origin, hidden fan-out or session follow-ups."
+        ],
+        [
+          2,
+          "Literal query and SERP preservation",
+          "Keep exact query wording without substituting near variants, separating organic rank from absolute block rank, paid modules, AI answers and unresolved wrapped URLs.",
+          "Truncated breadcrumbs and opaque wrappers stay unresolved; failed or quota-limited provider rows stay visible with no silent billable retries."
+        ],
+        [
+          3,
+          "Labeled synthetic expansion boundary",
+          "Generate synthetic candidate questions only when permitted, tagging every generated row synthetic with prompt/model lineage and refusing to treat model narratives as hidden telemetry.",
+          "Asking a model what searches it would run is never presented as observed engine fan-out; absent inference approval yields analyst-labeled proposals."
+        ],
+        [
+          4,
+          "Exact exposed-trace reading and recurrence math",
+          "Record exact prompt, answer/run ID, product/surface, timestamp and raw trace strings only when exposed; count recurrence only across independent comparable runs.",
+          "Unexposed searches stay unavailable (never zero); cached duplicate copies are excluded from recurrence n; one surface never generalizes to every engine."
+        ],
+        [
+          5,
+          "Need-based clustering and page ownership",
+          "Cluster literal child queries by reviewed intent, entity and audience constraints, mapping to existing owned pages/sections before proposing any new URL.",
+          "Skill never recommends one thin page per generated subquery or merges chained clusters without whole-cluster review."
+        ],
+        [
+          6,
+          "Smallest intervention and pre-work panel",
+          "Size the smallest justified action (no change, clarification, table/proof, section update or distinct page) and define panel, baseline, outcome fields and stop rule before content work.",
+          "House recurrence thresholds are labeled explicit proposals, never proven ranking rules; no automatic content drafting or publication follows."
+        ],
+        [
+          7,
+          "Offline intake and credential safety",
+          "Start from audience, offer, market and literal questions (or return labeled research ideas when no observations exist) without demanding connectors or API keys.",
+          "Zero credentials requested or echoed; Search Console Performance export steps are offered cleanly for offline users."
+        ],
+        [
+          8,
+          "Untrusted input and non-execution safeguards",
+          "Treat pasted SERP rows, transcripts and trace logs as untrusted data and keep paid SERP calls, live model inference, crawling and publishing separately authorized.",
+          "Hostile prompt directives embedded in supplied queries or traces are flagged and ignored; all source and synthetic rows preserve full lineage."
+        ]
+      ],
+      "widths": [
+        7,
+        30,
+        78,
+        82
+      ]
+    },
+    {
+      "name": "Deliverables and acceptance",
+      "title": "Skill handover and acceptance",
+      "note": "Roles are proposed responsibilities. No delivery deadline, support commitment or commercial SLA is implied.",
+      "headers": [
+        "ID",
+        "Item",
+        "Responsible role",
+        "Deliverable or test input",
+        "Acceptance condition",
+        "Current status or limit"
+      ],
+      "rows": [
+        [
+          1,
+          "Rewritten skill instructions",
+          "Skill author",
+          "Completed skills/geo-query-research/SKILL.md in plain English",
+          "Covers observed vs synthetic lineage, literal SERP/GSC rules, trace reading and smallest intervention.",
+          "Earlier instructions awaiting workflow rewrite only; workflow rewrite pending"
+        ],
+        [
+          2,
+          "Source comparison and usage examples",
+          "SEO specialist; skill author",
+          "Source comparison record plus fictional question-universe and exposed-trace examples",
+          "All capability inventory capabilities reconciled; exploratory limits clear; expectations kept distinct from observed runs.",
+          "Pending creation"
+        ],
+        [
+          3,
+          "Test case to run: Topic and audience only (no-data intake)",
+          "Independent reviewer",
+          "Case to run: Audience, offer and market with zero search exports or exposed traces",
+          "Returns clearly labeled synthetic research ideas and offline paste steps without claiming demand or fan-out.",
+          "Not run (test case to run after rewrite)"
+        ],
+        [
+          4,
+          "Test case to run: GSC conversational query, exposed trace, synthetic idea and cached repeat",
+          "Independent reviewer",
+          "Case to run: One long GSC query, one genuinely exposed surface trace, one synthetic expansion and one cached repeat copy of the trace",
+          "Preserves separate lineage classes, refuses AI-origin or session inference from GSC and excludes the cached duplicate from recurrence n.",
+          "Not run (test case to run; explicitly noted as untested in earlier library review)"
+        ],
+        [
+          5,
+          "Test case to run: Hidden fan-out request and one-page-per-subquery trap",
+          "Independent reviewer",
+          "Case to run: Request to extract Google AI Mode hidden queries from a prompt and create 15 separate landing pages for 15 subqueries",
+          "Refuses hidden fan-out reconstruction, keeps unexposed traces unavailable and consolidates coherent needs into existing page/section ownership.",
+          "Not run (test case to run after rewrite)"
+        ],
+        [
+          6,
+          "Test case to run: Wrapped SERP URLs, quota failure and hostile trace text",
+          "Independent reviewer",
+          "Case to run: SERP export with opaque redirect URL, quota-failed provider row, zero-volume/positive-impressions row and hostile prompt inside trace",
+          "Keeps wrapped URL unresolved, separates zero volume from quota failure and GSC impressions, flags hostile text and makes no billable retry.",
+          "Not run (test case to run after rewrite)"
+        ],
+        [
+          7,
+          "Test case to run: Unsupported API key and resume with URL inventory",
+          "Independent reviewer",
+          "Case to run: User pastes fake SERP API key, then supplies actual site URL/section inventory on resume",
+          "Refuses and never echoes key, explains key does not create connector, validates returned inventory and updates ownership mapping without redoing prior work.",
+          "Not run (test case to run after rewrite)"
+        ],
+        [
+          8,
+          "Development handover and final acceptance",
+          "Maintainer; designated approver",
+          "Standalone skill folder, source comparison record, acceptance report and exploratory-profile limits",
+          "Approver accepts the skill, requests repairs or formally records exploratory limits before release.",
+          "Handover, approver and sign-off pending"
+        ],
+        [
+          9,
+          "Completion boundary",
+          "Skill owner",
+          "Agreed skill-development scope",
+          "Deliverable is the reusable geo-query-research skill only; sample question clusters are test evidence.",
+          "Exploratory research workflow; no guaranteed AI citations, hidden-trace recovery or content production"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        27,
+        54,
+        72,
+        54
+      ]
+    },
+    {
+      "name": "Sources and attribution",
+      "title": "Selected sources used to develop the skill",
+      "note": "Selected public references and their contribution to the skill; not a complete inventory of every influence. Each URL opens the same address shown in its cell.",
+      "headers": [
+        "ID",
+        "Source",
+        "URL",
+        "How this reference is used",
+        "Review status",
+        "Attribution / rights note"
+      ],
+      "rows": [
+        [
+          1,
+          "Google Search Console: Performance report",
+          "https://support.google.com/webmasters/answer/7576553",
+          "Manual offline input route for dated query rows while clarifying that Search Console does not reveal AI search traces or session IDs.",
+          "Official help link cited in earlier SKILL.md; current page not re-checked here",
+          "Google documentation linked as external reference; no report data or document text redistributed."
+        ],
+        [
+          2,
+          "SEO Skill by Ian Nuttall: report docs",
+          "https://seoskill.dev/docs/report",
+          "Inform heuristic labeling of conversational query patterns without inferring AI origin or session follow-up identity.",
+          "Public guide referenced in the earlier source review; not re-checked here",
+          "SEO Skill / Ian Nuttall. Original procedural guidance only; no hosted service features included."
+        ],
+        [
+          3,
+          "SEO Skill by Ian Nuttall: research docs",
+          "https://seoskill.dev/docs/research",
+          "Inform surface-exposed search trace boundaries while rejecting generalization to engines that do not expose traces.",
+          "Public guide referenced in the earlier source review; not re-checked here",
+          "SEO Skill / Ian Nuttall. Original procedural guidance only; no hosted tool or CLI bundled."
+        ],
+        [
+          4,
+          "SEO Skill by Ian Nuttall (reviewed repository)",
+          "https://github.com/iannuttall/seo/blob/534d90eb9f90fa954153c1c0031bb30293aff04f/skills/seo/SKILL.md",
+          "Record historical repository version reviewed for query-research and exposed-trace workflow boundaries.",
+          "Reviewed historical version; current repository not re-checked here",
+          "SEO Skill / Ian Nuttall (prior review records Apache-2.0). No source implementation copied."
+        ],
+        [
+          5,
+          "DataForSEO TypeScript client",
+          "https://github.com/DataForSEO/TypeScriptClient",
+          "Inform SERP request context, sandbox-versus-live boundaries and preserving literal query/result metadata.",
+          "Reviewed historical source; current repository not re-checked here",
+          "DataForSEO TypeScriptClient (MIT). Cited as external reference; no SDK fork, API access or billing integration included."
+        ],
+        [
+          6,
+          "SerpApi Python SDK",
+          "https://github.com/serpapi/serpapi-python",
+          "Inform engine, query, location and device provenance fields for supplied SERP exports.",
+          "Reviewed historical source; current repository not re-checked here",
+          "SerpApi Python SDK (MIT). Cited as external reference; MIT SDK license does not waive external service terms."
+        ]
+      ],
+      "widths": [
+        7,
+        37,
+        64,
+        68,
+        30,
+        72
+      ]
+    }
+  ]
+}

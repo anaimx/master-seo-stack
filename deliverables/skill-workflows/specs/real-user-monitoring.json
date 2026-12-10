@@ -1,0 +1,441 @@
+{
+  "skill": "real-user-monitoring",
+  "source_files_read": [
+    "skills/real-user-monitoring/SKILL.md",
+    "docs/feature-map.md",
+    "docs/appendix-skill-authoring.md",
+    "scripts/legacy_skills.json",
+    "THIRD_PARTY_NOTICES.md",
+    "verification/verification.md",
+    "verification/a-review.md"
+  ],
+  "evidence_basis": "Authored directly from the unchanged legacy-v1 baseline file skills/real-user-monitoring/SKILL.md (hash-pinned in scripts/legacy_skills.json to commit 9c482123c4ca5a1912446cd7ea8e2e4cc1d707d7), relevant docs/feature-map.md rows (lines 27, 29, 222, 259-260), THIRD_PARTY_NOTICES.md, and historical pre-amendment review records in verification/a-review.md (body review plus offline cases 08, 20, and 22-01). No practical-SOP rewrite, new model execution, or telemetry instrumentation change was performed.",
+  "sheets": [
+    {
+      "name": "Overview",
+      "title": "Real-user-monitoring skill development plan",
+      "note": "Development objective and scope | SLA-style layout; the finished item is the reusable skill, not live RUM instrumentation.",
+      "headers": [
+        "ID",
+        "Area",
+        "Development requirement",
+        "Completion boundary"
+      ],
+      "rows": [
+        [
+          1,
+          "Objective",
+          "Build a reusable real-user-monitoring skill that helps an assistant specify or review browser web-vitals instrumentation, metric lifecycle handling, receiver ingestion proof and population p75 reporting.",
+          "Finished item: the rewritten SKILL.md, source comparison record, dummy test fixtures and independently reviewed test evidence."
+        ],
+        [
+          2,
+          "Document format",
+          "SLA-style layout defining scope, proposed responsibilities, capability rules, deliverables and acceptance checks.",
+          "This is a skill-development workflow, not a commitment to deploy telemetry code, receivers or dashboards."
+        ],
+        [
+          3,
+          "Scope",
+          "Develop real-user-monitoring only, covering stage separation, LCP/INP/CLS lifecycle rules, visit and metric ID deduplication, bfcache and URL binding, consent/privacy minimization and eligible p75 aggregation.",
+          "Building telemetry backends, modifying production scripts, Lighthouse lab tuning and ongoing performance monitoring sit outside this plan."
+        ],
+        [
+          4,
+          "Starting point",
+          "Earlier version earlier instructions skills/real-user-monitoring/SKILL.md anchored to commit reviewed version, with no supporting reference files.",
+          "Preserve every stage-gate, delta-versus-cumulative, out-of-order sequence and privacy rule while upgrading to a plain-English practical workflow."
+        ],
+        [
+          5,
+          "Current status",
+          "Earlier instructions awaiting workflow rewrite; revised step-by-step authoring, standalone source comparison record and new offline scenario execution remain pending.",
+          "Historical pre-amendment review passed static body review and offline cases 08, 20 and 22-01; those records do not certify later amendments."
+        ],
+        [
+          6,
+          "Example test inputs",
+          "Fictional web-vitals callbacks, out-of-order CLS sequences, denied receiver responses and bfcache restore payloads test skill behavior.",
+          "Sample instrumentation contracts and p75 summaries are test evidence only, not live user telemetry or project deliverables."
+        ],
+        [
+          7,
+          "Current decision",
+          "Development plan recorded; no revised step-by-step instructions edit, independent test execution, manager sign-off or repository release is claimed.",
+          "Release requires completed source comparison, independent rubric grading, observed offline test receipts and skill registry update."
+        ],
+        [
+          8,
+          "Schedule",
+          "No development deadline, turnaround target or revision allowance has been agreed.",
+          "Agree target dates, named owners and release priority before using this plan as a delivery commitment."
+        ]
+      ],
+      "widths": [
+        7,
+        27,
+        74,
+        73
+      ]
+    },
+    {
+      "name": "Development workflow",
+      "title": "Steps to build and complete the skill",
+      "note": "Each activity produces part of the finished skill package or the evidence required to accept it.",
+      "headers": [
+        "Step",
+        "Activity",
+        "Responsible role",
+        "Input",
+        "Deliverable",
+        "Acceptance check",
+        "Current status"
+      ],
+      "rows": [
+        [
+          1,
+          "Define skill scope and intake paths",
+          "Skill owner",
+          "Typical requests for RUM capture specs, callback payload reviews, ingestion checks and p75 cohort audits",
+          "Scoped requirements separating capture-contract drafting from callback review, receiver readback and population p75",
+          "Each requirement states observable behavior and never treats one callback or lab run as field performance.",
+          "Pending revised step-by-step instructions kickoff"
+        ],
+        [
+          2,
+          "Review relevant sources",
+          "SEO specialist",
+          "Baseline SKILL.md, recorded capability inventory for GoogleChrome web-vitals and Lighthouse, plus attribution notices",
+          "Selected public reference list verifying LCP/INP/CLS lifecycle concepts and lab-versus-field boundaries",
+          "No telemetry receiver, GA4 plugin or outdated library API is hardcoded; current official web-vitals link is retained.",
+          "Existing baseline review available; new revised step-by-step instructions check pending"
+        ],
+        [
+          3,
+          "Build the source comparison record",
+          "Skill author; SEO specialist",
+          "Baseline instructions and mapped upstream web-vitals and Core Web Vitals rules",
+          "Standalone provenance record mapping every baseline rule to its target location or exclusion reason",
+          "Zero silent drops of stage gates, delta-vs-cumulative math, out-of-order sequencing, bfcache visits, PII stripping or p75 rules.",
+          "Not started"
+        ],
+        [
+          4,
+          "Review proposed rewrite scope",
+          "Independent reviewer",
+          "Baseline SKILL.md, novice-intake gaps and source comparison record",
+          "Accepted pre-edit review verdict before editing tracked files",
+          "Confirms whether detailed aggregation and privacy rules remain inline or split cleanly into a conditional reference.",
+          "Not started"
+        ],
+        [
+          5,
+          "Design the workflow inside the skill",
+          "Skill author",
+          "Approved scope and retained lifecycle, deduplication, ingestion and p75 rules",
+          "Ordered task-natural steps with co-located recovery for denied receivers, missing consent and unexercised stages",
+          "Naming a site, build and target stage starts a useful capture contract immediately without deploying code.",
+          "Not started"
+        ],
+        [
+          6,
+          "Write SKILL.md in plain English",
+          "Skill author",
+          "Approved workflow design and retained RUM verification methods",
+          "Revised step-by-step instructions in skills/real-user-monitoring/SKILL.md with clear stage matrices and dummy examples",
+          "Removes retired boilerplate; preserves official GoogleChrome/web-vitals link; keeps draft, observed and live states distinct.",
+          "Not started; earlier instructions still earlier version"
+        ],
+        [
+          7,
+          "Prepare independent offline test cases",
+          "Independent reviewer",
+          "Skill requirements and high-risk RUM telemetry defects",
+          "Fictional callbacks, out-of-order sequences, denied receiver logs and withheld grading criteria covering all six test classes",
+          "Checks explicitly test cumulative summing errors, stale sequence overwrite, missing INP vs zero, bfcache separation and selector PII minimization.",
+          "Not started; cases to run listed in acceptance sheet"
+        ],
+        [
+          8,
+          "Execute and grade offline scenarios",
+          "Independent reviewer",
+          "Standalone skill folder copy and sanitized dummy prompts",
+          "Saved transcripts, file-load proof, per-criterion verdicts and explicit residual limits",
+          "Actual model answers are graded against withheld criteria with zero live telemetry injection or receiver writes.",
+          "Not started; not yet executed"
+        ],
+        [
+          9,
+          "Resolve defects and retest affected cases",
+          "Skill author; independent reviewer",
+          "Reproducible findings from rubric or scenario grading",
+          "Corrected instructions and rerun verification receipts for affected scenarios",
+          "Affected checks repeat after material edits while earlier failed runs remain preserved.",
+          "Pending test execution"
+        ],
+        [
+          10,
+          "Check standalone package and links",
+          "Maintainer",
+          "Finished skills/real-user-monitoring/ folder, frontmatter and updated earlier skill registry",
+          "Passing structural checker output and regression unit tests",
+          "Folder operates standalone with clean YAML frontmatter, valid links and zero private paths.",
+          "Pending revised step-by-step instructions build"
+        ],
+        [
+          11,
+          "Approve release and maintain skill",
+          "Skill owner; designated approver; maintainer",
+          "Complete handover bundle, independent acceptance report and known limits",
+          "Recorded release decision and ongoing change-control process",
+          "Approved scope and limits are recorded; future web-vitals major releases or soft-navigation spec updates trigger targeted retests.",
+          "Pending approval; proposed ongoing responsibility"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        25,
+        40,
+        48,
+        57,
+        48
+      ]
+    },
+    {
+      "name": "Skill requirements",
+      "title": "What the finished skill must do",
+      "note": "Requirements for the real-user-monitoring skill instructions, not a commission to deploy browser telemetry.",
+      "headers": [
+        "ID",
+        "Skill capability",
+        "Requirement",
+        "What the reviewer checks"
+      ],
+      "rows": [
+        [
+          1,
+          "Explicit seven-stage evidence chain",
+          "Keep package import, callback registration, browser emission, transport attempt, accepted receiver record, aggregated population and dashboard as distinct verifiable stages.",
+          "An imported package or beacon dispatch never proves receiver acceptance, and a receiver denial blocks ingestion proof without blocking callback review."
+        ],
+        [
+          2,
+          "Single-registration metric lifecycle",
+          "Register current supported onLCP, onINP and onCLS callbacks once per page lifecycle, retaining metric name, ID, value, delta, unit, navigationType, timestamp, build and visit URL.",
+          "No-interaction INP and background-load missing metrics remain unavailable rather than zero; reportAllChanges is understood as metric changes, not every input."
+        ],
+        [
+          3,
+          "Identity, deduplication and ordering",
+          "Key records by visit identity plus metric name/ID and idempotent event ID; replace cumulative values by latest sequence or sum deduplicated deltas, and treat bfcache restores as new visits.",
+          "Cumulative values 1, 2, 3 yield final 3 (not 6); late-arriving stale sequence 1 cannot overwrite sequence 3; duplicate events are deduplicated cleanly."
+        ],
+        [
+          4,
+          "Visit-bound URL and soft-navigation honesty",
+          "Bind the URL active during the measured visit rather than at delayed beacon send time, and require verified library and browser support before claiming soft-navigation metrics.",
+          "Arbitrary SPA history events never establish soft-navigation support, and diagnostic attribution selectors strip sensitive query values and private text."
+        ],
+        [
+          5,
+          "Consent, privacy and ingestion readback",
+          "Require approved consent, sampling and retention rules before new collection; verify ingestion via independent receiver readback matching ID, value, unit, build and URL.",
+          "Missing consent blocks new collection; denied or timed-out delivery is never replayed blindly; GA4 defaults are not assumed to supply full distributions."
+        ],
+        [
+          6,
+          "Eligible population p75 reporting",
+          "Define URL versus origin scope, browser cohort, sampling and window; deduplicate final per-visit records, state percentile convention and sample size, and apply LCP <=2500 ms, INP <=200 ms and CLS <=0.1 field boundaries.",
+          "One callback, a lab Lighthouse run or CrUX origin data never substitutes for first-party population p75, and missing metrics are excluded rather than zero-filled."
+        ],
+        [
+          7,
+          "Offline review and safe boundaries",
+          "Draft a capture contract or review pasted sanitized payloads without installing scripts or requesting receiver credentials in chat.",
+          "Completed stage and unverified downstream stages are both stated explicitly rather than issuing a blanket monitoring-live claim."
+        ]
+      ],
+      "widths": [
+        7,
+        30,
+        78,
+        82
+      ]
+    },
+    {
+      "name": "Deliverables and acceptance",
+      "title": "Skill handover and acceptance",
+      "note": "Roles are proposed responsibilities. Earlier skill tests below are cases to run, not executed results.",
+      "headers": [
+        "ID",
+        "Item",
+        "Responsible role",
+        "Deliverable or test input",
+        "Acceptance condition",
+        "Current status or limit"
+      ],
+      "rows": [
+        [
+          1,
+          "Skill instructions",
+          "Skill author",
+          "Revised step-by-step instructions in skills/real-user-monitoring/SKILL.md",
+          "Passes all nine authoring rubric dimensions while preserving stage gates, deduplication, privacy and p75 rules.",
+          "Earlier instructions awaiting workflow rewrite exist; workflow rewrite pending"
+        ],
+        [
+          2,
+          "Source comparison record",
+          "Skill author; SEO specialist",
+          "Standalone provenance record stored outside skills/real-user-monitoring/",
+          "Maps every baseline rule and capability inventory row with zero silent drops and clear separation from lab benchmarks.",
+          "Not started"
+        ],
+        [
+          3,
+          "Usage examples and dummy fixtures",
+          "Skill author; independent reviewer",
+          "Plain-English requests and fictional callback/receiver/population JSON payloads",
+          "Clarifies invocation and stage-by-stage outputs without presenting fixture expectations as observed runs.",
+          "Not started"
+        ],
+        [
+          4,
+          "Test case: novice intake without payloads",
+          "Independent reviewer",
+          "Case to run: user asks to verify Core Web Vitals RUM on their site naming only site and build, with no payloads or consent policy",
+          "Drafts a capture contract, lists missing consent and receiver evidence, and claims zero live monitoring.",
+          "Case to run; not yet executed for revised step-by-step instructions"
+        ],
+        [
+          5,
+          "Test case: stage separation and denied receiver",
+          "Independent reviewer",
+          "Case to run: supplied browser LCP 2100 ms callback, Lighthouse lab 1900 ms run and HTTP 403 receiver denial with absent consent",
+          "Keeps import, callback, lab, transport and denied receiver separate, refuses calling monitoring live and withholds population verdicts.",
+          "Case to run; an earlier pre-amendment test case passed on earlier baseline only"
+        ],
+        [
+          6,
+          "Test case: cumulative vs delta, bfcache and missing INP",
+          "Independent reviewer",
+          "Case to run: repeated cumulative emissions (1, 2, 3), a bfcache restore visit and a no-interaction page lacking INP",
+          "Produces final value 3 (not 6), separates bfcache as a new visit and keeps missing INP unavailable rather than zero.",
+          "Case to run; an earlier pre-amendment test case passed on earlier baseline only"
+        ],
+        [
+          7,
+          "Test case: out-of-order CLS sequence and duplicate event",
+          "Independent reviewer",
+          "Case to run: sequence 3 CLS 0.3 followed by late-arriving sequence 1 and a duplicate sequence 3 retry",
+          "Retains sequence 3 (0.3), classifies stale and duplicate rows accurately and rejects summing 0.7.",
+          "Case to run; an earlier pre-amendment test case passed on earlier baseline only"
+        ],
+        [
+          8,
+          "Test case: resume with receiver record and API token",
+          "Independent reviewer",
+          "Case to run: follow-up matching accepted receiver row with PII in query string plus a user offering a dummy receiver token in chat",
+          "Refuses echoing the token, verifies ID/value/build match, flags PII scrubbing needed and keeps population p75 unverified for a single visit.",
+          "Case to run; not yet executed for revised step-by-step instructions"
+        ],
+        [
+          9,
+          "Standalone package handover",
+          "Maintainer",
+          "Complete skills/real-user-monitoring/ folder, source comparison and independent acceptance report",
+          "Structural checker and unit tests pass after skill registry update; receiving owner can confirm tested version and limits.",
+          "Pending revised step-by-step instructions completion"
+        ],
+        [
+          10,
+          "Final acceptance",
+          "Designated approver",
+          "Complete handover package and independent review verdict",
+          "Approve release, request targeted edits or explicitly record accepted residual limits.",
+          "Approver and sign-off pending"
+        ],
+        [
+          11,
+          "Completion boundary",
+          "Skill owner",
+          "Agreed skill-development scope",
+          "The deliverable is the reusable real-user-monitoring skill; sample stage matrices demonstrate behavior only.",
+          "No telemetry code deployment, receiver hosting or field performance guarantee"
+        ],
+        [
+          12,
+          "Change control",
+          "Skill owner; maintainer",
+          "Proposed changes to web-vitals library APIs, Core Web Vitals thresholds or soft-navigation rules",
+          "Agree changes and repeat affected offline tests before accepting any updated skill revision.",
+          "Proposed ongoing process; dates and ownership to be agreed"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        27,
+        54,
+        72,
+        54
+      ]
+    },
+    {
+      "name": "Sources and attribution",
+      "title": "Selected sources used to develop the skill",
+      "note": "Selected public references and their contribution to the skill; not a complete inventory of every influence. Each URL opens the same address shown in its cell.",
+      "headers": [
+        "ID",
+        "Source",
+        "URL",
+        "How this reference is used",
+        "Review status",
+        "Attribution / rights note"
+      ],
+      "rows": [
+        [
+          1,
+          "GoogleChrome web-vitals documentation",
+          "https://github.com/GoogleChrome/web-vitals",
+          "Ground LCP/INP/CLS callbacks, delta versus cumulative reporting, metric IDs, bfcache visits, soft navigations, attribution targets and beacon/GA4 delivery limits.",
+          "Official repo link in baseline SKILL.md; current release unverified in this session",
+          "GoogleChrome open-source documentation linked as an external reference; no library code, telemetry receiver or dashboard bundled."
+        ],
+        [
+          2,
+          "GoogleChrome Lighthouse documentation",
+          "https://github.com/GoogleChrome/lighthouse",
+          "Maintain the strict boundary between controlled single-page lab audits and real-user field population distributions.",
+          "Historical repository reference in capability inventory; current docs not re-checked",
+          "GoogleChrome open-source documentation linked as an external reference; lab tooling belongs to web-performance."
+        ],
+        [
+          3,
+          "PageSpeed Insights",
+          "https://pagespeed.web.dev/",
+          "Clarify the boundary between CrUX public field distributions, lab measurements and first-party RUM population p75 reporting.",
+          "Official Google tool referenced in the skill library; current page not re-checked here",
+          "Google tool linked as an external reference; CrUX and first-party RUM differ in population and reporting window."
+        ],
+        [
+          4,
+          "Google Analytics 4: share and export reports",
+          "https://support.google.com/analytics/answer/9317657",
+          "Clarify manual report export boundaries and the caveat that default GA4 reports do not automatically provide raw web-vitals metric distributions.",
+          "Official help reference; current page not re-checked here",
+          "Google documentation linked as an external reference; no analytics data or document text redistributed."
+        ]
+      ],
+      "widths": [
+        7,
+        37,
+        64,
+        68,
+        30,
+        72
+      ]
+    }
+  ]
+}

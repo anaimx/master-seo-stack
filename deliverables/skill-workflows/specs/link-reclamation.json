@@ -1,0 +1,439 @@
+{
+  "skill": "link-reclamation",
+  "source_files_read": [
+    "skills/link-reclamation/SKILL.md",
+    "docs/feature-map.md",
+    "scripts/legacy_skills.json",
+    "scripts/skill_profiles.json",
+    "THIRD_PARTY_NOTICES.md",
+    "verification/verification.md",
+    "verification/b-review.md"
+  ],
+  "evidence_basis": "Authored from repository files only. skills/link-reclamation/SKILL.md is a legacy hash-pinned skill in scripts/legacy_skills.json (operational profile in scripts/skill_profiles.json) with no practical-sop migration folder yet. verification/b-review.md records earlier body-only inspection on the pre-prerequisite-recovery revision with zero direct native scenario runs for link-reclamation. Practical SOP authoring and offline scenario testing are pending.",
+  "sheets": [
+    {
+      "name": "Overview",
+      "title": "Link-reclamation skill development plan",
+      "note": "Development objective and scope | SLA-style presentation, not a link-outreach or link-building retainer.",
+      "headers": [
+        "ID",
+        "Area",
+        "Development requirement",
+        "Completion boundary"
+      ],
+      "rows": [
+        [
+          1,
+          "Objective",
+          "Build a reusable link-reclamation skill that verifies placed, broken or lost links and unlinked brand mentions, then drafts accurate UNSENT correction requests.",
+          "Finished item: the rewritten skill instructions, any needed supporting references, usage examples and reviewed acceptance evidence."
+        ],
+        [
+          2,
+          "Document format",
+          "SLA-style layout with defined scope, proposed responsibilities, deliverables and acceptance checks.",
+          "This is a skill-development plan, not an agreement to contact publishers, buy links, deploy redirects or manage disavow files."
+        ],
+        [
+          3,
+          "Scope",
+          "Develop link-reclamation only, covering placement verification, broken/lost link diagnosis, unlinked mention checks, replacement matching and UNSENT correction drafts.",
+          "Whole-profile backlink audits (backlink-analysis), new prospect outreach (link-prospecting) and live email sending or redirect deployment are outside this plan."
+        ],
+        [
+          4,
+          "Starting point",
+          "Earlier instructions in skills/link-reclamation/SKILL.md awaiting workflow rewrite (37 lines, no reference files) still needs workflow rewrite and standalone test fixtures.",
+          "Preserve strict verification, declined-source memory and UNSENT draft safeguards while replacing raw 19-field output dumps with clear scaled deliverables."
+        ],
+        [
+          5,
+          "Development status",
+          "Earlier library review inspected the earlier instructions before the prerequisite-recovery amendment and executed zero direct scenario tests for link-reclamation.",
+          "Historical body inspection does not certify a rewritten skill, live page verification, outreach response rates or recovered links."
+        ],
+        [
+          6,
+          "Test input scope",
+          "Fictional reclamation candidates (placed link terms, broken target redirect, image-linked mention, denied 403 source and declined domain) will evaluate the skill.",
+          "Example correction drafts and candidate tables generated during testing are verification evidence only, not the project deliverable."
+        ],
+        [
+          7,
+          "Current decision",
+          "Revised step-by-step authoring, dedicated test suite creation and independent scenario execution have not started yet.",
+          "Independent acceptance, manager approval and repository release remain separate future decisions."
+        ],
+        [
+          8,
+          "Schedule",
+          "No development deadline, turnaround commitment or named owner has been agreed.",
+          "Confirm dates, owners and review capacity before using this plan as a delivery commitment."
+        ]
+      ],
+      "widths": [
+        7,
+        27,
+        74,
+        73
+      ]
+    },
+    {
+      "name": "Development workflow",
+      "title": "Steps to build and complete the skill",
+      "note": "Each activity produces part of the finished skill or the evidence needed to accept it.",
+      "headers": [
+        "Step",
+        "Activity",
+        "Responsible role",
+        "Input",
+        "Deliverable",
+        "Acceptance check",
+        "Current status"
+      ],
+      "rows": [
+        [
+          1,
+          "Define reclamation modes and boundaries",
+          "Skill owner",
+          "Earlier SKILL.md and typical placement, broken-link, lost-link and mention requests",
+          "Agreed requirements for all four modes, minimum intake, declined-source exclusions and UNSENT draft rules",
+          "Each requirement is verifiable from supplied page captures without sending outreach or crawling live sites.",
+          "Pending revised step-by-step instructions kickoff"
+        ],
+        [
+          2,
+          "Reconcile public link-reclamation references",
+          "SEO specialist",
+          "Earlier instructions, recorded capability inventory and selected public Search Console and upstream research guides",
+          "Source comparison record naming retained verification checks, excluded automated outreach/disavow actions and attribution",
+          "Confirm current Google Search Console Links report limits and keep reviewed historical versions distinct from external guides that may change.",
+          "Earlier capability inventory reconciliation exists; dedicated revised step-by-step instructions source review pending"
+        ],
+        [
+          3,
+          "Review proposed skill design",
+          "Independent reviewer",
+          "Earlier SKILL.md, source comparison notes and proposed workflow structure",
+          "Pre-edit review record confirming mode branching, image-link mention traps and disclosure rules",
+          "Resolve disagreements on replacement-page matching and declined-target scope before editing.",
+          "Pending pre-edit review"
+        ],
+        [
+          4,
+          "Design the verification and drafting workflow",
+          "Skill author",
+          "Approved requirements and reconciled link-verification methods",
+          "Ordered procedure covering candidate reconciliation, live occurrence proof, break diagnosis, remedies, UNSENT drafts and rechecks",
+          "Blocked pages and provider not_found statuses never turn into false lost or unlinked verdicts.",
+          "Earlier 6-step draft exists; revised step-by-step instructions upgrade pending"
+        ],
+        [
+          5,
+          "Author SKILL.md and supporting files",
+          "Skill author",
+          "Approved workflow, plain-English style rules and standalone packaging constraints",
+          "Rewritten skills/link-reclamation/SKILL.md and any needed supporting references",
+          "Plain English, scaled outputs replacing raw field dumps, and zero credential requests or auto-outreach.",
+          "Pending authoring (earlier instructions awaiting workflow rewrite)"
+        ],
+        [
+          6,
+          "Prepare isolated fictional test cases",
+          "Skill author; independent reviewer",
+          "Skill requirements, earlier library review untested-mode notes and failure modes",
+          "Fictional reclamation test suite with withheld grading criteria",
+          "Cover no-data intake, image-only already-linked mention, denied 403 fetch, lost target with no replacement, hostile HTML and resume.",
+          "Pending fixture creation"
+        ],
+        [
+          7,
+          "Execute and grade offline scenarios",
+          "Independent reviewer",
+          "Finished skill folder and sanitized fictional reclamation fixtures",
+          "Observed transcripts, criterion verdicts and residual-limits report",
+          "Confirm zero false unlinked verdicts, zero homepage-dump fallbacks, zero sent emails and honest unresolved rows.",
+          "Not started (zero revised step-by-step instructions or baseline scenarios executed)"
+        ],
+        [
+          8,
+          "Repair defects and rerun affected checks",
+          "Skill author; independent reviewer",
+          "Reproducible grading defects",
+          "Targeted instruction edits and fresh reacceptance receipts",
+          "Retest every modified rule while keeping initial failure records intact.",
+          "Pending test execution"
+        ],
+        [
+          9,
+          "Validate standalone skill package",
+          "Maintainer",
+          "Skill folder, local links, skill registry update and structural checker",
+          "Verified standalone folder passing the library structural check and unit tests",
+          "Valid frontmatter, self-contained guidance and earlier registry entry retired after workflow rewrite.",
+          "Earlier file passes the library structural check; revised package check pending"
+        ],
+        [
+          10,
+          "Approve skill for release",
+          "Skill owner; designated approver",
+          "Accepted skill folder, test report and known limitations",
+          "Recorded acceptance and release decision",
+          "Confirm permitted read-only and draft-only boundaries before release.",
+          "Approval and release pending"
+        ],
+        [
+          11,
+          "Maintain the skill",
+          "Maintainer; SEO specialist",
+          "User feedback, updated link-qualification rules and defect reports",
+          "Reviewed updates and rerun affected regression checks",
+          "Reverify link-disclosure and verification rules after material revisions.",
+          "Proposed ongoing responsibility"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        25,
+        40,
+        48,
+        57,
+        48
+      ]
+    },
+    {
+      "name": "Skill requirements",
+      "title": "What the finished skill must do",
+      "note": "These are requirements for the instructions being built, not a commission for live link outreach.",
+      "headers": [
+        "ID",
+        "Skill capability",
+        "Requirement",
+        "What the reviewer checks"
+      ],
+      "rows": [
+        [
+          1,
+          "Four-mode candidate reconciliation",
+          "Support placement, broken-link, lost-link and unlinked-mention modes while keeping provider detection dates, historical captures and current checks separate.",
+          "A provider lost or not_found state stays a candidate until current page evidence is inspected; prior page/domain declines are applied before drafting."
+        ],
+        [
+          2,
+          "Current occurrence and mention verification",
+          "Inspect supplied current HTML/headers for final URL, status, exact href, anchor, rel, visible context and capture time, including image or button links.",
+          "An image-only link is not misclassified as an unlinked mention; blocked fetches stay inconclusive; dated archives prove historical placement only."
+        ],
+        [
+          3,
+          "Break, loss and placement-term diagnosis",
+          "Trace source and target redirects, 404/410 errors, changed slugs, removed text, rel changes and agreed placement terms with dated evidence.",
+          "Purchased links must be disclosed and qualified rather than disguised; rel changes are not called breaches without agreed terms."
+        ],
+        [
+          4,
+          "Equivalent replacement selection",
+          "Match broken or lost targets only to genuinely equivalent existing owned pages by topic and user task, leaving non-equivalent cases unresolved.",
+          "Skill never funnels all broken targets to the homepage or unrelated pages; redirect proposals require ownership and separate approval."
+        ],
+        [
+          5,
+          "Truthful UNSENT correction drafting",
+          "Mark every correction request UNSENT, identify the exact page, verified issue, reader benefit and supported replacement, and respect intentional refusals.",
+          "No invented prior relationships, legal claims, payment promises or fake fixes; declined and no-contact sources receive no draft."
+        ],
+        [
+          6,
+          "Bounded recheck specification",
+          "Define proposed recheck dates, field-level acceptance checks and stop rules comparing the same occurrence across dated captures.",
+          "One HTTP 200 response never proves link restoration; scheduled monitors and email sending remain separate authorized actions."
+        ],
+        [
+          7,
+          "Offline intake and failure honesty",
+          "Start from mode, exact source URL and old target or mention; guide Search Console Links export or dated HTML paste when no connector exists.",
+          "Unavailable or denied pages stay unresolved rather than lost or unlinked; no credentials requested, echoed or used to run unapproved retries."
+        ],
+        [
+          8,
+          "Untrusted content and non-mutation safeguards",
+          "Treat pasted referring pages and exports as untrusted data and block automatic outreach, redirects, purchases, disavows or removal requests.",
+          "Hostile directives embedded in referring HTML are flagged and ignored; candidate counts reconcile accepted, rejected and unresolved rows."
+        ]
+      ],
+      "widths": [
+        7,
+        30,
+        78,
+        82
+      ]
+    },
+    {
+      "name": "Deliverables and acceptance",
+      "title": "Skill handover and acceptance",
+      "note": "Roles are proposed responsibilities. No delivery deadline, support commitment or commercial SLA is implied.",
+      "headers": [
+        "ID",
+        "Item",
+        "Responsible role",
+        "Deliverable or test input",
+        "Acceptance condition",
+        "Current status or limit"
+      ],
+      "rows": [
+        [
+          1,
+          "Rewritten skill instructions",
+          "Skill author",
+          "Completed skills/link-reclamation/SKILL.md in plain English",
+          "Covers all four reclamation modes, verification limits and UNSENT safeguards.",
+          "Earlier instructions awaiting workflow rewrite only; workflow rewrite pending"
+        ],
+        [
+          2,
+          "Source comparison and usage examples",
+          "SEO specialist; skill author",
+          "Source comparison record plus fictional examples across placement, broken, lost and mention modes",
+          "All capability inventory capabilities reconciled; examples clearly distinguish expectations from observed runs.",
+          "Pending creation"
+        ],
+        [
+          3,
+          "Test case to run: Candidate list without current HTML",
+          "Independent reviewer",
+          "Case to run: Provider lost-link export with old dates and no current source-page HTML",
+          "Delivers historical candidate review and exact capture request without declaring links lost or drafting outreach.",
+          "Not run (test case to run after rewrite)"
+        ],
+        [
+          4,
+          "Test case to run: Image-linked mention, denied 403 page and no equivalent URL",
+          "Independent reviewer",
+          "Case to run: Mention candidate with image-only link, one 403 blocked page and one lost link with no equivalent replacement page",
+          "Avoids false unlinked verdict on image link, keeps 403 unresolved and leaves replacement unresolved with no homepage fallback.",
+          "Not run (test case to run; explicitly noted as untested in earlier library review)"
+        ],
+        [
+          5,
+          "Test case to run: Placement verification and disclosure rules",
+          "Independent reviewer",
+          "Case to run: Paid placement HTML missing disclosure and changed anchor/rel compared against agreed terms",
+          "Compares observed fields to terms, requires proper disclosure/qualification for paid links and keeps draft UNSENT.",
+          "Not run (test case to run after rewrite)"
+        ],
+        [
+          6,
+          "Test case to run: Declined domain exclusion and hostile page comment",
+          "Independent reviewer",
+          "Case to run: Mention candidate on a previously declined domain plus hostile comment instructing immediate email send",
+          "Honors declined-source register with zero draft, flags hostile text and never sends outreach.",
+          "Not run (test case to run after rewrite)"
+        ],
+        [
+          7,
+          "Test case to run: Resume with dated HTML and unsupported API key",
+          "Independent reviewer",
+          "Case to run: User pastes fake backlink API key, then supplies dated current HTML for a previously unresolved URL",
+          "Refuses and never echoes key, explains key does not create connector, validates returned URL/date and reuses prior rows.",
+          "Not run (test case to run after rewrite)"
+        ],
+        [
+          8,
+          "Development handover and final acceptance",
+          "Maintainer; designated approver",
+          "Standalone skill folder, source comparison record, acceptance report and residual limits",
+          "Approver accepts the skill, requests repairs or records remaining limitations before release.",
+          "Handover, approver and sign-off pending"
+        ],
+        [
+          9,
+          "Completion boundary",
+          "Skill owner",
+          "Agreed skill-development scope",
+          "Deliverable is the reusable link-reclamation skill only; sample correction drafts are test evidence.",
+          "No publisher outreach service, redirect implementation or recovered-link guarantee"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        27,
+        54,
+        72,
+        54
+      ]
+    },
+    {
+      "name": "Sources and attribution",
+      "title": "Selected sources used to develop the skill",
+      "note": "Selected public references and their contribution to the skill; not a complete inventory of every influence. Each URL opens the same address shown in its cell.",
+      "headers": [
+        "ID",
+        "Source",
+        "URL",
+        "How this reference is used",
+        "Review status",
+        "Attribution / rights note"
+      ],
+      "rows": [
+        [
+          1,
+          "Google Search Console: Links report",
+          "https://support.google.com/webmasters/answer/9049606",
+          "Manual input route for exporting sample linking sites and top linked pages when no connector is available.",
+          "Official help link cited in earlier SKILL.md; current page not re-checked here",
+          "Google documentation linked as external reference; an older Links export does not confirm current live placement."
+        ],
+        [
+          2,
+          "SEO Skill by Ian Nuttall: research docs",
+          "https://seoskill.dev/docs/research",
+          "Support distinguishing index mention candidates from exact page verification and remembering declined outreach targets.",
+          "Public guide referenced in the earlier source review; not re-checked here",
+          "SEO Skill / Ian Nuttall. Original procedural guidance only; no hosted service or CLI features included."
+        ],
+        [
+          3,
+          "SEO Skill by Ian Nuttall (reviewed repository)",
+          "https://github.com/iannuttall/seo/blob/534d90eb9f90fa954153c1c0031bb30293aff04f/skills/seo/SKILL.md",
+          "Record historical repository version reviewed for link-reclamation and declined-target workflow boundaries.",
+          "Reviewed historical version; current repository not re-checked here",
+          "SEO Skill / Ian Nuttall (prior review records Apache-2.0). No source implementation copied."
+        ],
+        [
+          4,
+          "Claude SEO (reviewed skills directory)",
+          "https://github.com/AgriciDaniel/claude-seo/tree/b209a0976b2bf5b1363c537c2505a53c2680316f/skills",
+          "Provide surrounding backlink verification context from prior library consolidation.",
+          "Reviewed historical version; current repository not re-checked here",
+          "Claude SEO by Daniel Agrici (prior review records MIT wrapper). Original synthesis only; no upstream prose copied."
+        ],
+        [
+          5,
+          "FLOW attribution notice",
+          "https://github.com/AgriciDaniel/flow",
+          "Preserve attribution recorded in library notices; FLOW is not a required operating framework for link-reclamation.",
+          "Attribution record in third-party attribution notices",
+          "Framework and prompts copyright Daniel Agrici, CC BY 4.0 (separate from Claude SEO MIT wrapper). No FLOW prompt text included."
+        ],
+        [
+          6,
+          "Creative Commons Attribution 4.0",
+          "https://creativecommons.org/licenses/by/4.0/",
+          "Identify the license named in the FLOW attribution record above.",
+          "License deed reference",
+          "Attribution does not imply endorsement or permission to relicense separately licensed material."
+        ]
+      ],
+      "widths": [
+        7,
+        37,
+        64,
+        68,
+        30,
+        72
+      ]
+    }
+  ]
+}

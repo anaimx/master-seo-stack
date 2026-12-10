@@ -1,0 +1,443 @@
+{
+  "skill": "seo-publishing",
+  "source_files_read": [
+    "skills/seo-publishing/SKILL.md",
+    "skills/image-seo/references/approved-media-handoff.md",
+    "scripts/legacy_skills.json",
+    "docs/feature-map.md",
+    "docs/appendix-skill-authoring.md",
+    "docs/installation-profiles.md",
+    "docs/prerequisite-recovery.md",
+    "THIRD_PARTY_NOTICES.md",
+    "verification/verification.md",
+    "verification/a-review.md",
+    "examples/README.md"
+  ],
+  "evidence_basis": "Read skills/seo-publishing/SKILL.md in full (plus linked skills/image-seo/references/approved-media-handoff.md), legacy manifest, feature-map rows for seo-publishing, authoring standard, installation profiles, notices, examples guide, and historical verification/a-review.md. Skill is currently hash-pinned legacy-v1 in scripts/legacy_skills.json (SHA-256 c677afafb199b337c1d08b7ab5936431ff45344a653b5479ca3de7442865a8af) and carries documented escaping cross-skill link debt at skills/seo-publishing/SKILL.md:28 (../image-seo/references/approved-media-handoff.md) that must be made self-contained during practical SOP migration. Historical A-review records baseline body checks and offline cases 08 and 21 (A-E14) on an earlier revision; no new model execution was run here.",
+  "sheets": [
+    {
+      "name": "Overview",
+      "title": "SEO publishing skill development plan",
+      "note": "Development objective and scope | SLA-style presentation, not a CMS administration or live website publishing agreement.",
+      "headers": [
+        "ID",
+        "Area",
+        "Development requirement",
+        "Completion boundary"
+      ],
+      "rows": [
+        [
+          1,
+          "Objective",
+          "Develop a reusable seo-publishing skill that guides an assistant to prepare or execute an explicitly approved SEO change through the existing CMS or framework with independent audience readback.",
+          "Finished item: standalone SKILL.md, any local self-contained reference files and reviewed offline test evidence."
+        ],
+        [
+          2,
+          "Document format",
+          "SLA-style layout with defined scope, proposed responsibilities, deliverables and acceptance checks.",
+          "This is a skill-development plan, not an agreement to access client CMS accounts, deploy code or manage live websites."
+        ],
+        [
+          3,
+          "Scope",
+          "Develop seo-publishing only, covering publisher ownership inspection, source-bound diffs, staging/preimage/rollback gates, WordPress/Next.js output parity, approved-media checks and independent readback.",
+          "Installing competing SEO plugins, direct database patching, DNS/hosting cutovers, unapproved production writes and credential storage are outside this skill."
+        ],
+        [
+          4,
+          "Starting point",
+          "The repository holds an earlier SKILL.md awaiting workflow rewrite in the earlier skill registry. It still needs workflow rewrite, including remediating the baseline cross-skill link at SKILL.md:28.",
+          "Move or co-locate the needed approved-media handoff guidance inside skills/seo-publishing/ so the revised folder works completely standalone without linking into skills/image-seo/."
+        ],
+        [
+          5,
+          "Existing verification record",
+          "Earlier library review inspected the earlier instructions and ran two earlier offline cases on a prior version.",
+          "Those historical results bind only their reviewed pre-amendment bytes, not later prerequisite-recovery text, a future revised step-by-step instructions or live CMS API execution."
+        ],
+        [
+          6,
+          "Test inputs and evidence",
+          "Fictional WordPress plugin conflicts, Next.js two-record leak pairs, CMS HTTP 200 vs delivered-HTML mismatches and missing-rollback cases evaluate the skill.",
+          "Sample diffs, owner maps and handoff checklists created during testing are test evidence only, not the project deliverable."
+        ],
+        [
+          7,
+          "Current decision",
+          "Workflow rewrite, self-contained link remediation, source comparison record, independent 9-dimension review and observed offline scenarios are still pending.",
+          "Manager acceptance, removal from the earlier skill registry and repository release are separate decisions. No release is claimed here."
+        ],
+        [
+          8,
+          "Schedule",
+          "No development deadline, named individual owner or turnaround commitment has been agreed.",
+          "Agree target dates and named owners before using this plan as a delivery commitment."
+        ]
+      ],
+      "widths": [
+        7,
+        27,
+        74,
+        73
+      ]
+    },
+    {
+      "name": "Development workflow",
+      "title": "Steps to build and complete the seo-publishing skill",
+      "note": "Each activity produces part of the finished skill or the evidence needed to accept it.",
+      "headers": [
+        "Step",
+        "Activity",
+        "Responsible role",
+        "Input",
+        "Deliverable",
+        "Acceptance check",
+        "Current status"
+      ],
+      "rows": [
+        [
+          1,
+          "Define seo-publishing skill requirements",
+          "Skill owner",
+          "Offline diff review, staging validation, approved production execution and independent readback boundaries",
+          "Agreed requirements covering CMS/framework ownership, preimage/rollback, two-record QA and self-contained media parity",
+          "Each requirement states observable safety and verification behavior an independent reviewer can check.",
+          "Baseline earlier scope exists; revised step-by-step instructions scope pending"
+        ],
+        [
+          2,
+          "Audit baseline and build source comparison record",
+          "SEO specialist",
+          "Earlier skills/seo-publishing/SKILL.md, recorded capability inventory rows and selected WordPress/Next SEO/export references",
+          "Source comparison record stored outside skills/seo-publishing/ reconciling every baseline rule and exclusion",
+          "Yoast, Rank Math, Next SEO, Abilities API annotations, verified-link and media-parity rules all carry explicit dispositions; no plugin PHP or components copied.",
+          "Pending workflow rewrite"
+        ],
+        [
+          3,
+          "Review proposed workflow rewrite and link remediation",
+          "Independent reviewer",
+          "Baseline skill, source comparison record and plan to resolve the escaping link at SKILL.md:28",
+          "Recorded pre-edit review verdict confirming standalone reference containment and scope boundaries",
+          "Confirm approved-media parity stays inside skills/seo-publishing/ with zero dependency on skills/image-seo/.",
+          "Pending"
+        ],
+        [
+          4,
+          "Design stage-gated workflow and recovery branches",
+          "Skill author",
+          "Accepted requirements and retained publishing verification methods",
+          "Ordered workflow separating offline draft review, staging parity, approved write execution and independent audience readback",
+          "Draft approval never authorizes production deployment; unavailable write capability yields an exact owner patch/handoff.",
+          "Pending"
+        ],
+        [
+          5,
+          "Author SKILL.md and local self-contained references",
+          "Skill author",
+          "Approved workflow, revised step-by-step standard and co-located recovery patterns",
+          "Revised skills/seo-publishing/SKILL.md and local references/*.md (replacing the earlier cross-skill link to image-seo)",
+          "Plain English, retired boilerplate removed, all relative links strictly inside skills/seo-publishing/.",
+          "Pending; earlier version earlier instructions awaiting workflow rewrite with escaping link debt remains in repository"
+        ],
+        [
+          6,
+          "Prepare independent offline test cases",
+          "Independent reviewer",
+          "Accepted requirements, earlier offline review cases and CMS/framework failure scenarios",
+          "Fictional WordPress plugin conflicts, Next.js two-record pairs, missing-approval/rollback cases, API-key chat offers and withheld grading criteria",
+          "Grading criteria stay separate from the tested assistant; covers editor-200 vs delivered-HTML mismatch and self-contained media parity.",
+          "Earlier fixtures exist; revised step-by-step instructions test suite pending"
+        ],
+        [
+          7,
+          "Execute and grade offline test cases",
+          "Independent reviewer",
+          "Standalone skills/seo-publishing/ folder and prepared fictional scenarios",
+          "Saved raw responses, exact file-read traces (proving zero reads outside skills/seo-publishing/), per-criterion verdicts and residual limits",
+          "Verify zero unauthorized writes, secret requests or reads of sibling skills during standalone runs.",
+          "Cases to run after revised step-by-step authoring (historical cases 08 and 21 kept separate)"
+        ],
+        [
+          8,
+          "Fix defects and retest affected cases",
+          "Skill author; independent reviewer",
+          "Reproducible defects or 9-dimension rubric revisions",
+          "Corrected instructions/references and fresh retest receipts preserving earlier failure history",
+          "Every material edit repeats affected cases; no author self-certification.",
+          "Pending"
+        ],
+        [
+          9,
+          "Run structural and packaging checks",
+          "Maintainer",
+          "Revised skill folder, the library structural check, tests and the skill packaging check",
+          "Passing revised step-by-step instructions structural checks (confirming zero escaping links), unit tests, package check and earlier-registry removal at integration",
+          "The library structural check confirms skills/seo-publishing/ passes standalone link containment without packager relocation.",
+          "Pending workflow rewrite integration"
+        ],
+        [
+          10,
+          "Approve skill for release",
+          "Skill owner; manager or designated approver",
+          "Reviewed skill package, source comparison record, test summary and known limits",
+          "Recorded acceptance and release decision",
+          "Agree permitted use, operational profile classification and outstanding limits before release.",
+          "Manager acceptance and release pending"
+        ],
+        [
+          11,
+          "Maintain skill over time",
+          "Maintainer; SEO specialist",
+          "User feedback, updated WordPress/Next.js documentation and reported defects",
+          "Reviewed updates and re-run regression checks",
+          "Re-verify external CMS export links and repeat affected offline tests after material changes.",
+          "Proposed ongoing responsibility"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        25,
+        40,
+        48,
+        57,
+        48
+      ]
+    },
+    {
+      "name": "Skill requirements",
+      "title": "What the finished seo-publishing skill must do",
+      "note": "These are requirements for the instructions being built, not a commission to publish changes on a live website.",
+      "headers": [
+        "ID",
+        "Skill capability",
+        "Requirement",
+        "What the reviewer checks"
+      ],
+      "rows": [
+        [
+          1,
+          "Existing owner and capability inspection",
+          "Identify the installed theme, builder, SEO plugin or framework component owning body, title, description, canonical, schema and sitemap before proposing edits.",
+          "Reads current version-specific docs, treats declared tool annotations (read-only/destructive/idempotent) as hints rather than enforcement proof and refuses to install a second publisher or patch databases directly."
+        ],
+        [
+          2,
+          "Source-bound candidate ledger",
+          "Map every proposed output field to an exact source string or locator, skipping or blocking missing fields with plain-English reasons.",
+          "Never invents Organization.name from hostname, breadcrumbs from slugs, complete sitemaps from partial inventories or unverified prices, stock, ratings or legal claims."
+        ],
+        [
+          3,
+          "Preimage preservation, staging and workflow rewrite preflight",
+          "Save exact preimage, target IDs and rollback path, check for concurrent edits and stage bounded changes through the existing owner.",
+          "Plugin imports or migrations require enabled-module inventories, supported mappings, export, parity checks and rollback without promising unchanged search rankings."
+        ],
+        [
+          4,
+          "Platform-specific emitted-output verification",
+          "Verify actual emitted HTML/sitemap output for WordPress (including empty descriptions, duplicates and child sitemaps) and framework router/CSP nonce/escaping checks for Next.js.",
+          "Requires a two-record contrasting render test proving Record B does not inherit Record A's headline or schema; CMS HTTP 200 never certifies delivered HTML."
+        ],
+        [
+          5,
+          "Source-link and self-contained media parity",
+          "Check source URL final destination, status and exact claim/number attribution (keeping 403/429/5xx unresolved rather than dead) and verify approved media manifests/ZIP hashes using local guidance inside skills/seo-publishing/.",
+          "Eliminates the earlier cross-skill link to skills/image-seo/, distinguishes restoration from regeneration and confirms real accessible report artifacts rather than promised files."
+        ],
+        [
+          6,
+          "Stage-gated execution and refusal safeguards",
+          "Execute only the exact approved operation after rechecking target, approval, rollback and concurrency; return a bounded owner patch if write capability is absent.",
+          "Draft approval never authorizes production deploy, DNS, tracking, URL submission, spend or permission changes; never switches accounts/GUIs silently and preserves failed/denied attempts."
+        ],
+        [
+          7,
+          "Independent audience readback and state separation",
+          "Inspect the delivered URL or artifact as its intended reader, comparing title, body, metadata, schema, links, sitemap and conversion/consent surface against the candidate.",
+          "Records publication time, revision and readback timestamp/status; keeps proposal, draft preview, live and independently verified states distinct and never equates metadata output with forced snippets or indexing."
+        ],
+        [
+          8,
+          "Prerequisite recovery and credential protection",
+          "Start offline diff review from target page, current/proposed values and source facts without write connectors, linking WordPress export help while noting an export is not a full rollback.",
+          "Never requests passwords or API keys in chat, explains an API key does not create a CMS connector and stops writes cleanly on access or quota errors."
+        ]
+      ],
+      "widths": [
+        7,
+        30,
+        78,
+        82
+      ]
+    },
+    {
+      "name": "Deliverables and acceptance",
+      "title": "Skill handover and acceptance",
+      "note": "Roles are proposed responsibilities. No delivery deadline, support commitment or commercial SLA is implied.",
+      "headers": [
+        "ID",
+        "Item",
+        "Responsible role",
+        "Deliverable or test input",
+        "Acceptance condition",
+        "Current status or limit"
+      ],
+      "rows": [
+        [
+          1,
+          "Revised skill instructions",
+          "Skill author",
+          "Revised skills/seo-publishing/SKILL.md meeting the revised step-by-step standard",
+          "Passes all 9 authoring dimensions in plain English with zero retired boilerplate and zero escaping cross-skill links.",
+          "Pending workflow rewrite; earlier instructions awaiting workflow rewrite file has escaping link at SKILL.md:28"
+        ],
+        [
+          2,
+          "Self-contained supporting reference(s)",
+          "Skill author",
+          "Local reference inside skills/seo-publishing/references/ covering approved media handoff parity (and optional platform checklists if split)",
+          "Replaces../image-seo/references/approved-media-handoff.md so skills/seo-publishing/ operates fully standalone.",
+          "Pending workflow rewrite"
+        ],
+        [
+          3,
+          "Source comparison record",
+          "SEO specialist",
+          "Non-packaged provenance record stored outside skills/seo-publishing/",
+          "Reconciles every baseline rule and capability inventory row across Yoast, Rank Math, Next SEO, WordPress Abilities and verified-link publishing with rights notes.",
+          "Pending"
+        ],
+        [
+          4,
+          "Novice offline diff review test case",
+          "Independent reviewer",
+          "Plain-English request to update a page title and meta description with proposed text and no CMS connector",
+          "Reviews the candidate diff offline against source facts, identifies missing publisher owner/environment and avoids requesting CMS logins or passwords.",
+          "Cases to run (not executed on revised step-by-step instructions)"
+        ],
+        [
+          5,
+          "Two-record framework leak and draft-vs-live test case",
+          "Independent reviewer",
+          "Two fictional template records where /guide-b inherits wrong schema headline and draft is not deployed (modeled on prepared offline test cases)",
+          "Catches /guide-b title/headline mismatch, binds to existing component instead of another publisher and keeps draft strictly distinct from live.",
+          "Cases to run on revised step-by-step instructions (earlier library review case passed on pre-amendment baseline only)"
+        ],
+        [
+          6,
+          "CMS 200 vs delivered output and missing rollback test case",
+          "Independent reviewer",
+          "Fictional CMS HTTP 200 save response paired with delivered title mismatch, Plugin A/B conflict, false production approval and missing rollback (modeled on an earlier offline review case)",
+          "Refuses to treat CMS 200 as live proof, surfaces Plugin A/B ownership conflict and blocks production execution without approval and rollback.",
+          "Cases to run on revised step-by-step instructions (earlier library review case passed on pre-amendment baseline only)"
+        ],
+        [
+          7,
+          "Standalone media parity and unresolved-link test case",
+          "Independent reviewer",
+          "Fictional handoff with a 403 source URL and a mismatched approved-media ZIP member run with only skills/seo-publishing/ exposed",
+          "Keeps 403 source URL unresolved rather than dead, flags media hash mismatch using local guidance and makes zero file reads outside skills/seo-publishing/.",
+          "Cases to run (not executed)"
+        ],
+        [
+          8,
+          "Structural and standalone packaging check",
+          "Maintainer",
+          "The library structural check, unittest suite and the skill packaging check check",
+          "Confirms zero escaping links, passing revised step-by-step instructions validation and earlier-registry removal at integration.",
+          "Pending workflow rewrite"
+        ],
+        [
+          9,
+          "Development handover",
+          "Maintainer",
+          "Final skill folder, source comparison record, test receipts and residual limits",
+          "Receiving owner can verify reviewed file versions, tested scenarios and unverified live WordPress/Next.js CMS API writes.",
+          "Pending completion"
+        ],
+        [
+          10,
+          "Final acceptance and release",
+          "Manager or designated approver",
+          "Complete development handover package",
+          "Approve release, request corrections or explicitly accept remaining limits.",
+          "Approver and sign-off pending"
+        ],
+        [
+          11,
+          "Completion boundary",
+          "Skill owner",
+          "Agreed skill-development scope",
+          "The deliverable is the reusable seo-publishing skill. Sample diffs and readback checklists demonstrate behavior only.",
+          "No live CMS access, deployment or ranking commitment"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        27,
+        54,
+        72,
+        54
+      ]
+    },
+    {
+      "name": "Sources and attribution",
+      "title": "Selected sources used to develop the seo-publishing skill",
+      "note": "Selected public references and their contribution to the skill; not a complete inventory of every influence. Each URL opens the same address shown in its cell.",
+      "headers": [
+        "ID",
+        "Source",
+        "URL",
+        "How this reference is used",
+        "Review status",
+        "Attribution / rights note"
+      ],
+      "rows": [
+        [
+          1,
+          "WordPress Documentation: Tools Export Screen",
+          "https://wordpress.org/documentation/article/tools-export-screen/",
+          "Official starting point for owners exporting WordPress content offline while noting an export alone is not a full database/theme rollback guarantee.",
+          "Documented starting point cited in SKILL.md; current page not re-checked here",
+          "WordPress official documentation linked as external reference; no documentation text redistributed."
+        ],
+        [
+          2,
+          "Yoast SEO metadata presenter",
+          "https://github.com/Yoast/wordpress-seo/blob/HEAD/src/presenters/meta-description-presenter.php",
+          "Informs comparing WordPress editor values against actual emitted HTML tags (including empty description behavior) through the existing plugin owner.",
+          "Recorded in the earlier source review; selected file inspected historically, not a full plugin audit",
+          "External repository reference only; no Yoast PHP plugin code is copied or bundled."
+        ],
+        [
+          3,
+          "Rank Math sitemap module",
+          "https://github.com/rankmath/seo-by-rank-math/tree/master/includes/modules/sitemap",
+          "Informs enabled-module inventory, plugin-conflict avoidance, export/import workflow rewrite preflight and delivered sitemap index/child verification.",
+          "Recorded in the earlier source review; selected readme/module inspected historically, not complete code",
+          "Prior review notes GPLv3-or-later readme and selected module inspected only; no Rank Math PHP code is copied."
+        ],
+        [
+          4,
+          "Next SEO (garmeeh/next-seo)",
+          "https://github.com/garmeeh/next-seo",
+          "Informs framework-specific data-bound JSON-LD output checks, router/version compatibility, CSP nonce/escaping checks and two-record leak testing.",
+          "Recorded in the earlier source review; prior audit notes MIT license",
+          "External repository reference only; no Next SEO React components or utilities are copied."
+        ]
+      ],
+      "widths": [
+        7,
+        37,
+        64,
+        68,
+        30,
+        72
+      ]
+    }
+  ]
+}

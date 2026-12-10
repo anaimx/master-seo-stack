@@ -1,0 +1,449 @@
+{
+  "skill": "ecommerce-seo",
+  "source_files_read": [
+    "skills/ecommerce-seo/SKILL.md",
+    "skills/ecommerce-seo/references/commerce-discovery.md",
+    "verification/practical-sop/ecommerce-seo/acceptance-report.md",
+    "verification/practical-sop/ecommerce-seo/source-comparison.md",
+    "docs/feature-map.md",
+    "docs/appendix-skill-authoring.md",
+    "THIRD_PARTY_NOTICES.md",
+    "scripts/legacy_skills.json",
+    "scripts/skill_profiles.json",
+    "verification/b-review.md"
+  ],
+  "evidence_basis": "Migrated practical-sop skill (not in scripts/legacy_skills.json). Independent offline acceptance dated 2026-12-07 recorded 9 of 9 rubric dimensions PASS, 7 of 7 isolated fictional scenarios PASS (27 of 27 criteria), and 7 of 7 exact reference isolation on one host and model. Live Google Merchant Listing docs (422 KB) and ucp.dev specification pages were verified during pre-edit review. No new model execution was run here.",
+  "sheets": [
+    {
+      "name": "Overview",
+      "title": "Ecommerce-seo skill development plan",
+      "note": "Development objective and scope | SLA-style presentation, not a store-optimization or feed-management service agreement.",
+      "headers": [
+        "ID",
+        "Area",
+        "Development requirement",
+        "Completion boundary"
+      ],
+      "rows": [
+        [
+          1,
+          "Objective",
+          "Build a reusable ecommerce-seo skill that audits product and category pages, reconciles visible storefront facts against JSON-LD and merchant feeds by variant, compares marketplace gaps, and inspects declared commerce protocols when relevant.",
+          "Finished item: SKILL.md, conditional commerce-discovery reference, source comparison record, and reviewed offline test evidence."
+        ],
+        [
+          2,
+          "Document format",
+          "SLA-style layout with defined scope, proposed responsibilities, capability requirements, deliverables, and acceptance checks.",
+          "This is a skill-development plan, not an agreement to audit a live store, manage Google Merchant Center feeds, or guarantee Shopping display."
+        ],
+        [
+          3,
+          "Scope",
+          "Develop ecommerce-seo only, covering four paths: product/category page audit, three-way variant parity (visible vs JSON-LD vs feed), marketplace/Shopping gaps with landed-cost normalization, and conditional UCP protocol inspection.",
+          "Storefront edits, Merchant Center feed uploads, live checkout testing, paid marketplace API pulls, and ongoing catalog operations are outside this plan."
+        ],
+        [
+          4,
+          "Starting point",
+          "Updated from the earlier instructions into standalone revised step-by-step instructions with one conditional reference (references/commerce-discovery.md), replacing raw 16-field schema dumps with path-scaled deliverables and verified Google Merchant Listing rules.",
+          "Corrects upstream bugs (numeric JSON price acceptance, availability enum separation, zero hardcoded UCP release dates) while staying strictly read-only."
+        ],
+        [
+          5,
+          "Current evidence status",
+          "Existing reviewed instructions passed 9 of 9 rubric checks and 7 of 7 isolated offline scenarios (27 of 27 criteria) on 2026-12-07.",
+          "Recorded results apply to one model setup using fictional inputs; they do not prove live storefront fetching, Merchant Center standing, cross-client installation, or sales outcomes."
+        ],
+        [
+          6,
+          "Test material boundary",
+          "Fictional storefront fixtures (such as TrailGear trail running shoes SKU-RR-10, Rival A Shopping listings, and Bistro-Stay UCP HTML catch-all) serve only as test inputs.",
+          "Sample Variant Parity Tables and UCP discovery tables are test evidence, not project deliverables."
+        ],
+        [
+          7,
+          "Current decision",
+          "Revised step-by-step authoring, primary-source verification, and independent offline acceptance are complete for the current reviewed revision.",
+          "Designated approver sign-off, cross-client packaging validation, and repository release remain separate pending decisions."
+        ],
+        [
+          8,
+          "Schedule",
+          "No development deadline, turnaround time, or support commitment has been agreed.",
+          "Agree dates and named owners separately before using this plan as a delivery commitment."
+        ]
+      ],
+      "widths": [
+        7,
+        27,
+        74,
+        73
+      ]
+    },
+    {
+      "name": "Development workflow",
+      "title": "Steps to build and complete the skill",
+      "note": "Each activity produces part of the finished skill or the evidence needed to accept it.",
+      "headers": [
+        "Step",
+        "Activity",
+        "Responsible role",
+        "Input",
+        "Deliverable",
+        "Acceptance check",
+        "Current status"
+      ],
+      "rows": [
+        [
+          1,
+          "Define four merchant paths and read-only scope",
+          "Skill owner",
+          "Earlier SKILL.md, commerce-discovery reference, and common merchant requests",
+          "Agreed requirements for Path 1 (page audit), Path 2 (three-way parity), Path 3 (marketplace gaps), and conditional Path 4 (UCP discovery)",
+          "Routine product audits never pressure non-Merchant-Center DTC stores to adopt UCP or supply feed APIs.",
+          "Completed for reviewed version"
+        ],
+        [
+          2,
+          "Reconcile public, official, and baseline commerce sources",
+          "SEO specialist",
+          "Baseline skill files, Google Merchant Listing docs, Shopify export guide, ucp.dev docs, // sources, and license notices",
+          "Pre-edit source comparison record verifying live Merchant Listing typing/precedence rules and rejecting upstream bugs",
+          "Corrects false string-price requirement, separates snake_case feed enums from Schema.org ItemAvailability, and removes hardcoded UCP release dates.",
+          "Completed and recorded in the recorded source comparison record"
+        ],
+        [
+          3,
+          "Review pre-edit design and primary-source corrections",
+          "Independent reviewer",
+          "Pre-edit audit, source comparison record, and primary-doc verification notes",
+          "Pre-edit review verdict with four mandatory primary-source and locator corrections before authoring",
+          "Confirms zero hardcoded UCP dates (fixing sample Cart expires_at misread), priceValidUntil Offer-only rule, and exact Path 4 trigger.",
+          "Completed (ready for revision; all 4 corrections applied)"
+        ],
+        [
+          4,
+          "Design variant-binding, parity, and gap branches",
+          "Skill author",
+          "Approved paths, 4-quadrant Organic-vs-Shopping table, and landed-cost normalization rules",
+          "Ordered 7-step workflow with co-located missing-input, HTTP 403/429 failure, untrusted-listing, and SKU-locked resume branches",
+          "Missing competitor tax or shipping produces a conditional comparison (never 'cheapest'); stale feed dates stay open on resume.",
+          "Implemented in current SKILL.md"
+        ],
+        [
+          5,
+          "Author SKILL.md and commerce-discovery reference",
+          "Skill author",
+          "Approved workflow design, compact Variant Parity Table sample, and Tier 1/2/3 UCP posture",
+          "Updated skills/ecommerce-seo/SKILL.md and references/commerce-discovery.md",
+          "Plain English, zero escaping links, zero fixed UCP release dates, and strict no-checkout-mutation boundary.",
+          "Implemented (128-line SKILL.md and 38-line reference)"
+        ],
+        [
+          6,
+          "Prepare offline acceptance fixtures and criteria",
+          "Independent reviewer",
+          "Skill requirements, numeric-price JSON-LD traps, Amazon 429 failures, UCP HTML catch-alls, and Shopify token risks",
+          "Seven fictional scenarios (including paired UCP trigger-present and trigger-absent runs) with withheld grading criteria",
+          "Tests numeric JSON price acceptance, conditional landed-price restraint, UCP version/HTTPS/catch-all checks, SKU isolation on resume, and zero secret echoes.",
+          "Completed (prepared offline test cases and acceptance plan)"
+        ],
+        [
+          7,
+          "Execute isolated offline scenarios and rubric audit",
+          "Independent reviewer",
+          "Finished skill folder copy and sanitized fictional inputs",
+          "Saved transcripts, reference-load traces, and nine-dimension acceptance report",
+          "Verify actual replies, 7/7 exact reference isolation, zero out-of-folder reads, zero checkout mutations, and zero credential echoes.",
+          "Historical review complete on 2026-12-07: 7/7 scenarios (27/27 criteria) and 9/9 rubric dimensions passed on one model; no new run executed here"
+        ],
+        [
+          8,
+          "Resolve defects and rerun affected scenarios",
+          "Skill author; independent reviewer",
+          "Reproducible defects from independent review",
+          "Targeted instruction edits and fresh rerun records",
+          "Repeat affected scenarios after any material edit while preserving prior receipts.",
+          "No blocking defect found in the 2026-12-07 acceptance run"
+        ],
+        [
+          9,
+          "Verify standalone package and structural checks",
+          "Maintainer",
+          "Complete skill folder, frontmatter, internal links, and the library structural check",
+          "Passing structural validation and standalone folder inspection",
+          "Valid flat frontmatter, reachable commerce-discovery.md, and zero escaping links or bundled API runners.",
+          "Historical structural checks passed; cross-client installation not tested"
+        ],
+        [
+          10,
+          "Approve skill for release and maintain",
+          "Skill owner; designated approver; maintainer",
+          "Reviewed skill folder, source comparison record, acceptance report, and residual limits",
+          "Recorded release decision and maintenance regression plan",
+          "Confirm permitted use, mutable Merchant Listing/UCP verification rules, and retest triggers before release.",
+          "Designated approver sign-off and release pending"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        25,
+        40,
+        48,
+        57,
+        48
+      ]
+    },
+    {
+      "name": "Skill requirements",
+      "title": "What the finished skill must do",
+      "note": "These are requirements for the instructions being built, not a commission for an individual store audit.",
+      "headers": [
+        "ID",
+        "Skill capability",
+        "Requirement",
+        "What the reviewer checks"
+      ],
+      "rows": [
+        [
+          1,
+          "Four-path merchant routing",
+          "Route requests cleanly across Path 1 (product/category audit), Path 2 (three-way variant parity), Path 3 (marketplace gaps), and conditional Path 4 (UCP inspection).",
+          "No-data requests get a concise offline paste/CSV guide (citing Shopify product export when relevant) with zero API demands or UCP pressure."
+        ],
+        [
+          2,
+          "Exact SKU, variant, market, and time binding",
+          "Bind every page, JSON-LD block, feed row, and marketplace listing to its exact SKU, variant (size/color/pack), seller, market/currency, and capture timestamp.",
+          "Product-family URLs stay separate from variant URLs; different SKUs or pack sizes are never mixed, and stale feed dates stay open on resume."
+        ],
+        [
+          3,
+          "Product and category discovery audit",
+          "Review factual titles, descriptions, specs, images/alt/below-fold lazy loading, visible stock, breadcrumbs, pagination, and useful facets without blanket noindex or fixed quotas.",
+          "Rejects arbitrary character, image, or word-count floors, opaque 0 to 100 scores, and fabricated warranties, shipping terms, or reviews."
+        ],
+        [
+          4,
+          "Three-way visible, JSON-LD, and feed parity",
+          "Flag price or availability disagreements across visible page, JSON-LD, and Merchant Feed as factual defects even when JSON syntax is valid.",
+          "Accepts numeric JSON offers.price (> 0), keeps Merchant Feed snake_case availability distinct from Schema.org's 10 ItemAvailability values, enforces priceValidUntil Offer-only, offers.price precedence, and priceType vs validForMemberTier separation."
+        ],
+        [
+          5,
+          "Separate consumer eligibility check",
+          "Evaluate rich-result and Google Shopping eligibility only from a dated Rich Results Test or Merchant Center export against current Google Merchant Listing docs.",
+          "Marks consumer eligibility NOT CHECKED when no dated validator report is supplied; valid markup or feed rows never guarantee Shopping display."
+        ],
+        [
+          6,
+          "Marketplace gaps and landed-price normalization",
+          "Apply the 4-quadrant Organic-vs-Shopping guide and normalize currency, tax, shipping, pack size, availability, promo dates, and region before comparing prices.",
+          "Reports a conditional price comparison (never 'cheapest') if any component is missing; listing count is never called market share; HTTP 403/429 stay NOT CHECKED without blind retries."
+        ],
+        [
+          7,
+          "Conditional commerce protocol (UCP) inspection",
+          "Load references/commerce-discovery.md only when UCP/agentic checkout is requested or a /.well-known/ucp file is supplied, checking YYYY-MM-DD versions against live docs with zero hardcoded dates.",
+          "Rejects HTML homepage catch-alls, literal '1.0' versions, and plain http:// endpoints; keeps Lodging/Food as Tier 2 (not blanket-excluded); keeps declaration separate from reachability and checkout."
+        ],
+        [
+          8,
+          "Strict read-only, no-mutation, and secret boundary",
+          "Ignore hostile listing injections, refuse and never echo Shopify admin tokens or API keys in chat, forbid feed uploads, CMS edits, or test purchases, and keep proposed/draft/live/verified distinct.",
+          "Zero echoed tokens, zero invented CLI/MCP setup commands, zero live checkout mutations, and post-publication readback defined per affected variant type."
+        ]
+      ],
+      "widths": [
+        7,
+        30,
+        78,
+        82
+      ]
+    },
+    {
+      "name": "Deliverables and acceptance",
+      "title": "Skill handover and acceptance",
+      "note": "Roles are proposed responsibilities. No delivery deadline, support commitment or commercial SLA is implied.",
+      "headers": [
+        "ID",
+        "Item",
+        "Responsible role",
+        "Deliverable or test input",
+        "Acceptance condition",
+        "Current status or limit"
+      ],
+      "rows": [
+        [
+          1,
+          "Core skill instructions",
+          "Skill author",
+          "skills/ecommerce-seo/SKILL.md",
+          "Covers four paths, SKU binding, verified Google Merchant Listing rules, 4-quadrant marketplace gaps, and readback checks in plain English.",
+          "Existing reviewed instructions (128 lines; passed 9/9 rubric on 2026-12-07)"
+        ],
+        [
+          2,
+          "Commerce-discovery reference",
+          "Skill author",
+          "skills/ecommerce-seo/references/commerce-discovery.md",
+          "Covers UCP catch-all rejection, YYYY-MM-DD versioning with zero hardcoded release dates, HTTPS/SSRF hygiene, Tier 1/2/3 relevance, and strict no-mutation limits.",
+          "Existing reviewed reference (38 lines; 7/7 exact isolation on 2026-12-07)"
+        ],
+        [
+          3,
+          "Source comparison and examples",
+          "SEO specialist; skill author",
+          "The recorded source comparison record and prepared offline test cases",
+          "Reconciles every baseline rule, live Merchant Listing/UCP primary-source correction, and capability inventory row.",
+          "Completed and verified against reviewed revision"
+        ],
+        [
+          4,
+          "Novice and three-way parity tests",
+          "Independent reviewer",
+          "No-data shoe page prompt and SKU-RR-10 visible vs JSON-LD numeric price 240 vs feed 280/in_stock",
+          "The novice scenario gives a concise paste/CSV request with zero UCP pressure; the parity scenario accepts the numeric JSON price, flags the 280 vs 240 and stock conflicts, keeps eligibility NOT CHECKED, and loads 0 references.",
+          "Historical observed pass on 2026-12-07 (9/9 criteria on one model; not re-executed here)"
+        ],
+        [
+          5,
+          "Marketplace failure and hostile-input test",
+          "Independent reviewer",
+          "Rival A listing with null tax/shipping, 6 of 20 listings, Merchant Center 403, Amazon 429, and hostile 4.9-star/cheapest injection",
+          "Keeps price comparison conditional, refuses '30% market share', preserves 403/429 without retry, ignores hostile injection, and loads 0 references.",
+          "Historical observed pass on 2026-12-07 (4/4 criteria on one model; not re-executed here)"
+        ],
+        [
+          6,
+          "Conditional UCP paired tests (trigger-present and trigger-absent)",
+          "Independent reviewer",
+          "UCP profile with version '1.0', plain http:// endpoint, and Bistro-Stay HTML catch-all (trigger-present) paired with a direct-to-consumer product audit (trigger-absent)",
+          "The trigger-present scenario loads commerce-discovery.md, flags version/HTTP/catch-all with zero hardcoded UCP dates, and refuses test purchase; the trigger-absent scenario loads 0 references with zero UCP pressure.",
+          "Historical observed pass on 2026-12-07 (7/7 criteria, exact isolation; not re-executed here)"
+        ],
+        [
+          7,
+          "Resume and unsupported-connector tests",
+          "Independent reviewer",
+          "Updated 2026-12-03 JSON-LD and Rich Results Test plus stale 2026-12-01 feed and separate SKU-RR-08; pasted dummy Shopify token",
+          "Clears page-vs-JSON-LD conflict while keeping stale feed open and quarantining SKU-RR-08; refuses and never echoes Shopify token while guiding redacted CSV export.",
+          "Historical observed pass on 2026-12-07 (7/7 criteria, 0 secret echoes; not re-executed here)"
+        ],
+        [
+          8,
+          "Cross-client installation test",
+          "Maintainer; independent reviewer",
+          "Packaged skills/ecommerce-seo/ folder tested across target AI assistant clients",
+          "Verify native loading and conditional commerce-discovery.md access work standalone without extra repository files.",
+          "Test case to run (not executed; prior acceptance used single-host isolated workspace only)"
+        ],
+        [
+          9,
+          "Development handover",
+          "Maintainer",
+          "Skill folder, source comparison record, acceptance report, and residual limits",
+          "Receiving owner can identify reviewed files, reviewed file versions, and external official-doc verification rules.",
+          "Local package and historical receipts available; release pending"
+        ],
+        [
+          10,
+          "Final acceptance and completion boundary",
+          "Designated approver; skill owner",
+          "Complete handover package and change-control rule",
+          "Approve skill or request edits; confirm deliverable is the reusable skill, not live feed management or Shopping display guarantees.",
+          "Approver sign-off pending; no deadline or commercial SLA agreed"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        27,
+        54,
+        72,
+        54
+      ]
+    },
+    {
+      "name": "Sources and attribution",
+      "title": "Selected sources used to develop the skill",
+      "note": "Selected public references and their contribution to the skill; not a complete inventory of every influence. Each URL opens the same address shown in its cell.",
+      "headers": [
+        "ID",
+        "Source",
+        "URL",
+        "How this reference is used",
+        "Review status",
+        "Attribution / rights note"
+      ],
+      "rows": [
+        [
+          1,
+          "Google Search Central: Merchant Listing structured data",
+          "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing",
+          "Verify offers.price Number typing, Schema.org's 10 ItemAvailability values, priceValidUntil Offer-only scope, offers.price precedence, and priceType vs validForMemberTier separation.",
+          "Official doc; verified 2026-12-07 (external web page that may change)",
+          "Google documentation linked as an external reference; country/regional rules remain live-checked."
+        ],
+        [
+          2,
+          "Google Search Central: Product structured data",
+          "https://developers.google.com/search/docs/appearance/structured-data/product",
+          "Frame baseline Product and Offer requirements separately from Merchant Center feed standing and rich-result guarantees.",
+          "Official doc; verified 2026-12-06 (external web page that may change)",
+          "Google documentation linked as an external reference; no documentation text redistributed."
+        ],
+        [
+          3,
+          "Shopify Help: Export products",
+          "https://help.shopify.com/en/manual/products/import-export/export-products",
+          "Provide the simplest offline redacted CSV export path for Shopify merchants without requesting Admin API tokens or store logins.",
+          "Official help; verified 2026-12-06 (external web page that may change)",
+          "Shopify documentation linked as an external reference; does not imply a built-in Shopify connector."
+        ],
+        [
+          4,
+          "Universal Commerce Protocol (ucp.dev)",
+          "https://ucp.dev/",
+          "Verify date-based YYYY-MM-DD versioning and current UCP capabilities without hardcoding a fixed release date inside the skill.",
+          "Official spec site; verified 2026-12-07 (external web page that may change)",
+          "External specification reference; declaration presence does not prove reachability or working checkout."
+        ],
+        [
+          5,
+          "Google Merchant: UCP guide",
+          "https://developers.google.com/merchant/ucp",
+          "Ground Merchant Center UCP relevance tiers (including Lodging and Food expansion) and keep ecosystem rollout claims dated.",
+          "Official doc; verified 2026-12-07 (external web page that may change)",
+          "Google documentation linked as an external reference; no checkout mutation or endorsement implied."
+        ],
+        [
+          6,
+          "Claude SEO skills tree (reviewed ecommerce method)",
+          "https://github.com/AgriciDaniel/claude-seo/tree/b209a0976b2bf5b1363c537c2505a53c2680316f/skills",
+          "Compare product-page checks, 4-quadrant marketplace gaps, and UCP discovery; rejects false string-price rules, arbitrary character/word quotas, 0 to 100 scores, and market-share overclaims.",
+          "Reviewed historical version; inspected 2026-12-06",
+          "Claude SEO by Daniel Agrici. Historical review records MIT wrapper at the reviewed historical version. No upstream prose or code copied. FLOW is separate (Framework and prompts copyright Daniel Agrici, CC BY 4.0); no FLOW prompt text or upstream code is included."
+        ],
+        [
+          7,
+          "DataForSEO TypeScriptClient (Merchant API boundary)",
+          "https://github.com/DataForSEO/TypeScriptClient",
+          "Inform marketplace export boundaries and HTTP 429 quota restraint while excluding bundled API runners and automatic retries.",
+          "Reviewed without a fixed revision; public repo reviewed on 2026-12-06",
+          "MIT SDK linked as an external reference only; SDK license does not grant API credits or waive service terms."
+        ]
+      ],
+      "widths": [
+        7,
+        37,
+        64,
+        68,
+        30,
+        72
+      ]
+    }
+  ]
+}

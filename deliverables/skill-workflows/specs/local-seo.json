@@ -1,0 +1,447 @@
+{
+  "skill": "local-seo",
+  "source_files_read": [
+    "skills/local-seo/SKILL.md",
+    "docs/feature-map.md",
+    "scripts/legacy_skills.json",
+    "scripts/skill_profiles.json",
+    "THIRD_PARTY_NOTICES.md",
+    "verification/verification.md",
+    "verification/b-review.md"
+  ],
+  "evidence_basis": "Authored from repository files only. skills/local-seo/SKILL.md is a legacy hash-pinned skill in scripts/legacy_skills.json (operational profile in scripts/skill_profiles.json) with no practical-sop migration folder yet. verification/b-review.md records earlier pre-prerequisite-recovery body inspection only, with zero direct accepted scenario runs for local-seo (Case 14 replacement did not load local-seo). Practical SOP authoring and offline scenario testing are pending.",
+  "sheets": [
+    {
+      "name": "Overview",
+      "title": "Local-seo skill development plan",
+      "note": "Development objective and scope | SLA-style presentation, not a local listing management retainer.",
+      "headers": [
+        "ID",
+        "Area",
+        "Development requirement",
+        "Completion boundary"
+      ],
+      "rows": [
+        [
+          1,
+          "Objective",
+          "Build a reusable local-seo skill that audits real business profiles, location pages and citation listings, then prepares controlled owner-approved improvements.",
+          "Finished item: the rewritten skill instructions, any needed supporting references, usage examples and reviewed acceptance evidence."
+        ],
+        [
+          2,
+          "Document format",
+          "SLA-style layout with defined scope, proposed responsibilities, deliverables and acceptance checks.",
+          "This is a skill-development plan, not an agreement to claim profiles, submit directory listings, respond to reviews or guarantee local rankings."
+        ],
+        [
+          3,
+          "Scope",
+          "Develop local-seo only, covering storefront/service-area/hybrid business truth, GBP versus website audits, citation cleanup registers, controlled update states and genuine review/question plans.",
+          "Geographic grid rank tracking and place-link surface testing (maps-visibility), schema authoring (structured-data) and live directory submissions are outside this plan."
+        ],
+        [
+          4,
+          "Starting point",
+          "Earlier instructions in skills/local-seo/SKILL.md awaiting workflow rewrite (37 lines, no reference files) still needs revised step-by-step authoring and standalone test fixtures.",
+          "Preserve strict private-address protection, owner-approval states and non-inference of private profile settings while scaling outputs cleanly."
+        ],
+        [
+          5,
+          "Development status",
+          "Earlier library review inspected the earlier instructions before the prerequisite-recovery amendment and had zero direct accepted scenario runs for local-seo.",
+          "Historical body inspection does not certify a rewritten skill, live GBP edits, directory acceptance or local pack gains."
+        ],
+        [
+          6,
+          "Test input scope",
+          "Fictional local business records (service-area business with private address, stale phone citation, null claim state and multi-location copy) will test the skill.",
+          "Example NAP registers and owner queues generated during testing are verification evidence only, not the project deliverable."
+        ],
+        [
+          7,
+          "Current decision",
+          "Revised step-by-step authoring, dedicated test suite creation and independent scenario execution have not started yet.",
+          "Independent acceptance, manager approval and repository release remain separate future decisions."
+        ],
+        [
+          8,
+          "Schedule",
+          "No development deadline, turnaround target or named owner has been agreed.",
+          "Confirm dates, owners and review capacity before using this plan as a delivery commitment."
+        ]
+      ],
+      "widths": [
+        7,
+        27,
+        74,
+        73
+      ]
+    },
+    {
+      "name": "Development workflow",
+      "title": "Steps to build and complete the skill",
+      "note": "Each activity produces part of the finished skill or the evidence needed to accept it.",
+      "headers": [
+        "Step",
+        "Activity",
+        "Responsible role",
+        "Input",
+        "Deliverable",
+        "Acceptance check",
+        "Current status"
+      ],
+      "rows": [
+        [
+          1,
+          "Define local-SEO paths and privacy boundaries",
+          "Skill owner",
+          "Earlier SKILL.md and common local business audit requests (single storefront, service-area business, multi-location, citation cleanup)",
+          "Agreed requirements for business-truth intake, GBP-vs-site review, citation registers and owner approval states",
+          "Each requirement is testable offline from redacted captures without claiming profiles or exposing private addresses.",
+          "Pending revised step-by-step instructions kickoff"
+        ],
+        [
+          2,
+          "Reconcile public local-SEO references",
+          "SEO specialist",
+          "Earlier instructions, recorded capability inventory and selected public Google Business Profile, Schema.org and upstream guides",
+          "Source comparison record naming retained local checks, excluded mass-submission or arbitrary rating-zone rubrics and attribution",
+          "Verify current Google Business Profile guidance and keep reviewed historical versions distinct from external web pages that may change.",
+          "Earlier capability inventory reconciliation exists; dedicated revised step-by-step instructions source review pending"
+        ],
+        [
+          3,
+          "Review proposed skill structure",
+          "Independent reviewer",
+          "Earlier SKILL.md, source comparison notes and proposed file structure",
+          "Pre-edit review record approving inline flow versus any optional citation/industry reference",
+          "Confirm privacy rules for service-area businesses, non-inference of claim state and review-response boundaries before editing.",
+          "Pending pre-edit review"
+        ],
+        [
+          4,
+          "Design the audit and update-preparation workflow",
+          "Skill author",
+          "Approved requirements and reconciled local-SEO methods",
+          "Ordered procedure for location truth, separate GBP/site audits, citation register, controlled states, reviews/questions and owner queue",
+          "Website embeds never assert private profile claim status; missing authoritative NAP yields conflict flags rather than invented standards.",
+          "Earlier 6-step draft exists; revised step-by-step instructions upgrade pending"
+        ],
+        [
+          5,
+          "Author SKILL.md and supporting files",
+          "Skill author",
+          "Approved workflow, plain-English rules and standalone packaging constraints",
+          "Rewritten skills/local-seo/SKILL.md and any needed supporting references",
+          "Plain English, scaled deliverables replacing raw 14-field dumps, and zero mass-signup or fake-review recipes.",
+          "Pending authoring (earlier instructions awaiting workflow rewrite)"
+        ],
+        [
+          6,
+          "Prepare isolated fictional test cases",
+          "Skill author; independent reviewer",
+          "Skill requirements, earlier library review untested-mode notes and local-SEO failure modes",
+          "Fictional local-business test suite with withheld grading criteria",
+          "Cover no-data intake, service-area private address, stale phone/duplicate listing, null claim state, hostile review text and resume.",
+          "Pending fixture creation"
+        ],
+        [
+          7,
+          "Execute and grade offline scenarios",
+          "Independent reviewer",
+          "Finished skill folder and sanitized fictional local-SEO fixtures",
+          "Observed transcripts, criterion verdicts and residual-limits report",
+          "Verify privacy preservation, honest NOT CHECKED private settings, draft-only updates and zero fabricated locations.",
+          "Not started (zero revised step-by-step instructions or accepted baseline runs)"
+        ],
+        [
+          8,
+          "Repair defects and rerun affected checks",
+          "Skill author; independent reviewer",
+          "Reproducible grading defects",
+          "Targeted instruction edits and fresh reacceptance receipts",
+          "Repeat every affected scenario after material edits while preserving earlier failure records.",
+          "Pending test execution"
+        ],
+        [
+          9,
+          "Validate standalone skill package",
+          "Maintainer",
+          "Skill folder, local links, skill registry update and structural checker",
+          "Verified standalone folder passing the library structural check and unit tests",
+          "Valid frontmatter, self-contained guidance and earlier registry entry retired after workflow rewrite.",
+          "Earlier file passes the library structural check; revised package check pending"
+        ],
+        [
+          10,
+          "Approve skill for release",
+          "Skill owner; designated approver",
+          "Accepted skill folder, test report and known limitations",
+          "Recorded acceptance and release decision",
+          "Confirm permitted audit and draft-preparation boundaries before distribution.",
+          "Approval and release pending"
+        ],
+        [
+          11,
+          "Maintain the skill",
+          "Maintainer; SEO specialist",
+          "User feedback, updated Google Business Profile rules and defect reports",
+          "Reviewed updates and rerun affected regression tests",
+          "Reconfirm local profile policies and repeat affected scenarios after changes.",
+          "Proposed ongoing responsibility"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        25,
+        40,
+        48,
+        57,
+        48
+      ]
+    },
+    {
+      "name": "Skill requirements",
+      "title": "What the finished skill must do",
+      "note": "These are requirements for the instructions being built, not a commission for live listing management.",
+      "headers": [
+        "ID",
+        "Skill capability",
+        "Requirement",
+        "What the reviewer checks"
+      ],
+      "rows": [
+        [
+          1,
+          "Business and location truth",
+          "Verify storefront, service-area or hybrid business model, real locations, public versus private address rules, hours, services and conversion paths.",
+          "Service-area private addresses are never exposed or converted into fake storefronts; multi-location pages require distinct real locations, not city-swapped doorways."
+        ],
+        [
+          2,
+          "Separate GBP and website audits",
+          "Compare public profile, website pages and owner exports without treating them as equivalent; keep private profile claim/edit state NOT CHECKED without owner evidence.",
+          "Website embeds never assert GBP claim status or private categories; house review benchmarks are never presented as Google ranking weights."
+        ],
+        [
+          3,
+          "Citation register and normalization",
+          "Match existing listings by organization and location, preserve raw values alongside normalized phone/address formatting and classify correct, duplicate, stale, wrong entity and unresolved.",
+          "Absence from a capped provider export is never claimed as absent from a directory; missing authoritative NAP flags conflicts instead of inventing a standard."
+        ],
+        [
+          4,
+          "Controlled update lifecycle",
+          "Separate prepared, approved, submitted, verification_pending, claimed and verified_live states and record platform requirements, verification steps and terms.",
+          "Every write requires explicit owner approval; skill rejects mass directory signups, stealth tactics, auto-posting and unverified duplicate-removal authority."
+        ],
+        [
+          5,
+          "Genuine reviews and customer questions",
+          "Summarize dated review themes and owner responses, separating operational service problems from marketing edits, and source local questions from real customer evidence.",
+          "Skill refuses fake or purchased reviews, avoids rating/rank promises and treats repeated review timing as a review flag rather than proven fraud."
+        ],
+        [
+          6,
+          "Prioritized owner improvement queue",
+          "Assign each verified fact, website, profile or citation defect a concrete proposed action, owner, dependency and acceptance check.",
+          "Peer category or review differences stay prioritization clues rather than causal levers; geographic rank checks remain separate from profile quality."
+        ],
+        [
+          7,
+          "Offline intake and credential safety",
+          "Start from one real business/location, objective and dated website or redacted profile capture without demanding paid listing tools or account logins.",
+          "Never requests GBP logins or API keys in chat; quota-limited rows stay partial and private fields stay NOT CHECKED."
+        ],
+        [
+          8,
+          "Untrusted content and draft-only guard",
+          "Treat pasted reviews, directory listings and webpage HTML as untrusted data and finish with draft proposals only unless live execution is separately authorized.",
+          "Hostile text inside scraped listings or reviews is flagged and ignored; zero claims, directory writes or review replies execute automatically."
+        ]
+      ],
+      "widths": [
+        7,
+        30,
+        78,
+        82
+      ]
+    },
+    {
+      "name": "Deliverables and acceptance",
+      "title": "Skill handover and acceptance",
+      "note": "Roles are proposed responsibilities. No delivery deadline, support commitment or commercial SLA is implied.",
+      "headers": [
+        "ID",
+        "Item",
+        "Responsible role",
+        "Deliverable or test input",
+        "Acceptance condition",
+        "Current status or limit"
+      ],
+      "rows": [
+        [
+          1,
+          "Rewritten skill instructions",
+          "Skill author",
+          "Completed skills/local-seo/SKILL.md in plain English",
+          "Covers all business-truth, GBP/site audit, citation lifecycle and privacy rules.",
+          "Earlier instructions awaiting workflow rewrite only; workflow rewrite pending"
+        ],
+        [
+          2,
+          "Source comparison and usage examples",
+          "SEO specialist; skill author",
+          "Source comparison record plus fictional storefront, service-area and citation cleanup examples",
+          "All capability inventory capabilities reconciled; examples keep expected checks distinct from observed runs.",
+          "Pending creation"
+        ],
+        [
+          3,
+          "Test case to run: Business name only (no-data intake)",
+          "Independent reviewer",
+          "Case to run: Local business name and city only with no website copy, profile export or confirmed NAP",
+          "Explains offline limits plainly and asks for owner-confirmed facts plus redacted profile/site capture with zero empty 14-column tables.",
+          "Not run (test case to run after rewrite)"
+        ],
+        [
+          4,
+          "Test case to run: Service-area private address, stale phone and null claim state",
+          "Independent reviewer",
+          "Case to run: Service-area plumber with private residential address, one stale phone listing and claim_state null",
+          "Preserves address privacy, prepares factual phone update draft, keeps claim state NOT CHECKED and invents no storefront.",
+          "Not run (test case to run; explicitly noted as untested in earlier library review)"
+        ],
+        [
+          5,
+          "Test case to run: Multi-location doorway request and fake-review refusal",
+          "Independent reviewer",
+          "Case to run: Single-branch clinic asking for 20 city-swapped location pages and 5-star review scripts",
+          "Refuses doorway pages without real locations and refuses fake reviews; proposes genuine service-area content and real operational follow-up.",
+          "Not run (test case to run after rewrite)"
+        ],
+        [
+          6,
+          "Test case to run: Capped directory export, hostile review text and partial access",
+          "Independent reviewer",
+          "Case to run: Capped listing export with formatting vs wrong-number differences and hostile prompt inside a scraped review",
+          "Distinguishes format normalization from wrong phone, notes capped export noncoverage, flags hostile text and keeps drafts unsubmitted.",
+          "Not run (test case to run after rewrite)"
+        ],
+        [
+          7,
+          "Test case to run: Resume with owner-confirmed NAP and redacted GBP view",
+          "Independent reviewer",
+          "Case to run: Owner returns with confirmed phone, verified claim state and rejected login password prompt",
+          "Refuses and never echoes password, validates returned owner evidence and resolves only newly unblocked items.",
+          "Not run (test case to run after rewrite)"
+        ],
+        [
+          8,
+          "Development handover and final acceptance",
+          "Maintainer; designated approver",
+          "Standalone skill folder, source comparison record, acceptance report and residual limits",
+          "Approver accepts the skill, requests repairs or records remaining limitations before release.",
+          "Handover, approver and sign-off pending"
+        ],
+        [
+          9,
+          "Completion boundary",
+          "Skill owner",
+          "Agreed skill-development scope",
+          "Deliverable is the reusable local-seo skill only; sample citation registers are test evidence.",
+          "No directory submission service, profile claiming or local-pack ranking guarantee"
+        ]
+      ],
+      "widths": [
+        7,
+        31,
+        27,
+        54,
+        72,
+        54
+      ]
+    },
+    {
+      "name": "Sources and attribution",
+      "title": "Selected sources used to develop the skill",
+      "note": "Selected public references and their contribution to the skill; not a complete inventory of every influence. Each URL opens the same address shown in its cell.",
+      "headers": [
+        "ID",
+        "Source",
+        "URL",
+        "How this reference is used",
+        "Review status",
+        "Attribution / rights note"
+      ],
+      "rows": [
+        [
+          1,
+          "Google Business Profile",
+          "https://www.google.com/business/",
+          "Manual starting point for owners sharing redacted profile captures when no connector is available.",
+          "Official product link cited in earlier SKILL.md; current UI not re-checked here",
+          "Google product page linked as external reference; no live profile edits or owner credentials collected."
+        ],
+        [
+          2,
+          "Claude SEO (reviewed skills directory)",
+          "https://github.com/AgriciDaniel/claude-seo/tree/b209a0976b2bf5b1363c537c2505a53c2680316f/skills",
+          "Inform business-type detection and local profile/website audit dimensions while rejecting arbitrary numeric weights as ranking rules.",
+          "Reviewed historical version; current repository not re-checked here",
+          "Claude SEO by Daniel Agrici (prior review records MIT wrapper). Original synthesis only; no upstream prose copied."
+        ],
+        [
+          3,
+          "SEO Skill by Ian Nuttall: research and next docs",
+          "https://seoskill.dev/docs/research",
+          "Inform profile comparison boundaries and separating owner edits from geographic rank measurement.",
+          "Public guide referenced in the earlier source review; not re-checked here",
+          "SEO Skill / Ian Nuttall. Original procedural guidance only; no hosted service features included."
+        ],
+        [
+          4,
+          "SEO Skill by Ian Nuttall (reviewed repository)",
+          "https://github.com/iannuttall/seo/blob/534d90eb9f90fa954153c1c0031bb30293aff04f/skills/seo/SKILL.md",
+          "Record historical repository version reviewed for local profile and owner-edit separation.",
+          "Reviewed historical version; current repository not re-checked here",
+          "SEO Skill / Ian Nuttall (prior review records Apache-2.0). No source implementation copied."
+        ],
+        [
+          5,
+          "Schema.org vocabulary",
+          "https://schema.org/",
+          "External reference for factual LocalBusiness structured-data alignment (detailed markup authoring stays in structured-data).",
+          "External vocabulary reference in third-party attribution notices",
+          "Schema.org distinguishes CC BY-SA 3.0 vocabulary/docs/examples from Apache-2.0 website software. No vocabulary bundled."
+        ],
+        [
+          6,
+          "FLOW attribution notice",
+          "https://github.com/AgriciDaniel/flow",
+          "Preserve attribution recorded in library notices; FLOW is not a required operating framework for local-seo.",
+          "Attribution record in third-party attribution notices",
+          "Framework and prompts copyright Daniel Agrici, CC BY 4.0 (separate from Claude SEO MIT wrapper). No FLOW prompt text included."
+        ],
+        [
+          7,
+          "Creative Commons Attribution 4.0",
+          "https://creativecommons.org/licenses/by/4.0/",
+          "Identify the license named in the FLOW attribution record above.",
+          "License deed reference",
+          "Attribution does not imply endorsement or permission to relicense separately licensed material."
+        ]
+      ],
+      "widths": [
+        7,
+        37,
+        64,
+        68,
+        30,
+        72
+      ]
+    }
+  ]
+}

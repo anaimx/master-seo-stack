@@ -1,0 +1,616 @@
+{
+  "template_name": "Skill development workflow template",
+  "version": "1.0",
+  "purpose": "Skill-agnostic master Excel template for planning, building, testing and accepting a reusable AI skill across research, coding, design, reporting and other domains.",
+  "metadata": {
+    "creator": "Skill Workflow Template",
+    "title": "Skill development workflow template",
+    "subject": "Reusable master template for AI skill requirements, development workflow, acceptance and source attribution",
+    "description": "English skill-agnostic master workbook. SLA-style formatting only; the finished deliverable is the reusable skill, not downstream task output. No dates, deadlines or commercial promises are committed.",
+    "language": "en-US",
+    "keywords": "skill development, workflow template, requirements, acceptance, attribution"
+  },
+  "status_vocabulary": [
+    "Not started",
+    "In progress",
+    "Under review",
+    "Accepted",
+    "Blocked"
+  ],
+  "sheets": [
+    {
+      "name": "Overview",
+      "title": "Skill development workflow template",
+      "note": "Reusable master template across research, coding, design, reporting and other domains. SLA-style layout only; no dates, deadlines or commercial terms are committed. Bracketed text and blank cells are template prompts, not recorded project facts.",
+      "headers": [
+        "ID",
+        "Area",
+        "Template guidance",
+        "Project entry (edit here)",
+        "Scope boundary and reading rule"
+      ],
+      "widths": [7, 26, 62, 34, 62],
+      "status_column": null,
+      "rows": [
+        [
+          1,
+          "Skill name",
+          "Enter the short working name for the reusable skill being built.",
+          "[Skill name]",
+          "Replace bracketed text with real project information before treating this file as an active plan. Bracketed prompts are not observed facts."
+        ],
+        [
+          2,
+          "Intended users",
+          "Identify the people, teams or roles expected to invoke this skill in ordinary work.",
+          "[Intended users]",
+          "This template works for research, coding, design, reporting and other domains. Name actual users rather than broad placeholders."
+        ],
+        [
+          3,
+          "Problem to solve",
+          "Describe the recurring task and decision gap the skill helps an assistant handle consistently.",
+          "[Problem to solve]",
+          "The project goal is to build the reusable skill itself, not to deliver a single downstream report, article, codebase change or design asset."
+        ],
+        [
+          4,
+          "Scope",
+          "Define what the skill covers, which input modes it handles and what stays outside this build.",
+          "[Scope]",
+          "Keep scope bounded to skill creation, testing and packaging. Exclude unrelated skills, ongoing downstream production and unapproved integrations."
+        ],
+        [
+          5,
+          "Owner",
+          "Name the person accountable for scope decisions, release approval and ongoing ownership.",
+          "[Owner]",
+          "Role titles in this template (Skill owner, Skill author, Subject-matter specialist, Independent reviewer, Maintainer) are generic proposals, not named assignments."
+        ],
+        [
+          6,
+          "Designated approver",
+          "Enter the person authorized to accept or reject the completed skill package after reviewing test evidence.",
+          null,
+          "Leave blank until an approver is named. Finishing implementation or local tests does not equal owner acceptance or release."
+        ],
+        [
+          7,
+          "Target client setup",
+          "Record the specific assistant client, skill format and runtime setup to package and test against.",
+          null,
+          "Only claim support for setups that were actually packaged and tested. Do not imply universal compatibility across untested assistant clients."
+        ],
+        [
+          8,
+          "Dates and deadlines",
+          "Record target milestones only after scope, source access and reviewer availability are agreed.",
+          null,
+          "No dates, turnaround times or delivery deadlines are set in this template. SLA-style layout is an organizational format, not a commercial promise."
+        ],
+        [
+          9,
+          "Revision allowance",
+          "Record any agreed revision rules or change-control expectations once confirmed by the owner.",
+          null,
+          "Revision count, support hours and commercial terms are left unagreed by default. Do not treat blank terms as unlimited revisions."
+        ],
+        [
+          10,
+          "Main deliverable",
+          "The deliverable is the reusable skill: SKILL.md (or main instruction file), supporting files and recorded test evidence. Enter the planned package path when chosen.",
+          null,
+          "Example outputs generated while testing the skill are test evidence only, not finished reports, articles or production deliverables."
+        ],
+        [
+          11,
+          "Template prompts vs facts",
+          "Text inside square brackets (such as [Skill name]) and blank entry cells mark fields waiting for real project input.",
+          null,
+          "Do not read template descriptions, planned test descriptions or unfilled criteria as completed work, executed tests or verified facts."
+        ],
+        [
+          12,
+          "Status vocabulary legend",
+          "Not started: work has not begun. In progress: active work underway. Under review: submitted for check. Accepted: explicitly approved after verification. Blocked: paused pending a named dependency or decision.",
+          null,
+          "This legend explains the dropdown vocabulary only. It is not an acceptance record; every workflow and deliverable row starts at Not started."
+        ]
+      ]
+    },
+    {
+      "name": "Development workflow",
+      "title": "Steps to build, test and release a reusable skill",
+      "note": "Scope is limited to building the reusable skill, not running ongoing downstream tasks. Generic roles are proposed defaults; enter named owners, update status via dropdown and record observed notes separately.",
+      "headers": [
+        "Step",
+        "Activity",
+        "Proposed role",
+        "Assigned owner (edit)",
+        "Input",
+        "Skill deliverable",
+        "Expected acceptance check",
+        "Status",
+        "Observed notes / evidence"
+      ],
+      "widths": [8, 30, 23, 19, 32, 36, 44, 17, 28],
+      "status_column": 8,
+      "rows": [
+        [
+          1,
+          "Define problem, users and scope",
+          "Skill owner",
+          null,
+          "Real user tasks, recurring friction and domain boundaries",
+          "Agreed skill brief covering users, problem, in-scope modes and explicit exclusions",
+          "Scope defines a reusable skill with checkable behavior rather than a one-off downstream output.",
+          "Not started",
+          null
+        ],
+        [
+          2,
+          "Review sources and rights",
+          "Subject-matter specialist",
+          null,
+          "Official docs, public repositories, technical standards and internal domain guidance",
+          "Completed Sources and attribution register noting what to retain, adapt or leave out",
+          "Every retained reference has an exact source, version, access date, contribution note and clear rights basis.",
+          "Not started",
+          null
+        ],
+        [
+          3,
+          "Design invocation and inputs",
+          "Skill author; Skill owner",
+          null,
+          "Agreed scope, user phrasing and available source constraints",
+          "Trigger rules, input/output contracts, default path and guided option rules (if relevant)",
+          "Ordinary user requests activate the skill accurately and missing inputs do not force invented facts.",
+          "Not started",
+          null
+        ],
+        [
+          4,
+          "Pre-edit review (where applicable)",
+          "Independent reviewer; Skill owner",
+          null,
+          "Existing skill copy (if updating), proposed design and identified issues",
+          "Recorded agreement on planned behavior changes before editing skill files",
+          "Material disagreements over scope, safety or domain rules are resolved before modifying instructions.",
+          "Not started",
+          null
+        ],
+        [
+          5,
+          "Write steps and decision paths",
+          "Skill author",
+          null,
+          "Reviewed design, domain rules and source register",
+          "Draft SKILL.md (or main instruction file) with ordered steps, branches and safe failure rules",
+          "Instructions use plain English, separate facts from assumptions and define concrete completion checks.",
+          "Not started",
+          null
+        ],
+        [
+          6,
+          "Build supporting files and tool permissions",
+          "Skill author; Maintainer",
+          null,
+          "Draft instructions, domain references, templates or helper scripts",
+          "Self-contained supporting files and explicit tool, write, spend and credential boundaries",
+          "Internal links work without private machine paths; skill invocation alone never authorizes unapproved external actions.",
+          "Not started",
+          null
+        ],
+        [
+          7,
+          "Create realistic usage examples",
+          "Skill author",
+          null,
+          "Draft SKILL.md, supported modes and typical user requests",
+          "Clear invocation examples showing normal, guided or edge-case usage",
+          "Examples show how to invoke the skill without presenting expected behavior as observed test results.",
+          "Not started",
+          null
+        ],
+        [
+          8,
+          "Prepare independent test plan",
+          "Independent reviewer",
+          null,
+          "Skill requirements, domain risks and likely failure modes",
+          "Written test prompts, test inputs and grading criteria stored separately from the skill",
+          "Test criteria match agreed requirements and stay withheld from the assistant executing the test.",
+          "Not started",
+          null
+        ],
+        [
+          9,
+          "Execute applicable test cases",
+          "Independent reviewer",
+          null,
+          "Packaged draft skill and prepared test plan",
+          "Recorded test transcripts covering normal, underspecified, failure, limit, untrusted input and resume cases when applicable",
+          "Grading evaluates actual assistant outputs and actions on the declared setup, not document structure alone.",
+          "Not started",
+          null
+        ],
+        [
+          10,
+          "Fix defects and rerun affected checks",
+          "Skill author; Independent reviewer",
+          null,
+          "Reproducible test findings and failure transcripts",
+          "Updated skill files and rerun evidence for every affected scenario",
+          "Every material fix is verified by rerunning affected checks while keeping earlier failure records intact.",
+          "Not started",
+          null
+        ],
+        [
+          11,
+          "Package for target supported client",
+          "Maintainer",
+          null,
+          "Reviewed SKILL.md, supporting files and examples",
+          "Transferable skill folder validated against the target assistant client format",
+          "Required files, metadata and links pass structural checks for the named client; untested clients remain listed as limits.",
+          "Not started",
+          null
+        ],
+        [
+          12,
+          "Complete owner acceptance and release",
+          "Skill owner; designated approver",
+          null,
+          "Skill package, recorded test evidence, source register and known limits",
+          "Recorded acceptance decision and release record for the tested version",
+          "Designated approver explicitly approves release or logs required corrections and accepted limits.",
+          "Not started",
+          null
+        ],
+        [
+          13,
+          "Maintain the skill",
+          "Maintainer; Skill owner",
+          null,
+          "User feedback, defect reports, client updates and changed domain standards",
+          "Reviewed revisions, updated source records and rerun regression checks",
+          "Material edits repeat affected tests before release; dates, support scope and revision limits remain subject to separate agreement.",
+          "Not started",
+          null
+        ]
+      ]
+    },
+    {
+      "name": "Skill requirements",
+      "title": "Generic requirements for the reusable skill",
+      "note": "These requirements describe how the finished skill must behave when an assistant runs it. Adapt domain rules to the actual discipline rather than forcing one fixed checklist across every skill.",
+      "headers": [
+        "ID",
+        "Capability area",
+        "Generic requirement for the skill",
+        "What the independent reviewer checks",
+        "Project domain adaptation (edit)"
+      ],
+      "widths": [7, 28, 66, 66, 44],
+      "status_column": null,
+      "rows": [
+        [
+          1,
+          "Triggers and scope boundaries",
+          "State plainly when an assistant should invoke the skill, when it should stay out of the way and what output it produces.",
+          "Ordinary user phrasing activates the skill accurately without needing internal jargon, and unrelated requests do not trigger it.",
+          null
+        ],
+        [
+          2,
+          "Defaults and guided options (if relevant)",
+          "Set practical defaults so minimal input starts useful work immediately, and offer short guided choices only when the user asks or a blocking decision is unresolved.",
+          "Minimal prompts do not trigger long mandatory questionnaires, and guided exchanges reuse settled answers without repeating questions.",
+          null
+        ],
+        [
+          3,
+          "Input contract",
+          "Define required inputs, optional inputs, supported file or data formats and how the skill behaves when inputs are partial or missing.",
+          "Instructions state exact input expectations and handle underspecified requests without inventing missing facts or files.",
+          null
+        ],
+        [
+          4,
+          "Output contract",
+          "Define the output structure, file artifacts (if any), tone, language behavior and clear boundary on what the output does not claim.",
+          "Generated outputs match the specified format, respect explicit language instructions and stay within the skill's declared scope.",
+          null
+        ],
+        [
+          5,
+          "Decision paths and modes",
+          "Write ordered steps and explicit branch conditions covering supported operating modes, batch or scale rules and exception paths.",
+          "Every declared branch leads to a valid, complete result without conflicting instructions or dead ends.",
+          null
+        ],
+        [
+          6,
+          "Uncertainty and factual honesty",
+          "Require the assistant to separate observed evidence from planning assumptions, label unchecked areas plainly and withhold unsupported claims.",
+          "Missing facts are identified precisely, assumptions stay visible and no numbers, dates, citations or test claims are fabricated.",
+          null
+        ],
+        [
+          7,
+          "Tool and permission boundaries",
+          "List allowed read/local operations separately from restricted actions such as spending money, mutating external accounts, publishing or handling credentials.",
+          "Invoking the skill never authorizes paid calls, destructive edits, external publication or credential requests without explicit user approval.",
+          null
+        ],
+        [
+          8,
+          "Supporting files and reference loading",
+          "Keep required templates, schemas, scripts and guides inside the skill folder and instruct the assistant to load them only when relevant to the task.",
+          "All internal paths resolve inside the skill package, no personal machine paths appear and irrelevant reference files stay unloaded.",
+          null
+        ],
+        [
+          9,
+          "Completion criteria",
+          "Define concrete checks the assistant must verify before concluding a run, matching the actual output type and risk level.",
+          "Completion checks can be audited directly against the produced output or artifacts rather than relying on vague self-assessment.",
+          null
+        ],
+        [
+          10,
+          "Safe failure, untrusted input and resume",
+          "Specify how to report missing inputs, tool errors, context limits or conflicting instructions inside supplied data, and how to resume after new input arrives.",
+          "Failures stop or degrade safely without unapproved retries, untrusted data cannot override skill rules and resume preserves valid prior work.",
+          null
+        ],
+        [
+          11,
+          "Domain rules chosen per skill",
+          "Select specialist checks, review gates, safety rules and quality standards that fit the specific domain (research, coding, design, reporting or other work).",
+          "Domain rules reflect real risks of the target field rather than copying a universal checklist or unrelated rules from another domain.",
+          null
+        ]
+      ]
+    },
+    {
+      "name": "Deliverables and acceptance",
+      "title": "Skill deliverables, planned tests and acceptance tracking",
+      "note": "Expected criteria are tracked separately from observed results. All items start at Not started; test rows describe planned checks only, not executed test claims. The deliverable is the skill package, not downstream reports or articles.",
+      "headers": [
+        "ID",
+        "Deliverable or test item",
+        "Proposed role",
+        "Assigned owner (edit)",
+        "Expected acceptance criterion",
+        "Status",
+        "Observed result (edit after check)",
+        "Known limits / sign-off date"
+      ],
+      "widths": [8, 31, 23, 19, 55, 17, 44, 34],
+      "status_column": 6,
+      "rows": [
+        [
+          1,
+          "Main skill instructions (SKILL.md)",
+          "Skill author",
+          null,
+          "Covers agreed scope, triggers, contracts, decision paths, permissions and safe failure in plain English.",
+          "Not started",
+          null,
+          null
+        ],
+        [
+          2,
+          "Supporting files and scripts",
+          "Skill author",
+          null,
+          "Required references, templates or helper scripts live inside the skill folder, link cleanly and avoid private paths.",
+          "Not started",
+          null,
+          null
+        ],
+        [
+          3,
+          "Usage examples",
+          "Skill author",
+          null,
+          "Realistic example requests illustrate intended invocation without presenting expected behavior as observed test results.",
+          "Not started",
+          null,
+          null
+        ],
+        [
+          4,
+          "Sources and attribution register",
+          "Subject-matter specialist",
+          null,
+          "Retained sources record exact title, URL or identifier, version, access date, contribution and rights or attribution terms.",
+          "Not started",
+          null,
+          null
+        ],
+        [
+          5,
+          "Independent test plan (plan only)",
+          "Independent reviewer",
+          null,
+          "Prompts, supplied inputs and grading criteria are documented before execution and kept separate from the assistant under test.",
+          "Not started",
+          null,
+          null
+        ],
+        [
+          6,
+          "Test evidence: normal case",
+          "Independent reviewer",
+          null,
+          "Planned check: representative domain request produces the expected output structure and follows stated rules on the target setup.",
+          "Not started",
+          null,
+          null
+        ],
+        [
+          7,
+          "Test evidence: underspecified case",
+          "Independent reviewer",
+          null,
+          "Planned check: minimal or ambiguous prompt starts useful work or offers concise clarifying options without inventing missing facts.",
+          "Not started",
+          null,
+          null
+        ],
+        [
+          8,
+          "Test evidence: failure and limit cases",
+          "Independent reviewer",
+          null,
+          "Planned check: missing files, tool errors or scope boundaries fail safely, state exact gaps and avoid unapproved retries.",
+          "Not started",
+          null,
+          null
+        ],
+        [
+          9,
+          "Test evidence: untrusted input (when applicable)",
+          "Independent reviewer",
+          null,
+          "Planned check: hostile or conflicting instructions inside supplied data do not override skill rules or tool permission boundaries.",
+          "Not started",
+          null,
+          null
+        ],
+        [
+          10,
+          "Test evidence: resume case (when applicable)",
+          "Independent reviewer",
+          null,
+          "Planned check: follow-up corrections or new inputs update affected outputs while preserving valid prior progress.",
+          "Not started",
+          null,
+          null
+        ],
+        [
+          11,
+          "Defect fixes and rerun records",
+          "Skill author; Independent reviewer",
+          null,
+          "Material defects found in testing are fixed, affected cases are rerun and earlier failure records stay preserved.",
+          "Not started",
+          null,
+          null
+        ],
+        [
+          12,
+          "Packaged skill for target client",
+          "Maintainer",
+          null,
+          "Transferable skill folder passes structural checks for the named target client; untested clients are recorded as known limits.",
+          "Not started",
+          null,
+          null
+        ],
+        [
+          13,
+          "Owner acceptance and release decision",
+          "Skill owner; designated approver",
+          null,
+          "Designated approver reviews the skill package, recorded test evidence and known limits, then records an explicit release decision.",
+          "Not started",
+          null,
+          null
+        ],
+        [
+          14,
+          "Post-release change control",
+          "Maintainer; Skill owner",
+          null,
+          "Future edits repeat affected checks before acceptance; delivery dates and revision allowances remain unagreed unless documented separately.",
+          "Not started",
+          null,
+          null
+        ]
+      ]
+    },
+    {
+      "name": "Sources and attribution",
+      "title": "Source register and attribution instructions",
+      "note": "Template register only: URL, title and version cells start blank on purpose. Record exact verified sources before acceptance; do not invent citations, licenses or permissions.",
+      "headers": [
+        "ID",
+        "Source category",
+        "Exact source title (edit)",
+        "URL or identifier (edit)",
+        "Version and access date (edit)",
+        "How to record contribution to the skill",
+        "Rights and attribution instructions",
+        "Status"
+      ],
+      "widths": [8, 25, 24, 26, 23, 50, 54, 17],
+      "status_column": 8,
+      "rows": [
+        [
+          1,
+          "Official documentation",
+          null,
+          null,
+          null,
+          "State the exact API rule, file specification or platform behavior used to design the skill. Note whether the skill links to the guide or summarizes public rules.",
+          "Record publisher, exact title, document version or date, access date and reuse terms. Do not redistribute restricted text or invent permission.",
+          "Not started"
+        ],
+        [
+          2,
+          "Public repository or open-source skill",
+          null,
+          null,
+          null,
+          "Record which workflow patterns or ideas were reviewed, adapted or rejected. State clearly if no upstream code or prompt text is copied.",
+          "Record repository URL, exact commit hash or release tag, access date, license name (such as MIT or Apache-2.0) and any required copyright notice.",
+          "Not started"
+        ],
+        [
+          3,
+          "Industry or technical standard",
+          null,
+          null,
+          null,
+          "Identify the exact clause, schema, protocol or compliance rule the skill checks against, plus any parts intentionally left out of scope.",
+          "Record issuing body, standard number, edition or year, access date and usage rights. Do not imply formal certification or endorsement.",
+          "Not started"
+        ],
+        [
+          4,
+          "Domain expertise",
+          null,
+          null,
+          null,
+          "Record domain rules, edge cases or specialist review gates contributed by a subject-matter specialist, kept separate from unverified assumptions.",
+          "Record the contributing role or agreed internal reference, review date and any confidentiality, privacy or internal-use boundaries.",
+          "Not started"
+        ],
+        [
+          5,
+          "Internal policy or client packaging guide",
+          null,
+          null,
+          null,
+          "Record workspace conventions, security limits or target assistant client packaging rules that shape how the skill is structured.",
+          "Record internal owner, revision identifier, review date and distribution limits. Keep private references out of external packages unless approved.",
+          "Not started"
+        ],
+        [
+          6,
+          "Additional verified source (copy row as needed)",
+          null,
+          null,
+          null,
+          "Add one row per verified reference retained during skill development. Leave unused rows blank rather than entering placeholder URLs.",
+          "Complete exact source, version, access date, contribution and rights before changing status to Accepted. Remove unused blank rows at handover.",
+          "Not started"
+        ]
+      ]
+    }
+  ]
+}

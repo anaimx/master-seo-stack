@@ -1,0 +1,631 @@
+{
+  "folder_id": "1chgodHcUiv2Z7FdnJUrBndPPdMGJ0q0x",
+  "parent_id": "1v0B10yON31tElf2gNZY28RBDdAmhwVPO",
+  "folder_url": "https://drive.google.com/drive/folders/1chgodHcUiv2Z7FdnJUrBndPPdMGJ0q0x",
+  "files": [
+    {
+      "id": "1JMityhGIgqRwaZQ_fZBLy3H_Mt74jmn8",
+      "name": "Skill development workflow template.xlsx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "parents": [
+        "1chgodHcUiv2Z7FdnJUrBndPPdMGJ0q0x"
+      ],
+      "webViewLink": "https://docs.google.com/spreadsheets/d/1JMityhGIgqRwaZQ_fZBLy3H_Mt74jmn8/edit?usp=drivesdk&ouid=107859576739160746959&rtpof=true&sd=true",
+      "md5Checksum": "3c39e8b0bb38b588aecaf5474703c6be",
+      "size": "24037",
+      "local_path": "deliverables/skill-workflows/generic-template/Skill development workflow template.xlsx",
+      "sha256": "d0a06fb314bc6ecdaecb3b729b3408863ff526f32d1844eacb037c9795dcb9d8"
+    },
+    {
+      "id": "1R70MpOwvPfI0CcS8YRm5kNi3TrJoNiBq",
+      "name": "agent-readiness-skill-development-workflow.xlsx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "parents": [
+        "1chgodHcUiv2Z7FdnJUrBndPPdMGJ0q0x"
+      ],
+      "webViewLink": "https://docs.google.com/spreadsheets/d/1R70MpOwvPfI0CcS8YRm5kNi3TrJoNiBq/edit?usp=drivesdk&ouid=107859576739160746959&rtpof=true&sd=true",
+      "md5Checksum": "cdb84f1d974ce3ee87386c84baab5d8f",
+      "size": "23721",
+      "local_path": "deliverables/skill-workflows/workbooks/agent-readiness-skill-development-workflow.xlsx",
+      "sha256": "727a14974e683fa2b66a558bade4f28cb02fd430b464082c335ee152c41133ff"
+    },
+    {
+      "id": "1MGxODulmYox9wGBFbxiruXb7QZbTqnNQ",
+      "name": "ai-visibility-tracking-skill-development-workflow.xlsx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "parents": [
+        "1chgodHcUiv2Z7FdnJUrBndPPdMGJ0q0x"
+      ],
+      "webViewLink": "https://docs.google.com/spreadsheets/d/1MGxODulmYox9wGBFbxiruXb7QZbTqnNQ/edit?usp=drivesdk&ouid=107859576739160746959&rtpof=true&sd=true",
+      "md5Checksum": "17723423714fbc1bccc7eec729eadbee",
+      "size": "23105",
+      "local_path": "deliverables/skill-workflows/workbooks/ai-visibility-tracking-skill-development-workflow.xlsx",
+      "sha256": "7f3b8acdc9602bba4c9ad15a3a69426a202cc6d4ed1b341eb3bb5f0f20f01d59"
+    },
+    {
+      "id": "1Di7lLIghHRkBbYG6KDSemj0POsBjBK52",
+      "name": "backlink-analysis-skill-development-workflow.xlsx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "parents": [
+        "1chgodHcUiv2Z7FdnJUrBndPPdMGJ0q0x"
+      ],
+      "webViewLink": "https://docs.google.com/spreadsheets/d/1Di7lLIghHRkBbYG6KDSemj0POsBjBK52/edit?usp=drivesdk&ouid=107859576739160746959&rtpof=true&sd=true",
+      "md5Checksum": "14e82df93f6483d9b57cee98fb1ed0ea",
+      "size": "23201",
+      "local_path": "deliverables/skill-workflows/workbooks/backlink-analysis-skill-development-workflow.xlsx",
+      "sha256": "b1ff0b420feb1ccbd4eeeb012e85039772bd1b46fcd7af8e0055b82c5d1ea032"
+    },
+    {
+      "id": "1pD0_gi4ZNLTsbdjhphzPVxPOsyVPOUY5",
+      "name": "business-context-skill-development-workflow.xlsx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "parents": [
+        "1chgodHcUiv2Z7FdnJUrBndPPdMGJ0q0x"
+      ],
+      "webViewLink": "https://docs.google.com/spreadsheets/d/1pD0_gi4ZNLTsbdjhphzPVxPOsyVPOUY5/edit?usp=drivesdk&ouid=107859576739160746959&rtpof=true&sd=true",
+      "md5Checksum": "e6e058dc42051a8eacd868e1ffc763dd",
+      "size": "22401",
+      "local_path": "deliverables/skill-workflows/workbooks/business-context-skill-development-workflow.xlsx",
+      "sha256": "c1d9582b47c7fc36845d48db31f0e321c3fbc322c8ced44378c3b276f3361b43"
+    },
+    {
+      "id": "1GoxyK-qUIAnQceFoLZ9wc9E0qcdKV3Bx",
+      "name": "citation-source-analysis-skill-development-workflow.xlsx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "parents": [
+        "1chgodHcUiv2Z7FdnJUrBndPPdMGJ0q0x"
+      ],
+      "webViewLink": "https://docs.google.com/spreadsheets/d/1GoxyK-qUIAnQceFoLZ9wc9E0qcdKV3Bx/edit?usp=drivesdk&ouid=107859576739160746959&rtpof=true&sd=true",
+      "md5Checksum": "5c107f11db2a63c85a5f19f8b9454544",
+      "size": "22373",
+      "local_path": "deliverables/skill-workflows/workbooks/citation-source-analysis-skill-development-workflow.xlsx",
+      "sha256": "8f53dcb5b367bd493c7b6c93bd0a69e395cacabf2657549621870f327579872a"
+    },
+    {
+      "id": "1Qncs2W23G3SqO8hypjmEAUhXhgoIQ1tv",
+      "name": "comparison-pages-skill-development-workflow.xlsx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "parents": [
+        "1chgodHcUiv2Z7FdnJUrBndPPdMGJ0q0x"
+      ],
+      "webViewLink": "https://docs.google.com/spreadsheets/d/1Qncs2W23G3SqO8hypjmEAUhXhgoIQ1tv/edit?usp=drivesdk&ouid=107859576739160746959&rtpof=true&sd=true",
+      "md5Checksum": "6a60e3e042755f6575e34a05c82205c6",
+      "size": "22385",
+      "local_path": "deliverables/skill-workflows/workbooks/comparison-pages-skill-development-workflow.xlsx",
+      "sha256": "cd197a77620e3a073a46fa71444a98a76c680cdf8dd567abaaa33e0789cbbfb2"
+    },
+    {
+      "id": "1Rw0KMvM8HLI-gjmgXpAYLCNMtjFlaxWH",
+      "name": "competitor-gap-analysis-skill-development-workflow.xlsx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "parents": [
+        "1chgodHcUiv2Z7FdnJUrBndPPdMGJ0q0x"
+      ],
+      "webViewLink": "https://docs.google.com/spreadsheets/d/1Rw0KMvM8HLI-gjmgXpAYLCNMtjFlaxWH/edit?usp=drivesdk&ouid=107859576739160746959&rtpof=true&sd=true",
+      "md5Checksum": "fe0f834723e81e28e5421b3c19b5b316",
+      "size": "22598",
+      "local_path": "deliverables/skill-workflows/workbooks/competitor-gap-analysis-skill-development-workflow.xlsx",
+      "sha256": "918f353737a6c7fd02d0c63b984e337d0a607aac125d2ce1fc15d153e4047bd0"
+    },
+    {
+      "id": "1oNbHffyCEFYNOLBcFuWe-0-xMRbCW1lv",
+      "name": "content-brief-skill-development-plan-v2.xlsx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "parents": [
+        "1chgodHcUiv2Z7FdnJUrBndPPdMGJ0q0x"
+      ],
+      "webViewLink": "https://docs.google.com/spreadsheets/d/1oNbHffyCEFYNOLBcFuWe-0-xMRbCW1lv/edit?usp=drivesdk&ouid=107859576739160746959&rtpof=true&sd=true",
+      "md5Checksum": "c11bbb1c1fc7317f86aefeb6f31a9466",
+      "size": "20953",
+      "local_path": "deliverables/skill-workflows/workbooks/content-brief-skill-development-plan-v2.xlsx",
+      "sha256": "7215c5b08823de6d52a59e11a626010f72493ba0dac556743c6512f3a00f3ddd"
+    },
+    {
+      "id": "1xJVfTJPy_0E-T2BgTSgKFram8sG9NoB9",
+      "name": "content-optimization-skill-development-workflow.xlsx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "parents": [
+        "1chgodHcUiv2Z7FdnJUrBndPPdMGJ0q0x"
+      ],
+      "webViewLink": "https://docs.google.com/spreadsheets/d/1xJVfTJPy_0E-T2BgTSgKFram8sG9NoB9/edit?usp=drivesdk&ouid=107859576739160746959&rtpof=true&sd=true",
+      "md5Checksum": "c357d80b1a0723c890304e1f9c61ae50",
+      "size": "22696",
+      "local_path": "deliverables/skill-workflows/workbooks/content-optimization-skill-development-workflow.xlsx",
+      "sha256": "c44faa49416d0b8aa5d081a96c67e0ebd690fbf04b6e692fc8c1bd90c2784020"
+    },
+    {
+      "id": "13DDXjKprcDpwsqCBL3JlGnjmEnJ6IAbu",
+      "name": "content-writing-skill-development-workflow.xlsx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "parents": [
+        "1chgodHcUiv2Z7FdnJUrBndPPdMGJ0q0x"
+      ],
+      "webViewLink": "https://docs.google.com/spreadsheets/d/13DDXjKprcDpwsqCBL3JlGnjmEnJ6IAbu/edit?usp=drivesdk&ouid=107859576739160746959&rtpof=true&sd=true",
+      "md5Checksum": "d036e5be9a4aca366acbf4293021349c",
+      "size": "21960",
+      "local_path": "deliverables/skill-workflows/workbooks/content-writing-skill-development-workflow.xlsx",
+      "sha256": "a6b167c00beb7326feedfc8b38ca3b7ed674d259c23c2143dd1ea64bea68f855"
+    },
+    {
+      "id": "1IVDdqliEHiIWLnQt9eANWW4IgmXB9jmb",
+      "name": "custom-extraction-skill-development-workflow.xlsx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "parents": [
+        "1chgodHcUiv2Z7FdnJUrBndPPdMGJ0q0x"
+      ],
+      "webViewLink": "https://docs.google.com/spreadsheets/d/1IVDdqliEHiIWLnQt9eANWW4IgmXB9jmb/edit?usp=drivesdk&ouid=107859576739160746959&rtpof=true&sd=true",
+      "md5Checksum": "544facaaef0d93f586ba7158442199a1",
+      "size": "23620",
+      "local_path": "deliverables/skill-workflows/workbooks/custom-extraction-skill-development-workflow.xlsx",
+      "sha256": "99d4b2fe500aa5542f90f3390bf575c78bdff0c54b440ae1d94e144076c42261"
+    },
+    {
+      "id": "1XVqvibtWlbEoW8uF3kHBpYKHbLvUz39g",
+      "name": "domain-recon-skill-development-workflow.xlsx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "parents": [
+        "1chgodHcUiv2Z7FdnJUrBndPPdMGJ0q0x"
+      ],
+      "webViewLink": "https://docs.google.com/spreadsheets/d/1XVqvibtWlbEoW8uF3kHBpYKHbLvUz39g/edit?usp=drivesdk&ouid=107859576739160746959&rtpof=true&sd=true",
+      "md5Checksum": "32753368e6730fa356a0e4436a0eb7ec",
+      "size": "21958",
+      "local_path": "deliverables/skill-workflows/workbooks/domain-recon-skill-development-workflow.xlsx",
+      "sha256": "328f43616b25f1d9f2ed359f3ab4a58c413db3f73f3cc76de257240147fc0850"
+    },
+    {
+      "id": "1MwhVbw25TUwg53cg5q55R_BSqbhrHQM1",
+      "name": "ecommerce-seo-skill-development-workflow.xlsx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "parents": [
+        "1chgodHcUiv2Z7FdnJUrBndPPdMGJ0q0x"
+      ],
+      "webViewLink": "https://docs.google.com/spreadsheets/d/1MwhVbw25TUwg53cg5q55R_BSqbhrHQM1/edit?usp=drivesdk&ouid=107859576739160746959&rtpof=true&sd=true",
+      "md5Checksum": "a8fe842108cae818cb1ab2469723d293",
+      "size": "23034",
+      "local_path": "deliverables/skill-workflows/workbooks/ecommerce-seo-skill-development-workflow.xlsx",
+      "sha256": "6cae3e1a7a4e88d8665639516cb6d94ccce1af339bf8934c637f674c537725b0"
+    },
+    {
+      "id": "1A-MldkLBpgRkD7mH8WmttILlHELpuICj",
+      "name": "geo-content-optimization-skill-development-workflow.xlsx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "parents": [
+        "1chgodHcUiv2Z7FdnJUrBndPPdMGJ0q0x"
+      ],
+      "webViewLink": "https://docs.google.com/spreadsheets/d/1A-MldkLBpgRkD7mH8WmttILlHELpuICj/edit?usp=drivesdk&ouid=107859576739160746959&rtpof=true&sd=true",
+      "md5Checksum": "f5c1496a7c1ee09b57f55718724b4d43",
+      "size": "23511",
+      "local_path": "deliverables/skill-workflows/workbooks/geo-content-optimization-skill-development-workflow.xlsx",
+      "sha256": "a8c9bad2b15ae5e1f4b32c1cbb0bb8c6ebab61dfb6dfe64919df7df33d8a4da4"
+    },
+    {
+      "id": "18UhWaenp4WB9n9zlIxZWL1KeLbEvW1B_",
+      "name": "geo-query-research-skill-development-workflow.xlsx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "parents": [
+        "1chgodHcUiv2Z7FdnJUrBndPPdMGJ0q0x"
+      ],
+      "webViewLink": "https://docs.google.com/spreadsheets/d/18UhWaenp4WB9n9zlIxZWL1KeLbEvW1B_/edit?usp=drivesdk&ouid=107859576739160746959&rtpof=true&sd=true",
+      "md5Checksum": "67931f2cbb4a1b537ded5ab52de1f39a",
+      "size": "21871",
+      "local_path": "deliverables/skill-workflows/workbooks/geo-query-research-skill-development-workflow.xlsx",
+      "sha256": "5d5aa115bcacde713392727abfe0b158f5ab2f00041bd269f6d25702bb9c45a0"
+    },
+    {
+      "id": "15t0vQdW04lpWUluf37PiUg_DZXplzMyu",
+      "name": "gsc-opportunities-skill-development-workflow.xlsx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "parents": [
+        "1chgodHcUiv2Z7FdnJUrBndPPdMGJ0q0x"
+      ],
+      "webViewLink": "https://docs.google.com/spreadsheets/d/15t0vQdW04lpWUluf37PiUg_DZXplzMyu/edit?usp=drivesdk&ouid=107859576739160746959&rtpof=true&sd=true",
+      "md5Checksum": "88c4e4a9b4085bdc80098bcd13b306b1",
+      "size": "22698",
+      "local_path": "deliverables/skill-workflows/workbooks/gsc-opportunities-skill-development-workflow.xlsx",
+      "sha256": "8c81b10b90140db8a445779020bf6aee7ef57ac3a326ef9ce7f281b1772d467a"
+    },
+    {
+      "id": "1kAA8x5Ink3U4NiSELv7EVVgPSY239_YD",
+      "name": "image-seo-skill-development-workflow.xlsx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "parents": [
+        "1chgodHcUiv2Z7FdnJUrBndPPdMGJ0q0x"
+      ],
+      "webViewLink": "https://docs.google.com/spreadsheets/d/1kAA8x5Ink3U4NiSELv7EVVgPSY239_YD/edit?usp=drivesdk&ouid=107859576739160746959&rtpof=true&sd=true",
+      "md5Checksum": "3db6c35d078b1cff68e1c8f0612d1e22",
+      "size": "21962",
+      "local_path": "deliverables/skill-workflows/workbooks/image-seo-skill-development-workflow.xlsx",
+      "sha256": "ec081b465493c6725b8fcf8088bdbe14bd6ebd32a50c3e1a1f5ac27f7a830d92"
+    },
+    {
+      "id": "1aNmkvkfCwDAgt1C82W5EdVr8D_j7lK8l",
+      "name": "indexing-diagnostics-skill-development-workflow.xlsx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "parents": [
+        "1chgodHcUiv2Z7FdnJUrBndPPdMGJ0q0x"
+      ],
+      "webViewLink": "https://docs.google.com/spreadsheets/d/1aNmkvkfCwDAgt1C82W5EdVr8D_j7lK8l/edit?usp=drivesdk&ouid=107859576739160746959&rtpof=true&sd=true",
+      "md5Checksum": "3870fd13321b592650426a8b38a0c1fc",
+      "size": "22013",
+      "local_path": "deliverables/skill-workflows/workbooks/indexing-diagnostics-skill-development-workflow.xlsx",
+      "sha256": "b08f35143e13ec7c1aa1fc8f9b268382d7fd1c33ef9a9e2284ba7d28be4aecf8"
+    },
+    {
+      "id": "1TYhexwWHxqALsiO5ZIFubwZUZMRRxZ5m",
+      "name": "internal-linking-skill-development-workflow.xlsx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "parents": [
+        "1chgodHcUiv2Z7FdnJUrBndPPdMGJ0q0x"
+      ],
+      "webViewLink": "https://docs.google.com/spreadsheets/d/1TYhexwWHxqALsiO5ZIFubwZUZMRRxZ5m/edit?usp=drivesdk&ouid=107859576739160746959&rtpof=true&sd=true",
+      "md5Checksum": "cfe368d99ffcd437675e51f366864064",
+      "size": "21893",
+      "local_path": "deliverables/skill-workflows/workbooks/internal-linking-skill-development-workflow.xlsx",
+      "sha256": "ee5cb38870151d1a1a8781623bdd7722cb6c79e445a5ebd39331ec1a1ffbf3b3"
+    },
+    {
+      "id": "1FKHxwyylazd8PHqIp93X-LeWW6U5SV_o",
+      "name": "international-seo-skill-development-workflow.xlsx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "parents": [
+        "1chgodHcUiv2Z7FdnJUrBndPPdMGJ0q0x"
+      ],
+      "webViewLink": "https://docs.google.com/spreadsheets/d/1FKHxwyylazd8PHqIp93X-LeWW6U5SV_o/edit?usp=drivesdk&ouid=107859576739160746959&rtpof=true&sd=true",
+      "md5Checksum": "65ebd65658efce3f94b072206c84d2bc",
+      "size": "21701",
+      "local_path": "deliverables/skill-workflows/workbooks/international-seo-skill-development-workflow.xlsx",
+      "sha256": "5d762189bb78efc429f0fc96800585b4eb09bab09cce8cc73ca066f1b4fa51b0"
+    },
+    {
+      "id": "1r7HkozZ1smo0YaF3LdbVjciYtZAWlBGt",
+      "name": "keyword-clustering-skill-development-workflow.xlsx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "parents": [
+        "1chgodHcUiv2Z7FdnJUrBndPPdMGJ0q0x"
+      ],
+      "webViewLink": "https://docs.google.com/spreadsheets/d/1r7HkozZ1smo0YaF3LdbVjciYtZAWlBGt/edit?usp=drivesdk&ouid=107859576739160746959&rtpof=true&sd=true",
+      "md5Checksum": "72f86c6edd0d2acd47caead695a64d18",
+      "size": "22022",
+      "local_path": "deliverables/skill-workflows/workbooks/keyword-clustering-skill-development-workflow.xlsx",
+      "sha256": "6fb15e648439c5ff535f4334a9e17a7e8721d27a42711a9d11810f892f9e8de2"
+    },
+    {
+      "id": "1BHiOo0lcfNOLao17NyCD8zWtXxGlkBTB",
+      "name": "keyword-page-mapping-skill-development-workflow.xlsx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "parents": [
+        "1chgodHcUiv2Z7FdnJUrBndPPdMGJ0q0x"
+      ],
+      "webViewLink": "https://docs.google.com/spreadsheets/d/1BHiOo0lcfNOLao17NyCD8zWtXxGlkBTB/edit?usp=drivesdk&ouid=107859576739160746959&rtpof=true&sd=true",
+      "md5Checksum": "47f4586a218f5e0a45c0e046d9bcba99",
+      "size": "21147",
+      "local_path": "deliverables/skill-workflows/workbooks/keyword-page-mapping-skill-development-workflow.xlsx",
+      "sha256": "bf3d3afafa856920bfe55bfe412586252324873e3aac5aa37ca6c027f84be496"
+    },
+    {
+      "id": "1kZqEu5xMapLrtFIm4oIQx8Its0ArhP9F",
+      "name": "keyword-research-skill-development-workflow.xlsx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "parents": [
+        "1chgodHcUiv2Z7FdnJUrBndPPdMGJ0q0x"
+      ],
+      "webViewLink": "https://docs.google.com/spreadsheets/d/1kZqEu5xMapLrtFIm4oIQx8Its0ArhP9F/edit?usp=drivesdk&ouid=107859576739160746959&rtpof=true&sd=true",
+      "md5Checksum": "71adb5bf3ef4ded2668ade986bac0c58",
+      "size": "22822",
+      "local_path": "deliverables/skill-workflows/workbooks/keyword-research-skill-development-workflow.xlsx",
+      "sha256": "3f29393db0662aa48323b4f4b064b9266c5feb0b299f8bb4b1c6ef8112520e25"
+    },
+    {
+      "id": "1PT8bvMpfQJurDQstuJy_uNusYGavM9ZK",
+      "name": "link-prospecting-skill-development-workflow.xlsx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "parents": [
+        "1chgodHcUiv2Z7FdnJUrBndPPdMGJ0q0x"
+      ],
+      "webViewLink": "https://docs.google.com/spreadsheets/d/1PT8bvMpfQJurDQstuJy_uNusYGavM9ZK/edit?usp=drivesdk&ouid=107859576739160746959&rtpof=true&sd=true",
+      "md5Checksum": "da22cda1d271be777bbf3f6f0941cf48",
+      "size": "22027",
+      "local_path": "deliverables/skill-workflows/workbooks/link-prospecting-skill-development-workflow.xlsx",
+      "sha256": "fb4944ba914f925fbd7d8ada32270da06f43845ded7d1c5e1e1c78681c24e54a"
+    },
+    {
+      "id": "1UnfVRxCDZ0zYu_WNQCAQpZ92vih2dZF4",
+      "name": "link-reclamation-skill-development-workflow.xlsx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "parents": [
+        "1chgodHcUiv2Z7FdnJUrBndPPdMGJ0q0x"
+      ],
+      "webViewLink": "https://docs.google.com/spreadsheets/d/1UnfVRxCDZ0zYu_WNQCAQpZ92vih2dZF4/edit?usp=drivesdk&ouid=107859576739160746959&rtpof=true&sd=true",
+      "md5Checksum": "6d22cd1fcbd2ac76bcead6caa129f32f",
+      "size": "21550",
+      "local_path": "deliverables/skill-workflows/workbooks/link-reclamation-skill-development-workflow.xlsx",
+      "sha256": "6a373ba8f6672f21dfc9f2af0b21b9ec3ed1807381e3fa33e6597413b71c7599"
+    },
+    {
+      "id": "1slB2lvC5n4UA4A7n_Ib6FYV6iAHFv1xU",
+      "name": "local-seo-skill-development-workflow.xlsx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "parents": [
+        "1chgodHcUiv2Z7FdnJUrBndPPdMGJ0q0x"
+      ],
+      "webViewLink": "https://docs.google.com/spreadsheets/d/1slB2lvC5n4UA4A7n_Ib6FYV6iAHFv1xU/edit?usp=drivesdk&ouid=107859576739160746959&rtpof=true&sd=true",
+      "md5Checksum": "c575358691f56e1c72e99c70be5cb2e5",
+      "size": "21933",
+      "local_path": "deliverables/skill-workflows/workbooks/local-seo-skill-development-workflow.xlsx",
+      "sha256": "8f4d55d103633a5eeb8b9fda1e0b5c8a8ca3c3fe11900af39470fe9759954abd"
+    },
+    {
+      "id": "1ZHjn1mSGdepDzMnScoiyo4jMAqovbU-P",
+      "name": "maps-visibility-skill-development-workflow.xlsx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "parents": [
+        "1chgodHcUiv2Z7FdnJUrBndPPdMGJ0q0x"
+      ],
+      "webViewLink": "https://docs.google.com/spreadsheets/d/1ZHjn1mSGdepDzMnScoiyo4jMAqovbU-P/edit?usp=drivesdk&ouid=107859576739160746959&rtpof=true&sd=true",
+      "md5Checksum": "06e6e4015a3b17868bf48702dedcfe52",
+      "size": "22078",
+      "local_path": "deliverables/skill-workflows/workbooks/maps-visibility-skill-development-workflow.xlsx",
+      "sha256": "5f882336d6de32c40acbad448f5c64adba060f5d25eff4a56aee5ecb4c4cfb11"
+    },
+    {
+      "id": "1RnkiJqfa9p-okxHHizg2hiXtypPIhYNd",
+      "name": "organic-analytics-skill-development-workflow.xlsx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "parents": [
+        "1chgodHcUiv2Z7FdnJUrBndPPdMGJ0q0x"
+      ],
+      "webViewLink": "https://docs.google.com/spreadsheets/d/1RnkiJqfa9p-okxHHizg2hiXtypPIhYNd/edit?usp=drivesdk&ouid=107859576739160746959&rtpof=true&sd=true",
+      "md5Checksum": "eb393df63aea6274cd98be517bfc7ae6",
+      "size": "22235",
+      "local_path": "deliverables/skill-workflows/workbooks/organic-analytics-skill-development-workflow.xlsx",
+      "sha256": "3a1c08aae39e6d62f8de8fb4d1250ad89ec3271cfda90ac7bb73d0289e192c32"
+    },
+    {
+      "id": "1AhEPDJhFJtq1ZYfy1u4Wo-8abObwFQNz",
+      "name": "page-seo-audit-skill-development-workflow.xlsx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "parents": [
+        "1chgodHcUiv2Z7FdnJUrBndPPdMGJ0q0x"
+      ],
+      "webViewLink": "https://docs.google.com/spreadsheets/d/1AhEPDJhFJtq1ZYfy1u4Wo-8abObwFQNz/edit?usp=drivesdk&ouid=107859576739160746959&rtpof=true&sd=true",
+      "md5Checksum": "ce5bd8716d7af3b18ca78f32848a5419",
+      "size": "22298",
+      "local_path": "deliverables/skill-workflows/workbooks/page-seo-audit-skill-development-workflow.xlsx",
+      "sha256": "aaaf54e08ed22308f3b51dc68530cc9d8a49e15a18f4cb13eaf3576196268b14"
+    },
+    {
+      "id": "1fnyyVNjjpd8-55MZ3UPf2zj2VYYirEmc",
+      "name": "programmatic-seo-skill-development-workflow.xlsx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "parents": [
+        "1chgodHcUiv2Z7FdnJUrBndPPdMGJ0q0x"
+      ],
+      "webViewLink": "https://docs.google.com/spreadsheets/d/1fnyyVNjjpd8-55MZ3UPf2zj2VYYirEmc/edit?usp=drivesdk&ouid=107859576739160746959&rtpof=true&sd=true",
+      "md5Checksum": "1c61dea7af10b514df350eb6557eb2f0",
+      "size": "21211",
+      "local_path": "deliverables/skill-workflows/workbooks/programmatic-seo-skill-development-workflow.xlsx",
+      "sha256": "f7e5ad464dd138013e53e50b4f880d6c37c48d64e74230b8a92ba22be19e56dc"
+    },
+    {
+      "id": "1Sir5Teo0ZT1k34w0u0locSmjFH1pykUN",
+      "name": "rank-tracking-skill-development-workflow.xlsx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "parents": [
+        "1chgodHcUiv2Z7FdnJUrBndPPdMGJ0q0x"
+      ],
+      "webViewLink": "https://docs.google.com/spreadsheets/d/1Sir5Teo0ZT1k34w0u0locSmjFH1pykUN/edit?usp=drivesdk&ouid=107859576739160746959&rtpof=true&sd=true",
+      "md5Checksum": "29fee8fe60f5cec53bdf779c9e4219d1",
+      "size": "21737",
+      "local_path": "deliverables/skill-workflows/workbooks/rank-tracking-skill-development-workflow.xlsx",
+      "sha256": "a70136910943a41562f8f5ddfb8177deda283640641121476e1b04edf799a018"
+    },
+    {
+      "id": "1HgD057vDq9srz7LR86KCj2ZZypq-aQio",
+      "name": "real-user-monitoring-skill-development-workflow.xlsx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "parents": [
+        "1chgodHcUiv2Z7FdnJUrBndPPdMGJ0q0x"
+      ],
+      "webViewLink": "https://docs.google.com/spreadsheets/d/1HgD057vDq9srz7LR86KCj2ZZypq-aQio/edit?usp=drivesdk&ouid=107859576739160746959&rtpof=true&sd=true",
+      "md5Checksum": "f17f16baea4d49d4f6b33c1a3d1e643b",
+      "size": "21765",
+      "local_path": "deliverables/skill-workflows/workbooks/real-user-monitoring-skill-development-workflow.xlsx",
+      "sha256": "21d6c563fc35fc33ab37434da416f0fee3dc48f9b263bd20063e57f472ac53d0"
+    },
+    {
+      "id": "1c_d-ty884O8F5Ypm8HnmeRzwj2EFADKm",
+      "name": "robots-analysis-skill-development-workflow.xlsx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "parents": [
+        "1chgodHcUiv2Z7FdnJUrBndPPdMGJ0q0x"
+      ],
+      "webViewLink": "https://docs.google.com/spreadsheets/d/1c_d-ty884O8F5Ypm8HnmeRzwj2EFADKm/edit?usp=drivesdk&ouid=107859576739160746959&rtpof=true&sd=true",
+      "md5Checksum": "420e954d142f75ef34e546f8140be91f",
+      "size": "22057",
+      "local_path": "deliverables/skill-workflows/workbooks/robots-analysis-skill-development-workflow.xlsx",
+      "sha256": "f5a0a9de2402918dc33d1cc440ec38e8b7d59af93017c2a30736dbfbd0ff9c62"
+    },
+    {
+      "id": "1I4kN0vYqRB5aR6IcR9lGHFOue4wy7nUT",
+      "name": "seo-change-monitoring-skill-development-workflow.xlsx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "parents": [
+        "1chgodHcUiv2Z7FdnJUrBndPPdMGJ0q0x"
+      ],
+      "webViewLink": "https://docs.google.com/spreadsheets/d/1I4kN0vYqRB5aR6IcR9lGHFOue4wy7nUT/edit?usp=drivesdk&ouid=107859576739160746959&rtpof=true&sd=true",
+      "md5Checksum": "d3d1cf9e143b1a45a39212f97765babe",
+      "size": "21842",
+      "local_path": "deliverables/skill-workflows/workbooks/seo-change-monitoring-skill-development-workflow.xlsx",
+      "sha256": "2ffa8ad4ae4d6f1ce9a8368dc094bf8e31ea8cc35c8b69093f8b7c9d5faa5141"
+    },
+    {
+      "id": "1QiIgRwN4Ml9c1702j2ACy23fA79zvR1P",
+      "name": "seo-next-actions-skill-development-workflow.xlsx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "parents": [
+        "1chgodHcUiv2Z7FdnJUrBndPPdMGJ0q0x"
+      ],
+      "webViewLink": "https://docs.google.com/spreadsheets/d/1QiIgRwN4Ml9c1702j2ACy23fA79zvR1P/edit?usp=drivesdk&ouid=107859576739160746959&rtpof=true&sd=true",
+      "md5Checksum": "6df33174c10fa4445f30b09d00a537f3",
+      "size": "21198",
+      "local_path": "deliverables/skill-workflows/workbooks/seo-next-actions-skill-development-workflow.xlsx",
+      "sha256": "9d5115ae1ad534b7b9cbd595f9f0ef739c2bc537e8ecd615154dbdb10c92f378"
+    },
+    {
+      "id": "1WYa0kLWzZd4ZOWTYeHGnc98bifT80TOW",
+      "name": "seo-publishing-skill-development-workflow.xlsx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "parents": [
+        "1chgodHcUiv2Z7FdnJUrBndPPdMGJ0q0x"
+      ],
+      "webViewLink": "https://docs.google.com/spreadsheets/d/1WYa0kLWzZd4ZOWTYeHGnc98bifT80TOW/edit?usp=drivesdk&ouid=107859576739160746959&rtpof=true&sd=true",
+      "md5Checksum": "6eedef1ba479f65e8324ca20ef6cea92",
+      "size": "22189",
+      "local_path": "deliverables/skill-workflows/workbooks/seo-publishing-skill-development-workflow.xlsx",
+      "sha256": "75827e51818fe835c74f4cd017f30d3b6c5c37aa3d0da95e9e6b1ca9d1b848fc"
+    },
+    {
+      "id": "1XCM3sG3pWjEZpQTp0flrfkWnWr0_fO6D",
+      "name": "seo-release-checks-skill-development-workflow.xlsx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "parents": [
+        "1chgodHcUiv2Z7FdnJUrBndPPdMGJ0q0x"
+      ],
+      "webViewLink": "https://docs.google.com/spreadsheets/d/1XCM3sG3pWjEZpQTp0flrfkWnWr0_fO6D/edit?usp=drivesdk&ouid=107859576739160746959&rtpof=true&sd=true",
+      "md5Checksum": "722e4c8ea341d5d0abc7c8022a022a8a",
+      "size": "21888",
+      "local_path": "deliverables/skill-workflows/workbooks/seo-release-checks-skill-development-workflow.xlsx",
+      "sha256": "10fc6f13c2e87c1878e51698a3b0a1355bf318ccfc129bacc964548985a4ae74"
+    },
+    {
+      "id": "1uCU62-uZ4hZpeSKny49ILfIchjtB0-Zt",
+      "name": "seo-reporting-skill-development-workflow.xlsx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "parents": [
+        "1chgodHcUiv2Z7FdnJUrBndPPdMGJ0q0x"
+      ],
+      "webViewLink": "https://docs.google.com/spreadsheets/d/1uCU62-uZ4hZpeSKny49ILfIchjtB0-Zt/edit?usp=drivesdk&ouid=107859576739160746959&rtpof=true&sd=true",
+      "md5Checksum": "4d2fdac32ec558f7c23bb08fb342762b",
+      "size": "21104",
+      "local_path": "deliverables/skill-workflows/workbooks/seo-reporting-skill-development-workflow.xlsx",
+      "sha256": "e71fe8c497dad33ae6f107749deaa7d559116058393bb4a78f6abe77e19128bd"
+    },
+    {
+      "id": "1tUTiHDIpKpoZ-sShDM5tIZW_y09RjJh8",
+      "name": "seo-strategy-skill-development-workflow.xlsx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "parents": [
+        "1chgodHcUiv2Z7FdnJUrBndPPdMGJ0q0x"
+      ],
+      "webViewLink": "https://docs.google.com/spreadsheets/d/1tUTiHDIpKpoZ-sShDM5tIZW_y09RjJh8/edit?usp=drivesdk&ouid=107859576739160746959&rtpof=true&sd=true",
+      "md5Checksum": "38483386046c4f901b7f08f6b519ca80",
+      "size": "21696",
+      "local_path": "deliverables/skill-workflows/workbooks/seo-strategy-skill-development-workflow.xlsx",
+      "sha256": "289ef6547b37fffe6cb81ebf73bfee74555e24fda586712d114328f3859a13bb"
+    },
+    {
+      "id": "1g-_8oDxHwdxOuq2rYtMZppeEWD8Sgmy-",
+      "name": "serp-analysis-skill-development-workflow.xlsx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "parents": [
+        "1chgodHcUiv2Z7FdnJUrBndPPdMGJ0q0x"
+      ],
+      "webViewLink": "https://docs.google.com/spreadsheets/d/1g-_8oDxHwdxOuq2rYtMZppeEWD8Sgmy-/edit?usp=drivesdk&ouid=107859576739160746959&rtpof=true&sd=true",
+      "md5Checksum": "57db6d143d4a23da223bcb86862ba2b9",
+      "size": "21955",
+      "local_path": "deliverables/skill-workflows/workbooks/serp-analysis-skill-development-workflow.xlsx",
+      "sha256": "7bcc0fb66d22be859e6667841a95f8efa7f6a32056ed39f2606391027c097eec"
+    },
+    {
+      "id": "15PLZJJyqZT0qxrqlmNxxVUSr565yAIxF",
+      "name": "site-seo-audit-skill-development-workflow.xlsx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "parents": [
+        "1chgodHcUiv2Z7FdnJUrBndPPdMGJ0q0x"
+      ],
+      "webViewLink": "https://docs.google.com/spreadsheets/d/15PLZJJyqZT0qxrqlmNxxVUSr565yAIxF/edit?usp=drivesdk&ouid=107859576739160746959&rtpof=true&sd=true",
+      "md5Checksum": "74c6c60769e4a35669f79b1eabdb14b7",
+      "size": "22125",
+      "local_path": "deliverables/skill-workflows/workbooks/site-seo-audit-skill-development-workflow.xlsx",
+      "sha256": "e557cf1253a4046dbe7957f0c1a79f12376730384a48d09b7195b3fbb11fd7df"
+    },
+    {
+      "id": "1pb13oyRrVtIYNXE_1ZUvsQ_fou-kFxL_",
+      "name": "sitemap-management-skill-development-workflow.xlsx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "parents": [
+        "1chgodHcUiv2Z7FdnJUrBndPPdMGJ0q0x"
+      ],
+      "webViewLink": "https://docs.google.com/spreadsheets/d/1pb13oyRrVtIYNXE_1ZUvsQ_fou-kFxL_/edit?usp=drivesdk&ouid=107859576739160746959&rtpof=true&sd=true",
+      "md5Checksum": "b845916d9dc543fb28af729038edda1a",
+      "size": "21750",
+      "local_path": "deliverables/skill-workflows/workbooks/sitemap-management-skill-development-workflow.xlsx",
+      "sha256": "b5c025e3c315b6ed1fcd217811ee4be126b01eeacd47b837092798a7fa63a311"
+    },
+    {
+      "id": "1nxcHIsOQqp0XqWumpWSRvHaDZgJffseg",
+      "name": "structured-data-skill-development-workflow.xlsx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "parents": [
+        "1chgodHcUiv2Z7FdnJUrBndPPdMGJ0q0x"
+      ],
+      "webViewLink": "https://docs.google.com/spreadsheets/d/1nxcHIsOQqp0XqWumpWSRvHaDZgJffseg/edit?usp=drivesdk&ouid=107859576739160746959&rtpof=true&sd=true",
+      "md5Checksum": "0be215f91b755a0c4ad2371af6e9a72f",
+      "size": "24211",
+      "local_path": "deliverables/skill-workflows/workbooks/structured-data-skill-development-workflow.xlsx",
+      "sha256": "5863c583fd11bcfdfac958c1c84e5b8d7bb66d61b0b150b8c8e774cd3f54218e"
+    },
+    {
+      "id": "1CpXMz-hh-DWIGpTe490D08dAoBxde5Kt",
+      "name": "technical-seo-skill-development-workflow.xlsx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "parents": [
+        "1chgodHcUiv2Z7FdnJUrBndPPdMGJ0q0x"
+      ],
+      "webViewLink": "https://docs.google.com/spreadsheets/d/1CpXMz-hh-DWIGpTe490D08dAoBxde5Kt/edit?usp=drivesdk&ouid=107859576739160746959&rtpof=true&sd=true",
+      "md5Checksum": "ef13b21f697305f3631f59c59ef6c7c0",
+      "size": "22440",
+      "local_path": "deliverables/skill-workflows/workbooks/technical-seo-skill-development-workflow.xlsx",
+      "sha256": "3e2fceb887a5c4325998f8cf6adbbf54aee33cc17faeb208857235f5d8501345"
+    },
+    {
+      "id": "13Kw8I6r2w-o2Djw5-kVQwPePdk6KMVpT",
+      "name": "url-submission-skill-development-workflow.xlsx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "parents": [
+        "1chgodHcUiv2Z7FdnJUrBndPPdMGJ0q0x"
+      ],
+      "webViewLink": "https://docs.google.com/spreadsheets/d/13Kw8I6r2w-o2Djw5-kVQwPePdk6KMVpT/edit?usp=drivesdk&ouid=107859576739160746959&rtpof=true&sd=true",
+      "md5Checksum": "4edd768b2a2ed721f1173d5c0f40eeae",
+      "size": "21770",
+      "local_path": "deliverables/skill-workflows/workbooks/url-submission-skill-development-workflow.xlsx",
+      "sha256": "9006561dbaedb4cf142e6c125cfca385662123e20f9a5a6718b2b579a77db842"
+    },
+    {
+      "id": "1hFTeIPlcrtLknEK4nAAd7Am2HqjA6jtK",
+      "name": "web-archive-research-skill-development-workflow.xlsx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "parents": [
+        "1chgodHcUiv2Z7FdnJUrBndPPdMGJ0q0x"
+      ],
+      "webViewLink": "https://docs.google.com/spreadsheets/d/1hFTeIPlcrtLknEK4nAAd7Am2HqjA6jtK/edit?usp=drivesdk&ouid=107859576739160746959&rtpof=true&sd=true",
+      "md5Checksum": "c277cd5e723f835a97ba3d66bffd7336",
+      "size": "22124",
+      "local_path": "deliverables/skill-workflows/workbooks/web-archive-research-skill-development-workflow.xlsx",
+      "sha256": "0731ee7fb8e0cb8e946917a8c261ffade8f3a08493e9a00eede03400831a7bf1"
+    },
+    {
+      "id": "1DsLLDPzpllREnS4SteXDsXCHydQSSD-q",
+      "name": "web-performance-skill-development-workflow.xlsx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "parents": [
+        "1chgodHcUiv2Z7FdnJUrBndPPdMGJ0q0x"
+      ],
+      "webViewLink": "https://docs.google.com/spreadsheets/d/1DsLLDPzpllREnS4SteXDsXCHydQSSD-q/edit?usp=drivesdk&ouid=107859576739160746959&rtpof=true&sd=true",
+      "md5Checksum": "dba9ca71c9252d2704dec866efe3e01d",
+      "size": "22048",
+      "local_path": "deliverables/skill-workflows/workbooks/web-performance-skill-development-workflow.xlsx",
+      "sha256": "32703264d058fb2eede354f754cbd237ad523a0bd1e7aeb3a14f5b0b189ddfa7"
+    }
+  ]
+}
