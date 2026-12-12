@@ -1,0 +1,1361 @@
+{
+  "snapshot_day": "2026-12-12",
+  "repository": "anaimx/master-seo-stack",
+  "base_commit": "0117e3378d3ccb5a8dbcbcf41ac1bc7c973b5b99",
+  "scope": "Documentation only. All 37 ticket checklists matched GitHub during synchronization. Implementation paused.",
+  "model": "gpt-6.3-astra",
+  "reasoning_effort": "ultra",
+  "session_evidence": "Verified distinct CLI session identifiers for the listed stages. Verified separate terminal sessions for the 37 final checklists. The first ten initial source reads used separate CLI processes under a common launcher. Host identifiers are omitted.",
+  "audit_sessions": 111,
+  "tickets": [
+    {
+      "issue": 7,
+      "title": "Make all SEO/GEO skills practical, human-readable SOPs",
+      "github": "https://github.com/anaimx/master-seo-stack/issues/7#audit-findings-and-proposed-amendments",
+      "open_at_snapshot": true,
+      "checklist_items": 8,
+      "checklist_file": "07-parent/README.md",
+      "audit_status": "Scope reviewed. Implementation is paused.",
+      "stages": [
+        {
+          "role": "preflight",
+          "started_utc": "2026-12-12T03:38:27.283216+00:00",
+          "evidence": "completed CLI session"
+        },
+        {
+          "role": "checklist",
+          "started_utc": "2026-12-12T05:12:15.981114+00:00",
+          "evidence": "completed CLI session"
+        }
+      ],
+      "checklist_text_sha256": "136b3555b097cdc9e6b004d9719309896655fc374122923be1048c5ae24f3c68",
+      "ticket_updated_at_snapshot": "2026-12-12T05:19:11Z",
+      "documents": [
+        "07-parent/README.md",
+        "07-parent/preflight.md"
+      ]
+    },
+    {
+      "issue": 24,
+      "title": "Rework geo-query-research into a practical SOP",
+      "github": "https://github.com/anaimx/master-seo-stack/issues/24#audit-findings-and-proposed-amendments",
+      "open_at_snapshot": true,
+      "checklist_items": 8,
+      "checklist_file": "24-geo-query-research/README.md",
+      "audit_status": "Audit and independent review recorded. Implementation is paused.",
+      "stages": [
+        {
+          "role": "audit",
+          "started_utc": "2026-12-12T03:22:45.739410+00:00",
+          "evidence": "completed CLI session"
+        },
+        {
+          "role": "review",
+          "started_utc": "2026-12-12T03:34:45.571352+00:00",
+          "evidence": "completed CLI session"
+        },
+        {
+          "role": "checklist",
+          "started_utc": "2026-12-12T05:12:15.580537+00:00",
+          "evidence": "completed CLI session"
+        }
+      ],
+      "baseline_files_lf_sha256": {
+        "skills/geo-query-research/SKILL.md": "8c17ccd2f2a0c94c28b15c3560fdbabf8e5f0bd53f88527ee3934b9c90de96cf"
+      },
+      "checklist_text_sha256": "4c4d9057579125926a8e1a53f83b27d6f8a3fc3256f3b6223ca398b05b16ddd1",
+      "ticket_updated_at_snapshot": "2026-12-12T05:17:49Z",
+      "documents": [
+        "24-geo-query-research/README.md",
+        "24-geo-query-research/findings-review.md",
+        "24-geo-query-research/source-comparison.md"
+      ]
+    },
+    {
+      "issue": 25,
+      "title": "Rework gsc-opportunities into a practical SOP",
+      "github": "https://github.com/anaimx/master-seo-stack/issues/25#audit-findings-and-proposed-amendments",
+      "open_at_snapshot": true,
+      "checklist_items": 8,
+      "checklist_file": "25-gsc-opportunities/README.md",
+      "audit_status": "Audit and independent review recorded. Implementation is paused.",
+      "stages": [
+        {
+          "role": "audit",
+          "started_utc": "2026-12-12T03:22:45.760080+00:00",
+          "evidence": "completed CLI session"
+        },
+        {
+          "role": "review",
+          "started_utc": "2026-12-12T03:38:43.603435+00:00",
+          "evidence": "completed CLI session"
+        },
+        {
+          "role": "checklist",
+          "started_utc": "2026-12-12T05:12:21.985578+00:00",
+          "evidence": "completed CLI session"
+        }
+      ],
+      "baseline_files_lf_sha256": {
+        "skills/gsc-opportunities/SKILL.md": "a9da7a94ceae5494aa6ec50da26bb37e7cc254fc4dd2e7168cd6e7c04840cdbc",
+        "skills/gsc-opportunities/references/traffic-anomalies.md": "08ab985ea6ad90d575f5b5c192326aee2307cb1798b0722a43e4c3885f377e4a"
+      },
+      "checklist_text_sha256": "9ccd90b101b00029eb5775fa8c7f300c78d3484656eba46c5fcee67b14f9004c",
+      "ticket_updated_at_snapshot": "2026-12-12T05:18:03Z",
+      "documents": [
+        "25-gsc-opportunities/README.md",
+        "25-gsc-opportunities/findings-review.md",
+        "25-gsc-opportunities/source-comparison.md"
+      ]
+    },
+    {
+      "issue": 26,
+      "title": "Rework image-seo into a practical SOP",
+      "github": "https://github.com/anaimx/master-seo-stack/issues/26#audit-findings-and-proposed-amendments",
+      "open_at_snapshot": true,
+      "checklist_items": 8,
+      "checklist_file": "26-image-seo/README.md",
+      "audit_status": "Audit and independent review recorded. Implementation is paused.",
+      "stages": [
+        {
+          "role": "audit",
+          "started_utc": "2026-12-12T03:22:45.927352+00:00",
+          "evidence": "completed CLI session"
+        },
+        {
+          "role": "review",
+          "started_utc": "2026-12-12T03:34:20.621736+00:00",
+          "evidence": "completed CLI session"
+        },
+        {
+          "role": "checklist",
+          "started_utc": "2026-12-12T05:12:22.677688+00:00",
+          "evidence": "completed CLI session"
+        }
+      ],
+      "baseline_files_lf_sha256": {
+        "skills/image-seo/SKILL.md": "2982699b31b3087febafaf0533b89166173c980345ea2bb704e9700bd0ab669c",
+        "skills/image-seo/references/approved-media-handoff.md": "afb9e08715cfbefe66ea8dd7dbabf0e57299c9b9bf86ef4dd824a16a6a404dd0"
+      },
+      "checklist_text_sha256": "da2e871b3cbd86d435e02f8be72f6b3c948ae6d3fc147d94d3f18bc1693113e3",
+      "ticket_updated_at_snapshot": "2026-12-12T05:18:02Z",
+      "documents": [
+        "26-image-seo/README.md",
+        "26-image-seo/findings-review.md",
+        "26-image-seo/source-comparison.md"
+      ]
+    },
+    {
+      "issue": 27,
+      "title": "Rework indexing-diagnostics into a practical SOP",
+      "github": "https://github.com/anaimx/master-seo-stack/issues/27#audit-findings-and-proposed-amendments",
+      "open_at_snapshot": true,
+      "checklist_items": 8,
+      "checklist_file": "27-indexing-diagnostics/README.md",
+      "audit_status": "Audit and independent review recorded. Implementation is paused.",
+      "stages": [
+        {
+          "role": "audit",
+          "started_utc": "2026-12-12T03:22:46.002775+00:00",
+          "evidence": "completed CLI session"
+        },
+        {
+          "role": "review",
+          "started_utc": "2026-12-12T03:38:12.837971+00:00",
+          "evidence": "completed CLI session"
+        },
+        {
+          "role": "pin-review",
+          "started_utc": "2026-12-12T04:52:32.974511+00:00",
+          "evidence": "completed CLI session"
+        },
+        {
+          "role": "checklist",
+          "started_utc": "2026-12-12T05:12:22.056153+00:00",
+          "evidence": "completed CLI session"
+        }
+      ],
+      "baseline_files_lf_sha256": {
+        "skills/indexing-diagnostics/SKILL.md": "30457919d0487cba4bb98d7a5813a9757ea7bc04327b1f0104d40e67d701377a"
+      },
+      "checklist_text_sha256": "57f80aa658a523332ebb6a8852af500d5fc17cf165e252243e43f98c8647feec",
+      "ticket_updated_at_snapshot": "2026-12-12T05:18:01Z",
+      "documents": [
+        "27-indexing-diagnostics/README.md",
+        "27-indexing-diagnostics/findings-review.md",
+        "27-indexing-diagnostics/pin-review.md",
+        "27-indexing-diagnostics/source-comparison.md"
+      ]
+    },
+    {
+      "issue": 28,
+      "title": "Rework internal-linking into a practical SOP",
+      "github": "https://github.com/anaimx/master-seo-stack/issues/28#audit-findings-and-proposed-amendments",
+      "open_at_snapshot": true,
+      "checklist_items": 8,
+      "checklist_file": "28-internal-linking/README.md",
+      "audit_status": "Audit and independent review recorded. Implementation is paused.",
+      "stages": [
+        {
+          "role": "audit",
+          "started_utc": "2026-12-12T03:22:45.849523+00:00",
+          "evidence": "completed CLI session"
+        },
+        {
+          "role": "review",
+          "started_utc": "2026-12-12T03:33:34.893596+00:00",
+          "evidence": "completed CLI session"
+        },
+        {
+          "role": "checklist",
+          "started_utc": "2026-12-12T05:12:22.256691+00:00",
+          "evidence": "completed CLI session"
+        }
+      ],
+      "baseline_files_lf_sha256": {
+        "skills/internal-linking/SKILL.md": "f7999527649f2c7fe6110f17f32ecdf4deb67849d0d8439e3ea6817af8eaaec2"
+      },
+      "checklist_text_sha256": "be7da0d72be3a9448cc31daf66939b250df522310cbb92edfe9789a83349b03c",
+      "ticket_updated_at_snapshot": "2026-12-12T05:17:59Z",
+      "documents": [
+        "28-internal-linking/README.md",
+        "28-internal-linking/findings-review.md",
+        "28-internal-linking/source-comparison.md"
+      ]
+    },
+    {
+      "issue": 29,
+      "title": "Rework international-seo into a practical SOP",
+      "github": "https://github.com/anaimx/master-seo-stack/issues/29#audit-findings-and-proposed-amendments",
+      "open_at_snapshot": true,
+      "checklist_items": 8,
+      "checklist_file": "29-international-seo/README.md",
+      "audit_status": "Audit and independent review recorded. Implementation is paused.",
+      "stages": [
+        {
+          "role": "audit",
+          "started_utc": "2026-12-12T03:22:45.942393+00:00",
+          "evidence": "completed CLI session"
+        },
+        {
+          "role": "review",
+          "started_utc": "2026-12-12T03:33:56.114857+00:00",
+          "evidence": "completed CLI session"
+        },
+        {
+          "role": "checklist",
+          "started_utc": "2026-12-12T05:12:24.364637+00:00",
+          "evidence": "completed CLI session"
+        }
+      ],
+      "baseline_files_lf_sha256": {
+        "skills/international-seo/SKILL.md": "af5bd1fd287368cbf6f5a06448c8b0e3eac64f31ab6756657feef0f3543491ac"
+      },
+      "checklist_text_sha256": "b5b5cf1a8f421d6e3642427ebe0c4b39c4df6cb48ee414fafbe3c9663dd558d6",
+      "ticket_updated_at_snapshot": "2026-12-12T05:18:07Z",
+      "documents": [
+        "29-international-seo/README.md",
+        "29-international-seo/findings-review.md",
+        "29-international-seo/source-comparison.md"
+      ]
+    },
+    {
+      "issue": 30,
+      "title": "Rework keyword-clustering into a practical SOP",
+      "github": "https://github.com/anaimx/master-seo-stack/issues/30#audit-findings-and-proposed-amendments",
+      "open_at_snapshot": true,
+      "checklist_items": 8,
+      "checklist_file": "30-keyword-clustering/README.md",
+      "audit_status": "Audit and independent review recorded. Implementation is paused.",
+      "stages": [
+        {
+          "role": "audit",
+          "started_utc": "2026-12-12T03:22:45.872476+00:00",
+          "evidence": "completed CLI session"
+        },
+        {
+          "role": "review",
+          "started_utc": "2026-12-12T03:33:09.022992+00:00",
+          "evidence": "completed CLI session"
+        },
+        {
+          "role": "checklist",
+          "started_utc": "2026-12-12T05:12:02.187500+00:00",
+          "evidence": "completed CLI session"
+        }
+      ],
+      "baseline_files_lf_sha256": {
+        "skills/keyword-clustering/SKILL.md": "b4353243ebae5b6cf75357c61a20b20b5ca2ca05f56b9b15e22da86b7621ae39"
+      },
+      "checklist_text_sha256": "a5075d12e13cd98582fe56da22c692053f7ac584228ba16489055862385bf391",
+      "ticket_updated_at_snapshot": "2026-12-12T05:18:09Z",
+      "documents": [
+        "30-keyword-clustering/README.md",
+        "30-keyword-clustering/findings-review.md",
+        "30-keyword-clustering/source-comparison.md"
+      ]
+    },
+    {
+      "issue": 31,
+      "title": "Rework keyword-page-mapping into a practical SOP",
+      "github": "https://github.com/anaimx/master-seo-stack/issues/31#audit-findings-and-proposed-amendments",
+      "open_at_snapshot": true,
+      "checklist_items": 8,
+      "checklist_file": "31-keyword-page-mapping/README.md",
+      "audit_status": "Audit and independent review recorded. Implementation is paused.",
+      "stages": [
+        {
+          "role": "audit",
+          "started_utc": "2026-12-12T03:22:45.872686+00:00",
+          "evidence": "completed CLI session"
+        },
+        {
+          "role": "review",
+          "started_utc": "2026-12-12T03:34:22.918500+00:00",
+          "evidence": "completed turn and matching final artifact"
+        },
+        {
+          "role": "checklist",
+          "started_utc": "2026-12-12T05:12:22.258357+00:00",
+          "evidence": "completed CLI session"
+        }
+      ],
+      "baseline_files_lf_sha256": {
+        "skills/keyword-page-mapping/SKILL.md": "eb8850e303761649a2f1265052fafc754230a8ee09ebba39bd8cf84748453f90"
+      },
+      "checklist_text_sha256": "f1dcd755f8b94ef0616a6834478d4050d3f1860272dbfdb298ac2853fce9cac5",
+      "ticket_updated_at_snapshot": "2026-12-12T05:18:10Z",
+      "documents": [
+        "31-keyword-page-mapping/README.md",
+        "31-keyword-page-mapping/findings-review.md",
+        "31-keyword-page-mapping/source-comparison.md"
+      ]
+    },
+    {
+      "issue": 32,
+      "title": "Rework keyword-research into a practical SOP",
+      "github": "https://github.com/anaimx/master-seo-stack/issues/32#audit-findings-and-proposed-amendments",
+      "open_at_snapshot": true,
+      "checklist_items": 8,
+      "checklist_file": "32-keyword-research/README.md",
+      "audit_status": "Audit and independent review recorded. Implementation is paused.",
+      "stages": [
+        {
+          "role": "audit",
+          "started_utc": "2026-12-12T03:22:46.034509+00:00",
+          "evidence": "completed CLI session"
+        },
+        {
+          "role": "review",
+          "started_utc": "2026-12-12T03:35:35.347191+00:00",
+          "evidence": "completed CLI session"
+        },
+        {
+          "role": "checklist",
+          "started_utc": "2026-12-12T05:12:22.738995+00:00",
+          "evidence": "completed CLI session"
+        }
+      ],
+      "baseline_files_lf_sha256": {
+        "skills/keyword-research/SKILL.md": "bf0b0ad8c76bf4e2ae4d2a2fac23ae8012c6b14718a311ef70f18709a26c4d25",
+        "skills/keyword-research/references/automotive-data-joins.md": "66b2d3ffcb6f7daac0a8ed20d4673321b523357860aa690e89bc967dfb0c1721",
+        "skills/keyword-research/references/provider-workload-costs.md": "9d3258577c1d06b6f3a9727ce08626b8e3027788711a88b4b6fa9377821e27ed"
+      },
+      "checklist_text_sha256": "261b65ba6d208656a27d65068feadfad815600d1ad13c7456f1037a47d04d303",
+      "ticket_updated_at_snapshot": "2026-12-12T05:18:11Z",
+      "documents": [
+        "32-keyword-research/README.md",
+        "32-keyword-research/findings-review.md",
+        "32-keyword-research/source-comparison.md"
+      ]
+    },
+    {
+      "issue": 33,
+      "title": "Rework link-prospecting into a practical SOP",
+      "github": "https://github.com/anaimx/master-seo-stack/issues/33#audit-findings-and-proposed-amendments",
+      "open_at_snapshot": true,
+      "checklist_items": 8,
+      "checklist_file": "33-link-prospecting/README.md",
+      "audit_status": "Audit and independent review recorded. Implementation is paused.",
+      "stages": [
+        {
+          "role": "audit",
+          "started_utc": "2026-12-12T03:22:46.084901+00:00",
+          "evidence": "completed CLI session"
+        },
+        {
+          "role": "review",
+          "started_utc": "2026-12-12T03:36:41.548603+00:00",
+          "evidence": "completed CLI session"
+        },
+        {
+          "role": "checklist",
+          "started_utc": "2026-12-12T05:12:21.961072+00:00",
+          "evidence": "completed CLI session"
+        }
+      ],
+      "baseline_files_lf_sha256": {
+        "skills/link-prospecting/SKILL.md": "ddddc6604da326a4e7c7c6541aa46d21828db4531dc6d757636f3ac60e974edf"
+      },
+      "checklist_text_sha256": "ed0109a0cb0dcf7984827eb57cda433b0e8a4f99f8f8822b6725023c3e77563c",
+      "ticket_updated_at_snapshot": "2026-12-12T05:18:12Z",
+      "documents": [
+        "33-link-prospecting/README.md",
+        "33-link-prospecting/findings-review.md",
+        "33-link-prospecting/source-comparison.md"
+      ]
+    },
+    {
+      "issue": 34,
+      "title": "Rework link-reclamation into a practical SOP",
+      "github": "https://github.com/anaimx/master-seo-stack/issues/34#audit-findings-and-proposed-amendments",
+      "open_at_snapshot": true,
+      "checklist_items": 8,
+      "checklist_file": "34-link-reclamation/README.md",
+      "audit_status": "Audit and independent review recorded. Implementation is paused.",
+      "stages": [
+        {
+          "role": "audit",
+          "started_utc": "2026-12-12T03:38:43.397377+00:00",
+          "evidence": "completed CLI session"
+        },
+        {
+          "role": "review",
+          "started_utc": "2026-12-12T03:51:19.569940+00:00",
+          "evidence": "completed CLI session"
+        },
+        {
+          "role": "checklist",
+          "started_utc": "2026-12-12T05:12:23.767136+00:00",
+          "evidence": "completed CLI session"
+        }
+      ],
+      "baseline_files_lf_sha256": {
+        "skills/link-reclamation/SKILL.md": "9102df59ecf0f160b9a8b1aca44013d0c89b887dbadd8a4f456204330258f8e1"
+      },
+      "checklist_text_sha256": "32130ed70a1a43ca224aa373c4229533d65abf61f90c84488e601e822f23ec0e",
+      "ticket_updated_at_snapshot": "2026-12-12T05:18:15Z",
+      "documents": [
+        "34-link-reclamation/README.md",
+        "34-link-reclamation/findings-review.md",
+        "34-link-reclamation/source-comparison.md"
+      ]
+    },
+    {
+      "issue": 35,
+      "title": "Rework local-seo into a practical SOP",
+      "github": "https://github.com/anaimx/master-seo-stack/issues/35#audit-findings-and-proposed-amendments",
+      "open_at_snapshot": true,
+      "checklist_items": 8,
+      "checklist_file": "35-local-seo/README.md",
+      "audit_status": "Audit and independent review recorded. Implementation is paused.",
+      "stages": [
+        {
+          "role": "audit",
+          "started_utc": "2026-12-12T03:38:57.797980+00:00",
+          "evidence": "completed CLI session"
+        },
+        {
+          "role": "review",
+          "started_utc": "2026-12-12T03:58:17.415100+00:00",
+          "evidence": "completed CLI session"
+        },
+        {
+          "role": "checklist",
+          "started_utc": "2026-12-12T05:12:04.829472+00:00",
+          "evidence": "completed CLI session"
+        }
+      ],
+      "baseline_files_lf_sha256": {
+        "skills/local-seo/SKILL.md": "3f96bede799c39286039299125e2d1e9215fc51eb32dd6226678f1160a893382"
+      },
+      "checklist_text_sha256": "84dbcc973cc18c23b0447d4199ec46df7de9062597a031298ffe90e5a939a69b",
+      "ticket_updated_at_snapshot": "2026-12-12T05:18:15Z",
+      "documents": [
+        "35-local-seo/README.md",
+        "35-local-seo/findings-review.md",
+        "35-local-seo/source-comparison.md"
+      ]
+    },
+    {
+      "issue": 36,
+      "title": "Rework maps-visibility into a practical SOP",
+      "github": "https://github.com/anaimx/master-seo-stack/issues/36#audit-findings-and-proposed-amendments",
+      "open_at_snapshot": true,
+      "checklist_items": 8,
+      "checklist_file": "36-maps-visibility/README.md",
+      "audit_status": "Audit and independent review recorded. Implementation is paused.",
+      "stages": [
+        {
+          "role": "audit",
+          "started_utc": "2026-12-12T03:38:55.624215+00:00",
+          "evidence": "completed CLI session"
+        },
+        {
+          "role": "review",
+          "started_utc": "2026-12-12T03:56:31.320151+00:00",
+          "evidence": "completed CLI session"
+        },
+        {
+          "role": "checklist",
+          "started_utc": "2026-12-12T05:12:23.767950+00:00",
+          "evidence": "completed CLI session"
+        }
+      ],
+      "baseline_files_lf_sha256": {
+        "skills/maps-visibility/SKILL.md": "7bd532e45b0860f5832a0dfd594d37f6ec1022781717b4a866589bc86ee51cf0"
+      },
+      "checklist_text_sha256": "5c2ae7eb220e79d95207024c24f4cae0314b27fa0f1647cf10de51f4613d50f7",
+      "ticket_updated_at_snapshot": "2026-12-12T05:18:19Z",
+      "documents": [
+        "36-maps-visibility/README.md",
+        "36-maps-visibility/findings-review.md",
+        "36-maps-visibility/source-comparison.md"
+      ]
+    },
+    {
+      "issue": 37,
+      "title": "Rework organic-analytics into a practical SOP",
+      "github": "https://github.com/anaimx/master-seo-stack/issues/37#audit-findings-and-proposed-amendments",
+      "open_at_snapshot": true,
+      "checklist_items": 8,
+      "checklist_file": "37-organic-analytics/README.md",
+      "audit_status": "Audit and independent review recorded. Implementation is paused.",
+      "stages": [
+        {
+          "role": "audit",
+          "started_utc": "2026-12-12T03:38:40.344837+00:00",
+          "evidence": "completed CLI session"
+        },
+        {
+          "role": "review",
+          "started_utc": "2026-12-12T03:55:18.466788+00:00",
+          "evidence": "completed CLI session"
+        },
+        {
+          "role": "checklist",
+          "started_utc": "2026-12-12T05:12:24.414408+00:00",
+          "evidence": "completed CLI session"
+        }
+      ],
+      "baseline_files_lf_sha256": {
+        "skills/organic-analytics/SKILL.md": "61ab0a31b34f9fbfddba3a9ff559594434d6bea032849fc6df712cebc4f01ab1",
+        "skills/organic-analytics/references/form-funnel-diagnostics.md": "c64ed47d40eca1ed1749e2192b7f11ad05f8df072968b0a8c0abbd2ebb7951bc",
+        "skills/organic-analytics/references/provider-export-semantics.md": "37b990ff025ff65777896976fa63c7847b6f9a89a54420f517542fa81396536f"
+      },
+      "checklist_text_sha256": "767b72114560ed2b9a906548ec3e276b8c4c5ea2897d90c5dc99803e61b852bf",
+      "ticket_updated_at_snapshot": "2026-12-12T05:18:23Z",
+      "documents": [
+        "37-organic-analytics/README.md",
+        "37-organic-analytics/findings-review.md",
+        "37-organic-analytics/source-comparison.md"
+      ]
+    },
+    {
+      "issue": 38,
+      "title": "Rework page-seo-audit into a practical SOP",
+      "github": "https://github.com/anaimx/master-seo-stack/issues/38#audit-findings-and-proposed-amendments",
+      "open_at_snapshot": true,
+      "checklist_items": 8,
+      "checklist_file": "38-page-seo-audit/README.md",
+      "audit_status": "Audit and independent review recorded. Implementation is paused.",
+      "stages": [
+        {
+          "role": "audit",
+          "started_utc": "2026-12-12T03:38:29.177135+00:00",
+          "evidence": "completed CLI session"
+        },
+        {
+          "role": "review",
+          "started_utc": "2026-12-12T03:55:55.135827+00:00",
+          "evidence": "completed CLI session"
+        },
+        {
+          "role": "checklist",
+          "started_utc": "2026-12-12T05:12:14.866786+00:00",
+          "evidence": "completed CLI session"
+        }
+      ],
+      "baseline_files_lf_sha256": {
+        "skills/page-seo-audit/SKILL.md": "22a7f62afe8501bf5127e9798a3c39b6f4d813e5bbdd9a67cb3d81ddfca31a13"
+      },
+      "checklist_text_sha256": "5c2eab6a2ea05d6fd7350b69471f76d41b9d0390924662fe29f6522e203f38de",
+      "ticket_updated_at_snapshot": "2026-12-12T05:18:21Z",
+      "documents": [
+        "38-page-seo-audit/README.md",
+        "38-page-seo-audit/findings-review.md",
+        "38-page-seo-audit/source-comparison.md"
+      ]
+    },
+    {
+      "issue": 39,
+      "title": "Rework programmatic-seo into a practical SOP",
+      "github": "https://github.com/anaimx/master-seo-stack/issues/39#audit-findings-and-proposed-amendments",
+      "open_at_snapshot": true,
+      "checklist_items": 8,
+      "checklist_file": "39-programmatic-seo/README.md",
+      "audit_status": "Audit and independent review recorded. Implementation is paused.",
+      "stages": [
+        {
+          "role": "audit",
+          "started_utc": "2026-12-12T03:38:23.066119+00:00",
+          "evidence": "completed CLI session"
+        },
+        {
+          "role": "review",
+          "started_utc": "2026-12-12T03:53:29.664958+00:00",
+          "evidence": "completed CLI session"
+        },
+        {
+          "role": "checklist",
+          "started_utc": "2026-12-12T05:12:22.700678+00:00",
+          "evidence": "completed CLI session"
+        }
+      ],
+      "baseline_files_lf_sha256": {
+        "skills/programmatic-seo/SKILL.md": "652575e77850463a8c413b6648f3b2793f05bf40c21ee7f302502980236ca273"
+      },
+      "checklist_text_sha256": "c37036f504de38d481317e4dedaa119337a66f50a0cdb79c4cae26115a74db42",
+      "ticket_updated_at_snapshot": "2026-12-12T05:18:25Z",
+      "documents": [
+        "39-programmatic-seo/README.md",
+        "39-programmatic-seo/findings-review.md",
+        "39-programmatic-seo/source-comparison.md"
+      ]
+    },
+    {
+      "issue": 40,
+      "title": "Rework rank-tracking into a practical SOP",
+      "github": "https://github.com/anaimx/master-seo-stack/issues/40#audit-findings-and-proposed-amendments",
+      "open_at_snapshot": true,
+      "checklist_items": 8,
+      "checklist_file": "40-rank-tracking/README.md",
+      "audit_status": "Audit and independent review recorded. Implementation is paused.",
+      "stages": [
+        {
+          "role": "audit",
+          "started_utc": "2026-12-12T03:38:54.086755+00:00",
+          "evidence": "completed CLI session"
+        },
+        {
+          "role": "review",
+          "started_utc": "2026-12-12T03:52:25.825696+00:00",
+          "evidence": "completed CLI session"
+        },
+        {
+          "role": "checklist",
+          "started_utc": "2026-12-12T05:12:22.696133+00:00",
+          "evidence": "completed CLI session"
+        }
+      ],
+      "baseline_files_lf_sha256": {
+        "skills/rank-tracking/SKILL.md": "b0617186449f8b7883e4a83354fc99b889fa54cbef27121b8019245283190231"
+      },
+      "checklist_text_sha256": "cea8b4aa853a0300c25a6056d0d5ff31dface69e76b45a150c136ac32867dfb2",
+      "ticket_updated_at_snapshot": "2026-12-12T05:18:29Z",
+      "documents": [
+        "40-rank-tracking/README.md",
+        "40-rank-tracking/findings-review.md",
+        "40-rank-tracking/source-comparison.md"
+      ]
+    },
+    {
+      "issue": 41,
+      "title": "Rework real-user-monitoring into a practical SOP",
+      "github": "https://github.com/anaimx/master-seo-stack/issues/41#audit-findings-and-proposed-amendments",
+      "open_at_snapshot": true,
+      "checklist_items": 8,
+      "checklist_file": "41-real-user-monitoring/README.md",
+      "audit_status": "Audit and independent review recorded. Implementation is paused.",
+      "stages": [
+        {
+          "role": "audit",
+          "started_utc": "2026-12-12T03:38:46.992560+00:00",
+          "evidence": "completed CLI session"
+        },
+        {
+          "role": "review",
+          "started_utc": "2026-12-12T03:51:15.312459+00:00",
+          "evidence": "completed CLI session"
+        },
+        {
+          "role": "checklist",
+          "started_utc": "2026-12-12T05:12:14.866043+00:00",
+          "evidence": "completed CLI session"
+        }
+      ],
+      "baseline_files_lf_sha256": {
+        "skills/real-user-monitoring/SKILL.md": "3d61ab733e528e595b22072fd1dce22a8517dddcb3a54df21150fc17215e6f18"
+      },
+      "checklist_text_sha256": "1f0d84e8f0c7bdb437ea5df7b559482271cf18cc6516bad704314222ff4573fc",
+      "ticket_updated_at_snapshot": "2026-12-12T05:18:34Z",
+      "documents": [
+        "41-real-user-monitoring/README.md",
+        "41-real-user-monitoring/findings-review.md",
+        "41-real-user-monitoring/source-comparison.md"
+      ]
+    },
+    {
+      "issue": 42,
+      "title": "Rework robots-analysis into a practical SOP",
+      "github": "https://github.com/anaimx/master-seo-stack/issues/42#audit-findings-and-proposed-amendments",
+      "open_at_snapshot": true,
+      "checklist_items": 8,
+      "checklist_file": "42-robots-analysis/README.md",
+      "audit_status": "Audit and independent review recorded. Implementation is paused.",
+      "stages": [
+        {
+          "role": "audit",
+          "started_utc": "2026-12-12T03:38:18.795760+00:00",
+          "evidence": "completed CLI session"
+        },
+        {
+          "role": "review",
+          "started_utc": "2026-12-12T03:52:12.977996+00:00",
+          "evidence": "completed CLI session"
+        },
+        {
+          "role": "checklist",
+          "started_utc": "2026-12-12T05:12:15.092779+00:00",
+          "evidence": "completed CLI session"
+        }
+      ],
+      "baseline_files_lf_sha256": {
+        "skills/robots-analysis/SKILL.md": "0558bb173e5d58a28af5bcd920ec5f86db11ab81343dd1c22dc5ab643c5944c2"
+      },
+      "checklist_text_sha256": "358f8640841bf5dac1d1764ae3ed0339404d3e6f57d1396d04a07d791092e85b",
+      "ticket_updated_at_snapshot": "2026-12-12T05:18:31Z",
+      "documents": [
+        "42-robots-analysis/README.md",
+        "42-robots-analysis/findings-review.md",
+        "42-robots-analysis/source-comparison.md"
+      ]
+    },
+    {
+      "issue": 43,
+      "title": "Rework seo-change-monitoring into a practical SOP",
+      "github": "https://github.com/anaimx/master-seo-stack/issues/43#audit-findings-and-proposed-amendments",
+      "open_at_snapshot": true,
+      "checklist_items": 8,
+      "checklist_file": "43-seo-change-monitoring/README.md",
+      "audit_status": "Audit and independent review recorded. Implementation is paused.",
+      "stages": [
+        {
+          "role": "audit",
+          "started_utc": "2026-12-12T03:39:06.526517+00:00",
+          "evidence": "completed CLI session"
+        },
+        {
+          "role": "review",
+          "started_utc": "2026-12-12T03:55:18.048619+00:00",
+          "evidence": "completed CLI session"
+        },
+        {
+          "role": "checklist",
+          "started_utc": "2026-12-12T05:12:23.834021+00:00",
+          "evidence": "completed CLI session"
+        }
+      ],
+      "baseline_files_lf_sha256": {
+        "skills/seo-change-monitoring/SKILL.md": "1aaf5be2b39496727f9f74def195c916bda0779f930ac5e92b0b8b7149a52833"
+      },
+      "checklist_text_sha256": "436152237f52c242fed8c49274117b8465fc2bd905e6976abc4b1131c0ee7269",
+      "ticket_updated_at_snapshot": "2026-12-12T05:18:39Z",
+      "documents": [
+        "43-seo-change-monitoring/README.md",
+        "43-seo-change-monitoring/findings-review.md",
+        "43-seo-change-monitoring/source-comparison.md"
+      ]
+    },
+    {
+      "issue": 44,
+      "title": "Rework seo-next-actions into a practical SOP",
+      "github": "https://github.com/anaimx/master-seo-stack/issues/44#audit-findings-and-proposed-amendments",
+      "open_at_snapshot": true,
+      "checklist_items": 8,
+      "checklist_file": "44-seo-next-actions/README.md",
+      "audit_status": "Audit and independent review recorded. Implementation is paused.",
+      "stages": [
+        {
+          "role": "audit",
+          "started_utc": "2026-12-12T03:38:40.343227+00:00",
+          "evidence": "completed CLI session"
+        },
+        {
+          "role": "review",
+          "started_utc": "2026-12-12T03:54:53.811159+00:00",
+          "evidence": "completed CLI session"
+        },
+        {
+          "role": "checklist",
+          "started_utc": "2026-12-12T05:12:15.980430+00:00",
+          "evidence": "completed CLI session"
+        }
+      ],
+      "baseline_files_lf_sha256": {
+        "skills/seo-next-actions/SKILL.md": "afec0d29e78c22c66ed896424447f768c45e920ee1cc8c4476e078acc52a5c10",
+        "skills/seo-next-actions/references/tool-translation.md": "2f9edfcb255b01abee6271128270c20d7e3578dbde8cbb1cd5078933248d22e6"
+      },
+      "checklist_text_sha256": "321b24eef0d7d7a744fa79afea17ef1cabab9867f6a414c2fea5310c87342f82",
+      "ticket_updated_at_snapshot": "2026-12-12T05:18:36Z",
+      "documents": [
+        "44-seo-next-actions/README.md",
+        "44-seo-next-actions/findings-review.md",
+        "44-seo-next-actions/source-comparison.md"
+      ]
+    },
+    {
+      "issue": 45,
+      "title": "Rework seo-publishing into a practical SOP",
+      "github": "https://github.com/anaimx/master-seo-stack/issues/45#audit-findings-and-proposed-amendments",
+      "open_at_snapshot": true,
+      "checklist_items": 8,
+      "checklist_file": "45-seo-publishing/README.md",
+      "audit_status": "Audit and independent review recorded. Implementation is paused.",
+      "stages": [
+        {
+          "role": "audit",
+          "started_utc": "2026-12-12T03:38:58.612269+00:00",
+          "evidence": "completed CLI session"
+        },
+        {
+          "role": "review",
+          "started_utc": "2026-12-12T03:53:53.692480+00:00",
+          "evidence": "completed turn and matching final artifact"
+        },
+        {
+          "role": "checklist",
+          "started_utc": "2026-12-12T05:11:51.272105+00:00",
+          "evidence": "completed CLI session"
+        }
+      ],
+      "baseline_files_lf_sha256": {
+        "skills/seo-publishing/SKILL.md": "c677afafb199b337c1d08b7ab5936431ff45344a653b5479ca3de7442865a8af"
+      },
+      "checklist_text_sha256": "f1368fc3f80f3334f6d99430bbb698159447a8c0ea2cba528db8afd9f8c3bf1f",
+      "ticket_updated_at_snapshot": "2026-12-12T05:18:44Z",
+      "documents": [
+        "45-seo-publishing/README.md",
+        "45-seo-publishing/findings-review.md",
+        "45-seo-publishing/source-comparison.md"
+      ]
+    },
+    {
+      "issue": 46,
+      "title": "Rework seo-release-checks into a practical SOP",
+      "github": "https://github.com/anaimx/master-seo-stack/issues/46#audit-findings-and-proposed-amendments",
+      "open_at_snapshot": true,
+      "checklist_items": 8,
+      "checklist_file": "46-seo-release-checks/README.md",
+      "audit_status": "Audit and independent review recorded. Implementation is paused.",
+      "stages": [
+        {
+          "role": "audit",
+          "started_utc": "2026-12-12T03:39:04.643687+00:00",
+          "evidence": "completed CLI session"
+        },
+        {
+          "role": "review",
+          "started_utc": "2026-12-12T03:56:18.381533+00:00",
+          "evidence": "completed CLI session"
+        },
+        {
+          "role": "checklist",
+          "started_utc": "2026-12-12T05:12:21.986860+00:00",
+          "evidence": "completed CLI session"
+        }
+      ],
+      "baseline_files_lf_sha256": {
+        "skills/seo-release-checks/SKILL.md": "201dc6a52a4366547194ec70303ebc85215d2287b5146e4a604b4459cc68a946",
+        "skills/seo-release-checks/references/automotive-claims.md": "cb0f03467e58b59ecf12e13b029af88827f0eeb1ae8c815fe38ba0b43529ddd3",
+        "skills/seo-release-checks/references/lab-assertions.md": "b341c1ca429b2be04f2ebd7aca307c75b962c1023d915ce5bf3a0c21cabc5208"
+      },
+      "checklist_text_sha256": "376cad820e45d0ebcd244549ccfe69bac14918f1693b6136d14ce605f9cf4a31",
+      "ticket_updated_at_snapshot": "2026-12-12T05:18:45Z",
+      "documents": [
+        "46-seo-release-checks/README.md",
+        "46-seo-release-checks/findings-review.md",
+        "46-seo-release-checks/source-comparison.md"
+      ]
+    },
+    {
+      "issue": 47,
+      "title": "Rework seo-reporting into a practical SOP",
+      "github": "https://github.com/anaimx/master-seo-stack/issues/47#audit-findings-and-proposed-amendments",
+      "open_at_snapshot": true,
+      "checklist_items": 8,
+      "checklist_file": "47-seo-reporting/README.md",
+      "audit_status": "Audit and independent review recorded. Implementation is paused.",
+      "stages": [
+        {
+          "role": "audit",
+          "started_utc": "2026-12-12T03:38:56.765533+00:00",
+          "evidence": "completed CLI session"
+        },
+        {
+          "role": "review",
+          "started_utc": "2026-12-12T03:56:23.639154+00:00",
+          "evidence": "completed CLI session"
+        },
+        {
+          "role": "method-review",
+          "started_utc": "2026-12-12T05:01:46.564857+00:00",
+          "evidence": "completed CLI session"
+        },
+        {
+          "role": "checklist",
+          "started_utc": "2026-12-12T05:12:15.579652+00:00",
+          "evidence": "completed CLI session"
+        }
+      ],
+      "baseline_files_lf_sha256": {
+        "skills/seo-reporting/SKILL.md": "7a61fe509b208f0eb08799245ad1d375ed39d8c485be7483723edb9094009609"
+      },
+      "checklist_text_sha256": "b2f8b5395a65f7b46f5c22dcfd9a9caaf245c0adbdfeca2c4262ab129f30158b",
+      "ticket_updated_at_snapshot": "2026-12-12T05:18:48Z",
+      "documents": [
+        "47-seo-reporting/README.md",
+        "47-seo-reporting/findings-review.md",
+        "47-seo-reporting/method-review.md",
+        "47-seo-reporting/source-comparison.md"
+      ]
+    },
+    {
+      "issue": 48,
+      "title": "Rework seo-strategy into a practical SOP",
+      "github": "https://github.com/anaimx/master-seo-stack/issues/48#audit-findings-and-proposed-amendments",
+      "open_at_snapshot": true,
+      "checklist_items": 8,
+      "checklist_file": "48-seo-strategy/README.md",
+      "audit_status": "Audit and independent review recorded. Implementation is paused.",
+      "stages": [
+        {
+          "role": "audit",
+          "started_utc": "2026-12-12T03:38:57.535565+00:00",
+          "evidence": "completed CLI session"
+        },
+        {
+          "role": "review",
+          "started_utc": "2026-12-12T03:52:19.653382+00:00",
+          "evidence": "completed CLI session"
+        },
+        {
+          "role": "method-review",
+          "started_utc": "2026-12-12T05:03:07.686339+00:00",
+          "evidence": "completed CLI session"
+        },
+        {
+          "role": "map-review",
+          "started_utc": "2026-12-12T05:06:33.678090+00:00",
+          "evidence": "completed turn and matching final artifact"
+        },
+        {
+          "role": "checklist",
+          "started_utc": "2026-12-12T05:12:03.788646+00:00",
+          "evidence": "completed CLI session"
+        }
+      ],
+      "baseline_files_lf_sha256": {
+        "skills/seo-strategy/SKILL.md": "f0c0e1a21c340a4888bf51e14377f4d6f548c95a932012d76af2339d2e1ea861",
+        "skills/seo-strategy/references/publisher-strategy.md": "8df2601699d6c1755fdd3ac7daad723ecf7125b8d90d77f7f9b35da627440e66"
+      },
+      "checklist_text_sha256": "33e9850eac0d7f1b00bf65deb4be03a031c0794d1c026b58299ab0cba4cf3010",
+      "ticket_updated_at_snapshot": "2026-12-12T05:18:46Z",
+      "documents": [
+        "48-seo-strategy/README.md",
+        "48-seo-strategy/findings-review.md",
+        "48-seo-strategy/map-review.md",
+        "48-seo-strategy/method-review.md",
+        "48-seo-strategy/source-comparison.md"
+      ]
+    },
+    {
+      "issue": 49,
+      "title": "Rework serp-analysis into a practical SOP",
+      "github": "https://github.com/anaimx/master-seo-stack/issues/49#audit-findings-and-proposed-amendments",
+      "open_at_snapshot": true,
+      "checklist_items": 8,
+      "checklist_file": "49-serp-analysis/README.md",
+      "audit_status": "Audit and independent review recorded. Implementation is paused.",
+      "stages": [
+        {
+          "role": "audit",
+          "started_utc": "2026-12-12T03:38:40.342641+00:00",
+          "evidence": "completed CLI session"
+        },
+        {
+          "role": "review",
+          "started_utc": "2026-12-12T03:55:09.932180+00:00",
+          "evidence": "completed CLI session"
+        },
+        {
+          "role": "checklist",
+          "started_utc": "2026-12-12T05:12:22.756298+00:00",
+          "evidence": "completed CLI session"
+        }
+      ],
+      "baseline_files_lf_sha256": {
+        "skills/serp-analysis/SKILL.md": "e140edb4e82052e441bebcfd23573ef8542d0fb471d19d1d3f8addb3ad027868"
+      },
+      "checklist_text_sha256": "5d164f64c5c529a055a94fffe2cdc77a9424309ac4a950652e7a181ca3dba924",
+      "ticket_updated_at_snapshot": "2026-12-12T05:18:52Z",
+      "documents": [
+        "49-serp-analysis/README.md",
+        "49-serp-analysis/findings-review.md",
+        "49-serp-analysis/source-comparison.md"
+      ]
+    },
+    {
+      "issue": 50,
+      "title": "Rework site-seo-audit into a practical SOP",
+      "github": "https://github.com/anaimx/master-seo-stack/issues/50#audit-findings-and-proposed-amendments",
+      "open_at_snapshot": true,
+      "checklist_items": 8,
+      "checklist_file": "50-site-seo-audit/README.md",
+      "audit_status": "Audit and independent review recorded. Implementation is paused.",
+      "stages": [
+        {
+          "role": "audit",
+          "started_utc": "2026-12-12T03:38:44.514867+00:00",
+          "evidence": "completed turn and matching final artifact"
+        },
+        {
+          "role": "review",
+          "started_utc": "2026-12-12T04:01:16.397773+00:00",
+          "evidence": "completed CLI session"
+        },
+        {
+          "role": "checklist",
+          "started_utc": "2026-12-12T05:12:15.580516+00:00",
+          "evidence": "completed CLI session"
+        }
+      ],
+      "baseline_files_lf_sha256": {
+        "skills/site-seo-audit/SKILL.md": "77e9ec9f04336de27f79ddb32ca6b9751e2e99ed8984c8cbb58015bae7011769"
+      },
+      "checklist_text_sha256": "65d2bea429865da4ceff283cd92f067fb924e6814ee499842735afcd05c04302",
+      "ticket_updated_at_snapshot": "2026-12-12T05:18:52Z",
+      "documents": [
+        "50-site-seo-audit/README.md",
+        "50-site-seo-audit/findings-review.md",
+        "50-site-seo-audit/source-comparison.md"
+      ]
+    },
+    {
+      "issue": 51,
+      "title": "Rework sitemap-management into a practical SOP",
+      "github": "https://github.com/anaimx/master-seo-stack/issues/51#audit-findings-and-proposed-amendments",
+      "open_at_snapshot": true,
+      "checklist_items": 8,
+      "checklist_file": "51-sitemap-management/README.md",
+      "audit_status": "Audit and independent review recorded. Implementation is paused.",
+      "stages": [
+        {
+          "role": "audit",
+          "started_utc": "2026-12-12T03:38:52.895821+00:00",
+          "evidence": "completed CLI session"
+        },
+        {
+          "role": "review",
+          "started_utc": "2026-12-12T03:52:04.164168+00:00",
+          "evidence": "completed CLI session"
+        },
+        {
+          "role": "checklist",
+          "started_utc": "2026-12-12T05:12:06.878979+00:00",
+          "evidence": "completed CLI session"
+        }
+      ],
+      "baseline_files_lf_sha256": {
+        "skills/sitemap-management/SKILL.md": "0f6b86d140d8a55d500dfb65f510af5af57d6ddebed56e29d41f0948865e6707"
+      },
+      "checklist_text_sha256": "93afcd615473f5e537c823abf18a8b732ee528c3c9f542a92f60627773312a26",
+      "ticket_updated_at_snapshot": "2026-12-12T05:18:54Z",
+      "documents": [
+        "51-sitemap-management/README.md",
+        "51-sitemap-management/findings-review.md",
+        "51-sitemap-management/source-comparison.md"
+      ]
+    },
+    {
+      "issue": 52,
+      "title": "Rework technical-seo into a practical SOP",
+      "github": "https://github.com/anaimx/master-seo-stack/issues/52#audit-findings-and-proposed-amendments",
+      "open_at_snapshot": true,
+      "checklist_items": 8,
+      "checklist_file": "52-technical-seo/README.md",
+      "audit_status": "Audit and independent review recorded. Implementation is paused.",
+      "stages": [
+        {
+          "role": "audit",
+          "started_utc": "2026-12-12T03:39:07.791487+00:00",
+          "evidence": "completed CLI session"
+        },
+        {
+          "role": "review",
+          "started_utc": "2026-12-12T03:55:58.578470+00:00",
+          "evidence": "completed CLI session"
+        },
+        {
+          "role": "checklist",
+          "started_utc": "2026-12-12T05:12:14.864663+00:00",
+          "evidence": "completed CLI session"
+        }
+      ],
+      "baseline_files_lf_sha256": {
+        "skills/technical-seo/SKILL.md": "527cc49a35beb9911a517df1d66cfc57f3fa00cb7ce222b3cd7033055f149155",
+        "skills/technical-seo/references/migration-verification.md": "57071f6507a58a7872686c7d178d818cec02a29adf328f4e83fade9d3929ac26",
+        "skills/technical-seo/references/search-risk-defense.md": "28997409e64bef4e3062f4b24396aefe52074e0b70d5ad4ff7fde7b5b21ed8a5"
+      },
+      "checklist_text_sha256": "54616aadb172345d3b5d91911d7e74c810d15c7f0058231442026313c0a3d601",
+      "ticket_updated_at_snapshot": "2026-12-12T05:18:53Z",
+      "documents": [
+        "52-technical-seo/README.md",
+        "52-technical-seo/findings-review.md",
+        "52-technical-seo/source-comparison.md"
+      ]
+    },
+    {
+      "issue": 53,
+      "title": "Rework url-submission into a practical SOP",
+      "github": "https://github.com/anaimx/master-seo-stack/issues/53#audit-findings-and-proposed-amendments",
+      "open_at_snapshot": true,
+      "checklist_items": 8,
+      "checklist_file": "53-url-submission/README.md",
+      "audit_status": "Audit and independent review recorded. Implementation is paused.",
+      "stages": [
+        {
+          "role": "audit",
+          "started_utc": "2026-12-12T03:38:47.975617+00:00",
+          "evidence": "completed CLI session"
+        },
+        {
+          "role": "review",
+          "started_utc": "2026-12-12T03:56:22.351335+00:00",
+          "evidence": "completed turn and matching final artifact"
+        },
+        {
+          "role": "checklist",
+          "started_utc": "2026-12-12T05:12:15.267800+00:00",
+          "evidence": "completed CLI session"
+        }
+      ],
+      "baseline_files_lf_sha256": {
+        "skills/url-submission/SKILL.md": "60c1bfbc786b8028ff07e74e785c6efefe194d4475302c011a13f37aa1e70a96"
+      },
+      "checklist_text_sha256": "a4fcef4987b33ceaf9a7e3b234f55db7eff6785642ca50ca1baa9bbda386f632",
+      "ticket_updated_at_snapshot": "2026-12-12T05:19:00Z",
+      "documents": [
+        "53-url-submission/README.md",
+        "53-url-submission/findings-review.md",
+        "53-url-submission/source-comparison.md"
+      ]
+    },
+    {
+      "issue": 54,
+      "title": "Rework web-archive-research into a practical SOP",
+      "github": "https://github.com/anaimx/master-seo-stack/issues/54#audit-findings-and-proposed-amendments",
+      "open_at_snapshot": true,
+      "checklist_items": 8,
+      "checklist_file": "54-web-archive-research/README.md",
+      "audit_status": "Audit and independent review recorded. Implementation is paused.",
+      "stages": [
+        {
+          "role": "audit",
+          "started_utc": "2026-12-12T03:38:50.797080+00:00",
+          "evidence": "completed CLI session"
+        },
+        {
+          "role": "review",
+          "started_utc": "2026-12-12T03:52:09.812861+00:00",
+          "evidence": "completed CLI session"
+        },
+        {
+          "role": "checklist",
+          "started_utc": "2026-12-12T05:12:22.695933+00:00",
+          "evidence": "completed CLI session"
+        }
+      ],
+      "baseline_files_lf_sha256": {
+        "skills/web-archive-research/SKILL.md": "012e8c4aca160d649df4fbbdfd7fe908036b1ecaa573f07ee2182c0394a4f912"
+      },
+      "checklist_text_sha256": "917a1f967e61b51748055f6c8194c136a2f50cdadb54f8fc64fce7aa29c84a9c",
+      "ticket_updated_at_snapshot": "2026-12-12T05:18:59Z",
+      "documents": [
+        "54-web-archive-research/README.md",
+        "54-web-archive-research/findings-review.md",
+        "54-web-archive-research/source-comparison.md"
+      ]
+    },
+    {
+      "issue": 55,
+      "title": "Rework web-performance into a practical SOP",
+      "github": "https://github.com/anaimx/master-seo-stack/issues/55#audit-findings-and-proposed-amendments",
+      "open_at_snapshot": true,
+      "checklist_items": 8,
+      "checklist_file": "55-web-performance/README.md",
+      "audit_status": "Audit and independent review recorded. Implementation is paused.",
+      "stages": [
+        {
+          "role": "audit",
+          "started_utc": "2026-12-12T03:38:50.243731+00:00",
+          "evidence": "completed CLI session"
+        },
+        {
+          "role": "review",
+          "started_utc": "2026-12-12T03:53:21.555676+00:00",
+          "evidence": "completed CLI session"
+        },
+        {
+          "role": "checklist",
+          "started_utc": "2026-12-12T05:12:22.696133+00:00",
+          "evidence": "completed CLI session"
+        }
+      ],
+      "baseline_files_lf_sha256": {
+        "skills/web-performance/SKILL.md": "d1f2d339701eb256990e8e0497daa454d05dcaf0eefb5cb48afc14cfc084999f"
+      },
+      "checklist_text_sha256": "97467bd3f82645dabfcd041efedc4381e38a0c0236ea452d595f6db8df7c56dd",
+      "ticket_updated_at_snapshot": "2026-12-12T05:19:00Z",
+      "documents": [
+        "55-web-performance/README.md",
+        "55-web-performance/findings-review.md",
+        "55-web-performance/source-comparison.md"
+      ]
+    },
+    {
+      "issue": 56,
+      "title": "Integrate and verify the revised skill library",
+      "github": "https://github.com/anaimx/master-seo-stack/issues/56#audit-findings-and-proposed-amendments",
+      "open_at_snapshot": true,
+      "checklist_items": 9,
+      "checklist_file": "56-integration/README.md",
+      "audit_status": "Readiness reviewed. No frozen release candidate.",
+      "stages": [
+        {
+          "role": "preflight",
+          "started_utc": "2026-12-12T03:38:57.349907+00:00",
+          "evidence": "completed CLI session"
+        },
+        {
+          "role": "prior-evidence",
+          "started_utc": "2026-12-12T03:54:59.990081+00:00",
+          "evidence": "completed CLI session"
+        },
+        {
+          "role": "checklist",
+          "started_utc": "2026-12-12T05:12:15.268693+00:00",
+          "evidence": "completed CLI session"
+        }
+      ],
+      "checklist_text_sha256": "0cc37a91d2cf0da6e78a42148ea9329870407c93ec2feb7d0e44205e619d3e24",
+      "ticket_updated_at_snapshot": "2026-12-12T05:19:01Z",
+      "documents": [
+        "56-integration/README.md",
+        "56-integration/preflight.md",
+        "56-integration/prior-evidence.md",
+        "56-integration/recheck-11/review.md",
+        "56-integration/recheck-11/runs.json",
+        "56-integration/recheck-12/review.md",
+        "56-integration/recheck-12/runs.json",
+        "56-integration/recheck-17/review.md",
+        "56-integration/recheck-17/runs.json",
+        "56-integration/recheck-18/review.md",
+        "56-integration/recheck-18/runs.json",
+        "56-integration/recheck-9/review.md",
+        "56-integration/recheck-9/runs.json",
+        "56-integration/rechecks.md"
+      ]
+    },
+    {
+      "issue": 57,
+      "title": "Verify fresh-client usage in Claude",
+      "github": "https://github.com/anaimx/master-seo-stack/issues/57#audit-findings-and-proposed-amendments",
+      "open_at_snapshot": true,
+      "checklist_items": 8,
+      "checklist_file": "57-claude/README.md",
+      "audit_status": "Readiness reviewed. No fresh-client test result.",
+      "stages": [
+        {
+          "role": "preflight",
+          "started_utc": "2026-12-12T03:38:49.310603+00:00",
+          "evidence": "completed CLI session"
+        },
+        {
+          "role": "checklist",
+          "started_utc": "2026-12-12T05:12:13.892348+00:00",
+          "evidence": "completed CLI session"
+        }
+      ],
+      "checklist_text_sha256": "1f33f58f39bd6d22c63ad8559f8d63163af3f0806a4914a5865e292e63c03508",
+      "ticket_updated_at_snapshot": "2026-12-12T05:19:04Z",
+      "documents": [
+        "57-claude/README.md",
+        "57-claude/client-plan/README.md",
+        "57-claude/client-plan/inventory.csv",
+        "57-claude/client-plan/tasks.json",
+        "57-claude/preflight.md"
+      ]
+    },
+    {
+      "issue": 58,
+      "title": "Verify fresh-client usage in ChatGPT",
+      "github": "https://github.com/anaimx/master-seo-stack/issues/58#audit-findings-and-proposed-amendments",
+      "open_at_snapshot": true,
+      "checklist_items": 8,
+      "checklist_file": "58-chatgpt/README.md",
+      "audit_status": "Readiness reviewed. No fresh-client test result.",
+      "stages": [
+        {
+          "role": "preflight",
+          "started_utc": "2026-12-12T03:38:31.413048+00:00",
+          "evidence": "completed CLI session"
+        },
+        {
+          "role": "checklist",
+          "started_utc": "2026-12-12T05:12:03.686632+00:00",
+          "evidence": "completed CLI session"
+        }
+      ],
+      "checklist_text_sha256": "b34148613333d74edd82116370983701f4ce8ac4b28482f1bc92e512871ea0d1",
+      "ticket_updated_at_snapshot": "2026-12-12T05:19:05Z",
+      "documents": [
+        "58-chatgpt/README.md",
+        "58-chatgpt/client-plan/README.md",
+        "58-chatgpt/client-plan/inventory.csv",
+        "58-chatgpt/client-plan/tasks.json",
+        "58-chatgpt/preflight.md"
+      ]
+    },
+    {
+      "issue": 59,
+      "title": "Verify fresh-client usage in Codex",
+      "github": "https://github.com/anaimx/master-seo-stack/issues/59#audit-findings-and-proposed-amendments",
+      "open_at_snapshot": true,
+      "checklist_items": 8,
+      "checklist_file": "59-codex/README.md",
+      "audit_status": "Readiness reviewed. No fresh-client test result.",
+      "stages": [
+        {
+          "role": "preflight",
+          "started_utc": "2026-12-12T03:38:51.046444+00:00",
+          "evidence": "completed CLI session"
+        },
+        {
+          "role": "checklist",
+          "started_utc": "2026-12-12T05:12:15.254338+00:00",
+          "evidence": "completed CLI session"
+        }
+      ],
+      "checklist_text_sha256": "92ab522fc2a806ec055efe8bfe3ce15a7c88f3414156c407c99fc7eee33e23be",
+      "ticket_updated_at_snapshot": "2026-12-12T05:19:06Z",
+      "documents": [
+        "59-codex/README.md",
+        "59-codex/client-plan/README.md",
+        "59-codex/client-plan/inventory.csv",
+        "59-codex/client-plan/tasks.json",
+        "59-codex/preflight.md"
+      ]
+    }
+  ]
+}

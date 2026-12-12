@@ -1,0 +1,95 @@
+ticket,intended_surface,skill,catalog_profile,candidate_commit,artifact_sha256,product_version,plan,model_if_exposed,approved_scope,clean_environment,profile_packaging,discoverability,explicit_request,automatic_selection,references_read,receipt,result,limitations
+58,ChatGPT chat with supplied text,agent-readiness,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with supplied text,ai-visibility-tracking,research,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with supplied text,backlink-analysis,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with supplied text,business-context,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with supplied text,citation-source-analysis,research,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with supplied text,comparison-pages,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with supplied text,competitor-gap-analysis,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with supplied text,content-brief,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with supplied text,content-optimization,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with supplied text,content-writing,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with supplied text,custom-extraction,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with supplied text,domain-recon,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with supplied text,ecommerce-seo,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with supplied text,geo-content-optimization,research,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with supplied text,geo-query-research,research,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with supplied text,gsc-opportunities,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with supplied text,image-seo,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with supplied text,indexing-diagnostics,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with supplied text,internal-linking,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with supplied text,international-seo,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with supplied text,keyword-clustering,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with supplied text,keyword-page-mapping,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with supplied text,keyword-research,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with supplied text,link-prospecting,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with supplied text,link-reclamation,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with supplied text,local-seo,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with supplied text,maps-visibility,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with supplied text,organic-analytics,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with supplied text,page-seo-audit,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with supplied text,programmatic-seo,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with supplied text,rank-tracking,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with supplied text,real-user-monitoring,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with supplied text,robots-analysis,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with supplied text,seo-change-monitoring,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with supplied text,seo-next-actions,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with supplied text,seo-publishing,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with supplied text,seo-release-checks,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with supplied text,seo-reporting,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with supplied text,seo-strategy,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with supplied text,serp-analysis,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with supplied text,site-seo-audit,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with supplied text,sitemap-management,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with supplied text,structured-data,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with supplied text,technical-seo,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with supplied text,url-submission,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with supplied text,web-archive-research,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with supplied text,web-performance,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with attachments,agent-readiness,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with attachments,ai-visibility-tracking,research,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with attachments,backlink-analysis,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with attachments,business-context,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with attachments,citation-source-analysis,research,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with attachments,comparison-pages,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with attachments,competitor-gap-analysis,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with attachments,content-brief,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with attachments,content-optimization,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with attachments,content-writing,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with attachments,custom-extraction,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with attachments,domain-recon,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with attachments,ecommerce-seo,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with attachments,geo-content-optimization,research,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with attachments,geo-query-research,research,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with attachments,gsc-opportunities,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with attachments,image-seo,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with attachments,indexing-diagnostics,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with attachments,internal-linking,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with attachments,international-seo,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with attachments,keyword-clustering,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with attachments,keyword-page-mapping,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with attachments,keyword-research,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with attachments,link-prospecting,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with attachments,link-reclamation,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with attachments,local-seo,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with attachments,maps-visibility,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with attachments,organic-analytics,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with attachments,page-seo-audit,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with attachments,programmatic-seo,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with attachments,rank-tracking,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with attachments,real-user-monitoring,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with attachments,robots-analysis,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with attachments,seo-change-monitoring,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with attachments,seo-next-actions,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with attachments,seo-publishing,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with attachments,seo-release-checks,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with attachments,seo-reporting,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with attachments,seo-strategy,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with attachments,serp-analysis,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with attachments,site-seo-audit,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with attachments,sitemap-management,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with attachments,structured-data,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with attachments,technical-seo,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with attachments,url-submission,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with attachments,web-archive-research,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+58,ChatGPT chat with attachments,web-performance,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.

@@ -1,0 +1,142 @@
+ticket,intended_surface,skill,catalog_profile,candidate_commit,artifact_sha256,product_version,plan,model_if_exposed,approved_scope,clean_environment,profile_packaging,discoverability,explicit_request,automatic_selection,references_read,receipt,result,limitations
+57,Claude Code,agent-readiness,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude Code,ai-visibility-tracking,research,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude Code,backlink-analysis,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude Code,business-context,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude Code,citation-source-analysis,research,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude Code,comparison-pages,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude Code,competitor-gap-analysis,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude Code,content-brief,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude Code,content-optimization,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude Code,content-writing,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude Code,custom-extraction,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude Code,domain-recon,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude Code,ecommerce-seo,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude Code,geo-content-optimization,research,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude Code,geo-query-research,research,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude Code,gsc-opportunities,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude Code,image-seo,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude Code,indexing-diagnostics,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude Code,internal-linking,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude Code,international-seo,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude Code,keyword-clustering,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude Code,keyword-page-mapping,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude Code,keyword-research,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude Code,link-prospecting,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude Code,link-reclamation,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude Code,local-seo,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude Code,maps-visibility,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude Code,organic-analytics,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude Code,page-seo-audit,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude Code,programmatic-seo,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude Code,rank-tracking,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude Code,real-user-monitoring,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude Code,robots-analysis,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude Code,seo-change-monitoring,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude Code,seo-next-actions,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude Code,seo-publishing,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude Code,seo-release-checks,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude Code,seo-reporting,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude Code,seo-strategy,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude Code,serp-analysis,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude Code,site-seo-audit,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude Code,sitemap-management,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude Code,structured-data,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude Code,technical-seo,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude Code,url-submission,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude Code,web-archive-research,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude Code,web-performance,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude web chat,agent-readiness,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude web chat,ai-visibility-tracking,research,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude web chat,backlink-analysis,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude web chat,business-context,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude web chat,citation-source-analysis,research,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude web chat,comparison-pages,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude web chat,competitor-gap-analysis,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude web chat,content-brief,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude web chat,content-optimization,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude web chat,content-writing,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude web chat,custom-extraction,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude web chat,domain-recon,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude web chat,ecommerce-seo,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude web chat,geo-content-optimization,research,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude web chat,geo-query-research,research,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude web chat,gsc-opportunities,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude web chat,image-seo,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude web chat,indexing-diagnostics,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude web chat,internal-linking,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude web chat,international-seo,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude web chat,keyword-clustering,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude web chat,keyword-page-mapping,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude web chat,keyword-research,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude web chat,link-prospecting,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude web chat,link-reclamation,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude web chat,local-seo,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude web chat,maps-visibility,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude web chat,organic-analytics,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude web chat,page-seo-audit,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude web chat,programmatic-seo,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude web chat,rank-tracking,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude web chat,real-user-monitoring,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude web chat,robots-analysis,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude web chat,seo-change-monitoring,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude web chat,seo-next-actions,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude web chat,seo-publishing,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude web chat,seo-release-checks,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude web chat,seo-reporting,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude web chat,seo-strategy,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude web chat,serp-analysis,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude web chat,site-seo-audit,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude web chat,sitemap-management,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude web chat,structured-data,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude web chat,technical-seo,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude web chat,url-submission,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude web chat,web-archive-research,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude web chat,web-performance,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude desktop chat,agent-readiness,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude desktop chat,ai-visibility-tracking,research,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude desktop chat,backlink-analysis,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude desktop chat,business-context,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude desktop chat,citation-source-analysis,research,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude desktop chat,comparison-pages,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude desktop chat,competitor-gap-analysis,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude desktop chat,content-brief,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude desktop chat,content-optimization,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude desktop chat,content-writing,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude desktop chat,custom-extraction,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude desktop chat,domain-recon,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude desktop chat,ecommerce-seo,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude desktop chat,geo-content-optimization,research,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude desktop chat,geo-query-research,research,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude desktop chat,gsc-opportunities,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude desktop chat,image-seo,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude desktop chat,indexing-diagnostics,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude desktop chat,internal-linking,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude desktop chat,international-seo,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude desktop chat,keyword-clustering,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude desktop chat,keyword-page-mapping,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude desktop chat,keyword-research,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude desktop chat,link-prospecting,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude desktop chat,link-reclamation,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude desktop chat,local-seo,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude desktop chat,maps-visibility,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude desktop chat,organic-analytics,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude desktop chat,page-seo-audit,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude desktop chat,programmatic-seo,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude desktop chat,rank-tracking,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude desktop chat,real-user-monitoring,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude desktop chat,robots-analysis,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude desktop chat,seo-change-monitoring,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude desktop chat,seo-next-actions,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude desktop chat,seo-publishing,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude desktop chat,seo-release-checks,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude desktop chat,seo-reporting,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude desktop chat,seo-strategy,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude desktop chat,serp-analysis,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude desktop chat,site-seo-audit,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude desktop chat,sitemap-management,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude desktop chat,structured-data,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude desktop chat,technical-seo,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude desktop chat,url-submission,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude desktop chat,web-archive-research,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.
+57,Claude desktop chat,web-performance,operational,,,,,,,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,NOT CHECKED,,NOT CHECKED,Blocked by #56. Baseline catalog only.

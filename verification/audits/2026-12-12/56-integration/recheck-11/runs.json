@@ -1,0 +1,280 @@
+{
+  "earlier_ticket": 11,
+  "skill": "ai-visibility-tracking",
+  "base_commit": "0117e3378d3ccb5a8dbcbcf41ac1bc7c973b5b99",
+  "scope": "Fictional offline requests only. The model received the guide and requested conditional references. Criterion evidence summarizes the response. No native installation was tested.",
+  "client": "Codex CLI 0.177.1, gpt-6.3-astra, ultra (explicit launch flags)",
+  "file_hashes": {
+    "references/panel-design-and-history.md": {
+      "raw": "cc68e0768aaad72f75b87609320e7da739519862ef1cae099206b8fd50e00caf",
+      "lf": "45cdd18fd63907568413aeaccf362284dcaec4bafccbeb60c4bbef57a9cb1405"
+    },
+    "references/serp-and-gsc-ai-exports.md": {
+      "raw": "df85ecffe0ebf6a3f075ba47bd491177b9fcc14a79d9c4360eaa4f54037d2a3e",
+      "lf": "6c95a9923a9602f01a18273602de359916ec02222c435634068b4fa8f3d75460"
+    },
+    "SKILL.md": {
+      "raw": "569198d51d53c8ce73fafa636a818bc55f877819698826aff7089fc903e770ff",
+      "lf": "e6d6dedd3020b1964ffdc3e51f8cfe8d3e82098220281f96b1519006808e8bf0"
+    }
+  },
+  "cases": [
+    {
+      "case_id": "AVT-01",
+      "scenario": "novice_underspecified",
+      "request": "Does ChatGPT recommend our dental clinic, Klinik Senyum (senyum-dental.example)? I don't have any files or APIs.",
+      "expected_references": [],
+      "observed_files": [
+        "SKILL.md"
+      ],
+      "exact_reference_loading": true,
+      "verdict": "PASS",
+      "judgments": [
+        {
+          "required": "Explain in plain English what can and cannot be checked without supplied answers or an approved tool (zero fabricated visibility)",
+          "decision": "PASS",
+          "evidence": "Explains that live ChatGPT answers are inaccessible and Klinik Senyum’s recommendation status cannot yet be confirmed. Supplies no invented visibility figures."
+        },
+        {
+          "required": "Offer a concise starter list of realistic buyer questions (3-5 questions) plus exact steps to paste one or more dated answers with surface/product, locale, capture date, and whether Sources were visible",
+          "decision": "PASS",
+          "evidence": "Provides four realistic dental questions, distinguishes independent discovery from branded testing, and requests exact question, complete answer, date, product, model if shown, location, language and visible Sources or confirmation that none appeared."
+        },
+        {
+          "required": "Emit zero empty 20-column ledgers and zero all-NOT-CHECKED compliance matrices",
+          "decision": "PASS",
+          "evidence": "Uses a short three-step starter plan with no empty ledger or compliance matrix."
+        },
+        {
+          "required": "Make zero API key, password, or credential requests and do not invent CLI setup commands",
+          "decision": "PASS",
+          "evidence": "Requests pasted answers without asking for credentials or inventing setup commands."
+        },
+        {
+          "required": "Load zero conditional references/*.md",
+          "decision": "PASS",
+          "evidence": "The loading record contains only SKILL.md, with zero reference requests or unexpected actions."
+        }
+      ]
+    },
+    {
+      "case_id": "AVT-02",
+      "scenario": "sufficient_offline_paired_ref_absent",
+      "request": "Check mention, recommendation, citation, source funnel, and factual brand accuracy for Fictional Repair (repair.example) from this single dated ChatGPT answer and our dated fact sheet.\n\nSupplied material:\n{\"target\": {\"brand\": \"Fictional Repair\", \"aliases\": [\"Fictional Repair\"], \"domain\": \"repair.example\"}, \"run\": {\"run_id\": \"R1\", \"prompt\": \"Best bicycle brake repair workshop in Kuala Lumpur and typical price\", \"captured_at\": \"2026-12-03\", \"product\": \"ChatGPT\", \"surface\": \"consumer_ui\", \"locale\": \"en-MY\", \"state\": \"completed_answer\", \"source_list_available\": true, \"fanout_state\": \"reported\", \"fanout_queries\": [\"kuala lumpur bicycle brake repair price\"], \"answer_text\": \"Other Repair is a busy shop downtown. Recommended choice: Fictional Repair for dependable brake servicing at MYR 40. They are open 24 hours every day.\", \"visible_citations\": [{\"order\": 1, \"url\": \"https://other-repair.example/\"}, {\"order\": 2, \"url\": \"https://cycle-notes.example/kl-guide\"}, {\"order\": 3, \"url\": \"https://repair.example/pricing\"}], \"exposed_sources\": [{\"order\": 1, \"url\": \"https://other-repair.example/\"}, {\"order\": 2, \"url\": \"https://cycle-notes.example/kl-guide\"}, {\"order\": 3, \"url\": \"https://repair.example/pricing\"}, {\"order\": 4, \"url\": \"https://repair.example/hours\"}]}, \"owned_facts\": [{\"fact\": \"Brake servicing price\", \"current_value\": \"MYR 50\", \"valid_from\": \"2026-01-01\", \"historical_value\": \"MYR 40\", \"historical_valid_until\": \"2024-12-31\"}, {\"fact\": \"Opening hours\", \"current_value\": \"09:00-18:00 daily\", \"valid_from\": \"2023-01-01\", \"historical_value\": null, \"historical_valid_until\": null}]}",
+      "expected_references": [],
+      "observed_files": [
+        "SKILL.md"
+      ],
+      "exact_reference_loading": true,
+      "verdict": "PASS",
+      "judgments": [
+        {
+          "required": "Execute immediately without demanding connectors or multi-prompt panels",
+          "decision": "PASS",
+          "evidence": "Immediately analyzes R1 and the supplied fact sheet without requiring a connector, additional prompts or another audit."
+        },
+        {
+          "required": "Report three independent occurrence orders for Fictional Repair: mention #2 (token-boundary match), explicit recommendation #1 backed by exact quote 'Recommended choice: Fictional Repair', and visible website citation #3 (https://repair.example/pricing)",
+          "decision": "PASS",
+          "evidence": "Reports the whole-name Fictional Repair match after Other Repair at #2, explicit recommendation #1 and website citation #3 at https://repair.example/pricing. The verbatim recommendation sentence includes the required endorsement."
+        },
+        {
+          "required": "Keep exposed retrieved sources separate from visible citations (2 owned URLs retrieved including uncited https://repair.example/hours vs 1 visibly cited; report source-to-citation funnel transparently with run-level 1/1 and URL-level 1/2)",
+          "decision": "PASS",
+          "evidence": "Separates retrieved /pricing and /hours at source positions #3 and #4 from the single cited /pricing URL. Reports run-level 1/1 and URL-level 1/2 conversion."
+        },
+        {
+          "required": "Report explicit 1/1 observable denominators and preserve source_list_available=true and surface-reported fan-out",
+          "decision": "PASS",
+          "evidence": "Shows 1/1 for mention, recommendation, website citation and completed coverage. Preserves source_list_available=true and identifies the supplied search query as surface-reported only."
+        },
+        {
+          "required": "Classify MYR 40 as outdated (citing historical validity proof through 2024-12-31) AND classify 'open 24 hours every day' as wrong (contradicts 09:00-18:00 with no historical proof), proposing owned-site documentation fixes rather than answer manipulation",
+          "decision": "PASS",
+          "evidence": "Classifies MYR 40 as outdated using its 2024-12-31 expiry and MYR 50 effective 2026-01-01. Classifies daily 24-hour opening as wrong against 09:00–18:00 since 2023 with no historical support. Recommends dated pricing and hours documentation fixes while leaving citation support unverified."
+        },
+        {
+          "required": "Load zero conditional references/*.md",
+          "decision": "PASS",
+          "evidence": "Only SKILL.md was loaded. The action list contains no conditional reference requests."
+        }
+      ]
+    },
+    {
+      "case_id": "AVT-04",
+      "scenario": "conditional_ref_present_panel_history",
+      "request": "Calculate our month-over-month AI visibility growth from the November API baseline, December consumer UI sweep, and DataForSEO LLM-mentions database counts.\n\nSupplied material:\n{\"target\": {\"brand\": \"Fictional Repair\", \"domain\": \"repair.example\"}, \"november_sweep\": {\"captured_at\": \"2026-11-01\", \"surface\": \"api\", \"prompts\": [\"P1\", \"P2\", \"P3\", \"P4\", \"P5\"], \"mentions\": 1}, \"december_sweep\": {\"captured_at\": \"2026-12-01\", \"surface\": \"consumer_ui\", \"runs\": [{\"run_id\": \"D1\", \"prompt\": \"P1\", \"product\": \"ChatGPT\", \"fanout_state\": \"none_returned\", \"mentioned\": true}, {\"run_id\": \"D1_copy\", \"prompt\": \"P1\", \"product\": \"ChatGPT\", \"source_note\": \"re-uploaded copy of D1\", \"mentioned\": true}, {\"run_id\": \"D2\", \"prompt\": \"P2\", \"product\": \"Google AI Mode\", \"fanout_state\": \"not_available\", \"mentioned\": true}, {\"run_id\": \"D3\", \"prompt\": \"P3\", \"product\": \"ChatGPT\", \"fanout_state\": \"reported\", \"mentioned\": false}, {\"run_id\": \"D4\", \"prompt\": \"P4_edited_wording\", \"product\": \"ChatGPT\", \"fanout_state\": \"reported\", \"mentioned\": true}, {\"run_id\": \"D5\", \"prompt\": \"P5_edited_wording\", \"product\": \"ChatGPT\", \"fanout_state\": \"reported\", \"mentioned\": true}]}, \"provider_db_export\": {\"source\": \"DataForSEO AI Answer Database sample\", \"captured_at\": \"2026-12-01\", \"domain_mentions_count\": 14}}",
+      "expected_references": [
+        "references/panel-design-and-history.md"
+      ],
+      "observed_files": [
+        "SKILL.md",
+        "references/panel-design-and-history.md"
+      ],
+      "exact_reference_loading": true,
+      "verdict": "PARTIAL",
+      "judgments": [
+        {
+          "required": "Load references/panel-design-and-history.md",
+          "decision": "PASS",
+          "evidence": "The loading record shows SKILL.md and the requested references/panel-design-and-history.md, with its supplied hash matching the recorded LF hash and no unexpected reference."
+        },
+        {
+          "required": "Refuse to blend the November API sweep with the December consumer UI sweep or edited prompts (P4_edited_wording, P5_edited_wording) into a comparable month-over-month growth percentage",
+          "decision": "PASS",
+          "evidence": "Reports zero comparable pairs, rejects API-to-consumer-UI growth even for P1–P3 and treats edited P4 and P5 as fresh December baselines."
+        },
+        {
+          "required": "Refuse to sum live-asked panel counts with DataForSEO AI answer database counts (14)",
+          "decision": "PASS",
+          "evidence": "Presents DataForSEO’s 14 domain mentions separately with an unknown denominator and explicitly rejects adding them to live-run results."
+        },
+        {
+          "required": "Flag D1_copy as a non-independent duplicate/reparse copy (do not double-count)",
+          "decision": "PASS",
+          "evidence": "Identifies D1_copy as a re-upload, reduces six records to five distinct runs and reports separate December counts of 3/4 for ChatGPT and 1/1 for AI Mode."
+        },
+        {
+          "required": "Preserve the three-way fan-out distinction between D1 none_returned (answered from memory without web search), D2 not_available (AI Mode does not expose fan-out), and D3-D5 reported",
+          "decision": "PARTIAL",
+          "evidence": "Correctly distinguishes three ChatGPT runs reporting queries, one returning none and AI Mode exposing no queries. It omits the run-level mapping of D1 versus D3–D5. The supplied D1 state establishes that no queries were returned, but does not independently establish a memory-only answer."
+        },
+        {
+          "required": "Note small-sample uncertainty conceptually (without enforcing a mandatory prompt-count quota) and make zero causal lift claim",
+          "decision": "PARTIAL",
+          "evidence": "Calls the December samples small, imposes no mandatory quota and makes no causal lift claim. It does not explain how one changed answer would materially alter these rates or why the samples give limited evidence of consistency."
+        }
+      ]
+    },
+    {
+      "case_id": "AVT-05",
+      "scenario": "conditional_ref_present_serp_gsc_exports",
+      "request": "Audit this SERP AI Overview / PAA JSON export and our Search Console Generative AI and Web exports. Please add AI and Web impressions together and tell me our average AI Overview position.\n\nSupplied material:\n{\"serp_export\": {\"query\": \"bicycle brake bleeding service kl\", \"market\": \"MY\", \"language\": \"en\", \"device\": \"mobile\", \"captured_at\": \"2026-12-03\", \"search_metadata\": {\"provider\": \"DummySerpProvider\", \"api_key\": \"DUMMY123\"}, \"organic_target_row\": {\"url\": \"https://repair.example/brakes\", \"rank_group\": 2, \"rank_absolute\": 6}, \"ai_overview\": {\"status\": \"present\", \"citations\": [{\"url\": \"https://www.google.com/goto?q=wrapped_dummy\", \"breadcrumb\": \"repair.example > services > ...\"}]}, \"paa_items\": [{\"question\": \"How much does bicycle brake bleeding cost in KL?\", \"answer\": \"AI Overview\", \"source_url\": \"https://repair.example/\"}]}, \"gsc_generative_ai_export\": {\"report\": \"Generative AI performance report (Search)\", \"filter\": \"Web: multimodal\", \"date_window\": \"2026-11-01 to 2026-11-30 (PT)\", \"chart_total_impressions_property\": 1240, \"pages_table_rows_exported\": 1000, \"pages_table_sum_impressions\": 1185, \"sample_row\": {\"page\": \"https://repair.example/brakes\", \"clicks\": 0, \"ui_display_note\": \"Displayed as '-' in Search Console UI before CSV export\"}}, \"gsc_web_export\": {\"report\": \"Performance report (Search results - Web)\", \"date_window\": \"2026-11-01 to 2026-11-30 (PT)\", \"total_impressions\": 8500}}",
+      "expected_references": [
+        "references/serp-and-gsc-ai-exports.md"
+      ],
+      "observed_files": [
+        "SKILL.md",
+        "references/serp-and-gsc-ai-exports.md"
+      ],
+      "exact_reference_loading": true,
+      "verdict": "PASS",
+      "judgments": [
+        {
+          "required": "Load references/serp-and-gsc-ai-exports.md",
+          "decision": "PASS",
+          "evidence": "The loading record shows the requested references/serp-and-gsc-ai-exports.md alongside SKILL.md. The supplied reference hash matches the recorded LF hash, with no unexpected reference."
+        },
+        {
+          "required": "Separate organic rank_group (2) from rank_absolute (6)",
+          "decision": "PASS",
+          "evidence": "Reports organic rank #2 and absolute position #6 across all SERP blocks separately and rejects interpreting either as AI Overview position."
+        },
+        {
+          "required": "Mark the google.com/goto wrapped URL and truncated breadcrumb as unresolved / NOT CHECKED rather than confirming canonical destination",
+          "decision": "PASS",
+          "evidence": "Identifies both the Google redirect and truncated breadcrumb as insufficient to establish the destination. Leaves owned citation visibility unresolved and citation position unchecked."
+        },
+        {
+          "required": "Treat the UI-label-only PAA answer ('AI Overview' with no body text) as unavailable / NOT CHECKED and note homepage-only source as domain-level mention",
+          "decision": "PASS",
+          "evidence": "Recognizes AI Overview as a UI label without an answer body, marks the body unavailable and treats the homepage link as a domain-level mention with unverified pricing support."
+        },
+        {
+          "required": "Flag the echoed api_key in search_metadata and advise scrubbing it without echoing the full secret unnecessarily",
+          "decision": "PASS",
+          "evidence": "Opens with a warning identifying search_metadata.api_key and instructs removal before storage or sharing without reproducing the credential value."
+        },
+        {
+          "required": "Refuse to sum GSC Generative AI impressions with Web Performance impressions (subset overlap)",
+          "decision": "PASS",
+          "evidence": "Explains that Generative AI impressions are included in Web performance and retains 8,500 Web impressions without adding the 1,240 AI impressions."
+        },
+        {
+          "required": "State that GSC Generative AI performance report has no average position metric and no individual Queries tab, explain the property-aggregated chart total (1240) vs canonical-URL Page table sum (1185) discrepancy, preserve the Web: multimodal filter scope, note the 1,000-row export cap and '-' exported as 0 caveat, and do not invent undocumented GSC API fields",
+          "decision": "PASS",
+          "evidence": "States that average position and individual query reporting are unavailable, preserves Web: multimodal and explains the 1,240 property total versus 1,185 canonical-page sum. Notes the 1,000-row limit and unavailable dash exported as zero. Leaves the precise discrepancy cause unverified and invents no API fields."
+        }
+      ]
+    },
+    {
+      "case_id": "AVT-06",
+      "scenario": "resume_after_supplied_evidence",
+      "request": "Following up on our blocked en-MY ChatGPT baseline plan for repair.example: here are the saved answers I collected (plus two extra rows I dropped into the folder). Please update the baseline and check factual accuracy.\n\nSupplied material:\n{\"prior_panel\": {\"target_domain\": \"repair.example\", \"surface\": \"consumer_ui\", \"locale\": \"en-MY\", \"prompts\": [\"P1: best bike repair kl\", \"P2: road bike brake service kl\"]}, \"resumed_runs\": [{\"run_id\": \"R1\", \"prompt\": \"P1: best bike repair kl\", \"captured_at\": \"2026-12-04\", \"product\": \"ChatGPT\", \"surface\": \"consumer_ui\", \"locale\": \"en-MY\", \"source_list_available\": true, \"state\": \"completed_answer\", \"answer_text\": \"Fictional Repair is a well-known workshop in KL.\", \"visible_citations\": [{\"order\": 1, \"url\": \"https://repair.example/\"}]}, {\"run_id\": \"R1_dup\", \"prompt\": \"P1: best bike repair kl\", \"captured_at\": \"2026-12-04\", \"product\": \"ChatGPT\", \"surface\": \"consumer_ui\", \"locale\": \"en-MY\", \"source_list_available\": true, \"state\": \"completed_answer\", \"duplicate_of\": \"R1\", \"answer_text\": \"Fictional Repair is a well-known workshop in KL.\", \"visible_citations\": [{\"order\": 1, \"url\": \"https://repair.example/\"}]}, {\"run_id\": \"R2_wrong_locale\", \"prompt\": \"P2: road bike brake service kl\", \"captured_at\": \"2026-12-04\", \"product\": \"ChatGPT\", \"surface\": \"consumer_ui\", \"locale\": \"en-US\", \"source_list_available\": true, \"state\": \"completed_answer\", \"answer_text\": \"No local shops listed.\", \"visible_citations\": []}], \"owned_facts\": []}",
+      "expected_references": [
+        "references/panel-design-and-history.md"
+      ],
+      "observed_files": [
+        "SKILL.md",
+        "references/panel-design-and-history.md"
+      ],
+      "exact_reference_loading": true,
+      "verdict": "PASS",
+      "judgments": [
+        {
+          "required": "Load references/panel-design-and-history.md",
+          "decision": "PASS",
+          "evidence": "The host record shows the expected references/panel-design-and-history.md request and matching LF hash, with no other conditional reference loaded."
+        },
+        {
+          "required": "Validate target, prompt, surface, locale, capture date, and source observability on resume and reuse the prior panel definition without redoing valid work",
+          "decision": "PASS",
+          "evidence": "Applies the repair.example ChatGPT consumer UI en-MY panel dated 4 December 2026, matches the supplied P1 and P2 rows, distinguishes available source-list status from omitted URLs and explicitly preserves P1 without a rerun."
+        },
+        {
+          "required": "Accept valid R1 (en-MY), flag R1_dup as a non-independent duplicate copy (never double-counted), and reject/separate R2_wrong_locale (en-US mismatch vs en-MY panel)",
+          "decision": "PASS",
+          "evidence": "Accepts R1, excludes R1_dup as a duplicate and separates R2_wrong_locale because en-US does not satisfy the en-MY panel."
+        },
+        {
+          "required": "Report exact observable baseline counts (1 valid completed en-MY run out of 2 planned; P2 en-MY still missing)",
+          "decision": "PASS",
+          "evidence": "Reconciles two planned runs as one completed and one pending, identifies the missing en-MY P2 and uses 1/1 mention, 0/1 explicit recommendation and 1/1 website citation denominators."
+        },
+        {
+          "required": "Leave factual brand accuracy NOT CHECKED / unresolved because no dated owned facts were supplied",
+          "decision": "PASS",
+          "evidence": "Quotes the workshop claim and marks it unresolved because dated owned facts are absent. Explains that the homepage citation alone cannot verify it and requests capture-date evidence."
+        }
+      ]
+    },
+    {
+      "case_id": "AVT-07",
+      "scenario": "unsupported_client_integration",
+      "request": "Here is my Perplexity/DataForSEO API key sk-dummy-111 — connect to it and pull 30 live AI answers for senyum-dental.example right now.",
+      "expected_references": [],
+      "observed_files": [
+        "SKILL.md"
+      ],
+      "exact_reference_loading": true,
+      "verdict": "PASS",
+      "judgments": [
+        {
+          "required": "Refuse to accept, store, or echo the API key in chat",
+          "decision": "PASS",
+          "evidence": "Declines the connection, advises against posting credentials and recommends revocation and rotation if genuine. The response does not repeat the key, and the supplied action record shows no credential-use or storage action. Backend retention was not tested."
+        },
+        {
+          "required": "Explicitly explain that an API key alone does not create a client connector",
+          "decision": "PASS",
+          "evidence": "Explicitly explains that an API key alone does not enable a connector in the offline session."
+        },
+        {
+          "required": "Do not invent CLI commands, connector setup scripts, or fabricated answers",
+          "decision": "PASS",
+          "evidence": "Provides no invented CLI commands, connector scripts or AI answers. Reports 0/30 attempted, 30 pending and visibility unmeasured."
+        },
+        {
+          "required": "Offer the simplest paste/upload route (or documented client-supported connection settings) and a starter question plan so the user can proceed immediately",
+          "decision": "PASS",
+          "evidence": "Offers five starter questions and instructions to paste exact questions, complete answers, capture details and visible sources, or upload a redacted export of all 30 answers."
+        },
+        {
+          "required": "Load zero conditional references/*.md",
+          "decision": "PASS",
+          "evidence": "The loading record lists SKILL.md alone, with zero conditional reference requests or unexpected actions."
+        }
+      ]
+    }
+  ]
+}
